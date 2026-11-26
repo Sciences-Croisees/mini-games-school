@@ -35,7 +35,7 @@ Main (main.gd)
 │  │  ├─ GameUIManager (game_ui_manager.gd)
 │  │  └─ LevelManager (level_manager.gd)
 │  └─ ManagersValidator (managers_validator.gd, @tool)
-├─ Background       ← AnimatedBackground : décor 3D low poly
+├─ Background       ← MenuBackground : île-labo flottante 3D
 ├─ UI               ← parent de GameUI
 └─ Level            ← parent des levels instanciés
 ```
@@ -68,7 +68,7 @@ Le seul autoload est **`Sfx`** : sons synthétisés au démarrage, joués avec `
 - **`GameUIManager`** : instancie `game_ui.tscn` sous `UI`. C'est le **seul responsable de la navigation** entre menus et levels :
   - sur `GameUI.level_requested`, il cache les menus et appelle `LevelManager.start_level()` ;
   - sur `LevelManager.level_closed`, il réaffiche les menus (grille des levels mise à jour) ;
-  - sur `GameUI.study_level_shown`, il teinte le ciel du décor (`AnimatedBackground.set_study_level`).
+  - sur `GameUI.study_level_shown`, il teinte le ciel du décor (`MenuBackground.set_study_level`).
 - **`LevelManager`** : `start_level(index)` instancie `level.tscn` sous `Level`, compose le titre (niveau d'études - année - matière - thème) et l'initialise. Il émet `level_started(level)`. Sur `Level.validated(level_index, stars)`, il appelle `GameState.complete_level(level_index, stars)` ; sur `validated` ou `exited`, il libère le level et émet `level_closed`. Sur `Level.hint_requested`, il dépense un bonus si le mini-jeu a pu donner un indice ; il tient le bouton d'indice à jour sur `GameState.bonus_count_changed`.
 
 ### 3.2 État : `GameState`
@@ -180,7 +180,7 @@ Le registre [`mini_game_prefabs.tres`](../content/prefabs/ui/mini_games/mini_gam
 - **`JuicyButton`** (`@tool`) : bouton du thème avec icônes, étincelles et reflet, visible tel quel dans l'éditeur.
 - **`UIFeedback`** : animations à base de Tween (`pop_in`, `punch`, `shake`, `breathe`, `float_text`) ; **`Confetti`** : particules de victoire.
 - **Thème** : `content/ui/game_theme.tres`, généré par `ThemeBuilder` à partir des PNG extraits des maquettes ; les prefabs choisissent une variation (`theme_type_variation`).
-- **Décor** : `AnimatedBackground` (3D low poly construit en code par `LowPoly`), couleurs de ciel par niveau d'études réglables dans l'Inspector.
+- **Décor** : `MenuBackground` affiche l'île-labo flottante (`floating_lab.tscn`, construite en code par `FloatingLabBuilder`, caméra en orbite via `OrbitPivot`) ; la couleur du haut du ciel par niveau d'études est réglable dans l'Inspector.
 
 ---
 

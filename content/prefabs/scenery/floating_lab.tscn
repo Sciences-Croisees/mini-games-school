@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://bchulotaavlcv"]
+
+[ext_resource type="Script" uid="uid://c1p1auu87kn63" path="res://scripts/scenery/floating_lab_builder.gd" id="1_builder"]
+[ext_resource type="Script" uid="uid://fj5gudakx8ul" path="res://scripts/scenery/orbit_pivot.gd" id="2_orbit"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_pastel"]
+sky_top_color = Color(0.56, 0.62, 0.92, 1)
+sky_horizon_color = Color(0.98, 0.84, 0.8, 1)
+ground_bottom_color = Color(0.5, 0.44, 0.66, 1)
+ground_horizon_color = Color(0.96, 0.82, 0.82, 1)
+sun_angle_max = 40.0
+
+[sub_resource type="Sky" id="Sky_pastel"]
+sky_material = SubResource("ProceduralSkyMaterial_pastel")
+
+[sub_resource type="Environment" id="Environment_lab"]
+background_mode = 2
+sky = SubResource("Sky_pastel")
+ambient_light_source = 3
+ambient_light_energy = 1.1
+reflected_light_source = 2
+tonemap_mode = 4
+tonemap_white = 6.0
+ssao_enabled = true
+ssao_radius = 1.4
+ssao_intensity = 1.6
+glow_enabled = true
+glow_intensity = 0.9
+glow_bloom = 0.08
+glow_hdr_threshold = 1.1
+fog_enabled = true
+fog_light_color = Color(0.86, 0.8, 0.96, 1)
+fog_density = 0.003
+fog_sky_affect = 0.0
+adjustment_enabled = true
+adjustment_saturation = 1.35
+
+[node name="FloatingLab" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_lab")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.58817, 0.59911, -0.54325, 0, 0.67173, 0.7408, 0.80874, -0.43572, 0.39509, 0, 20, 0)
+light_color = Color(1, 0.93, 0.82, 1)
+light_energy = 1.6
+shadow_enabled = true
+directional_shadow_max_distance = 70.0
+
+[node name="CameraPivot" type="Node3D" parent="."]
+script = ExtResource("2_orbit")
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot"]
+transform = Transform3D(0.97712, -0.05546, 0.20531, 0.00000, 0.96539, 0.26080, -0.21267, -0.25483, 0.94331, 9, 10, 34)
+v_offset = 5.0
+fov = 46.0
+
+[node name="Scenery" type="Node3D" parent="."]
+script = ExtResource("1_builder")

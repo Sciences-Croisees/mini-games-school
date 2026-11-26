@@ -6,7 +6,6 @@ signal credits_pressed
 
 @export var logo: Control
 @export var title_image: TextureRect
-@export var hero: Control
 @export var play_button: JuicyButton
 @export var credits_button: JuicyButton
 
@@ -24,7 +23,6 @@ func _refresh() -> void:
 		return
 	_intro_played = true
 	UIFeedback.pop_in(logo, 0.1, 0.3)
-	UIFeedback.pop_in(hero, 0.25, 0.4)
 	UIFeedback.pop_in(play_button, 0.5, 0.3)
 	UIFeedback.pop_in(credits_button, 0.6, 0.5)
 	await get_tree().create_timer(0.7).timeout

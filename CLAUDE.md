@@ -15,7 +15,7 @@ Main (main.gd)
 │  │  ├─ LevelManager    instancie level.tscn sous Level
 │  │  └─ HouseManager    instancie house.tscn sous House
 │  └─ ManagersValidator  (@tool) vérifie la liste des managers dans l'éditeur
-├─ Background            AnimatedBackground (décor 3D)
+├─ Background            MenuBackground (île-labo flottante 3D)
 ├─ UI
 ├─ Level
 └─ House
@@ -51,7 +51,7 @@ Les écrans sont des scènes modifiables dans l'éditeur ; le code ne fait que l
 - **Thème Godot** : `content/ui/game_theme.tres` (thème du projet), généré par `ThemeBuilder` (addon `dev_tools`) à partir de `content/ui/*.png`. Variations : `Button<Couleur>`, `ButtonPlay`, `ButtonKey`, `ButtonBack`, `ButtonGear` ; `PanelFrame`, `PanelTitled`, `PanelInner`, `PanelBig`, `PanelGlass`, `Pill`, `PillBlue`, `PillStars(Inner)`, `Tile`, `Banner<Couleur>`, `Board` ; icônes `CrosswordCell`, `CryptoCell`, `DefaultQuizImage`, `GameIcons`.
 - `JuicyButton` (`@tool`) : fond et texte natifs du thème, icônes, étincelles, reflet. `color` choisit la variation la plus proche, `skin` en impose une.
 - Dessin à la main : `UIDraw` (dont `rating_star`), `UIStyle` (palette, `draw_text`), `StarRating`, `StarGauge`, `LevelMarker`, `BonusIslandMarker`, cases, `ProgressRing`, `JuicyProgressBar`, `VictoryBanner`.
-- `AnimatedBackground` : décor 3D low poly construit en code (`LowPoly`) ; couleurs du ciel par niveau d'études en réglages exportés.
+- `MenuBackground` (`content/prefabs/ui/menu_background.tscn`) : affiche dans un `SubViewport` l'île-labo flottante `content/prefabs/scenery/floating_lab.tscn`, construite en code par `FloatingLabBuilder` (`scripts/scenery/`, matériaux `FloatingLabMaterials`, shaders `content/shaders/crystal_iridescent` et `glowing_liquid`), caméra qui tourne autour de l'île (`OrbitPivot`) ; couleur du haut du ciel par niveau d'études en réglages exportés.
 - **Direction artistique 3D** : low poly en diorama de plateau, dans l'esprit de For the King. Îles en tuiles hexagonales en terrasses (`LowPoly.island`), facettes en aplats, palette chaude, soleil doré, vue oblique. La scène reste lumineuse : la chaleur vient des couleurs, pas de l'assombrissement. Les couleurs de sommets sont en sRGB (`vertex_color_is_srgb`), donc la palette de `LowPoly` s'affiche telle quelle.
 - Police : `content/fonts/Fredoka.ttf` (OFL), graisse 650 via `content/fonts/fredoka.tres`.
 

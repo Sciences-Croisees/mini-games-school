@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://druqtbjs8mfxt" path="res://content/prefabs/ui/game_ui.tscn" id="6"]
 [ext_resource type="Script" uid="uid://bo54fw7ghu2s2" path="res://scripts/managers/level_manager.gd" id="7"]
 [ext_resource type="PackedScene" uid="uid://ce1uu38c55ewe" path="res://content/prefabs/ui/level/level.tscn" id="8"]
-[ext_resource type="Script" uid="uid://b4xilacjnh0fe" path="res://scripts/ui/animated_background.gd" id="9"]
+[ext_resource type="PackedScene" uid="uid://k3ys4x0qfqyx" path="res://content/prefabs/ui/menu_background.tscn" id="9"]
 [ext_resource type="Script" uid="uid://vmgx87fwpj4m" path="res://scripts/managers/managers_validator.gd" id="10"]
 [ext_resource type="Script" uid="uid://bib654bg5kaw6" path="res://scripts/managers/save_manager.gd" id="11"]
 [ext_resource type="Script" uid="uid://p61b3f3f2g7h" path="res://scripts/managers/house_manager.gd" id="12"]
@@ -49,14 +49,7 @@ house_prefab = ExtResource("13")
 script = ExtResource("10")
 game_manager = NodePath("../GameManager")
 
-[node name="Background" type="SubViewportContainer" parent="." unique_id=1706682966]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-script = ExtResource("9")
+[node name="Background" parent="." unique_id=1706682966 instance=ExtResource("9")]
 
 [node name="UI" type="Control" parent="." unique_id=1737194069]
 layout_mode = 3

@@ -3,7 +3,7 @@ extends Manager
 
 @export var game_ui_prefab: PackedScene
 @export var root_scene: Node
-@export var background: AnimatedBackground
+@export var background: MenuBackground
 
 var _game_ui: GameUI
 

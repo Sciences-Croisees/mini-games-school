@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://dl64wu5kw7tdf" path="res://scripts/ui/menus/menu_start_ui.gd" id="1"]
 [ext_resource type="PackedScene" uid="uid://bxo54w63ssbon" path="res://content/prefabs/ui/top_bar.tscn" id="2"]
 [ext_resource type="PackedScene" uid="uid://c5347yer7gwac" path="res://content/prefabs/ui/panels/pill.tscn" id="3"]
-[ext_resource type="PackedScene" uid="uid://cce7spnmd47io" path="res://content/prefabs/ui/default_quiz_image.tscn" id="4"]
 [ext_resource type="Script" uid="uid://c45v0m5ykanjk" path="res://scripts/ui/juicy_button.gd" id="5"]
 [ext_resource type="Script" uid="uid://c4sgyuaafswdq" path="res://scripts/ui/button_press_animation.gd" id="6"]
 [ext_resource type="Texture2D" uid="uid://bxa8lq53bxb83" path="res://content/ui/title.png" id="7"]
@@ -12,7 +11,7 @@
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_title"]
 shader = ExtResource("8")
 
-[node name="MenuStartUI" type="Control" node_paths=PackedStringArray("top_bar", "logo", "title_image", "hero", "play_button", "credits_button")]
+[node name="MenuStartUI" type="Control" node_paths=PackedStringArray("top_bar", "logo", "title_image", "play_button", "credits_button")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -23,7 +22,6 @@ script = ExtResource("1")
 top_bar = NodePath("Margin/Layout/TopBar")
 logo = NodePath("Margin/Layout/Body/Logo")
 title_image = NodePath("Margin/Layout/Body/Logo/Title")
-hero = NodePath("Margin/Layout/Body/Hero")
 play_button = NodePath("Margin/Layout/Body/PlayButton")
 credits_button = NodePath("Margin/Layout/Body/CreditsButton")
 
@@ -74,10 +72,10 @@ text = "Mots croisés • Quiz • Cryptogrammes"
 [node name="Text" parent="Margin/Layout/Body/Logo/Subtitle"]
 theme_override_font_sizes/font_size = 26
 
-[node name="Hero" parent="Margin/Layout/Body" instance=ExtResource("4")]
-custom_minimum_size = Vector2(0, 360)
+[node name="TopSpacer" type="Control" parent="Margin/Layout/Body"]
 layout_mode = 2
 size_flags_vertical = 3
+mouse_filter = 2
 
 [node name="PlayButton" type="Button" parent="Margin/Layout/Body"]
 layout_mode = 2
@@ -111,6 +109,11 @@ icon_left = "book_blue"
 
 [node name="ButtonPressAnimation" type="Node" parent="Margin/Layout/Body/CreditsButton"]
 script = ExtResource("6")
+
+[node name="BottomSpacer" type="Control" parent="Margin/Layout/Body"]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
 
 [connection signal="back_pressed" from="Margin/Layout/TopBar" to="." method="_on_back_pressed"]
 [connection signal="pressed" from="Margin/Layout/Body/PlayButton" to="." method="_on_play_button_pressed"]
