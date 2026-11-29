@@ -1,0 +1,155 @@
+name: Build & Deploy
+
+# VERSION TEMPORAIRE de la branche migrate/contents-architecture-version-2.0.
+# Meme chemin que le workflow de `develop` : GitHub ne propose "Run workflow" que pour les
+# workflows presents sur la branche par defaut, et execute ensuite le fichier de la branche choisie.
+# Lancement : Actions > Build & Deploy > Run workflow > Use workflow from: cette branche.
+# A remplacer par la version de `develop` au moment du merge.
+#
+# Differences avec `develop` :
+#   - manuel uniquement (workflow_dispatch), publication itch.io cochee par defaut ;
+#   - ITCH_USERNAME / ITCH_GAME lus en variable OU en secret ;
+#   - un crash de Godot 4.7 a la fermeture (signal 11) n'echoue pas l'export si le fichier est produit.
+#
+# Settings > Secrets and variables > Actions :
+#   Secret              BUTLER_API_KEY  cle API itch.io (https://itch.io/user/settings/api-keys)
+#   Variable ou secret  ITCH_USERNAME   le X de https://X.itch.io (minuscules)
+#   Variable ou secret  ITCH_GAME       le Y de https://X.itch.io/Y
+# Optionnels (sinon l'APK Android est signe avec la cle debug) :
+#   ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_USER, ANDROID_KEYSTORE_PASSWORD
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publier sur itch.io"
+        type: boolean
+        default: true
+
+concurrency:
+  group: build-deploy-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    name: Export ${{ matrix.channel }}
+    runs-on: ubuntu-latest
+    container:
+      image: barichello/godot-ci:4.7
+    env:
+      GODOT_VERSION: "4.7"
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - channel: windows
+            preset: Windows Desktop
+            output: mini-games-school.exe
+          - channel: linux
+            preset: Linux
+            output: mini-games-school.x86_64
+          - channel: web
+            preset: Web
+            output: index.html
+          - channel: android
+            preset: Android
+            output: mini-games-school.apk
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup export templates + reglages editeur
+        run: |
+          mkdir -v -p ~/.local/share/godot/export_templates/
+          mv /root/.local/share/godot/export_templates/${GODOT_VERSION}.stable ~/.local/share/godot/export_templates/${GODOT_VERSION}.stable
+          mkdir -p ~/.config/godot
+          cp -rn /root/.config/godot/. ~/.config/godot/ 2>/dev/null || true
+
+      - name: Import du projet
+        run: godot --headless --editor --path . --quit || true
+
+      - name: Keystore Android
+        if: matrix.channel == 'android'
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$ANDROID_KEYSTORE_BASE64" ]; then
+            echo "$ANDROID_KEYSTORE_BASE64" | base64 -d > "$GITHUB_WORKSPACE/release.keystore"
+            echo "Keystore de release en place."
+          else
+            echo "Pas de keystore de release -> APK signe avec la cle debug."
+          fi
+
+      - name: Export ${{ matrix.preset }}
+        env:
+          GODOT_ANDROID_KEYSTORE_RELEASE_PATH: ${{ github.workspace }}/release.keystore
+          GODOT_ANDROID_KEYSTORE_RELEASE_USER: ${{ secrets.ANDROID_KEYSTORE_USER }}
+          GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          mkdir -v -p "build/${{ matrix.channel }}"
+          OUTPUT="$(readlink -f build)/${{ matrix.channel }}/${{ matrix.output }}"
+          MODE=release
+          if [ "${{ matrix.channel }}" = "android" ] && [ ! -f "$GODOT_ANDROID_KEYSTORE_RELEASE_PATH" ]; then
+            MODE=debug
+          fi
+          echo "Export ${{ matrix.preset }} (mode: $MODE)"
+          STATUS=0
+          godot --headless --path . --export-$MODE "${{ matrix.preset }}" "$OUTPUT" || STATUS=$?
+          echo "--- contenu du build ---"
+          ls -R "build/${{ matrix.channel }}"
+          if [ ! -s "$OUTPUT" ]; then
+            echo "::error::Export echoue (code $STATUS), fichier absent : $OUTPUT"
+            exit 1
+          fi
+          if [ "$STATUS" -ne 0 ]; then
+            echo "::warning::Godot a quitte avec le code $STATUS apres l'export, mais le fichier est bien produit."
+          fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.channel }}
+          path: build/${{ matrix.channel }}
+          if-no-files-found: error
+          retention-days: 30
+
+  itch:
+    name: Publier sur itch.io
+    needs: export
+    if: inputs.publish
+    runs-on: ubuntu-latest
+    env:
+      BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}
+      ITCH_USERNAME: ${{ vars.ITCH_USERNAME || secrets.ITCH_USERNAME }}
+      ITCH_GAME: ${{ vars.ITCH_GAME || secrets.ITCH_GAME }}
+    steps:
+      - name: Verifie la config itch.io
+        run: |
+          if [ -z "$BUTLER_API_KEY" ] || [ -z "$ITCH_USERNAME" ] || [ -z "$ITCH_GAME" ]; then
+            echo "::error::Config itch.io absente (secret BUTLER_API_KEY, ITCH_USERNAME / ITCH_GAME en variable ou secret)."
+            exit 1
+          fi
+
+      - name: Recupere les builds
+        uses: actions/download-artifact@v4
+        with:
+          path: dist
+
+      - name: Installe butler
+        run: |
+          curl -fsSL -o butler.zip https://broth.itch.zone/butler/linux-amd64/LATEST/archive/default
+          unzip -q butler.zip
+          chmod +x butler
+          ./butler -V
+
+      - name: Push itch.io
+        run: |
+          VERSION="1.0.${{ github.run_number }}"
+          for channel in windows linux web android; do
+            [ -d "dist/$channel" ] || continue
+            itch_channel="$channel"
+            [ "$channel" = "web" ] && itch_channel="html5"
+            echo "== push $channel -> $ITCH_USERNAME/$ITCH_GAME:$itch_channel =="
+            ./butler push "dist/$channel" "$ITCH_USERNAME/$ITCH_GAME:$itch_channel" --userversion "$VERSION"
+          done
