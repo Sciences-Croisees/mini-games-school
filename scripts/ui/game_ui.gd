@@ -11,10 +11,6 @@ const SCHOOL_YEAR_BUTTON_MIN_SIZE := Vector2(200, 90)
 const COMING_SOON_TEXT := "Bientôt disponible"
 const COMING_SOON_FONT_SIZE := 24
 const COMING_SOON_COLOR := Color(1.0, 1.0, 1.0, 0.7)
-const HIGHER_CATEGORIES := ["Educateur spécialisé", "Enseignement de section 2"]
-const HIGHER_TOPICS := ["Neurosciences", "Didactique des sciences"]
-const HIGHER_GAME_TITLES := ["Éducateur - Neurosciences", "ES2 - Didactique des sciences"]
-
 @export var menu_start: MenuStartUI
 @export var menu_study_levels: MenuStudyLevelsUI
 @export var menu_school_years: MenuSchoolYearsUI
@@ -152,10 +148,12 @@ func _on_study_level_selected(study_level_index: int) -> void:
 func _populate_higher_categories() -> void:
 	for child in menu_school_years.buttons_container.get_children():
 		child.queue_free()
-	menu_school_years.title_label.text = "Supérieur"
+	menu_school_years.title_label.text = _game_manager.game_data.study_levels[2].name
 	menu_school_years.buttons_container.columns = 1
-	for category_index in HIGHER_CATEGORIES.size():
-		var entry := _create_choice_entry(HIGHER_CATEGORIES[category_index], HIGHER_BUTTON_MIN_SIZE, true, _on_higher_category_selected.bind(category_index), HIGHER_BUTTON_FONT_SIZE)
+	var higher_subjects := _game_manager.game_data.school_year_of(2, 0).subjects
+	for category_index in higher_subjects.size():
+		var subject := higher_subjects[category_index]
+		var entry := _create_choice_entry(subject.category_name, HIGHER_BUTTON_MIN_SIZE, subject.has_levels(), _on_higher_category_selected.bind(category_index), HIGHER_BUTTON_FONT_SIZE)
 		menu_school_years.buttons_container.add_child(entry)
 
 func _on_higher_category_selected(category_index: int) -> void:
@@ -168,10 +166,10 @@ func _on_higher_category_selected(category_index: int) -> void:
 func _populate_higher_topic() -> void:
 	for child in menu_subjects.buttons_container.get_children():
 		child.queue_free()
-	menu_subjects.title_label.text = HIGHER_CATEGORIES[_higher_category_index]
 	var subject_index := _higher_category_index
 	var subject := _game_manager.game_data.school_year_of(2, 0).subjects[subject_index]
-	var entry := _create_choice_entry(HIGHER_TOPICS[_higher_category_index], HIGHER_BUTTON_MIN_SIZE, subject.has_levels(), _on_subject_selected.bind(subject_index), HIGHER_BUTTON_FONT_SIZE)
+	menu_subjects.title_label.text = subject.category_name
+	var entry := _create_choice_entry(subject.name, HIGHER_BUTTON_MIN_SIZE, subject.has_levels(), _on_subject_selected.bind(subject_index), HIGHER_BUTTON_FONT_SIZE)
 	menu_subjects.buttons_container.add_child(entry)
 
 func _has_school_year_choice() -> bool:
@@ -205,7 +203,8 @@ func _on_subject_selected(subject_index: int) -> void:
 	var study_level := _game_manager.game_data.study_levels[game_state.current_study_level]
 	var school_year := study_level.school_years[game_state.current_school_year]
 	if _is_higher_navigation:
-		menu_levels.title_label.text = HIGHER_GAME_TITLES[_higher_category_index]
+		var subject := school_year.subjects[subject_index]
+		menu_levels.title_label.text = subject.display_title if not subject.display_title.is_empty() else subject.name
 	else:
 		menu_levels.title_label.text = "%s - %s - %s" % [study_level.name, school_year.name, school_year.subjects[subject_index].name]
 	menu_subjects.hide()
