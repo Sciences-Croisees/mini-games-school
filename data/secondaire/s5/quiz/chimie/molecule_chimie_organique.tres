@@ -63,4 +63,5 @@ correct_choice_index = 2
 
 [resource]
 script = ExtResource("2_xporj")
+title = "La chimie organique"
 questions = Array[ExtResource("1_d6rp6")]([SubResource("Resource_vvb76"), SubResource("Resource_d8pb7"), SubResource("Resource_6bnfg"), SubResource("Resource_slosp"), SubResource("Resource_eq3h2"), SubResource("Resource_r3uqo"), SubResource("Resource_l0awh"), SubResource("Resource_fxwpt"), SubResource("Resource_4ne1m"), SubResource("Resource_jci4t")])

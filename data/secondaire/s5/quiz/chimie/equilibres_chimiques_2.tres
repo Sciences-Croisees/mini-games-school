@@ -73,4 +73,5 @@ correct_choice_index = 2
 
 [resource]
 script = ExtResource("2_y6fu7")
+title = "Les équilibres chimiques"
 questions = Array[ExtResource("1_t7niv")]([SubResource("Resource_bg5s4"), SubResource("Resource_mkoq3"), SubResource("Resource_fji83"), SubResource("Resource_k5hy5"), SubResource("Resource_jvudp"), SubResource("Resource_gssmh"), SubResource("Resource_k2r2x"), SubResource("Resource_lwcxl"), SubResource("Resource_72dxc"), SubResource("Resource_egsjb"), SubResource("Resource_je65g"), SubResource("Resource_6hklh")])

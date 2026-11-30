@@ -97,4 +97,5 @@ choices = Array[String](["La tendance d’un objet à s’opposer à tout change
 
 [resource]
 script = ExtResource("2_nrjtf")
+title = "Les forces et les mouvements"
 questions = Array[ExtResource("1_js5wo")]([SubResource("Resource_g1mnk"), SubResource("Resource_mcobe"), SubResource("Resource_fvtfq"), SubResource("Resource_el48q"), SubResource("Resource_02mwr"), SubResource("Resource_yg27w"), SubResource("Resource_6x48p"), SubResource("Resource_nv8dy"), SubResource("Resource_k4su6"), SubResource("Resource_rmffm"), SubResource("Resource_l50hb"), SubResource("Resource_d8va0"), SubResource("Resource_mtw75"), SubResource("Resource_phaqr"), SubResource("Resource_il0ey"), SubResource("Resource_vlk6k")])

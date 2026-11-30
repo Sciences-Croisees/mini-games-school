@@ -98,4 +98,5 @@ choices = Array[String](["L'hypothalamus.", "La thyroïde.", "Le pancréas.", "L
 
 [resource]
 script = ExtResource("2_02fpb")
+title = "La reproduction humaine"
 questions = Array[ExtResource("1_n7ib3")]([SubResource("Resource_k355w"), SubResource("Resource_ow6h5"), SubResource("Resource_4bd1y"), SubResource("Resource_4ppf8"), SubResource("Resource_vff7e"), SubResource("Resource_k4smw"), SubResource("Resource_v78m0"), SubResource("Resource_o0082"), SubResource("Resource_c2lh6"), SubResource("Resource_n3s16"), SubResource("Resource_b5asg"), SubResource("Resource_p0gko"), SubResource("Resource_5wjcv"), SubResource("Resource_3ns53"), SubResource("Resource_srw7q"), SubResource("Resource_xk7wb")])

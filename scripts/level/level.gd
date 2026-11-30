@@ -11,32 +11,14 @@ extends Control
 @export var back_button: Button
 
 const PROGRESS_TWEEN_DURATION := 0.3
-const TITLE_MIN_FONT_SIZE := 18
-const TITLE_SIDE_MARGIN := 16.0
-
 var level_index: int
 var level_data: LevelData
 var _game_manager: GameManager
-var _title_font_size: int
-
 func initialize(_level_index: int, _level_data: LevelData, game_manager: GameManager) -> void:
 	level_index = _level_index
 	level_data = _level_data
 	_game_manager = game_manager
-	_title_font_size = mini_game_label.get_theme_font_size("font_size")
-	mini_game_label.resized.connect(_fit_title)
 	_initialize_mini_game()
-	_fit_title()
-
-func _fit_title() -> void:
-	var available_width := mini_game_label.size.x - TITLE_SIDE_MARGIN
-	if available_width <= 0.0:
-		return
-	var font := mini_game_label.get_theme_font("font")
-	var font_size := _title_font_size
-	while font_size > TITLE_MIN_FONT_SIZE and font.get_string_size(mini_game_label.text, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size).x > available_width:
-		font_size -= 1
-	mini_game_label.add_theme_font_size_override("font_size", font_size)
 
 func _initialize_mini_game() -> void:
 	validate_button.hide()
@@ -64,15 +46,7 @@ func _initialize_mini_game() -> void:
 		DebugHelper.instance.bind(mini_game_ui, self)
 
 func _mini_game_title(mini_game: MiniGameData) -> String:
-	var game_state := _game_manager.game_state
-	var study_level := _game_manager.game_data.study_levels[game_state.current_study_level]
-	var school_year := study_level.school_years[game_state.current_school_year]
-	var subject := school_year.subjects[game_state.current_subject]
-	var title_parts := PackedStringArray()
-	for title_part in [study_level.name, school_year.name, subject.name, mini_game.title]:
-		if not title_part.is_empty():
-			title_parts.append(title_part)
-	return " - ".join(title_parts)
+	return mini_game.title
 
 func validate() -> void:
 	_on_validate_button_pressed()

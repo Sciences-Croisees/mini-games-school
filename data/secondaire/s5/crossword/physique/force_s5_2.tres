@@ -69,4 +69,5 @@ is_horizontal = false
 
 [resource]
 script = ExtResource("2_hwd78")
+title = "Les forces et les mouvements"
 clues = Array[ExtResource("1_xwc00")]([SubResource("Resource_gg6yp"), SubResource("Resource_skvgj"), SubResource("Resource_hq744"), SubResource("Resource_uqlep"), SubResource("Resource_mad2h"), SubResource("Resource_82o7d"), SubResource("Resource_v17fa"), SubResource("Resource_d10c5"), SubResource("Resource_v6xoy"), SubResource("Resource_g3etw")])

@@ -86,4 +86,5 @@ correct_choice_index = 1
 
 [resource]
 script = ExtResource("2_86k5x")
+title = "La matière et l'énergie"
 questions = Array[ExtResource("1_wvxnb")]([SubResource("Resource_nb0vy"), SubResource("Resource_pi0mb"), SubResource("Resource_n8ksr"), SubResource("Resource_4agjy"), SubResource("Resource_b5lk4"), SubResource("Resource_1jrbp"), SubResource("Resource_ki4ci"), SubResource("Resource_4pa20"), SubResource("Resource_061oc"), SubResource("Resource_kb2i4"), SubResource("Resource_dyave"), SubResource("Resource_cixan"), SubResource("Resource_0fjoq"), SubResource("Resource_462pw")])
