@@ -75,4 +75,5 @@ grid_position = Vector2i(3, 10)
 
 [resource]
 script = ExtResource("2_fph54")
+title = "L'humain et l'environnement"
 clues = Array[ExtResource("1_jhhsr")]([SubResource("Resource_jdnir"), SubResource("Resource_l2ulb"), SubResource("Resource_txior"), SubResource("Resource_1ri25"), SubResource("Resource_t6ke5"), SubResource("Resource_tu4hf"), SubResource("Resource_weeq0"), SubResource("Resource_4nd1q"), SubResource("Resource_dl0fg"), SubResource("Resource_jbh0j"), SubResource("Resource_p47qv")])

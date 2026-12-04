@@ -65,4 +65,5 @@ correct_choice_index = 3
 
 [resource]
 script = ExtResource("2_1ehl4")
+title = "Les liaisons chimiques"
 questions = Array[ExtResource("1_jh6lj")]([SubResource("Resource_grvq3"), SubResource("Resource_m2yl7"), SubResource("Resource_vtjlp"), SubResource("Resource_evtaj"), SubResource("Resource_sd321"), SubResource("Resource_yu260"), SubResource("Resource_f2g7w"), SubResource("Resource_c3fbe"), SubResource("Resource_8a1pf"), SubResource("Resource_jyfjf"), SubResource("Resource_8h0ur")])

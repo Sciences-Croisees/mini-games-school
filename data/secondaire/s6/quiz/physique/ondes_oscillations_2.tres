@@ -98,4 +98,5 @@ correct_choice_index = 1
 
 [resource]
 script = ExtResource("2_2jf33")
+title = "Les ondes et oscillations"
 questions = Array[ExtResource("1_kidqq")]([SubResource("Resource_te01m"), SubResource("Resource_06mss"), SubResource("Resource_e6mn1"), SubResource("Resource_0smgx"), SubResource("Resource_e04xq"), SubResource("Resource_klgdf"), SubResource("Resource_r51y3"), SubResource("Resource_cnj0e"), SubResource("Resource_6s4xq"), SubResource("Resource_ec6c0"), SubResource("Resource_1eqtx"), SubResource("Resource_wjm0b"), SubResource("Resource_g0j2d"), SubResource("Resource_o6jvy"), SubResource("Resource_jid1s"), SubResource("Resource_pa3a8")])

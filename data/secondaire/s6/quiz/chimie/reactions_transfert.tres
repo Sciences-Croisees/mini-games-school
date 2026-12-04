@@ -87,4 +87,5 @@ correct_choice_index = 1
 
 [resource]
 script = ExtResource("2_28ykc")
+title = "Les réactions de transfert"
 questions = Array[ExtResource("1_e6s7m")]([SubResource("Resource_xt4e1"), SubResource("Resource_mdk1r"), SubResource("Resource_767rm"), SubResource("Resource_q6y0m"), SubResource("Resource_0rwld"), SubResource("Resource_5wf4v"), SubResource("Resource_ltkhl"), SubResource("Resource_psan0"), SubResource("Resource_7h36m"), SubResource("Resource_vuyad"), SubResource("Resource_yulbe"), SubResource("Resource_8ujhv"), SubResource("Resource_km2u3"), SubResource("Resource_fyoeb")])

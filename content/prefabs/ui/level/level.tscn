@@ -83,11 +83,11 @@ mouse_filter = 2
 [node name="MiniGameLabel" type="Label" parent="Layout" unique_id=1895217850]
 custom_minimum_size = Vector2(0, 44)
 layout_mode = 2
+theme_override_font_sizes/font_size = 39
 text = "LEVEL"
 horizontal_alignment = 1
 vertical_alignment = 1
-clip_text = true
-text_overrun_behavior = 3
+autowrap_mode = 3
 
 [node name="MiniGameContainer" type="Control" parent="Layout" unique_id=1891193126]
 layout_mode = 2

@@ -66,4 +66,5 @@ correct_choice_index = 2
 
 [resource]
 script = ExtResource("2_l6ual")
+title = "L'humain et l'environnement"
 questions = Array[ExtResource("1_s66me")]([SubResource("Resource_diolk"), SubResource("Resource_6h8gt"), SubResource("Resource_osds6"), SubResource("Resource_8dbeo"), SubResource("Resource_gi1hn"), SubResource("Resource_ulsra"), SubResource("Resource_wu21w"), SubResource("Resource_facgk"), SubResource("Resource_88cle"), SubResource("Resource_ohgcp"), SubResource("Resource_lo44p")])
