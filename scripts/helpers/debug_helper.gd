@@ -189,7 +189,7 @@ func _start_prefill() -> void:
 	var cheat := _cheat
 	cheat.arm()
 	_prefill_running = true
-	await cheat.autofill()
+	cheat.autofill()
 	if _cheat == cheat:
 		_prefill_running = false
 

@@ -1,104 +1,61 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://tp8l5y44p2c6"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_pfm2v"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_guceg"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
 
-[sub_resource type="Resource" id="Resource_8dkj6"]
-script = ExtResource("1_pfm2v")
+[sub_resource type="Resource" id="Resource_oq18e"]
+script = ExtResource("1_word")
 word = "FIXISME"
 hint = "Théorie qui stipule que les espèces ont été créées par la main divine et sont immuables."
-grid_position = Vector2i(7, 3)
+grid_position = Vector2i(1, 0)
 
-[sub_resource type="Resource" id="Resource_a5ttc"]
-script = ExtResource("1_pfm2v")
+[sub_resource type="Resource" id="Resource_j9t93"]
+script = ExtResource("1_word")
 word = "LAMARCKISME"
 hint = "Théorie basée sur la loi de l'usage en évolution."
-grid_position = Vector2i(12, 1)
+grid_position = Vector2i(5, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_bwmqc"]
-script = ExtResource("1_pfm2v")
+[sub_resource type="Resource" id="Resource_7lyuq"]
+script = ExtResource("1_word")
 word = "EXTINCTION"
 hint = "Disparition majeure d'espèces dans un écosystème."
-grid_position = Vector2i(14, 5)
+grid_position = Vector2i(7, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_gxsb1"]
-script = ExtResource("1_pfm2v")
+[sub_resource type="Resource" id="Resource_5lyrc"]
+script = ExtResource("1_word")
 word = "XENOGREFFE"
 hint = "Transplantation d'un greffon venant d'un animal vers un humain."
-grid_position = Vector2i(17, 8)
-is_horizontal = false
+grid_position = Vector2i(0, 14)
 
-[sub_resource type="Resource" id="Resource_dj3em"]
-script = ExtResource("1_pfm2v")
-word = "UV"
-hint = "Rayon provenant du Soleil et responsable du cancer de la peau."
-grid_position = Vector2i(19, 4)
-
-[sub_resource type="Resource" id="Resource_ke40p"]
-script = ExtResource("1_pfm2v")
+[sub_resource type="Resource" id="Resource_orekz"]
+script = ExtResource("1_word")
 word = "COMMUNAUTE"
 hint = "Ensemble de populations, d'espèces différentes dans un environnement."
-grid_position = Vector2i(19, 0)
+grid_position = Vector2i(9, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_ufg2b"]
-script = ExtResource("1_pfm2v")
-word = "INVASIVE"
-hint = "Terme utilisé pour informer d'une espèce qui est étrangère et pose problème dans l'environnement introduit."
-grid_position = Vector2i(4, 14)
-
-[sub_resource type="Resource" id="Resource_mbx0k"]
-script = ExtResource("1_pfm2v")
+[sub_resource type="Resource" id="Resource_l4jbc"]
+script = ExtResource("1_word")
 word = "PHOTOSYNTHESE"
 hint = "Processus biologique permettant de fabriquer de l'énergie à partir des rayons du Soleil."
-grid_position = Vector2i(7, 9)
-
-[sub_resource type="Resource" id="Resource_p5gor"]
-script = ExtResource("1_pfm2v")
-word = "MILLER"
-hint = "Scientifique à l'origine de l'expérience de la soupe primitive."
-grid_position = Vector2i(19, 2)
-
-[sub_resource type="Resource" id="Resource_gswp4"]
-script = ExtResource("1_pfm2v")
-word = "CLADE"
-hint = "Ancêtre commun avec tous ses descendants qui possèdent une même innovation évolutive."
-grid_position = Vector2i(19, 0)
-
-[sub_resource type="Resource" id="Resource_6wltl"]
-script = ExtResource("1_pfm2v")
-word = "DIOXYGENE"
-hint = "Molécule indispensable à la respiration des animaux."
-grid_position = Vector2i(11, 17)
-
-[sub_resource type="Resource" id="Resource_y2mcv"]
-script = ExtResource("1_pfm2v")
-word = "HOMOLOGUE"
-hint = "Se dit d'une structure identique partagée par deux organismes."
-grid_position = Vector2i(8, 1)
-
-[sub_resource type="Resource" id="Resource_wsl7j"]
-script = ExtResource("1_pfm2v")
-word = "INNOVATION"
-hint = "Mutation qui permet une modification d'un caractère (phénotype) donnant un avantage à son porteur."
-grid_position = Vector2i(0, 7)
-
-[sub_resource type="Resource" id="Resource_kyldx"]
-script = ExtResource("1_pfm2v")
-word = "POPULATION"
-hint = "Ensemble d'individus de la même espèce."
-grid_position = Vector2i(7, 9)
+grid_position = Vector2i(1, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_8n0ln"]
-script = ExtResource("1_pfm2v")
+[sub_resource type="Resource" id="Resource_qjgbe"]
+script = ExtResource("1_word")
+word = "POPULATION"
+hint = "Ensemble d'individus de la même espèce."
+grid_position = Vector2i(1, 2)
+
+[sub_resource type="Resource" id="Resource_ju4ti"]
+script = ExtResource("1_word")
 word = "ENDOSYMBIOSE"
 hint = "Type de symbiose où un des organismes vit dans le corps de l'autre."
-grid_position = Vector2i(9, 6)
+grid_position = Vector2i(3, 5)
 is_horizontal = false
 
 [resource]
-script = ExtResource("2_guceg")
-clues = Array[ExtResource("1_pfm2v")]([SubResource("Resource_8dkj6"), SubResource("Resource_a5ttc"), SubResource("Resource_bwmqc"), SubResource("Resource_gxsb1"), SubResource("Resource_dj3em"), SubResource("Resource_ke40p"), SubResource("Resource_ufg2b"), SubResource("Resource_mbx0k"), SubResource("Resource_p5gor"), SubResource("Resource_gswp4"), SubResource("Resource_6wltl"), SubResource("Resource_y2mcv"), SubResource("Resource_wsl7j"), SubResource("Resource_kyldx"), SubResource("Resource_8n0ln")])
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_oq18e"), SubResource("Resource_j9t93"), SubResource("Resource_7lyuq"), SubResource("Resource_5lyrc"), SubResource("Resource_orekz"), SubResource("Resource_l4jbc"), SubResource("Resource_qjgbe"), SubResource("Resource_ju4ti")])

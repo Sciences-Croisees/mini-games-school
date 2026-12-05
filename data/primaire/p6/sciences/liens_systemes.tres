@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="MemoData" format=3]
+[gd_resource type="Resource" script_class="MemoData" format=3 uid="uid://urkb5dfyjlkc"]
 
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_6_ue63e"]
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://b6ekdfi06nmlm" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://bu15oyqfk3ofy" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_6_ue63e"]
 
 [sub_resource type="Resource" id="q_6_ki1z9d"]
 script = ExtResource("quiz_q_6_ue63e")
@@ -13,13 +13,11 @@ correct_choice_index = 2
 script = ExtResource("quiz_q_6_ue63e")
 question = "Par quelle voie l’air pénètre-t-il prioritairement dans l’organisme ?"
 choices = Array[String](["Le nez.", "La bouche.", "Les oreilles.", "Les poumons."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_6_bimu63"]
 script = ExtResource("quiz_q_6_ue63e")
 question = "Comment nomme-t-on les structures internes des poumons où se produisent les échanges gazeux ?"
 choices = Array[String](["Les alvéoles pulmonaires.", "Les bronches.", "La trachée.", "Le thorax."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_6_ocezx5"]
 script = ExtResource("quiz_q_6_ue63e")
@@ -37,7 +35,6 @@ correct_choice_index = 2
 script = ExtResource("quiz_q_6_ue63e")
 question = "Quel rôle joue le sang dans le transport des nutriments issus de la digestion ?"
 choices = Array[String](["Il transporte les nutriments vers toutes les cellules.", "Il transforme les aliments en sucre.", "Il stocke les aliments dans les veines.", "Le sang ne transporte pas de nutriments."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_6_4629q2"]
 script = ExtResource("quiz_q_6_ue63e")
@@ -55,7 +52,6 @@ correct_choice_index = 1
 script = ExtResource("quiz_q_6_ue63e")
 question = "Après la digestion, où vont les nutriments pour être distribués dans tout le corps ?"
 choices = Array[String](["Dans le sang.", "Dans les muscles.", "Dans les os.", "Dans les poumons."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_6_uis4fc"]
 script = ExtResource("quiz_q_6_ue63e")
@@ -66,4 +62,3 @@ correct_choice_index = 2
 [resource]
 script = ExtResource("memo_data")
 questions = Array[ExtResource("quiz_q_6_ue63e")]([SubResource("q_6_ki1z9d"), SubResource("q_6_kgnnjb"), SubResource("q_6_bimu63"), SubResource("q_6_ocezx5"), SubResource("q_6_whqw8w"), SubResource("q_6_834v5c"), SubResource("q_6_4629q2"), SubResource("q_6_6qhopp"), SubResource("q_6_ij2cap"), SubResource("q_6_uis4fc")])
-

@@ -52,10 +52,10 @@ func _init() -> void:
 		if is_last_row:
 			_last_row_paddings = [leading_padding, trailing_padding]
 
-func set_collapse_key_visible(is_visible: bool) -> void:
-	_collapse_key.visible = is_visible
+func set_collapse_key_visible(collapse_key_visible: bool) -> void:
+	_collapse_key.visible = collapse_key_visible
 	for padding in _last_row_paddings:
-		padding.visible = not is_visible
+		padding.visible = not collapse_key_visible
 
 func set_enabled(enabled: bool) -> void:
 	_enabled = enabled

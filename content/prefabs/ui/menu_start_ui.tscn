@@ -14,6 +14,22 @@ shader_parameter/sparkle_size = 0.07
 shader_parameter/sparkle_speed = 1.6
 shader_parameter/sparkle_spin_speed = 0.6
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_game_types"]
+content_margin_left = 16.0
+content_margin_top = 5.0
+content_margin_right = 16.0
+content_margin_bottom = 5.0
+bg_color = Color(0.08, 0.2, 0.42, 0.92)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.36, 0.67, 1, 0.9)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_play_button"]
 shader = ExtResource("5_play_button_shader")
 shader_parameter/button_size = Vector2(421, 90)
@@ -42,22 +58,6 @@ corner_radius_top_left = 18
 corner_radius_top_right = 18
 corner_radius_bottom_right = 18
 corner_radius_bottom_left = 18
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_game_types"]
-bg_color = Color(0.08, 0.2, 0.42, 0.92)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.36, 0.67, 1, 0.9)
-corner_radius_top_left = 20
-corner_radius_top_right = 20
-corner_radius_bottom_right = 20
-corner_radius_bottom_left = 20
-content_margin_left = 16.0
-content_margin_top = 5.0
-content_margin_right = 16.0
-content_margin_bottom = 5.0
 
 [node name="MenuStartUI" type="Control" unique_id=1192116906 node_paths=PackedStringArray("play_button")]
 layout_mode = 3
@@ -93,7 +93,7 @@ grow_vertical = 2
 theme_override_constants/separation = 90
 alignment = 1
 
-[node name="TitleGroup" type="VBoxContainer" parent="VBoxContainer"]
+[node name="TitleGroup" type="VBoxContainer" parent="VBoxContainer" unique_id=1713805973]
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_constants/separation = 18
@@ -106,12 +106,12 @@ size_flags_vertical = 4
 texture = ExtResource("3_8hs10")
 stretch_mode = 4
 
-[node name="GameTypesPanel" type="PanelContainer" parent="VBoxContainer/TitleGroup"]
+[node name="GameTypesPanel" type="PanelContainer" parent="VBoxContainer/TitleGroup" unique_id=1526376785]
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_styles/panel = SubResource("StyleBoxFlat_game_types")
 
-[node name="GameTypesLabel" type="Label" parent="VBoxContainer/TitleGroup/GameTypesPanel"]
+[node name="GameTypesLabel" type="Label" parent="VBoxContainer/TitleGroup/GameTypesPanel" unique_id=26180823]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/font_size = 19

@@ -1,105 +1,61 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://cow16v6ne1x0y"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_82844"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_7kweq"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
 
-[sub_resource type="Resource" id="Resource_l006l"]
-script = ExtResource("1_82844")
+[sub_resource type="Resource" id="Resource_zv2aj"]
+script = ExtResource("1_word")
 word = "REL"
 hint = "Compartiment lisse de la cellule où se déroule la fabrication des protéines et des lipides."
-grid_position = Vector2i(10, 9)
+grid_position = Vector2i(6, 13)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_a2huc"]
-script = ExtResource("1_82844")
-word = "ANEMIE"
-hint = "Baisse anormale du taux d'hémoglobine dans le sang."
-grid_position = Vector2i(12, 21)
-
-[sub_resource type="Resource" id="Resource_6qins"]
-script = ExtResource("1_82844")
+[sub_resource type="Resource" id="Resource_ueppw"]
+script = ExtResource("1_word")
 word = "BIOTECHNOLOGIE"
 hint = "Domaine qui recouvre l'ensemble des technologies et applications liées à la modification du vivant."
-grid_position = Vector2i(5, 13)
+grid_position = Vector2i(10, 4)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_7p6c7"]
-script = ExtResource("1_82844")
+[sub_resource type="Resource" id="Resource_bhspt"]
+script = ExtResource("1_word")
 word = "POLYGENISME"
 hint = "Lorsqu’un caractère subit l’influence de plusieurs gènes."
-grid_position = Vector2i(12, 7)
-is_horizontal = false
+grid_position = Vector2i(0, 17)
 
-[sub_resource type="Resource" id="Resource_c5c0u"]
-script = ExtResource("1_82844")
+[sub_resource type="Resource" id="Resource_swz2g"]
+script = ExtResource("1_word")
 word = "EPISTASIE"
 hint = "Interaction existant entre deux ou plusieurs gènes."
-grid_position = Vector2i(17, 11)
-is_horizontal = false
+grid_position = Vector2i(2, 8)
 
-[sub_resource type="Resource" id="Resource_8ok0c"]
-script = ExtResource("1_82844")
-word = "CERN"
-hint = "Conseil européen pour la recherche nucléaire."
-grid_position = Vector2i(6, 10)
-
-[sub_resource type="Resource" id="Resource_drbff"]
-script = ExtResource("1_82844")
-word = "CUVIER"
-hint = "Fondateur de la paléontologie."
-grid_position = Vector2i(10, 15)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_c2m0f"]
-script = ExtResource("1_82844")
+[sub_resource type="Resource" id="Resource_4m8zb"]
+script = ExtResource("1_word")
 word = "KLINEFELTER"
 hint = "Syndrome chromosomique spécifique des hommes qui provoque la stérilité."
-grid_position = Vector2i(14, 12)
+grid_position = Vector2i(2, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_g7yal"]
-script = ExtResource("1_82844")
-word = "METASTASE"
-hint = "Ensemble de cellules cancéreuses qui, issues d’un organe, migrent vers un autre organe."
-grid_position = Vector2i(2, 19)
-
-[sub_resource type="Resource" id="Resource_ehahr"]
-script = ExtResource("1_82844")
-word = "CRISE"
-hint = "Extinction de masse qui affecte des familles d'espèces entières."
-grid_position = Vector2i(4, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_1724o"]
-script = ExtResource("1_82844")
+[sub_resource type="Resource" id="Resource_hwpgh"]
+script = ExtResource("1_word")
 word = "MUCOVISCIDOSE"
 hint = "Maladie récessive qui se caractérise par des problèmes pulmonaires."
-grid_position = Vector2i(6, 8)
+grid_position = Vector2i(4, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_06ya3"]
-script = ExtResource("1_82844")
+[sub_resource type="Resource" id="Resource_ugaeo"]
+script = ExtResource("1_word")
 word = "PASTEUR"
 hint = "Scientifique qui a démontré que la vie ne pouvait venir spontanément de la matière inanimée."
-grid_position = Vector2i(12, 7)
+grid_position = Vector2i(2, 14)
 
-[sub_resource type="Resource" id="Resource_bpqsa"]
-script = ExtResource("1_82844")
-word = "POLLUTION"
-hint = "Action de contaminer l'environnement."
-grid_position = Vector2i(0, 16)
-
-[sub_resource type="Resource" id="Resource_ff8rx"]
-script = ExtResource("1_82844")
-word = "THERAPIE"
-hint = "Traitement curatif qui vise à aider le patient au quotidien."
-grid_position = Vector2i(2, 4)
-
-[sub_resource type="Resource" id="Resource_ocdj7"]
-script = ExtResource("1_82844")
+[sub_resource type="Resource" id="Resource_kbxfz"]
+script = ExtResource("1_word")
 word = "BIODIVERSITE"
 hint = "Terme qui englobe la diversité biologique des espèces dans un environnement."
-grid_position = Vector2i(8, 3)
+grid_position = Vector2i(8, 0)
 is_horizontal = false
 
 [resource]
-script = ExtResource("2_7kweq")
-clues = Array[ExtResource("1_82844")]([SubResource("Resource_l006l"), SubResource("Resource_a2huc"), SubResource("Resource_6qins"), SubResource("Resource_7p6c7"), SubResource("Resource_c5c0u"), SubResource("Resource_8ok0c"), SubResource("Resource_drbff"), SubResource("Resource_c2m0f"), SubResource("Resource_g7yal"), SubResource("Resource_ehahr"), SubResource("Resource_1724o"), SubResource("Resource_06ya3"), SubResource("Resource_bpqsa"), SubResource("Resource_ff8rx"), SubResource("Resource_ocdj7")])
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_zv2aj"), SubResource("Resource_ueppw"), SubResource("Resource_bhspt"), SubResource("Resource_swz2g"), SubResource("Resource_4m8zb"), SubResource("Resource_hwpgh"), SubResource("Resource_ugaeo"), SubResource("Resource_kbxfz")])

@@ -1,86 +1,62 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://c0knqw4akhhse"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_vvsm5"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cfq0j"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
 
-[sub_resource type="Resource" id="Resource_h3onh"]
-script = ExtResource("1_vvsm5")
+[sub_resource type="Resource" id="Resource_lh8d4"]
+script = ExtResource("1_word")
 word = "AMPLITUDE"
 hint = "Elongation maximale d'une oscillation."
-grid_position = Vector2i(17, 5)
+grid_position = Vector2i(6, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_on6t1"]
-script = ExtResource("1_vvsm5")
+[sub_resource type="Resource" id="Resource_8r95y"]
+script = ExtResource("1_word")
 word = "RESONANCE"
 hint = "Phénomène selon lequel certains objets sont sensibles à certaines fréquences."
-grid_position = Vector2i(19, 5)
-is_horizontal = false
+grid_position = Vector2i(1, 13)
 
-[sub_resource type="Resource" id="Resource_3j4eu"]
-script = ExtResource("1_vvsm5")
+[sub_resource type="Resource" id="Resource_odw2f"]
+script = ExtResource("1_word")
 word = "REFRACTION"
 hint = "Phénomène au cours duquel l'onde dévie de sa trajectoire lorsqu'elle passe d’un milieu à un autre."
-grid_position = Vector2i(15, 2)
+grid_position = Vector2i(4, 5)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_auhuv"]
-script = ExtResource("1_vvsm5")
+[sub_resource type="Resource" id="Resource_z16wp"]
+script = ExtResource("1_word")
 word = "SUPERPOSITION"
 hint = "Se dit lorsque deux ondes se croisent sans se perturber."
-grid_position = Vector2i(7, 9)
+grid_position = Vector2i(0, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_nh58a"]
-script = ExtResource("1_vvsm5")
+[sub_resource type="Resource" id="Resource_xkbhz"]
+script = ExtResource("1_word")
 word = "LONGUEUR"
 hint = "Distance parcourue par l’onde pendant une durée égale à sa période."
-grid_position = Vector2i(0, 11)
+grid_position = Vector2i(8, 3)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_6jwb8"]
-script = ExtResource("1_vvsm5")
-word = "HUYGENS"
-hint = "Principe qui concerne la propagation de la lumière sous forme d'ondelettes transmises."
-grid_position = Vector2i(1, 15)
-
-[sub_resource type="Resource" id="Resource_3xsyj"]
-script = ExtResource("1_vvsm5")
-word = "CELERITE"
-hint = "Vitesse de propagation d'une onde."
-grid_position = Vector2i(9, 14)
-
-[sub_resource type="Resource" id="Resource_leq7n"]
-script = ExtResource("1_vvsm5")
+[sub_resource type="Resource" id="Resource_lvtzs"]
+script = ExtResource("1_word")
 word = "STROBOSCOPE"
 hint = "Dispositif qui produit une alternance de phases lumineuses et de phases obscures."
-grid_position = Vector2i(7, 9)
+grid_position = Vector2i(10, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_wppsm"]
-script = ExtResource("1_vvsm5")
-word = "REFLEXION"
-hint = "Changement de direction de l'onde à l'interface de deux milieux."
-grid_position = Vector2i(2, 7)
-
-[sub_resource type="Resource" id="Resource_0yy7p"]
-script = ExtResource("1_vvsm5")
+[sub_resource type="Resource" id="Resource_j6sar"]
+script = ExtResource("1_word")
 word = "INTERFERENCE"
 hint = "Superposition de deux ondes de même fréquence."
-grid_position = Vector2i(10, 6)
-is_horizontal = false
+grid_position = Vector2i(0, 8)
 
-[sub_resource type="Resource" id="Resource_xlijv"]
-script = ExtResource("1_vvsm5")
+[sub_resource type="Resource" id="Resource_qws1i"]
+script = ExtResource("1_word")
 word = "DIFFRACTION"
 hint = "Phénomène par lequel une onde qui rencontre un obstacle subit un étalement des directions de sa propagation."
-grid_position = Vector2i(13, 0)
+grid_position = Vector2i(2, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_uv0e3"]
-script = ExtResource("1_vvsm5")
-word = "DOPPLER"
-hint = "Effet lorsqu’une source et un observateur sont en mouvement."
-grid_position = Vector2i(2, 19)
-
 [resource]
-script = ExtResource("2_cfq0j")
-clues = Array[ExtResource("1_vvsm5")]([SubResource("Resource_h3onh"), SubResource("Resource_on6t1"), SubResource("Resource_3j4eu"), SubResource("Resource_auhuv"), SubResource("Resource_nh58a"), SubResource("Resource_6jwb8"), SubResource("Resource_3xsyj"), SubResource("Resource_leq7n"), SubResource("Resource_wppsm"), SubResource("Resource_0yy7p"), SubResource("Resource_xlijv"), SubResource("Resource_uv0e3")])
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_lh8d4"), SubResource("Resource_8r95y"), SubResource("Resource_odw2f"), SubResource("Resource_z16wp"), SubResource("Resource_xkbhz"), SubResource("Resource_lvtzs"), SubResource("Resource_j6sar"), SubResource("Resource_qws1i")])

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://mb6ip06potvd"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_bewwf"]
+script = ExtResource("1_word")
+word = "DECES"
+hint = "Terme médical qui reflète la mort de l'espèce."
+grid_position = Vector2i(0, 0)
+
+[sub_resource type="Resource" id="Resource_aijq7"]
+script = ExtResource("1_word")
+word = "EXON"
+hint = "Séquence nucléotidique codante."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_lm5eu"]
+script = ExtResource("1_word")
+word = "CODE"
+hint = "Tableau de correspondance entre les acides aminés et les codons en génétique."
+grid_position = Vector2i(0, 2)
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_bewwf"), SubResource("Resource_aijq7"), SubResource("Resource_lm5eu")])

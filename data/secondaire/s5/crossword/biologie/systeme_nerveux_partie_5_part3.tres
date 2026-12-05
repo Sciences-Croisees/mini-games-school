@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://y7p6yueo360j"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_j1uzv"]
+script = ExtResource("1_word")
+word = "ACTIF"
+hint = "Mode de transport d'éléments chimiques faisant intervenir de l'énergie."
+grid_position = Vector2i(0, 0)
+
+[sub_resource type="Resource" id="Resource_qtzow"]
+script = ExtResource("1_word")
+word = "ANION"
+hint = "Elément chimique chargé négativement, comme le Cl-."
+grid_position = Vector2i(0, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_j1uzv"), SubResource("Resource_qtzow")])

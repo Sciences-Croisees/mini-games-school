@@ -1,105 +1,61 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://bu1ol3xy8lc28"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_js1k2"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_x74hg"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
 
-[sub_resource type="Resource" id="Resource_ytvqh"]
-script = ExtResource("1_js1k2")
+[sub_resource type="Resource" id="Resource_8sso2"]
+script = ExtResource("1_word")
 word = "ESPECE"
 hint = "Groupe d'individus interféconds présentant des caractères communs, dont les descendants sont fertiles."
-grid_position = Vector2i(0, 5)
+grid_position = Vector2i(3, 11)
 
-[sub_resource type="Resource" id="Resource_6c4wk"]
-script = ExtResource("1_js1k2")
+[sub_resource type="Resource" id="Resource_tdvwq"]
+script = ExtResource("1_word")
 word = "GENE"
 hint = "Portion d'ADN."
-grid_position = Vector2i(2, 15)
-
-[sub_resource type="Resource" id="Resource_imlyu"]
-script = ExtResource("1_js1k2")
-word = "MENDEL"
-hint = "Père fondateur de la génétique qui a étudié le petit pois."
-grid_position = Vector2i(16, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_q6lfy"]
-script = ExtResource("1_js1k2")
-word = "ATCG"
-hint = "Dans l'ordre : Adenine, Thymine, Cytosine et Guanine."
-grid_position = Vector2i(2, 12)
-
-[sub_resource type="Resource" id="Resource_vyli7"]
-script = ExtResource("1_js1k2")
-word = "DOMESTICATION"
-hint = "Transformation d'une espèce sauvage en une espèce soumise à une exploitation par l'homme."
-grid_position = Vector2i(4, 9)
-
-[sub_resource type="Resource" id="Resource_f0j7w"]
-script = ExtResource("1_js1k2")
-word = "HOMOZYGOTE"
-hint = "Individu qui possède deux allèles identiques pour un gène donné."
 grid_position = Vector2i(7, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_r4m7g"]
-script = ExtResource("1_js1k2")
-word = "CROSS"
-hint = "Nom du test représentant le croisement entre un individu au génotype inconnu et un individu homozygote récessif."
-grid_position = Vector2i(5, 1)
-
-[sub_resource type="Resource" id="Resource_kjy8h"]
-script = ExtResource("1_js1k2")
-word = "SPECIATION"
-hint = "Processus permettant à des populations d'une même espèce d'évoluer indépendamment pour former des espèces distinctes."
-grid_position = Vector2i(8, 9)
+[sub_resource type="Resource" id="Resource_s7gbp"]
+script = ExtResource("1_word")
+word = "MENDEL"
+hint = "Père fondateur de la génétique qui a étudié le petit pois."
+grid_position = Vector2i(8, 7)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_fxj6i"]
-script = ExtResource("1_js1k2")
+[sub_resource type="Resource" id="Resource_otj6l"]
+script = ExtResource("1_word")
+word = "ATCG"
+hint = "Dans l'ordre : Adenine, Thymine, Cytosine et Guanine."
+grid_position = Vector2i(0, 8)
+
+[sub_resource type="Resource" id="Resource_idw7j"]
+script = ExtResource("1_word")
+word = "DOMESTICATION"
+hint = "Transformation d'une espèce sauvage en une espèce soumise à une exploitation par l'homme."
+grid_position = Vector2i(0, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_qljdy"]
+script = ExtResource("1_word")
+word = "HOMOZYGOTE"
+hint = "Individu qui possède deux allèles identiques pour un gène donné."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_s67vo"]
+script = ExtResource("1_word")
 word = "HETEROZYGOTE"
 hint = "Individu qui possède deux allèles différents pour un gène donné."
-grid_position = Vector2i(5, 4)
+grid_position = Vector2i(3, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_hjt8c"]
-script = ExtResource("1_js1k2")
-word = "ANCETRE"
-hint = "Nom général de l'individu qui correspond à l'ascendant."
-grid_position = Vector2i(12, 9)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_kjwnr"]
-script = ExtResource("1_js1k2")
-word = "SOMATIQUE"
-hint = "Cellule composant le corps humain excepté les cellules germinales."
-grid_position = Vector2i(10, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_wtwga"]
-script = ExtResource("1_js1k2")
-word = "RACE"
-hint = "Sélection d'espèces par les humains pour des caractéristiques spécifiques."
-grid_position = Vector2i(7, 14)
-
-[sub_resource type="Resource" id="Resource_dppni"]
-script = ExtResource("1_js1k2")
-word = "DARWIN"
-hint = "Scientifique à l'origine du mécanisme de la sélection naturelle."
-grid_position = Vector2i(14, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_10o1o"]
-script = ExtResource("1_js1k2")
+[sub_resource type="Resource" id="Resource_iplwf"]
+script = ExtResource("1_word")
 word = "MEIOSE"
 hint = "Processus de division cellulaire permettant d'obtenir des cellules filles génétiquement différentes."
-grid_position = Vector2i(0, 7)
-
-[sub_resource type="Resource" id="Resource_hd8ke"]
-script = ExtResource("1_js1k2")
-word = "ADN"
-hint = "Molécule formée de deux brins enroulés en une double hélice."
-grid_position = Vector2i(6, 18)
+grid_position = Vector2i(2, 1)
 
 [resource]
-script = ExtResource("2_x74hg")
-clues = Array[ExtResource("1_js1k2")]([SubResource("Resource_ytvqh"), SubResource("Resource_6c4wk"), SubResource("Resource_imlyu"), SubResource("Resource_q6lfy"), SubResource("Resource_vyli7"), SubResource("Resource_f0j7w"), SubResource("Resource_r4m7g"), SubResource("Resource_kjy8h"), SubResource("Resource_fxj6i"), SubResource("Resource_hjt8c"), SubResource("Resource_kjwnr"), SubResource("Resource_wtwga"), SubResource("Resource_dppni"), SubResource("Resource_10o1o"), SubResource("Resource_hd8ke")])
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_8sso2"), SubResource("Resource_tdvwq"), SubResource("Resource_s7gbp"), SubResource("Resource_otj6l"), SubResource("Resource_idw7j"), SubResource("Resource_qljdy"), SubResource("Resource_s67vo"), SubResource("Resource_iplwf")])

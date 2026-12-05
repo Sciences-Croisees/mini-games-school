@@ -1,104 +1,62 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://c307ut3hed5ny"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_bkmga"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_ww358"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
 
-[sub_resource type="Resource" id="Resource_fw3c1"]
-script = ExtResource("1_bkmga")
+[sub_resource type="Resource" id="Resource_xpvjx"]
+script = ExtResource("1_word")
 word = "PRION"
 hint = "Protéine qui peut devenir pathogène en changeant sa conformation dans l'espace."
-grid_position = Vector2i(0, 1)
+grid_position = Vector2i(4, 10)
 
-[sub_resource type="Resource" id="Resource_nuon6"]
-script = ExtResource("1_bkmga")
-word = "AMINE"
-hint = "Terme associé à l'acide qui constitue la protéine."
-grid_position = Vector2i(18, 7)
-
-[sub_resource type="Resource" id="Resource_5wmtq"]
-script = ExtResource("1_bkmga")
+[sub_resource type="Resource" id="Resource_aj0ny"]
+script = ExtResource("1_word")
 word = "ALLOPATRIQUE"
 hint = "Type de spéciation qui se déroule lorsque des populations sont isolées géographiquement."
-grid_position = Vector2i(9, 10)
-
-[sub_resource type="Resource" id="Resource_2onax"]
-script = ExtResource("1_bkmga")
-word = "MAJUSCULE"
-hint = "Façon d'écrire l'allèle dominant."
-grid_position = Vector2i(19, 7)
+grid_position = Vector2i(2, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_6ca2q"]
-script = ExtResource("1_bkmga")
+[sub_resource type="Resource" id="Resource_bk34b"]
+script = ExtResource("1_word")
 word = "CYTOLOGIE"
 hint = "Etude de la cellule, correspond à la biologie cellulaire."
-grid_position = Vector2i(1, 7)
+grid_position = Vector2i(6, 3)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_7dox7"]
-script = ExtResource("1_bkmga")
+[sub_resource type="Resource" id="Resource_i00sl"]
+script = ExtResource("1_word")
 word = "INSULINE"
 hint = "Protéine qui diminue le taux de glucose sanguin."
-grid_position = Vector2i(2, 16)
+grid_position = Vector2i(0, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_y7xxv"]
-script = ExtResource("1_bkmga")
+[sub_resource type="Resource" id="Resource_fli8u"]
+script = ExtResource("1_word")
 word = "SYNTHESE"
 hint = "Terme utilisé pour refléter la production d'une molécule, sa fabrication."
-grid_position = Vector2i(6, 18)
+grid_position = Vector2i(9, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_rjw81"]
-script = ExtResource("1_bkmga")
+[sub_resource type="Resource" id="Resource_qfwnc"]
+script = ExtResource("1_word")
 word = "MUTATION"
 hint = "Modification de nucléotides au sein de l'ADN."
-grid_position = Vector2i(2, 11)
-
-[sub_resource type="Resource" id="Resource_djy03"]
-script = ExtResource("1_bkmga")
-word = "METABOLISME"
-hint = "Ensemble des réactions chimiques se déroulant au sein des cellules."
-grid_position = Vector2i(11, 4)
+grid_position = Vector2i(4, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_ig6wy"]
-script = ExtResource("1_bkmga")
-word = "GENOME"
-hint = "Ensemble des gènes d'un individu."
-grid_position = Vector2i(7, 4)
-
-[sub_resource type="Resource" id="Resource_pf1w4"]
-script = ExtResource("1_bkmga")
-word = "CODOMINANCE"
-hint = "Se dit lorsque les deux allèles s'expriment conjointement."
-grid_position = Vector2i(14, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_mn1ms"]
-script = ExtResource("1_bkmga")
-word = "SYMPATRIQUE"
-hint = "Type de spéciation qui se fait par apparition d’une nouvelle espèce sur une aire de répartition."
-grid_position = Vector2i(16, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_vfkgb"]
-script = ExtResource("1_bkmga")
+[sub_resource type="Resource" id="Resource_w7uqy"]
+script = ExtResource("1_word")
 word = "ETRANGLEMENT"
 hint = "Effet de réduction de la diversité génétique suite à des catastrophes."
-grid_position = Vector2i(9, 7)
-is_horizontal = false
+grid_position = Vector2i(0, 7)
 
-[sub_resource type="Resource" id="Resource_mfs60"]
-script = ExtResource("1_bkmga")
+[sub_resource type="Resource" id="Resource_d8tql"]
+script = ExtResource("1_word")
 word = "DOMINANT"
 hint = "Se dit du caractère qui s'exprime, même s'il n'est présent que sur un seul allèle."
-grid_position = Vector2i(3, 0)
+grid_position = Vector2i(11, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_5a8u3"]
-script = ExtResource("1_bkmga")
-word = "MINUSCULE"
-hint = "Façon d'écrire l'allèle récessif."
-grid_position = Vector2i(1, 14)
-
 [resource]
-script = ExtResource("2_ww358")
-clues = Array[ExtResource("1_bkmga")]([SubResource("Resource_fw3c1"), SubResource("Resource_nuon6"), SubResource("Resource_5wmtq"), SubResource("Resource_2onax"), SubResource("Resource_6ca2q"), SubResource("Resource_7dox7"), SubResource("Resource_y7xxv"), SubResource("Resource_rjw81"), SubResource("Resource_djy03"), SubResource("Resource_ig6wy"), SubResource("Resource_pf1w4"), SubResource("Resource_mn1ms"), SubResource("Resource_vfkgb"), SubResource("Resource_mfs60"), SubResource("Resource_5a8u3")])
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_xpvjx"), SubResource("Resource_aj0ny"), SubResource("Resource_bk34b"), SubResource("Resource_i00sl"), SubResource("Resource_fli8u"), SubResource("Resource_qfwnc"), SubResource("Resource_w7uqy"), SubResource("Resource_d8tql")])

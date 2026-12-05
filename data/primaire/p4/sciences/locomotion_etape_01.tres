@@ -1,35 +1,63 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://bxowb6mge65ax"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_5av72"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_x6nar"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
 
-[sub_resource type="Resource" id="Resource_5ei8a"]
-script = ExtResource("1_5av72")
+[sub_resource type="Resource" id="Resource_1jfrh"]
+script = ExtResource("1_word")
 word = "CRANE"
 hint = "Ensemble d'os qui protège le cerveau."
-grid_position = Vector2i(0, 4)
-
-[sub_resource type="Resource" id="Resource_5whdj"]
-script = ExtResource("1_5av72")
-word = "FEMUR"
-hint = "Os qui se situe dans la cuisse dont la tête s'insère dans le bassin."
-grid_position = Vector2i(1, 0)
+grid_position = Vector2i(5, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_l1ccr"]
-script = ExtResource("1_5av72")
+[sub_resource type="Resource" id="Resource_c01t7"]
+script = ExtResource("1_word")
+word = "FEMUR"
+hint = "Os qui se situe dans la cuisse dont la tête s'insère dans le bassin."
+grid_position = Vector2i(1, 1)
+
+[sub_resource type="Resource" id="Resource_kx546"]
+script = ExtResource("1_word")
 word = "VIS"
 hint = "Implant permettant de fixer un os, de le stabiliser."
-grid_position = Vector2i(0, 6)
+grid_position = Vector2i(0, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_f1tby"]
-script = ExtResource("1_5av72")
+[sub_resource type="Resource" id="Resource_dccgt"]
+script = ExtResource("1_word")
 word = "GENOU"
 hint = "Articulation qui relie les os de la jambe avec celui de la cuisse."
-grid_position = Vector2i(0, 1)
+grid_position = Vector2i(2, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_x6qz3"]
+script = ExtResource("1_word")
+word = "SQUELETTE"
+hint = "Ensemble des os qui constituent le corps humain."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_3lttj"]
+script = ExtResource("1_word")
+word = "TIBIA"
+hint = "Os qui se situe dans la jambe, à l'avant."
+grid_position = Vector2i(6, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_0u96y"]
+script = ExtResource("1_word")
+word = "RADIUS"
+hint = "Os qui se situe dans l'avant-bras, du côté du pouce."
+grid_position = Vector2i(3, 7)
+
+[sub_resource type="Resource" id="Resource_xjhw6"]
+script = ExtResource("1_word")
+word = "COUDE"
+hint = "Articulation située à la jonction du bras et de l'avant-bras."
+grid_position = Vector2i(8, 0)
+is_horizontal = false
 
 [resource]
-script = ExtResource("2_x6nar")
-clues = Array[ExtResource("1_5av72")]([SubResource("Resource_5ei8a"), SubResource("Resource_5whdj"), SubResource("Resource_l1ccr"), SubResource("Resource_f1tby")])
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_1jfrh"), SubResource("Resource_c01t7"), SubResource("Resource_kx546"), SubResource("Resource_dccgt"), SubResource("Resource_x6qz3"), SubResource("Resource_3lttj"), SubResource("Resource_0u96y"), SubResource("Resource_xjhw6")])
 school_year = "P4"
 title = "La locomotion"

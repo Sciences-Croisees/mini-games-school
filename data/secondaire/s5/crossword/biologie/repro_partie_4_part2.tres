@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://tt4ccdpcsedc"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_649ij"]
+script = ExtResource("1_word")
+word = "ML"
+hint = "Ordre de grandeur de la quantité de sperme libéré dans le vagin."
+grid_position = Vector2i(9, 6)
+
+[sub_resource type="Resource" id="Resource_8xydh"]
+script = ExtResource("1_word")
+word = "CYCLE"
+hint = "Période mensuelle de la femme durant laquelle l'ensemble de l'appareil génital présente des transformations."
+grid_position = Vector2i(7, 1)
+
+[sub_resource type="Resource" id="Resource_umtpx"]
+script = ExtResource("1_word")
+word = "ACROSOME"
+hint = "Structure spécifique recouvrant le noyau de la tête du spermatozoïde."
+grid_position = Vector2i(9, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_qhd82"]
+script = ExtResource("1_word")
+word = "SECRETOIRE"
+hint = "Phase durant laquelle la muqueuse utérine continue de s’épaissir et où les glandes sécrètent du glycogène."
+grid_position = Vector2i(0, 7)
+
+[sub_resource type="Resource" id="Resource_6hmth"]
+script = ExtResource("1_word")
+word = "INHIBITION"
+hint = "Action de bloquer l'action d'une molécule."
+grid_position = Vector2i(1, 3)
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_649ij"), SubResource("Resource_8xydh"), SubResource("Resource_umtpx"), SubResource("Resource_qhd82"), SubResource("Resource_6hmth")])

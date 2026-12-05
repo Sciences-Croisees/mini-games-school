@@ -1,36 +1,62 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://by1bsqki20661"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_pgrbn"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_eo0hx"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
 
-[sub_resource type="Resource" id="Resource_bahb6"]
-script = ExtResource("1_pgrbn")
+[sub_resource type="Resource" id="Resource_eq93q"]
+script = ExtResource("1_word")
 word = "OBJET"
 hint = "Caractérise tout élément qui n'est pas vivant, qui peut être naturel ou artificiel."
-grid_position = Vector2i(0, 4)
-is_horizontal = false
+grid_position = Vector2i(0, 13)
 
-[sub_resource type="Resource" id="Resource_84ulb"]
-script = ExtResource("1_pgrbn")
+[sub_resource type="Resource" id="Resource_ldsus"]
+script = ExtResource("1_word")
 word = "EAU"
 hint = "Liquide naturel le plus répandu sur la surface de la Terre."
-grid_position = Vector2i(0, 7)
+grid_position = Vector2i(0, 4)
 
-[sub_resource type="Resource" id="Resource_2d8jm"]
-script = ExtResource("1_pgrbn")
+[sub_resource type="Resource" id="Resource_4q9ok"]
+script = ExtResource("1_word")
 word = "LAC"
 hint = "Milieu de vie aquatique contenant une grande quantité d'eau et que l'on retrouve à certains lieux, comme à L'Eau d'Heure."
-grid_position = Vector2i(0, 11)
+grid_position = Vector2i(1, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_pcici"]
-script = ExtResource("1_pgrbn")
+[sub_resource type="Resource" id="Resource_c2erf"]
+script = ExtResource("1_word")
 word = "NOURRITURE"
 hint = "Terme scientifique qui désigne l'aliment."
-grid_position = Vector2i(2, 0)
+grid_position = Vector2i(5, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_x1tgs"]
+script = ExtResource("1_word")
+word = "AIR"
+hint = "Mélange de gaz incolore, invisible et inodore permettant aux animaux de respirer."
+grid_position = Vector2i(3, 9)
+
+[sub_resource type="Resource" id="Resource_pyxdv"]
+script = ExtResource("1_word")
+word = "JARDIN"
+hint = "Milieu de vie aménagé par l'humain à proximité de sa maison afin d'avoir un décor vert."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_zpf6p"]
+script = ExtResource("1_word")
+word = "REPRODUCTION"
+hint = "Etape de la vie d'un vivant qui lui permet d'avoir des enfants."
+grid_position = Vector2i(0, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_e0s01"]
+script = ExtResource("1_word")
+word = "PRAIRIE"
+hint = "Grande étendue d'herbes où l'on peut y voir des moutons ou des vaches."
+grid_position = Vector2i(3, 7)
 is_horizontal = false
 
 [resource]
-script = ExtResource("2_eo0hx")
-clues = Array[ExtResource("1_pgrbn")]([SubResource("Resource_bahb6"), SubResource("Resource_84ulb"), SubResource("Resource_2d8jm"), SubResource("Resource_pcici")])
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_eq93q"), SubResource("Resource_ldsus"), SubResource("Resource_4q9ok"), SubResource("Resource_c2erf"), SubResource("Resource_x1tgs"), SubResource("Resource_pyxdv"), SubResource("Resource_zpf6p"), SubResource("Resource_e0s01")])
 school_year = "P1"
 title = "Les animaux et leurs milieux"

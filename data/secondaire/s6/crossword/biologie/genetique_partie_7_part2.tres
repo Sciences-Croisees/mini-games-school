@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://rthiv2jiv2w3"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_b1ki0"]
+script = ExtResource("1_word")
+word = "VINGT"
+hint = "Nombre d'acides aminés au total."
+grid_position = Vector2i(5, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_rnp2d"]
+script = ExtResource("1_word")
+word = "CODANT"
+hint = "Brin non transcrit, celui qui ne sert pas de modèle pour la copie."
+grid_position = Vector2i(0, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_j6s94"]
+script = ExtResource("1_word")
+word = "SITE"
+hint = "Lieu de fixation d'une enzyme lors de la réplication de l'ADN."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_mpci8"]
+script = ExtResource("1_word")
+word = "CANCER"
+hint = "Maladie qui se caractérise par une prolifération anarchique de cellules dans le corps."
+grid_position = Vector2i(7, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_7q5y1"]
+script = ExtResource("1_word")
+word = "DELETION"
+hint = "Perte d'un fragment plus ou moins important d'ADN, constituant une cause de mutation."
+grid_position = Vector2i(0, 3)
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_b1ki0"), SubResource("Resource_rnp2d"), SubResource("Resource_j6s94"), SubResource("Resource_mpci8"), SubResource("Resource_7q5y1")])

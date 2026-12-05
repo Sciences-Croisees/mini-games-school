@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="MemoData" format=3]
+[gd_resource type="Resource" script_class="MemoData" format=3 uid="uid://dl04vo4f3wfj"]
 
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_4_vnynb"]
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://b6ekdfi06nmlm" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://bu15oyqfk3ofy" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_4_vnynb"]
 
 [sub_resource type="Resource" id="q_4_jyqcw6"]
 script = ExtResource("quiz_q_4_vnynb")
@@ -13,7 +13,6 @@ correct_choice_index = 1
 script = ExtResource("quiz_q_4_vnynb")
 question = "Combien d'os possède environ le corps humain adulte ?"
 choices = Array[String](["Environ 206 os.", "Environ 10 os.", "Environ 1000 os.", "Environ 50 os."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_4_gvsoun"]
 script = ExtResource("quiz_q_4_vnynb")
@@ -67,15 +66,12 @@ correct_choice_index = 1
 script = ExtResource("quiz_q_4_vnynb")
 question = "Les os sont-ils vivants ?"
 choices = Array[String](["Oui, ils grandissent et se réparent.", "Non, ce sont des objets inertes.", "Seulement chez les enfants.", "Seulement chez les personnes âgées."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_4_fcdxx6"]
 script = ExtResource("quiz_q_4_vnynb")
 question = "Quel est le rôle du cartilage dans une articulation ?"
 choices = Array[String](["Il évite aux os de frotter directement entre eux.", "Il sert à stocker le sang.", "Il produit les muscles.", "Il protège le cerveau."])
-correct_choice_index = 0
 
 [resource]
 script = ExtResource("memo_data")
 questions = Array[ExtResource("quiz_q_4_vnynb")]([SubResource("q_4_jyqcw6"), SubResource("q_4_4fy1h6"), SubResource("q_4_gvsoun"), SubResource("q_4_woexcg"), SubResource("q_4_41x4ck"), SubResource("q_4_3661ab"), SubResource("q_4_rk85ka"), SubResource("q_4_y43riw"), SubResource("q_4_cncxev"), SubResource("q_4_8j5fy1"), SubResource("q_4_93ru9z"), SubResource("q_4_fcdxx6")])
-
