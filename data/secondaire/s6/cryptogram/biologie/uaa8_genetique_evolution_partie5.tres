@@ -13,7 +13,7 @@ text = "Le genre Homo se caractérise par un volume crânien accru."
 
 [sub_resource type="Resource" id="Resource_oub6s"]
 script = ExtResource("1_1bajo")
-text = "La bipédie est une innovation majeure des hominines."
+text = "La bipédie est une innovation majeure des homininés."
 
 [sub_resource type="Resource" id="Resource_lcy8v"]
 script = ExtResource("1_1bajo")
