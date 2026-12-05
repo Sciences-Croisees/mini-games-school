@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://5trvnsqc0avj"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_bd22w"]
+script = ExtResource("1_word")
+word = "MARCHE"
+hint = "Différence des chemins ondulatoires parcourus par deux ondes."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_2877a"]
+script = ExtResource("1_word")
+word = "HAUTEUR"
+hint = "Caractéristique correspondante à la fréquence d'un son."
+grid_position = Vector2i(0, 5)
+
+[sub_resource type="Resource" id="Resource_nnh59"]
+script = ExtResource("1_word")
+word = "TIMBRE"
+hint = "Caractéristique sonore qui indique sa complexité, la nature de sa source."
+grid_position = Vector2i(2, 0)
+
+[sub_resource type="Resource" id="Resource_scw4v"]
+script = ExtResource("1_word")
+word = "VENTRE"
+hint = "Point où l'amplitude de la vibration est maximale."
+grid_position = Vector2i(0, 2)
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_bd22w"), SubResource("Resource_2877a"), SubResource("Resource_nnh59"), SubResource("Resource_scw4v")])

@@ -1,105 +1,61 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://be13ufprb0o8b"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_4snap"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_kwn0o"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
 
-[sub_resource type="Resource" id="Resource_qkv87"]
-script = ExtResource("1_4snap")
+[sub_resource type="Resource" id="Resource_4d8s9"]
+script = ExtResource("1_word")
 word = "INFECTIEUSE"
 hint = "Se dit d'une maladie qui est contagieuse."
-grid_position = Vector2i(11, 8)
-is_horizontal = false
+grid_position = Vector2i(0, 6)
 
-[sub_resource type="Resource" id="Resource_vgbl3"]
-script = ExtResource("1_4snap")
+[sub_resource type="Resource" id="Resource_89qb2"]
+script = ExtResource("1_word")
 word = "ANATOXINE"
 hint = "Toxine atténuée."
-grid_position = Vector2i(15, 8)
+grid_position = Vector2i(6, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_enrxf"]
-script = ExtResource("1_4snap")
+[sub_resource type="Resource" id="Resource_vcynq"]
+script = ExtResource("1_word")
 word = "CELLULAIRE"
 hint = "Type de réponse immunitaire adaptative faisant intervenir les lymphocytes T cytotoxiques."
-grid_position = Vector2i(13, 1)
+grid_position = Vector2i(8, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_r1u1r"]
-script = ExtResource("1_4snap")
-word = "RAGE"
-hint = "Infection virale grave transmise en cas de morsure et provoquant de fortes fièvres."
-grid_position = Vector2i(4, 11)
-
-[sub_resource type="Resource" id="Resource_yps7c"]
-script = ExtResource("1_4snap")
+[sub_resource type="Resource" id="Resource_9ld0i"]
+script = ExtResource("1_word")
 word = "SI"
 hint = "Acronyme de l'ensemble des défenses biologiques du corps humain."
-grid_position = Vector2i(11, 17)
+grid_position = Vector2i(3, 11)
 
-[sub_resource type="Resource" id="Resource_2hjl6"]
-script = ExtResource("1_4snap")
-word = "CYTOKINE"
-hint = "Messager chimique intervenant dans la RI, comme les interleukines."
-grid_position = Vector2i(0, 1)
-
-[sub_resource type="Resource" id="Resource_0q0n1"]
-script = ExtResource("1_4snap")
-word = "OGM"
-hint = "Etre vivant génétiquement modifié dans le cadre de la recherche."
-grid_position = Vector2i(7, 15)
-
-[sub_resource type="Resource" id="Resource_e7hmk"]
-script = ExtResource("1_4snap")
-word = "SEL"
-hint = "Substance qualifée de chlorure de sodium alimentaire."
-grid_position = Vector2i(7, 0)
-
-[sub_resource type="Resource" id="Resource_mumsl"]
-script = ExtResource("1_4snap")
-word = "GREFFE"
-hint = "Acte de transplanter, opération chirurgicale consistant à remplacer un organe malade par un organe sain."
-grid_position = Vector2i(2, 6)
-
-[sub_resource type="Resource" id="Resource_wnlau"]
-script = ExtResource("1_4snap")
-word = "MEMOIRE"
-hint = "Lymphocytes conservés pour permettre d'agir directement contre un antigène."
-grid_position = Vector2i(4, 3)
-
-[sub_resource type="Resource" id="Resource_o537u"]
-script = ExtResource("1_4snap")
+[sub_resource type="Resource" id="Resource_ifskl"]
+script = ExtResource("1_word")
 word = "CHRONIQUE"
 hint = "Caractérise une maladie qui se prolonge de manière anormale."
-grid_position = Vector2i(17, 3)
+grid_position = Vector2i(4, 6)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_feeuw"]
-script = ExtResource("1_4snap")
+[sub_resource type="Resource" id="Resource_dk0s9"]
+script = ExtResource("1_word")
 word = "AMPLIFICATION"
 hint = "Divisions mitotiques successives aboutissant à une multitude de lymphocytes pouvant tous reconnaître le même antigène."
-grid_position = Vector2i(7, 8)
+grid_position = Vector2i(0, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_r2rgc"]
-script = ExtResource("1_4snap")
+[sub_resource type="Resource" id="Resource_vlcc0"]
+script = ExtResource("1_word")
 word = "SEROTHERAPIE"
 hint = "Traitement curatif qui consiste à injecter des anticorps dans le sujet malade."
-grid_position = Vector2i(7, 0)
+grid_position = Vector2i(10, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_gpody"]
-script = ExtResource("1_4snap")
+[sub_resource type="Resource" id="Resource_1bdfh"]
+script = ExtResource("1_word")
 word = "DIGESTION"
 hint = "Les trois étapes de la phagocytose sont : l'adhésion, l'ingestion et ?"
-grid_position = Vector2i(19, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_stjco"]
-script = ExtResource("1_4snap")
-word = "HYPOTHALAMUS"
-hint = "Glande cérébrale qui agit comme le thermostat de l'organisme."
-grid_position = Vector2i(9, 6)
-is_horizontal = false
+grid_position = Vector2i(1, 14)
 
 [resource]
-script = ExtResource("2_kwn0o")
-clues = Array[ExtResource("1_4snap")]([SubResource("Resource_qkv87"), SubResource("Resource_vgbl3"), SubResource("Resource_enrxf"), SubResource("Resource_r1u1r"), SubResource("Resource_yps7c"), SubResource("Resource_2hjl6"), SubResource("Resource_0q0n1"), SubResource("Resource_e7hmk"), SubResource("Resource_mumsl"), SubResource("Resource_wnlau"), SubResource("Resource_o537u"), SubResource("Resource_feeuw"), SubResource("Resource_r2rgc"), SubResource("Resource_gpody"), SubResource("Resource_stjco")])
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_4d8s9"), SubResource("Resource_89qb2"), SubResource("Resource_vcynq"), SubResource("Resource_9ld0i"), SubResource("Resource_ifskl"), SubResource("Resource_dk0s9"), SubResource("Resource_vlcc0"), SubResource("Resource_1bdfh")])

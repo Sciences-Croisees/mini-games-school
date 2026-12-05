@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="MemoData" format=3]
+[gd_resource type="Resource" script_class="MemoData" format=3 uid="uid://dnxqlnq4rw4ab"]
 
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_3_spi4z"]
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://b6ekdfi06nmlm" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://bu15oyqfk3ofy" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_3_spi4z"]
 
 [sub_resource type="Resource" id="q_3_0hmqjz"]
 script = ExtResource("quiz_q_3_spi4z")
@@ -66,4 +66,3 @@ correct_choice_index = 1
 [resource]
 script = ExtResource("memo_data")
 questions = Array[ExtResource("quiz_q_3_spi4z")]([SubResource("q_3_0hmqjz"), SubResource("q_3_9heabs"), SubResource("q_3_0dwuyi"), SubResource("q_3_ixy9d7"), SubResource("q_3_afcdz2"), SubResource("q_3_jynmd0"), SubResource("q_3_jpa3pr"), SubResource("q_3_updd6n"), SubResource("q_3_bfkm3r"), SubResource("q_3_yhgegi")])
-

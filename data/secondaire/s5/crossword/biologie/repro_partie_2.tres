@@ -1,106 +1,61 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://ky2jjvyqdsrh"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_sg5st"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_e3cfm"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
 
-[sub_resource type="Resource" id="Resource_yoj5e"]
-script = ExtResource("1_sg5st")
+[sub_resource type="Resource" id="Resource_vwyg1"]
+script = ExtResource("1_word")
 word = "GONADE"
 hint = "Terme spécifique pour les organes spécialisés : testicules ou ovaires."
-grid_position = Vector2i(6, 0)
-is_horizontal = false
+grid_position = Vector2i(4, 12)
 
-[sub_resource type="Resource" id="Resource_lcox6"]
-script = ExtResource("1_sg5st")
+[sub_resource type="Resource" id="Resource_j99t0"]
+script = ExtResource("1_word")
 word = "SPERMATOZOIDE"
 hint = "Gamète mâle, cellule reproductrice du mâle."
-grid_position = Vector2i(6, 10)
-
-[sub_resource type="Resource" id="Resource_lniyl"]
-script = ExtResource("1_sg5st")
-word = "FOETUS"
-hint = "On utilise ce terme à partir de 10 semaines de grossesse."
-grid_position = Vector2i(1, 8)
+grid_position = Vector2i(8, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_t5b4w"]
-script = ExtResource("1_sg5st")
+[sub_resource type="Resource" id="Resource_k5199"]
+script = ExtResource("1_word")
 word = "OESTRADIOL"
 hint = "Hormone œstrogène sécrétée par les ovaires, permettant le développement des organes sexuels et des caractères sexuels secondaires."
-grid_position = Vector2i(6, 8)
+grid_position = Vector2i(1, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_3vu4x"]
-script = ExtResource("1_sg5st")
-word = "HORMONE"
-hint = "Molécule qui circule dans le sang et sert à la communication."
-grid_position = Vector2i(0, 9)
-
-[sub_resource type="Resource" id="Resource_ctha7"]
-script = ExtResource("1_sg5st")
-word = "BEBE"
-hint = "On utilise ce terme pour définir le nouveau né, juste après la naissance."
-grid_position = Vector2i(12, 12)
-
-[sub_resource type="Resource" id="Resource_f5sk6"]
-script = ExtResource("1_sg5st")
-word = "LH"
-hint = "Hormone lutéinisante synthétisée par l'hypophyse."
-grid_position = Vector2i(6, 17)
-
-[sub_resource type="Resource" id="Resource_cm2gt"]
-script = ExtResource("1_sg5st")
+[sub_resource type="Resource" id="Resource_ba3x2"]
+script = ExtResource("1_word")
 word = "NIDATION"
 hint = "Moment où l'embryon vient s'implanter dans la paroi utérine."
-grid_position = Vector2i(17, 8)
-is_horizontal = false
+grid_position = Vector2i(0, 0)
 
-[sub_resource type="Resource" id="Resource_qox54"]
-script = ExtResource("1_sg5st")
-word = "CHROMOSOME"
-hint = "Elément microscopique constitué d'une molécule d'ADN et de protéines."
-grid_position = Vector2i(10, 6)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_w175t"]
-script = ExtResource("1_sg5st")
-word = "ENDODERME"
-hint = "Feuillet interne de l'embryon qui donnera les viscères (poumons, appareil digestif)."
-grid_position = Vector2i(13, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_yflpf"]
-script = ExtResource("1_sg5st")
+[sub_resource type="Resource" id="Resource_2x6o7"]
+script = ExtResource("1_word")
 word = "ACCOUCHEMENT"
 hint = "Etape qui se déroule entre 36 et 41 semaines après la fécondation."
-grid_position = Vector2i(8, 3)
+grid_position = Vector2i(6, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_kfha0"]
-script = ExtResource("1_sg5st")
+[sub_resource type="Resource" id="Resource_fq2i7"]
+script = ExtResource("1_word")
 word = "HCG"
 hint = "Hormone gonadotrophique Chorionique de Grossesse."
-grid_position = Vector2i(4, 0)
-
-[sub_resource type="Resource" id="Resource_37uf5"]
-script = ExtResource("1_sg5st")
-word = "MESODERME"
-hint = "Feuillet intermédiaire de l'embryon qui donnera les muscles, le squelette, les appareils circulatoire et urogénital."
-grid_position = Vector2i(15, 7)
+grid_position = Vector2i(4, 10)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_xah7v"]
-script = ExtResource("1_sg5st")
+[sub_resource type="Resource" id="Resource_omswu"]
+script = ExtResource("1_word")
 word = "AMNIOS"
 hint = "Liquide dans lequel le bébé baigne afin de le protéger."
-grid_position = Vector2i(6, 13)
+grid_position = Vector2i(3, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_k4kk4"]
-script = ExtResource("1_sg5st")
+[sub_resource type="Resource" id="Resource_6n0da"]
+script = ExtResource("1_word")
 word = "OVIDUCTE"
 hint = "Conduit qui achemine les ovocytes issus de l'ovaire vers l'utérus."
-grid_position = Vector2i(3, 4)
+grid_position = Vector2i(1, 3)
 
 [resource]
-script = ExtResource("2_e3cfm")
-clues = Array[ExtResource("1_sg5st")]([SubResource("Resource_yoj5e"), SubResource("Resource_lcox6"), SubResource("Resource_lniyl"), SubResource("Resource_t5b4w"), SubResource("Resource_3vu4x"), SubResource("Resource_ctha7"), SubResource("Resource_f5sk6"), SubResource("Resource_cm2gt"), SubResource("Resource_qox54"), SubResource("Resource_w175t"), SubResource("Resource_yflpf"), SubResource("Resource_kfha0"), SubResource("Resource_37uf5"), SubResource("Resource_xah7v"), SubResource("Resource_k4kk4")])
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_vwyg1"), SubResource("Resource_j99t0"), SubResource("Resource_k5199"), SubResource("Resource_ba3x2"), SubResource("Resource_2x6o7"), SubResource("Resource_fq2i7"), SubResource("Resource_omswu"), SubResource("Resource_6n0da")])

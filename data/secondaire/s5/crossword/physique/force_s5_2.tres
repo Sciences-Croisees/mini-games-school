@@ -1,72 +1,60 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://ctudcm4yd08vu"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_xwc00"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_hwd78"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
 
-[sub_resource type="Resource" id="Resource_gg6yp"]
-script = ExtResource("1_xwc00")
+[sub_resource type="Resource" id="Resource_g4bbj"]
+script = ExtResource("1_word")
 word = "VECTEUR"
 hint = "Objet mathématique qui a une grandeur, une direction et un sens, représenté par une flèche."
-grid_position = Vector2i(13, 12)
+grid_position = Vector2i(0, 6)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_skvgj"]
-script = ExtResource("1_xwc00")
+[sub_resource type="Resource" id="Resource_98jxn"]
+script = ExtResource("1_word")
 word = "MRU"
 hint = "Mouvement en ligne droite (rectiligne), à vitesse constante (uniforme)."
-grid_position = Vector2i(9, 18)
+grid_position = Vector2i(2, 6)
 
-[sub_resource type="Resource" id="Resource_hq744"]
-script = ExtResource("1_xwc00")
+[sub_resource type="Resource" id="Resource_6xq00"]
+script = ExtResource("1_word")
 word = "TANGENTE"
 hint = "Droite qui touche une ligne, une surface en un seul point."
-grid_position = Vector2i(3, 13)
+grid_position = Vector2i(2, 0)
 
-[sub_resource type="Resource" id="Resource_uqlep"]
-script = ExtResource("1_xwc00")
+[sub_resource type="Resource" id="Resource_hitmi"]
+script = ExtResource("1_word")
 word = "ACCELERATION"
 hint = "Variation de la vitesse au cours du temps."
-grid_position = Vector2i(0, 16)
+grid_position = Vector2i(3, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_mad2h"]
-script = ExtResource("1_xwc00")
+[sub_resource type="Resource" id="Resource_nnq1l"]
+script = ExtResource("1_word")
 word = "CHUTE"
 hint = "Mouvement, dans le vide, d'un objet uniquement soumis à la pesanteur."
-grid_position = Vector2i(10, 14)
+grid_position = Vector2i(0, 8)
 
-[sub_resource type="Resource" id="Resource_82o7d"]
-script = ExtResource("1_xwc00")
+[sub_resource type="Resource" id="Resource_et35f"]
+script = ExtResource("1_word")
 word = "CENTRIPETE"
 hint = "Force agissant vers le centre d'un cercle."
-grid_position = Vector2i(7, 9)
+grid_position = Vector2i(6, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_v17fa"]
-script = ExtResource("1_xwc00")
-word = "REFERENTIEL"
-hint = "Objet de référence fixe auquel on attache un système d’axes et par rapport auquel on étudie un mouvement."
+[sub_resource type="Resource" id="Resource_r5e49"]
+script = ExtResource("1_word")
+word = "TRAJECTOIRE"
+hint = "Ensemble des points successivement occupés par le mobile au cours de son mouvement."
 grid_position = Vector2i(8, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_d10c5"]
-script = ExtResource("1_xwc00")
-word = "TRAJECTOIRE"
-hint = "Ensemble des points successivement occupés par le mobile au cours de son mouvement."
-grid_position = Vector2i(10, 9)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_v6xoy"]
-script = ExtResource("1_xwc00")
+[sub_resource type="Resource" id="Resource_0f1oz"]
+script = ExtResource("1_word")
 word = "VITESSE"
 hint = "Rapport entre la distance parcourue par unité de temps."
-grid_position = Vector2i(13, 12)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_g3etw"]
-script = ExtResource("1_xwc00")
-word = "MRUA"
-hint = "Mouvement en ligne droite à accélération constante."
-grid_position = Vector2i(4, 10)
-is_horizontal = false
+grid_position = Vector2i(0, 3)
 
 [resource]
-script = ExtResource("2_hwd78")
-clues = Array[ExtResource("1_xwc00")]([SubResource("Resource_gg6yp"), SubResource("Resource_skvgj"), SubResource("Resource_hq744"), SubResource("Resource_uqlep"), SubResource("Resource_mad2h"), SubResource("Resource_82o7d"), SubResource("Resource_v17fa"), SubResource("Resource_d10c5"), SubResource("Resource_v6xoy"), SubResource("Resource_g3etw")])
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_g4bbj"), SubResource("Resource_98jxn"), SubResource("Resource_6xq00"), SubResource("Resource_hitmi"), SubResource("Resource_nnq1l"), SubResource("Resource_et35f"), SubResource("Resource_r5e49"), SubResource("Resource_0f1oz")])

@@ -1,106 +1,60 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://n5avnmv3npu1"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_ckufr"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_liiy5"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
 
-[sub_resource type="Resource" id="Resource_wh0x7"]
-script = ExtResource("1_ckufr")
+[sub_resource type="Resource" id="Resource_qftkd"]
+script = ExtResource("1_word")
 word = "MUQUEUSES"
 hint = "Barrières naturelles qui tapissent les cavités et qui s’ouvrent à l’extérieur, comme l'appareil respiratoire."
-grid_position = Vector2i(0, 9)
+grid_position = Vector2i(4, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_3fqc8"]
-script = ExtResource("1_ckufr")
+[sub_resource type="Resource" id="Resource_s9051"]
+script = ExtResource("1_word")
 word = "SALIVE"
 hint = "Barrière chimique contenant le lysozyme, une protéine de défense contre les microbes."
-grid_position = Vector2i(16, 10)
-is_horizontal = false
+grid_position = Vector2i(3, 13)
 
-[sub_resource type="Resource" id="Resource_d424f"]
-script = ExtResource("1_ckufr")
+[sub_resource type="Resource" id="Resource_xhefo"]
+script = ExtResource("1_word")
 word = "VASODILATATION"
 hint = "Dilatation des vaisseaux sanguins."
-grid_position = Vector2i(5, 13)
+grid_position = Vector2i(6, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_pjfpl"]
-script = ExtResource("1_ckufr")
+[sub_resource type="Resource" id="Resource_z16hs"]
+script = ExtResource("1_word")
 word = "GLYCOPROTEINES"
 hint = "Protéines enchâssées dans la membrane plasmique et sur lesquelles sont fixés des sucres."
-grid_position = Vector2i(7, 0)
+grid_position = Vector2i(0, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_ygs4p"]
-script = ExtResource("1_ckufr")
+[sub_resource type="Resource" id="Resource_tifn1"]
+script = ExtResource("1_word")
 word = "CELLULAIRE"
 hint = "Type de réponse immunitaire adaptative faisant intervenir les lymphocytes T cytotoxiques."
-grid_position = Vector2i(10, 6)
-is_horizontal = false
+grid_position = Vector2i(0, 3)
 
-[sub_resource type="Resource" id="Resource_70gr8"]
-script = ExtResource("1_ckufr")
+[sub_resource type="Resource" id="Resource_9134n"]
+script = ExtResource("1_word")
 word = "PORE"
 hint = "Trou au niveau de l'enveloppe nucléaire."
-grid_position = Vector2i(6, 4)
-
-[sub_resource type="Resource" id="Resource_0xopf"]
-script = ExtResource("1_ckufr")
-word = "TETANOS"
-hint = "Infection bactérienne grave qui provoque des spasmes musculaires douloureux et qui peut entraîner la mort."
-grid_position = Vector2i(14, 10)
+grid_position = Vector2i(8, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_lmrte"]
-script = ExtResource("1_ckufr")
-word = "TEP"
-hint = "Technique d'imagerie nucléaire utilisée pour évaluer le flux sanguin et l'activité dans les organes."
-grid_position = Vector2i(9, 7)
-
-[sub_resource type="Resource" id="Resource_e70bv"]
-script = ExtResource("1_ckufr")
+[sub_resource type="Resource" id="Resource_z59cf"]
+script = ExtResource("1_word")
 word = "INNE"
 hint = "SI non spécifique, capable d'agir immédiatement."
-grid_position = Vector2i(5, 11)
+grid_position = Vector2i(5, 15)
 
-[sub_resource type="Resource" id="Resource_work0"]
-script = ExtResource("1_ckufr")
+[sub_resource type="Resource" id="Resource_wkxck"]
+script = ExtResource("1_word")
 word = "IRM"
 hint = "Technique médicale qui consiste à envoyer un champ magnétique sur un patient afin d'étudier un organe."
-grid_position = Vector2i(6, 6)
-
-[sub_resource type="Resource" id="Resource_yyfcv"]
-script = ExtResource("1_ckufr")
-word = "HUMORALE"
-hint = "Type de réponse immunitaire adaptative faisant intervenir des LB et leurs anticorps."
-grid_position = Vector2i(12, 8)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_15ggp"]
-script = ExtResource("1_ckufr")
-word = "SI"
-hint = "Acronyme de système immunitaire."
-grid_position = Vector2i(14, 16)
-
-[sub_resource type="Resource" id="Resource_wnb4a"]
-script = ExtResource("1_ckufr")
-word = "OEDEME"
-hint = "Symptôme de la réaction inflammatoire qui se caractérise par un gonflement."
-grid_position = Vector2i(8, 13)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_wvqem"]
-script = ExtResource("1_ckufr")
-word = "CANCER"
-hint = "Maladie qui se caractérise par le développement anarchique des cellules."
-grid_position = Vector2i(18, 11)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_1tndg"]
-script = ExtResource("1_ckufr")
-word = "ACQUIS"
-hint = "SI spécifique, lent mais ciblé et efficace."
-grid_position = Vector2i(6, 13)
-is_horizontal = false
+grid_position = Vector2i(6, 7)
 
 [resource]
-script = ExtResource("2_liiy5")
-clues = Array[ExtResource("1_ckufr")]([SubResource("Resource_wh0x7"), SubResource("Resource_3fqc8"), SubResource("Resource_d424f"), SubResource("Resource_pjfpl"), SubResource("Resource_ygs4p"), SubResource("Resource_70gr8"), SubResource("Resource_0xopf"), SubResource("Resource_lmrte"), SubResource("Resource_e70bv"), SubResource("Resource_work0"), SubResource("Resource_yyfcv"), SubResource("Resource_15ggp"), SubResource("Resource_wnb4a"), SubResource("Resource_wvqem"), SubResource("Resource_1tndg")])
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_qftkd"), SubResource("Resource_s9051"), SubResource("Resource_xhefo"), SubResource("Resource_z16hs"), SubResource("Resource_tifn1"), SubResource("Resource_9134n"), SubResource("Resource_z59cf"), SubResource("Resource_wkxck")])

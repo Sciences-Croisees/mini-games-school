@@ -1,107 +1,60 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://cysmhjv4uw7dx"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_ies1a"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_mtcof"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
 
-[sub_resource type="Resource" id="Resource_tx860"]
-script = ExtResource("1_ies1a")
+[sub_resource type="Resource" id="Resource_z2hk0"]
+script = ExtResource("1_word")
 word = "PURIQUE"
 hint = "Groupe de bases composées de l'adénine et de la guanine."
-grid_position = Vector2i(10, 7)
+grid_position = Vector2i(9, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_xx7ql"]
-script = ExtResource("1_ies1a")
+[sub_resource type="Resource" id="Resource_4a1pu"]
+script = ExtResource("1_word")
 word = "TRANSCRIPTION"
 hint = "Etape de la synthèse des protéines qui se caractérise par le passage de l'ADN à l'ARNm."
-grid_position = Vector2i(4, 9)
-
-[sub_resource type="Resource" id="Resource_eet1t"]
-script = ExtResource("1_ies1a")
-word = "DESOXYRIBOSE"
-hint = "Sucre qui compose l'ADN."
-grid_position = Vector2i(5, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_488js"]
-script = ExtResource("1_ies1a")
-word = "CODON"
-hint = "Ensemble de trois nucléotides consécutifs de la séquence d'un acide nucléique portant l'information génétique."
-grid_position = Vector2i(16, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_qshko"]
-script = ExtResource("1_ies1a")
-word = "MUTE"
-hint = "Se dit d'un gène lorsqu'il a subi une modification génétique anormale."
-grid_position = Vector2i(0, 11)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ofwr0"]
-script = ExtResource("1_ies1a")
-word = "STOP"
-hint = "Nom du codon donnant la fin de la lecture d'un gène."
-grid_position = Vector2i(14, 6)
-
-[sub_resource type="Resource" id="Resource_0tkca"]
-script = ExtResource("1_ies1a")
-word = "GUANINE"
-hint = "Base purique."
-grid_position = Vector2i(7, 6)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_06g7o"]
-script = ExtResource("1_ies1a")
-word = "MATRICE"
-hint = "Egalement appelé brin transcrit, copie d'ADN utilisée pour effectuer la transcription de l'ADN en ARN."
-grid_position = Vector2i(13, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_nqqjl"]
-script = ExtResource("1_ies1a")
-word = "SCHEMA"
-hint = "Figure donnant une représentation simplifiée et fonctionnelle."
-grid_position = Vector2i(2, 4)
-
-[sub_resource type="Resource" id="Resource_n88q8"]
-script = ExtResource("1_ies1a")
-word = "ENZYME"
-hint = "Protéine, catalyseur qui permet de modifier une réaction chimique sans se transformer."
-grid_position = Vector2i(0, 14)
-
-[sub_resource type="Resource" id="Resource_ca2ps"]
-script = ExtResource("1_ies1a")
-word = "TATA"
-hint = "Région de nucléotides qui influencent la transcription des gènes eucaryotes."
 grid_position = Vector2i(7, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_7nk6l"]
-script = ExtResource("1_ies1a")
+[sub_resource type="Resource" id="Resource_h9jvc"]
+script = ExtResource("1_word")
+word = "DESOXYRIBOSE"
+hint = "Sucre qui compose l'ADN."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_vjadf"]
+script = ExtResource("1_word")
+word = "CODON"
+hint = "Ensemble de trois nucléotides consécutifs de la séquence d'un acide nucléique portant l'information génétique."
+grid_position = Vector2i(1, 0)
+
+[sub_resource type="Resource" id="Resource_b28nu"]
+script = ExtResource("1_word")
+word = "GUANINE"
+hint = "Base purique."
+grid_position = Vector2i(2, 13)
+
+[sub_resource type="Resource" id="Resource_fn25d"]
+script = ExtResource("1_word")
+word = "MATRICE"
+hint = "Egalement appelé brin transcrit, copie d'ADN utilisée pour effectuer la transcription de l'ADN en ARN."
+grid_position = Vector2i(5, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_weq7d"]
+script = ExtResource("1_word")
+word = "SCHEMA"
+hint = "Figure donnant une représentation simplifiée et fonctionnelle."
+grid_position = Vector2i(0, 11)
+
+[sub_resource type="Resource" id="Resource_7gbz5"]
+script = ExtResource("1_word")
 word = "OKAZAKI"
 hint = "Segments, fragments d'acide nucléique qui sont produits lors de la réplication de l'ADN."
-grid_position = Vector2i(15, 9)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_umyuj"]
-script = ExtResource("1_ies1a")
-word = "DECES"
-hint = "Terme médical qui reflète la mort de l'espèce."
-grid_position = Vector2i(2, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_0yfr2"]
-script = ExtResource("1_ies1a")
-word = "EXON"
-hint = "Séquence nucléotidique codante."
-grid_position = Vector2i(2, 1)
-
-[sub_resource type="Resource" id="Resource_7k66a"]
-script = ExtResource("1_ies1a")
-word = "CODE"
-hint = "Tableau de correspondance entre les acides aminés et les codons en génétique."
-grid_position = Vector2i(4, 12)
+grid_position = Vector2i(3, 3)
 
 [resource]
-script = ExtResource("2_mtcof")
-clues = Array[ExtResource("1_ies1a")]([SubResource("Resource_tx860"), SubResource("Resource_xx7ql"), SubResource("Resource_eet1t"), SubResource("Resource_488js"), SubResource("Resource_qshko"), SubResource("Resource_ofwr0"), SubResource("Resource_0tkca"), SubResource("Resource_06g7o"), SubResource("Resource_nqqjl"), SubResource("Resource_n88q8"), SubResource("Resource_ca2ps"), SubResource("Resource_7nk6l"), SubResource("Resource_umyuj"), SubResource("Resource_0yfr2"), SubResource("Resource_7k66a")])
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_z2hk0"), SubResource("Resource_4a1pu"), SubResource("Resource_h9jvc"), SubResource("Resource_vjadf"), SubResource("Resource_b28nu"), SubResource("Resource_fn25d"), SubResource("Resource_weq7d"), SubResource("Resource_7gbz5")])

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://wxrquvwpa44f"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_csxjb"]
+script = ExtResource("1_word")
+word = "CRISE"
+hint = "Extinction de masse qui affecte des familles d'espèces entières."
+grid_position = Vector2i(0, 7)
+
+[sub_resource type="Resource" id="Resource_yyhws"]
+script = ExtResource("1_word")
+word = "POLLUTION"
+hint = "Action de contaminer l'environnement."
+grid_position = Vector2i(2, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ldci2"]
+script = ExtResource("1_word")
+word = "THERAPIE"
+hint = "Traitement curatif qui vise à aider le patient au quotidien."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_csxjb"), SubResource("Resource_yyhws"), SubResource("Resource_ldci2")])

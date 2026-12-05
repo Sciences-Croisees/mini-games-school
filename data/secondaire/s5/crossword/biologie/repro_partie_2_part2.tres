@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://fb0bslmglamk"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_t1oua"]
+script = ExtResource("1_word")
+word = "FOETUS"
+hint = "On utilise ce terme à partir de 10 semaines de grossesse."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_pziol"]
+script = ExtResource("1_word")
+word = "HORMONE"
+hint = "Molécule qui circule dans le sang et sert à la communication."
+grid_position = Vector2i(0, 1)
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_t1oua"), SubResource("Resource_pziol")])

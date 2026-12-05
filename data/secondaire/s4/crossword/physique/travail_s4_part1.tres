@@ -7,41 +7,41 @@
 script = ExtResource("1_nvfms")
 word = "PUISSANCE"
 hint = "Rapport entre le travail et l'unité de temps."
-grid_position = Vector2i(15, 4)
-is_horizontal = false
+grid_position = Vector2i(0, 7)
 
 [sub_resource type="Resource" id="Resource_lob0h"]
 script = ExtResource("1_nvfms")
 word = "CHARLES"
 hint = "Loi disant que le volume d'un gaz est proportionnel à sa température absolue lorsque le nombre de particules et la pression sont constants."
-grid_position = Vector2i(17, 4)
+grid_position = Vector2i(3, 1)
+is_horizontal = false
 
 [sub_resource type="Resource" id="Resource_xq655"]
 script = ExtResource("1_nvfms")
 word = "TRANSLATION"
 hint = "Déplacement d'une figure dont toutes les parties vont dans la même direction."
-grid_position = Vector2i(6, 4)
+grid_position = Vector2i(5, 1)
 is_horizontal = false
 
 [sub_resource type="Resource" id="Resource_84kns"]
 script = ExtResource("1_nvfms")
 word = "POTENTIELLE"
 hint = "Se dit d'une énergie liée à la position."
-grid_position = Vector2i(9, 3)
+grid_position = Vector2i(8, 0)
 is_horizontal = false
 
 [sub_resource type="Resource" id="Resource_2hm4o"]
 script = ExtResource("1_nvfms")
 word = "MECANIQUE"
 hint = "Somme de l'énergie potentielle et de l'énergie cinétique."
-grid_position = Vector2i(17, 2)
+grid_position = Vector2i(1, 0)
 is_horizontal = false
 
 [sub_resource type="Resource" id="Resource_o8vte"]
 script = ExtResource("1_nvfms")
 word = "HOOKE"
 hint = "Loi de comportement des solides soumis à une déformation élastique de faible amplitude."
-grid_position = Vector2i(5, 13)
+grid_position = Vector2i(4, 10)
 
 [resource]
 script = ExtResource("2_nuq0l")

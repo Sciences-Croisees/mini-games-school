@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://pfb2ykuktqh4"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_m6awk"]
+script = ExtResource("1_word")
+word = "AMINE"
+hint = "Terme associé à l'acide qui constitue la protéine."
+grid_position = Vector2i(0, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_n8ui2"]
+script = ExtResource("1_word")
+word = "MAJUSCULE"
+hint = "Façon d'écrire l'allèle dominant."
+grid_position = Vector2i(0, 1)
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_m6awk"), SubResource("Resource_n8ui2")])
