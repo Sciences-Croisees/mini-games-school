@@ -5,7 +5,7 @@
 
 [sub_resource type="Resource" id="Resource_b7q7w"]
 script = ExtResource("1_2521m")
-text = "L'arc réflexe implique un récepteur"
+text = "L'arc réflexe implique un récepteur,"
 hint = "un neurone sensitif et un effecteur."
 
 [sub_resource type="Resource" id="Resource_np7w3"]
