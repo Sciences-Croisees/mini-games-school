@@ -54,7 +54,8 @@ choices = Array[String](["Loi de la déformité des allèles.", "Loi d’uniform
 [sub_resource type="Resource" id="Resource_hjt8c"]
 script = ExtResource("1_js1k2")
 question = "Quelle est la caractéristique du phénotype sauvage de la drosophile ?"
-choices = Array[String](["Il est dominant.", "Il est récessif.", "Il est rare.", "Il est agressif."])
+choices = Array[String](["Il est dominant.", "Il est récessif.", "C'est le plus fréquent.", "Il est agressif."])
+correct_choice_index = 2
 
 [sub_resource type="Resource" id="Resource_kjwnr"]
 script = ExtResource("1_js1k2")

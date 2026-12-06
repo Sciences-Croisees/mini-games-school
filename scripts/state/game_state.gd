@@ -8,6 +8,9 @@ signal progress_changed
 
 const SAVE_COMPLETED_KEY := "completed"
 const SAVE_CURRENT_KEY := "current"
+const SAVE_PARTIAL_KEY := "partial"
+const SAVE_KIND_KEY := "kind"
+const SAVE_STATE_KEY := "state"
 
 var current_study_level: int
 var current_school_year: int
@@ -17,6 +20,7 @@ var are_all_levels_unlocked := false
 var _completed_levels: Dictionary = {}
 var _level_counts: Dictionary = {}
 var _subject_save_keys: Dictionary = {}
+var _partial_progress: Dictionary = {}
 
 var current_level: int:
 	get:
@@ -102,6 +106,7 @@ func select_level(level_index: int) -> void:
 func complete_level(level_index: int) -> void:
 	var key := _progress_key()
 	var completed_levels: Dictionary = _completed_levels[key]
+	_partial_progress.erase(_partial_key(level_index))
 	if completed_levels.has(level_index):
 		return
 	completed_levels[level_index] = true
@@ -114,3 +119,32 @@ func complete_level(level_index: int) -> void:
 
 func _progress_key() -> Vector3i:
 	return Vector3i(current_study_level, current_school_year, current_subject)
+
+func _partial_key(level_index: int) -> String:
+	var key := _progress_key()
+	return "%d/%d/%d/%d" % [key.x, key.y, key.z, level_index]
+
+func save_partial_progress(level_index: int, kind: String, state: Dictionary) -> void:
+	_partial_progress[_partial_key(level_index)] = {SAVE_KIND_KEY: kind, SAVE_STATE_KEY: state}
+	progress_changed.emit()
+
+func partial_progress(level_index: int) -> Dictionary:
+	return _partial_progress.get(_partial_key(level_index), {})
+
+func clear_partial_progress(level_index: int) -> void:
+	if not _partial_progress.has(_partial_key(level_index)):
+		return
+	_partial_progress.erase(_partial_key(level_index))
+	progress_changed.emit()
+
+func partial_progress_data() -> Dictionary:
+	return _partial_progress.duplicate(true)
+
+func load_partial_progress(data: Variant) -> void:
+	if not data is Dictionary:
+		return
+	for key: Variant in data:
+		var entry: Variant = data[key]
+		if not entry is Dictionary:
+			continue
+		_partial_progress[key] = entry
