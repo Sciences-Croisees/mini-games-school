@@ -17,6 +17,7 @@ const TITLE_SIDE_MARGIN := 16.0
 var level_index: int
 var level_data: LevelData
 var _game_manager: GameManager
+var _mini_game_index := 0
 var _title_font_size: int
 var _mini_game_ui: Control
 var _mini_game_kind: String
@@ -49,7 +50,15 @@ func _initialize_mini_game() -> void:
 	if level_data.mini_games.is_empty():
 		mini_game_label.text = "Level %d - Aucun mini-jeu" % (level_index + 1)
 		return
-	var mini_game := level_data.mini_games[0]
+	_show_current_mini_game()
+
+func _show_current_mini_game() -> void:
+	for child in mini_game_container.get_children():
+		mini_game_container.remove_child(child)
+		child.queue_free()
+	validate_button.hide()
+	progress_bar.value = 0
+	var mini_game := level_data.mini_games[_mini_game_index]
 	var mini_game_prefab := _prefab_for(mini_game)
 	if mini_game_prefab == null:
 		mini_game_label.text = "Level %d - %s" % [level_index + 1, mini_game.get_script().get_global_name()]
@@ -70,6 +79,10 @@ func _initialize_mini_game() -> void:
 
 func _mini_game_title(mini_game: MiniGameData) -> String:
 	var game_state := _game_manager.game_state
+	if game_state.current_study_level == 2:
+		var higher_subject := _game_manager.game_data.study_levels[game_state.current_study_level].school_years[game_state.current_school_year].subjects[game_state.current_subject]
+		if not higher_subject.display_title.is_empty():
+			return higher_subject.display_title
 	var study_level := _game_manager.game_data.study_levels[game_state.current_study_level]
 	var school_year := study_level.school_years[game_state.current_school_year]
 	var subject := school_year.subjects[game_state.current_subject]
@@ -121,9 +134,14 @@ func _on_mini_game_progress_changed(completed_count: int, total_count: int) -> v
 	_save_partial_progress()
 
 func _on_mini_game_completed() -> void:
+	validate_button.text = "Jeu suivant" if _mini_game_index + 1 < level_data.mini_games.size() else "Valider le niveau"
 	validate_button.show()
 
 func _on_validate_button_pressed() -> void:
+	if _mini_game_index + 1 < level_data.mini_games.size():
+		_mini_game_index += 1
+		_show_current_mini_game()
+		return
 	_game_manager.game_state.complete_level(level_index)
 	_game_manager.game_ui_manager.show_menu()
 	queue_free()
