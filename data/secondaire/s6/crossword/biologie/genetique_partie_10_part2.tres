@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://g5norhi4g6rg"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_ip2cs"]
+script = ExtResource("1_word")
+word = "INVASIVE"
+hint = "Terme utilisé pour informer d'une espèce qui est étrangère et pose problème dans l'environnement introduit."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_dymca"]
+script = ExtResource("1_word")
+word = "UV"
+hint = "Rayon provenant du Soleil et responsable du cancer de la peau."
+grid_position = Vector2i(2, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_4q879"]
+script = ExtResource("1_word")
+word = "MILLER"
+hint = "Scientifique à l'origine de l'expérience de la soupe primitive."
+grid_position = Vector2i(0, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ip1n2"]
+script = ExtResource("1_word")
+word = "CLADE"
+hint = "Ancêtre commun avec tous ses descendants qui possèdent une même innovation évolutive."
+grid_position = Vector2i(1, 6)
+
+[sub_resource type="Resource" id="Resource_bjq2i"]
+script = ExtResource("1_word")
+word = "DIOXYGENE"
+hint = "Molécule indispensable à la respiration des animaux."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_ip2cs"), SubResource("Resource_dymca"), SubResource("Resource_4q879"), SubResource("Resource_ip1n2"), SubResource("Resource_bjq2i")])

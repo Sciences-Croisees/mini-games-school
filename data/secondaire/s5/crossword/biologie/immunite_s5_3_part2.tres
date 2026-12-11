@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://tbi60cr3kgwg"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_hbfj5"]
+script = ExtResource("1_word")
+word = "RHUME"
+hint = "Infection virale de la muqueuse du nez, des sinus et de la gorge."
+grid_position = Vector2i(0, 3)
+
+[sub_resource type="Resource" id="Resource_6o1qa"]
+script = ExtResource("1_word")
+word = "PENETRATION"
+hint = "Etape de fusion de l’enveloppe virale avec la membrane plasmique cellulaire."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_o7oy4"]
+script = ExtResource("1_word")
+word = "VIRION"
+hint = "Particule virale permettant de former un virus."
+grid_position = Vector2i(0, 1)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_hbfj5"), SubResource("Resource_6o1qa"), SubResource("Resource_o7oy4")])

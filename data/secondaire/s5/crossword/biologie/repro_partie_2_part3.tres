@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://oi6jeylox5yq"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_7juid"]
+script = ExtResource("1_word")
+word = "BEBE"
+hint = "On utilise ce terme pour définir le nouveau né, juste après la naissance."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_ijmt4"]
+script = ExtResource("1_word")
+word = "ENDODERME"
+hint = "Feuillet interne de l'embryon qui donnera les viscères (poumons, appareil digestif)."
+grid_position = Vector2i(1, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_t82od"]
+script = ExtResource("1_word")
+word = "MESODERME"
+hint = "Feuillet intermédiaire de l'embryon qui donnera les muscles, le squelette, les appareils circulatoire et urogénital."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_7juid"), SubResource("Resource_ijmt4"), SubResource("Resource_t82od")])

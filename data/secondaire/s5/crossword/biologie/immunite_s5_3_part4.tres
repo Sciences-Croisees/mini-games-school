@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://unutwy3gwciy"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_xv1jt"]
+script = ExtResource("1_word")
+word = "LYMPHOCYTES"
+hint = "Globules blancs spécifiques du système immunitaire acquis."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_t6php"]
+script = ExtResource("1_word")
+word = "BIOSYNTHESE"
+hint = "Formation d'une substance organique dans un être vivant."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_xv1jt"), SubResource("Resource_t6php")])

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://e0iiishp4g4s"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_kpwep"]
+script = ExtResource("1_word")
+word = "HOMOLOGUE"
+hint = "Se dit d'une structure identique partagée par deux organismes."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_9xdf0"]
+script = ExtResource("1_word")
+word = "INNOVATION"
+hint = "Mutation qui permet une modification d'un caractère (phénotype) donnant un avantage à son porteur."
+grid_position = Vector2i(0, 1)
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_kpwep"), SubResource("Resource_9xdf0")])

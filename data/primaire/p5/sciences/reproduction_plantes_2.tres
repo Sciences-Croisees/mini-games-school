@@ -1,19 +1,17 @@
-[gd_resource type="Resource" script_class="MemoData" format=3]
+[gd_resource type="Resource" script_class="MemoData" format=3 uid="uid://duqvrgclwvwpn"]
 
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_5_zt1m9"]
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://b6ekdfi06nmlm" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://bu15oyqfk3ofy" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_5_zt1m9"]
 
 [sub_resource type="Resource" id="q_5_npqmvr"]
 script = ExtResource("quiz_q_5_zt1m9")
 question = "Qu'est-ce qui illustre un agent pollinisateur ?"
 choices = Array[String](["L'abeille sur une fleur.", "Le poisson dans l’eau.", "Le vélo.", "Le ballon."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_5_yemeve"]
 script = ExtResource("quiz_q_5_zt1m9")
 question = "Qu’est-ce que la dissémination des graines ?"
 choices = Array[String](["C’est le transport des graines.", "C’est la fabrication des feuilles.", "C’est la mort d’une plante.", "C’est la production de pollen."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_5_ny01v5"]
 script = ExtResource("quiz_q_5_zt1m9")
@@ -31,13 +29,11 @@ correct_choice_index = 1
 script = ExtResource("quiz_q_5_zt1m9")
 question = "Quelle plante produit un fruit que l’on mange ?"
 choices = Array[String](["Le pommier.", "Le chêne.", "Le sapin.", "La mousse."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_5_5jw05o"]
 script = ExtResource("quiz_q_5_zt1m9")
 question = "Qu'est-ce que la germination ?"
 choices = Array[String](["Une graine qui germe.", "Une fleur.", "Un fruit.", "Une plante morte."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_5_6wro97"]
 script = ExtResource("quiz_q_5_zt1m9")
@@ -61,9 +57,7 @@ correct_choice_index = 1
 script = ExtResource("quiz_q_5_zt1m9")
 question = "Comment nomme-t-on le processus de transformation de la fleur en fruit ?"
 choices = Array[String](["La fructification.", "La chute des feuilles.", "La mort de la plante.", "La fabrication des racines."])
-correct_choice_index = 0
 
 [resource]
 script = ExtResource("memo_data")
 questions = Array[ExtResource("quiz_q_5_zt1m9")]([SubResource("q_5_npqmvr"), SubResource("q_5_yemeve"), SubResource("q_5_ny01v5"), SubResource("q_5_8jd896"), SubResource("q_5_o5ns6c"), SubResource("q_5_5jw05o"), SubResource("q_5_6wro97"), SubResource("q_5_i93zdh"), SubResource("q_5_2fs2m7"), SubResource("q_5_i04ton")])
-

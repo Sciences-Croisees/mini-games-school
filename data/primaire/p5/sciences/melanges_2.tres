@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="MemoData" format=3]
+[gd_resource type="Resource" script_class="MemoData" format=3 uid="uid://fja22p152tgm"]
 
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_5_aoj8x"]
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://b6ekdfi06nmlm" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://bu15oyqfk3ofy" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_5_aoj8x"]
 
 [sub_resource type="Resource" id="q_5_n9mdz0"]
 script = ExtResource("quiz_q_5_aoj8x")
@@ -13,7 +13,6 @@ correct_choice_index = 1
 script = ExtResource("quiz_q_5_aoj8x")
 question = "Qu’est-ce qu’un mélange hétérogène ?"
 choices = Array[String](["C’est lorsque l’on distingue plusieurs constituants.", "C’est ce qui contient uniquement des gaz.", "C’est ce qui est invisible.", "C’est ce qu’on ne peut pas mélanger."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_5_t2myzl"]
 script = ExtResource("quiz_q_5_aoj8x")
@@ -60,4 +59,3 @@ correct_choice_index = 1
 [resource]
 script = ExtResource("memo_data")
 questions = Array[ExtResource("quiz_q_5_aoj8x")]([SubResource("q_5_n9mdz0"), SubResource("q_5_s3x5g1"), SubResource("q_5_t2myzl"), SubResource("q_5_8tghzk"), SubResource("q_5_id34xy"), SubResource("q_5_41tzj1"), SubResource("q_5_oz1f7s"), SubResource("q_5_giftc2"), SubResource("q_5_c3cwls")])
-

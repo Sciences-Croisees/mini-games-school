@@ -1,105 +1,61 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://dr78e3hehgfn7"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_u2wiv"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_6i4vr"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
 
-[sub_resource type="Resource" id="Resource_afq6f"]
-script = ExtResource("1_u2wiv")
+[sub_resource type="Resource" id="Resource_ffr8q"]
+script = ExtResource("1_word")
 word = "TRANSLOCATION"
 hint = "Processus de déplacement des séquences génétiques."
-grid_position = Vector2i(5, 9)
-
-[sub_resource type="Resource" id="Resource_arw6l"]
-script = ExtResource("1_u2wiv")
-word = "VINGT"
-hint = "Nombre d'acides aminés au total."
-grid_position = Vector2i(3, 12)
+grid_position = Vector2i(11, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_p4sc1"]
-script = ExtResource("1_u2wiv")
-word = "CODANT"
-hint = "Brin non transcrit, celui qui ne sert pas de modèle pour la copie."
-grid_position = Vector2i(6, 0)
-
-[sub_resource type="Resource" id="Resource_j7wov"]
-script = ExtResource("1_u2wiv")
+[sub_resource type="Resource" id="Resource_iqzbd"]
+script = ExtResource("1_word")
 word = "UNIVERSEL"
 hint = "Terme qui signifie que le code génétique est le même pour l'ensemble du vivant."
-grid_position = Vector2i(2, 14)
+grid_position = Vector2i(5, 6)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_0vyw0"]
-script = ExtResource("1_u2wiv")
-word = "SITE"
-hint = "Lieu de fixation d'une enzyme lors de la réplication de l'ADN."
-grid_position = Vector2i(10, 4)
-
-[sub_resource type="Resource" id="Resource_cirje"]
-script = ExtResource("1_u2wiv")
-word = "CANCER"
-hint = "Maladie qui se caractérise par une prolifération anarchique de cellules dans le corps."
-grid_position = Vector2i(16, 1)
-
-[sub_resource type="Resource" id="Resource_fxbt0"]
-script = ExtResource("1_u2wiv")
+[sub_resource type="Resource" id="Resource_y3vi4"]
+script = ExtResource("1_word")
 word = "SILENCIEUSE"
 hint = "Forme de mutation qui ne modifie pas la nature de l’acide aminé."
-grid_position = Vector2i(8, 5)
+grid_position = Vector2i(9, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_m030h"]
-script = ExtResource("1_u2wiv")
+[sub_resource type="Resource" id="Resource_n8t87"]
+script = ExtResource("1_word")
 word = "PATHOLOGIE"
 hint = "Terme médical qui reflète une maladie en général."
-grid_position = Vector2i(13, 8)
-is_horizontal = false
+grid_position = Vector2i(0, 3)
 
-[sub_resource type="Resource" id="Resource_rfejj"]
-script = ExtResource("1_u2wiv")
+[sub_resource type="Resource" id="Resource_8zylv"]
+script = ExtResource("1_word")
 word = "DUPLICATION"
 hint = "Présence d'un segment de chromosome supplémentaire."
-grid_position = Vector2i(5, 2)
+grid_position = Vector2i(0, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_wtjdv"]
-script = ExtResource("1_u2wiv")
+[sub_resource type="Resource" id="Resource_e5llm"]
+script = ExtResource("1_word")
 word = "ELONGATION"
 hint = "Etape de la formation de l'ARNm par l'ARN polymérase lors de la transcription."
-grid_position = Vector2i(15, 2)
-is_horizontal = false
+grid_position = Vector2i(2, 1)
 
-[sub_resource type="Resource" id="Resource_0tqyx"]
-script = ExtResource("1_u2wiv")
+[sub_resource type="Resource" id="Resource_zjakh"]
+script = ExtResource("1_word")
 word = "TERMINAISON"
 hint = "Etape de la transcription où l'ARN polymérase se détache de l'ADN ainsi que l'ARNm et les deux brins de l'ADN se referment."
-grid_position = Vector2i(11, 0)
+grid_position = Vector2i(2, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_p5jt4"]
-script = ExtResource("1_u2wiv")
-word = "DELETION"
-hint = "Perte d'un fragment plus ou moins important d'ADN, constituant une cause de mutation."
-grid_position = Vector2i(7, 12)
-
-[sub_resource type="Resource" id="Resource_gorrh"]
-script = ExtResource("1_u2wiv")
+[sub_resource type="Resource" id="Resource_d9enr"]
+script = ExtResource("1_word")
 word = "MATURATION"
 hint = "Phase qui consiste en des modifications post transcriptionnelles de l'ARN."
-grid_position = Vector2i(17, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_drbrd"]
-script = ExtResource("1_u2wiv")
-word = "REDONDANT"
-hint = "Terme qui signifie que plusieurs triplets peuvent coder pour le même acide aminé."
-grid_position = Vector2i(0, 2)
-
-[sub_resource type="Resource" id="Resource_1ej54"]
-script = ExtResource("1_u2wiv")
-word = "EPISSAGE"
-hint = "Phase de rassemblement des exons et excision des introns."
-grid_position = Vector2i(11, 16)
+grid_position = Vector2i(2, 6)
 
 [resource]
-script = ExtResource("2_6i4vr")
-clues = Array[ExtResource("1_u2wiv")]([SubResource("Resource_afq6f"), SubResource("Resource_arw6l"), SubResource("Resource_p4sc1"), SubResource("Resource_j7wov"), SubResource("Resource_0vyw0"), SubResource("Resource_cirje"), SubResource("Resource_fxbt0"), SubResource("Resource_m030h"), SubResource("Resource_rfejj"), SubResource("Resource_wtjdv"), SubResource("Resource_0tqyx"), SubResource("Resource_p5jt4"), SubResource("Resource_gorrh"), SubResource("Resource_drbrd"), SubResource("Resource_1ej54")])
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_ffr8q"), SubResource("Resource_iqzbd"), SubResource("Resource_y3vi4"), SubResource("Resource_n8t87"), SubResource("Resource_8zylv"), SubResource("Resource_e5llm"), SubResource("Resource_zjakh"), SubResource("Resource_d9enr")])

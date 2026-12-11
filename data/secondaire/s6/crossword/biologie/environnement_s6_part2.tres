@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://s5cphfimiwu0"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_wo31f"]
+script = ExtResource("1_word")
+word = "ADN"
+hint = "Molécule située dans le noyau."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_icnl0"]
+script = ExtResource("1_word")
+word = "ENDEMIQUE"
+hint = "Se dit d'une espèce qui vit dans une aire géographique bien délimitée."
+grid_position = Vector2i(2, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_6ilyb"]
+script = ExtResource("1_word")
+word = "PREDATEUR"
+hint = "Situé au dessus de la chaîne alimentaire, c'est un chasseur de différents animaux."
+grid_position = Vector2i(0, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_wo31f"), SubResource("Resource_icnl0"), SubResource("Resource_6ilyb")])

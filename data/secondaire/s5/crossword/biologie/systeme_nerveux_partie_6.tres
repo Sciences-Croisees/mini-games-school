@@ -1,107 +1,62 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://d342qtj84pfkf"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_pe23e"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_iqrcw"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
 
-[sub_resource type="Resource" id="Resource_qoua4"]
-script = ExtResource("1_pe23e")
+[sub_resource type="Resource" id="Resource_rzcp1"]
+script = ExtResource("1_word")
 word = "OSCILLATEUR"
 hint = "Dispositif dont la fonction est de produire un signal électrique périodique, produire des ondes."
-grid_position = Vector2i(8, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 6)
 
-[sub_resource type="Resource" id="Resource_ugvkr"]
-script = ExtResource("1_pe23e")
-word = "SYNAPSE"
-hint = "Espace séparant les neurones où les neurotransmetteurs circulent."
-grid_position = Vector2i(0, 12)
-
-[sub_resource type="Resource" id="Resource_j30vd"]
-script = ExtResource("1_pe23e")
+[sub_resource type="Resource" id="Resource_frv86"]
+script = ExtResource("1_word")
 word = "MICROELECTRODE"
 hint = "Electrode extrêmement petite qui peut être insérée dans la paroi d’une seule cellule sans causer de dommages."
-grid_position = Vector2i(6, 5)
+grid_position = Vector2i(0, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_elfyc"]
-script = ExtResource("1_pe23e")
+[sub_resource type="Resource" id="Resource_qtvs3"]
+script = ExtResource("1_word")
 word = "REFRACTAIRE"
 hint = "Période qui s’écoule jusqu’à ce que les ions soient revenus à leur place."
-grid_position = Vector2i(12, 6)
+grid_position = Vector2i(10, 6)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_kcfje"]
-script = ExtResource("1_pe23e")
-word = "EPO"
-hint = "Hormone qui stimule la moelle osseuse pour qu'elle produise des globules rouges."
-grid_position = Vector2i(4, 16)
-
-[sub_resource type="Resource" id="Resource_fkm45"]
-script = ExtResource("1_pe23e")
-word = "TEP"
-hint = "Acronyme de la tomographie par émission de positons."
-grid_position = Vector2i(6, 14)
-
-[sub_resource type="Resource" id="Resource_dafgo"]
-script = ExtResource("1_pe23e")
+[sub_resource type="Resource" id="Resource_v0c1m"]
+script = ExtResource("1_word")
 word = "DEPENDANCE"
 hint = "Se dit d'une drogue lorsqu'on ne peut plus s'en passer."
-grid_position = Vector2i(16, 2)
-is_horizontal = false
+grid_position = Vector2i(1, 16)
 
-[sub_resource type="Resource" id="Resource_yvok0"]
-script = ExtResource("1_pe23e")
-word = "DROGUE"
-hint = "Substance addictive qui entraîne une tolérance."
-grid_position = Vector2i(1, 18)
-
-[sub_resource type="Resource" id="Resource_im8yv"]
-script = ExtResource("1_pe23e")
-word = "GHB"
-hint = "Acide gammahydroxybutyrique, drogue de synthèse aux propriétés sédatives et amnésiantes."
-grid_position = Vector2i(4, 18)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_rnuqs"]
-script = ExtResource("1_pe23e")
+[sub_resource type="Resource" id="Resource_idgj2"]
+script = ExtResource("1_word")
 word = "DOPAMINE"
 hint = "Neurotransmetteur impliqué dans l'état de bien-être d'un sujet."
-grid_position = Vector2i(19, 3)
+grid_position = Vector2i(6, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_82sgu"]
-script = ExtResource("1_pe23e")
+[sub_resource type="Resource" id="Resource_88ubz"]
+script = ExtResource("1_word")
 word = "SHERRINGTON"
 hint = "Scientifique qui réalise des expériences sur un chat dont il a préalablement sectionné la moelle épinière."
-grid_position = Vector2i(14, 2)
+grid_position = Vector2i(8, 4)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_ecqj2"]
-script = ExtResource("1_pe23e")
+[sub_resource type="Resource" id="Resource_qfj6j"]
+script = ExtResource("1_word")
 word = "GLIE"
-hint = "Sorte de \"glue\" qui aide les neurones à fonctionner."
-grid_position = Vector2i(6, 3)
-
-[sub_resource type="Resource" id="Resource_6cjy8"]
-script = ExtResource("1_pe23e")
-word = "PSYCHOTROPE"
-hint = "Substance chimique qui modifie la transmission synaptique."
-grid_position = Vector2i(10, 10)
+hint = "Sorte de \\"
+grid_position = Vector2i(2, 13)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_prnqk"]
-script = ExtResource("1_pe23e")
-word = "TEMPORAL"
-hint = "Lobe du cerveau spécialisé dans la mémoire."
-grid_position = Vector2i(18, 10)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_irvw0"]
-script = ExtResource("1_pe23e")
+[sub_resource type="Resource" id="Resource_fmivq"]
+script = ExtResource("1_word")
 word = "NEUROPLASTICITE"
 hint = "Capacité du système nerveux à se réorganiser, à être modulable."
-grid_position = Vector2i(5, 10)
+grid_position = Vector2i(4, 0)
+is_horizontal = false
 
 [resource]
-script = ExtResource("2_iqrcw")
-clues = Array[ExtResource("1_pe23e")]([SubResource("Resource_qoua4"), SubResource("Resource_ugvkr"), SubResource("Resource_j30vd"), SubResource("Resource_elfyc"), SubResource("Resource_kcfje"), SubResource("Resource_fkm45"), SubResource("Resource_dafgo"), SubResource("Resource_yvok0"), SubResource("Resource_im8yv"), SubResource("Resource_rnuqs"), SubResource("Resource_82sgu"), SubResource("Resource_ecqj2"), SubResource("Resource_6cjy8"), SubResource("Resource_prnqk"), SubResource("Resource_irvw0")])
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_rzcp1"), SubResource("Resource_frv86"), SubResource("Resource_qtvs3"), SubResource("Resource_v0c1m"), SubResource("Resource_idgj2"), SubResource("Resource_88ubz"), SubResource("Resource_qfj6j"), SubResource("Resource_fmivq")])

@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://dyup7d3fsryd"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_f29zj"]
+script = ExtResource("1_word")
+word = "POLYDACTYLIE"
+hint = "Malformation des membres caractérisée par l'existence d'un ou plusieurs doigts ou orteils en plus."
+grid_position = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_x8is7"]
+script = ExtResource("1_word")
+word = "ANEUPLOIDIE"
+hint = "État d’une cellule ou d’un individu possédant un nombre anormal de chromosomes, comme la T21."
+grid_position = Vector2i(1, 4)
+
+[sub_resource type="Resource" id="Resource_071jp"]
+script = ExtResource("1_word")
+word = "MELANINE"
+hint = "Pigment donnant la coloration à la peau."
+grid_position = Vector2i(2, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_daaf6"]
+script = ExtResource("1_word")
+word = "HOMEOTIQUE"
+hint = "Gène architecte qui intervient dans la mise en place du plan d’organisation d'un vivant."
+grid_position = Vector2i(0, 0)
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_f29zj"), SubResource("Resource_x8is7"), SubResource("Resource_071jp"), SubResource("Resource_daaf6")])

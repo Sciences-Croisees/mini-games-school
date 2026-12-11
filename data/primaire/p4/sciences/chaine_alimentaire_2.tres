@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="MemoData" format=3]
+[gd_resource type="Resource" script_class="MemoData" format=3 uid="uid://2no1w0cebqwj"]
 
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_4_v8fd0"]
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://b6ekdfi06nmlm" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://bu15oyqfk3ofy" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_4_v8fd0"]
 
 [sub_resource type="Resource" id="q_4_8tx8gf"]
 script = ExtResource("quiz_q_4_v8fd0")
@@ -49,7 +49,6 @@ correct_choice_index = 2
 script = ExtResource("quiz_q_4_v8fd0")
 question = "Quelle est la source d'énergie primaire ?"
 choices = Array[String](["La lumière du soleil.", "Le vent.", "La pluie.", "Le sol."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_4_847tcq"]
 script = ExtResource("quiz_q_4_v8fd0")
@@ -60,4 +59,3 @@ correct_choice_index = 1
 [resource]
 script = ExtResource("memo_data")
 questions = Array[ExtResource("quiz_q_4_v8fd0")]([SubResource("q_4_8tx8gf"), SubResource("q_4_vromtw"), SubResource("q_4_3w0v4m"), SubResource("q_4_feh215"), SubResource("q_4_2ohcab"), SubResource("q_4_vmt9h6"), SubResource("q_4_9uuyb5"), SubResource("q_4_slr80e"), SubResource("q_4_847tcq")])
-

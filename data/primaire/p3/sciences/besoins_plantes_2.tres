@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="MemoData" format=3]
+[gd_resource type="Resource" script_class="MemoData" format=3 uid="uid://scnpp0xxkv0b"]
 
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_3_3xc5d"]
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://b6ekdfi06nmlm" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://bu15oyqfk3ofy" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_3_3xc5d"]
 
 [sub_resource type="Resource" id="q_3_64hi2v"]
 script = ExtResource("quiz_q_3_3xc5d")
@@ -13,7 +13,6 @@ correct_choice_index = 2
 script = ExtResource("quiz_q_3_3xc5d")
 question = "Quelle partie de la plante soutient les feuilles et transporte l'eau ?"
 choices = Array[String](["La tige.", "La graine.", "La racine.", "Le fruit."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_3_xr2pp5"]
 script = ExtResource("quiz_q_3_3xc5d")
@@ -66,4 +65,3 @@ correct_choice_index = 2
 [resource]
 script = ExtResource("memo_data")
 questions = Array[ExtResource("quiz_q_3_3xc5d")]([SubResource("q_3_64hi2v"), SubResource("q_3_fxhoji"), SubResource("q_3_xr2pp5"), SubResource("q_3_yg2snk"), SubResource("q_3_m4qcs8"), SubResource("q_3_7p7xd9"), SubResource("q_3_5n3jlp"), SubResource("q_3_oi8bwx"), SubResource("q_3_gqo6fp"), SubResource("q_3_qnzwhf")])
-

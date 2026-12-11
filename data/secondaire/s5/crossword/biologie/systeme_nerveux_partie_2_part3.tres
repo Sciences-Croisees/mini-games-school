@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://sonofrtbglkr"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_c6zxi"]
+script = ExtResource("1_word")
+word = "CRANE"
+hint = "Ensemble de pièces osseuses qui protègent le cerveau."
+grid_position = Vector2i(0, 0)
+
+[sub_resource type="Resource" id="Resource_fwvqc"]
+script = ExtResource("1_word")
+word = "CERVELET"
+hint = "Partie du cerveau impliquée dans l'équilibre et le tonus musculaire."
+grid_position = Vector2i(0, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_of4f3"]
+script = ExtResource("1_word")
+word = "ENCEPHALE"
+hint = "Nom scientifique du cerveau."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_c6zxi"), SubResource("Resource_fwvqc"), SubResource("Resource_of4f3")])

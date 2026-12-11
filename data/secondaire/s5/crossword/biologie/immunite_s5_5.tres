@@ -1,105 +1,60 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://mxato54bjv80"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_chmy4"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_vm2e0"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
 
-[sub_resource type="Resource" id="Resource_5wt7k"]
-script = ExtResource("1_chmy4")
+[sub_resource type="Resource" id="Resource_j3eub"]
+script = ExtResource("1_word")
 word = "RATE"
 hint = "Organe lymphatique qui stocke des globules blancs."
-grid_position = Vector2i(3, 7)
+grid_position = Vector2i(0, 9)
 
-[sub_resource type="Resource" id="Resource_8wjic"]
-script = ExtResource("1_chmy4")
+[sub_resource type="Resource" id="Resource_x9lcy"]
+script = ExtResource("1_word")
 word = "THYMUS"
 hint = "Organe lymphoïde primaire situé dans le thorax où les globules blancs maturent."
-grid_position = Vector2i(16, 7)
+grid_position = Vector2i(2, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_6uew4"]
-script = ExtResource("1_chmy4")
+[sub_resource type="Resource" id="Resource_q6qed"]
+script = ExtResource("1_word")
 word = "OPPORTUNISTES"
 hint = "Caractérise des microbes qui profitent d'une faiblesse pour infecter."
-grid_position = Vector2i(4, 12)
+grid_position = Vector2i(7, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_dwh67"]
-script = ExtResource("1_chmy4")
+[sub_resource type="Resource" id="Resource_vzx8i"]
+script = ExtResource("1_word")
 word = "AUXILIAIRES"
 hint = "Lymphocytes TCD4, médiateurs pour enclencher une réponse immunitaire."
-grid_position = Vector2i(8, 4)
+grid_position = Vector2i(0, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_dc1lt"]
-script = ExtResource("1_chmy4")
-word = "SEBUM"
-hint = "Film lipidique sécrété par les glandes sébacées de la peau."
-grid_position = Vector2i(13, 16)
-
-[sub_resource type="Resource" id="Resource_ja0fq"]
-script = ExtResource("1_chmy4")
+[sub_resource type="Resource" id="Resource_34qxf"]
+script = ExtResource("1_word")
 word = "SIDA"
 hint = "Dernière stade provoqué par le VIH, aussi appelé syndrome d'immunodéficience acquis."
-grid_position = Vector2i(3, 10)
+grid_position = Vector2i(0, 11)
 
-[sub_resource type="Resource" id="Resource_t5oa3"]
-script = ExtResource("1_chmy4")
-word = "LTB"
-hint = "Acronyme de lymphocytes permettant la fabrication d'anticorps."
-grid_position = Vector2i(10, 8)
-
-[sub_resource type="Resource" id="Resource_i3oju"]
-script = ExtResource("1_chmy4")
-word = "LTT"
-hint = "Acronyme de lymphocytes capables de reconnaître un agent étrange et de l'éliminer."
-grid_position = Vector2i(10, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_h2ona"]
-script = ExtResource("1_chmy4")
+[sub_resource type="Resource" id="Resource_3119z"]
+script = ExtResource("1_word")
 word = "CYTOKINE"
 hint = "Message chimique intervenant dans la RI, comme les interleukines."
-grid_position = Vector2i(11, 6)
+grid_position = Vector2i(4, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_0b5yl"]
-script = ExtResource("1_chmy4")
-word = "GREFFE"
-hint = "Acte de transplanter, opération chirurgicale consistant à remplacer un organe malade par un organe sain."
-grid_position = Vector2i(13, 14)
-
-[sub_resource type="Resource" id="Resource_hui8c"]
-script = ExtResource("1_chmy4")
-word = "FLORE"
-hint = "Barrière biologique dite « commensale » en surface de la peau ou dans le tube digestif."
-grid_position = Vector2i(13, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_4erxk"]
-script = ExtResource("1_chmy4")
-word = "BACTERIE"
-hint = "Etre vivant unicellulaire sans noyau et se trouvant naturellement dans le corps humain."
-grid_position = Vector2i(14, 9)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_h1m3l"]
-script = ExtResource("1_chmy4")
+[sub_resource type="Resource" id="Resource_6xnrd"]
+script = ExtResource("1_word")
 word = "ANTICORPS"
 hint = "Protéine faisant partie des immunoglobulines et intervenant dans la réponse immunitaire."
-grid_position = Vector2i(4, 7)
-is_horizontal = false
+grid_position = Vector2i(0, 1)
 
-[sub_resource type="Resource" id="Resource_ve7y6"]
-script = ExtResource("1_chmy4")
-word = "ANTIGENE"
-hint = "Toute substance du non soi capable de déclencher une réponse immunitaire."
-grid_position = Vector2i(8, 4)
-
-[sub_resource type="Resource" id="Resource_agnxc"]
-script = ExtResource("1_chmy4")
+[sub_resource type="Resource" id="Resource_qzdkk"]
+script = ExtResource("1_word")
 word = "SUEUR"
 hint = "Terme médical correspondant à la transpiration."
-grid_position = Vector2i(0, 13)
+grid_position = Vector2i(5, 11)
 
 [resource]
-script = ExtResource("2_vm2e0")
-clues = Array[ExtResource("1_chmy4")]([SubResource("Resource_5wt7k"), SubResource("Resource_8wjic"), SubResource("Resource_6uew4"), SubResource("Resource_dwh67"), SubResource("Resource_dc1lt"), SubResource("Resource_ja0fq"), SubResource("Resource_t5oa3"), SubResource("Resource_i3oju"), SubResource("Resource_h2ona"), SubResource("Resource_0b5yl"), SubResource("Resource_hui8c"), SubResource("Resource_4erxk"), SubResource("Resource_h1m3l"), SubResource("Resource_ve7y6"), SubResource("Resource_agnxc")])
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_j3eub"), SubResource("Resource_x9lcy"), SubResource("Resource_q6qed"), SubResource("Resource_vzx8i"), SubResource("Resource_34qxf"), SubResource("Resource_3119z"), SubResource("Resource_6xnrd"), SubResource("Resource_qzdkk")])

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://toj2w4ijjnps"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_qhg8a"]
+script = ExtResource("1_word")
+word = "OGM"
+hint = "Etre vivant génétiquement modifié dans le cadre de la recherche."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_zli27"]
+script = ExtResource("1_word")
+word = "HYPOTHALAMUS"
+hint = "Glande cérébrale qui agit comme le thermostat de l'organisme."
+grid_position = Vector2i(0, 0)
+
+[sub_resource type="Resource" id="Resource_iyorf"]
+script = ExtResource("1_word")
+word = "SEL"
+hint = "Substance qualifée de chlorure de sodium alimentaire."
+grid_position = Vector2i(11, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_qhg8a"), SubResource("Resource_zli27"), SubResource("Resource_iyorf")])

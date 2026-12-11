@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="MemoData" format=3]
+[gd_resource type="Resource" script_class="MemoData" format=3 uid="uid://cgorw3p3cte7g"]
 
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_2_vq8cb"]
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://b6ekdfi06nmlm" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://bu15oyqfk3ofy" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_2_vq8cb"]
 
 [sub_resource type="Resource" id="q_2_ajtzik"]
 script = ExtResource("quiz_q_2_vq8cb")
@@ -19,7 +19,6 @@ correct_choice_index = 2
 script = ExtResource("quiz_q_2_vq8cb")
 question = "Quel vêtement met-on pour se protéger de la pluie ?"
 choices = Array[String](["Un imperméable.", "Un maillot de bain.", "Une écharpe.", "Des lunettes de soleil."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_2_g8229v"]
 script = ExtResource("quiz_q_2_vq8cb")
@@ -66,4 +65,3 @@ correct_choice_index = 2
 [resource]
 script = ExtResource("memo_data")
 questions = Array[ExtResource("quiz_q_2_vq8cb")]([SubResource("q_2_ajtzik"), SubResource("q_2_605nk5"), SubResource("q_2_fts4sb"), SubResource("q_2_g8229v"), SubResource("q_2_1v9vzn"), SubResource("q_2_ydppz2"), SubResource("q_2_6agzan"), SubResource("q_2_foxpe4"), SubResource("q_2_bc7r3c"), SubResource("q_2_c53ct9")])
-
