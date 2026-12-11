@@ -38,7 +38,7 @@ choices = Array[String](["De nutriments.", "De matière minérale.", "De roches.
 
 [sub_resource type="Resource" id="Resource_lsqa1"]
 script = ExtResource("1_vgwbu")
-question = "Comment se nomme l'organe qui stocke le glucose ?"
+question = "Quel organe stocke le glucose sous forme de glycogène ?"
 choices = Array[String](["Le foie.", "L'estomac.", "L'intestin grêle.", "Le gros intestin."])
 
 [sub_resource type="Resource" id="Resource_f4dem"]

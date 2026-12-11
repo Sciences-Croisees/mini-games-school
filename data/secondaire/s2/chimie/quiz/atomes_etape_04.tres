@@ -11,7 +11,7 @@ choices = Array[String](["Diminuer la concentration d'une solution en y ajoutant
 [sub_resource type="Resource" id="Resource_fyy8e"]
 script = ExtResource("1_njlof")
 question = "Quel est l'objectif de la dissolution ?"
-choices = Array[String](["Diminuer la concentration d'une solution en y ajoutant du solvant.", "Augmenter la concentration d'une solution en y ajoutant du solvant.", "Augmenter la quantité de solvant.", "Transformer un corps solide en liquide."])
+choices = Array[String](["Diminuer la concentration d'une solution en y ajoutant du solvant.", "Augmenter la concentration d'une solution en y ajoutant du solvant.", "Augmenter la quantité de solvant.", "Disperser un soluté dans un solvant pour former une solution homogène."])
 correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_nx2rf"]

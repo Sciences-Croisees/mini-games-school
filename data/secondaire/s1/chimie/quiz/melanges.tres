@@ -6,7 +6,7 @@
 [sub_resource type="Resource" id="Resource_k3ain"]
 script = ExtResource("1_gtj2b")
 question = "Qu'est-ce qu'une dissolution ?"
-choices = Array[String](["Se dit de la substance qui va être dissoute.", "Se dit de la substance qui va dissoudre le composé.", "Se dit du résultat entre le solvant et le soluté.", "Se dit de la réaction chimique qui se produit pour obtenir une solution complète."])
+choices = Array[String](["Se dit de la substance qui va être dissoute.", "Se dit de la substance qui va dissoudre le composé.", "Se dit du résultat entre le solvant et le soluté.", "Fait de dissoudre un soluté dans un solvant pour former une solution."])
 correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_kvcgr"]
@@ -35,7 +35,7 @@ correct_choice_index = 2
 [sub_resource type="Resource" id="Resource_4i3mp"]
 script = ExtResource("1_gtj2b")
 question = "En quoi consiste la distillation ?"
-choices = Array[String](["Cette méthode permet de recueillir le solide dans le filtre et d’obtenir un liquide appelé filtrat.", "Procédé qui consiste à débarrasser un liquide de ses impuretés lourdes en les laissant se déposer sur le fond..", "Procédé qui consiste à faire tourner le mélange autour d’un axe de rotation.", "Procédé par lequel un mélange est chauffé dans un système fermé."])
+choices = Array[String](["Cette méthode permet de recueillir le solide dans le filtre et d’obtenir un liquide appelé filtrat.", "Procédé qui consiste à débarrasser un liquide de ses impuretés lourdes en les laissant se déposer sur le fond..", "Procédé qui consiste à faire tourner le mélange autour d’un axe de rotation.", "Séparation par vaporisation puis condensation des composants d'un mélange selon leurs températures d'ébullition."])
 correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_7uc24"]

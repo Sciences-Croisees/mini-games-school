@@ -6,12 +6,12 @@
 [sub_resource type="Resource" id="Resource_8cipw"]
 script = ExtResource("1_u4gwn")
 question = "Qu'est-ce que la convergence évolutive ?"
-choices = Array[String](["C'est la même chose que les structures analogues.", "C'est un synonyme de la théorie de l'évolution.", "C'est le principe de la loi de l'usage.", "Une méthode de coévolution."])
+choices = Array[String](["C'est une évolution convergente qui produit des structures analogues.", "C'est un synonyme de la théorie de l'évolution.", "C'est le principe de la loi de l'usage.", "Une méthode de coévolution."])
 
 [sub_resource type="Resource" id="Resource_vjvev"]
 script = ExtResource("1_u4gwn")
 question = "Pourquoi parlons-nous de chaînon manquant en biologie évolutive ?"
-choices = Array[String](["Car la chaîne se casse toujours lors de l'évolution.", "Car il existe toujours une absence de fonction dans l'évolution.", "Car il existe toujours des formes intermédiaires entre des espèces.", "Car peu d'espèces survivent."])
+choices = Array[String](["Car la chaîne se casse toujours lors de l'évolution.", "Car il existe toujours une absence de fonction dans l'évolution.", "Car une forme intermédiaire recherchée n'a pas encore été trouvée ou documentée.", "Car peu d'espèces survivent."])
 correct_choice_index = 2
 
 [sub_resource type="Resource" id="Resource_vm4wp"]

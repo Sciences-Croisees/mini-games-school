@@ -6,7 +6,7 @@
 [sub_resource type="Resource" id="Resource_vf3a4"]
 script = ExtResource("1_mmhgr")
 question = "Qu'est-ce qu'une dissolution ?"
-choices = Array[String](["Se dit de la substance qui va être dissoute.", "Se dit de la substance qui va dissoudre le composé.", "Se dit du résultat entre le solvant et le soluté.", "Se dit de la réaction chimique qui se produit pour obtenir une solution complète."])
+choices = Array[String](["Se dit de la substance qui va être dissoute.", "Se dit de la substance qui va dissoudre le composé.", "Se dit du résultat entre le solvant et le soluté.", "Fait de dissoudre un soluté dans un solvant pour former une solution."])
 correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_68ds4"]

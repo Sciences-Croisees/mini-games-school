@@ -5,7 +5,7 @@
 
 [sub_resource type="Resource" id="Resource_xpgdm"]
 script = ExtResource("1_4n0eb")
-question = "Quelle est la différence entre la cathode et l'anode ?"
+question = "Dans une électrolyse, quelle est la différence entre la cathode et l'anode ?"
 choices = Array[String](["La cathode est chargée positivement.", "La cathode est chargée négativement.", "L'anode est chargée négativement.", "La cathode a la même charge que l'anode."])
 correct_choice_index = 1
 

@@ -12,7 +12,7 @@ correct_choice_index = 2
 [sub_resource type="Resource" id="Resource_lnmg5"]
 script = ExtResource("1_04nbl")
 question = "En quoi consiste la distillation ?"
-choices = Array[String](["Cette méthode permet de recueillir le solide dans le filtre et d’obtenir un liquide appelé filtrat.", "Procédé qui consiste à débarrasser un liquide de ses impuretés lourdes en les laissant se déposer sur le fond..", "Procédé qui consiste à faire tourner le mélange autour d’un axe de rotation.", "Procédé par lequel un mélange est chauffé dans un système fermé."])
+choices = Array[String](["Cette méthode permet de recueillir le solide dans le filtre et d’obtenir un liquide appelé filtrat.", "Procédé qui consiste à débarrasser un liquide de ses impuretés lourdes en les laissant se déposer sur le fond..", "Procédé qui consiste à faire tourner le mélange autour d’un axe de rotation.", "Séparation par vaporisation puis condensation des composants d'un mélange selon leurs températures d'ébullition."])
 correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_inb2s"]

@@ -55,12 +55,12 @@ choices = Array[String](["La distance parcourue par rapport au temps.", "Une acc
 [sub_resource type="Resource" id="Resource_61xuw"]
 script = ExtResource("1_sclt3")
 question = "Qu'est-ce que la vitesse instantanée ?"
-choices = Array[String](["La distance parcourue par rapport au temps.", "Une accélération à un moment précis.", "Le temps de réaction.", "La vitesse moyenne mesurée sur un intervalle de temps très court."])
+choices = Array[String](["La distance parcourue par rapport au temps.", "Une accélération à un moment précis.", "Le temps de réaction.", "La vitesse à un instant donné."])
 correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_y34ya"]
 script = ExtResource("1_sclt3")
-question = "Quelle est la formule de la puissance ?"
+question = "Quelle est la formule de la puissance électrique ?"
 choices = Array[String](["Le rapport entre la tension et l'intensité du courant.", "Le produit de la puissance et du temps.", "Le produit de l'intensité et de la tension.", "Le rapport entre l'énergie et la puissance."])
 correct_choice_index = 2
 

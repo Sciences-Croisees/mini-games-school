@@ -55,7 +55,7 @@ correct_choice_index = 2
 
 [sub_resource type="Resource" id="Resource_xuli0"]
 script = ExtResource("1_dows8")
-question = "Quelle est l'unité de mesure de l'éclairement ?"
+question = "Quelle est l'unité de mesure du flux lumineux ?"
 choices = Array[String](["Le watt.", "Le lumen.", "La seconde.", "Le joule."])
 correct_choice_index = 1
 

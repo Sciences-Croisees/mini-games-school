@@ -17,6 +17,7 @@ choices = Array[String](["La population.", "La biosphère.", "Le biome.", "L'éc
 script = ExtResource("1_n3iuo")
 question = "Quel terme caractérise l'ensemble des espèces d'un environnement ?"
 choices = Array[String](["La population.", "La communauté.", "L'écosystème.", "Le biotope."])
+correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_mxg67"]
 script = ExtResource("1_n3iuo")
@@ -39,7 +40,7 @@ correct_choice_index = 1
 script = ExtResource("1_n3iuo")
 question = "Qu'est-ce qu'une espèce invasive ?"
 choices = Array[String](["Une espèce non indigène dont l'introduction constitue une menace.", "Une espèce non indigène dont l'introduction ne constitue pas une menace.", "Une espèce indigène dont l'introduction constitue une menace.", "Une extinction."])
-correct_choice_index = 1
+correct_choice_index = 0
 
 [sub_resource type="Resource" id="Resource_5uwvi"]
 script = ExtResource("1_n3iuo")
