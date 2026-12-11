@@ -79,4 +79,5 @@ grid_position = Vector2i(0, 8)
 
 [resource]
 script = ExtResource("2_jah5n")
+title = "La chimie organique"
 clues = Array[ExtResource("1_55dfm")]([SubResource("Resource_yah3d"), SubResource("Resource_kwjkj"), SubResource("Resource_0q4rr"), SubResource("Resource_6vx28"), SubResource("Resource_hdygb"), SubResource("Resource_2cef4"), SubResource("Resource_jpbg0"), SubResource("Resource_grbli"), SubResource("Resource_efn25"), SubResource("Resource_1i3ng"), SubResource("Resource_q8nro")])

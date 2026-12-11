@@ -97,4 +97,5 @@ choices = Array[String](["Le travail est le transfert d’énergie par une force
 
 [resource]
 script = ExtResource("2_m12n1")
+title = "La matière et l'énergie"
 questions = Array[ExtResource("1_8j7yp")]([SubResource("Resource_u7emf"), SubResource("Resource_jexhk"), SubResource("Resource_dxtvk"), SubResource("Resource_fs5tl"), SubResource("Resource_wwbr7"), SubResource("Resource_mf7xi"), SubResource("Resource_q5s4e"), SubResource("Resource_vajym"), SubResource("Resource_1kilu"), SubResource("Resource_kbvvb"), SubResource("Resource_ruwb0"), SubResource("Resource_583xh"), SubResource("Resource_yh5uy"), SubResource("Resource_16r7a"), SubResource("Resource_yb02t"), SubResource("Resource_7emkb")])

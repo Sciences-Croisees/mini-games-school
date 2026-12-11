@@ -85,4 +85,5 @@ correct_choice_index = 1
 
 [resource]
 script = ExtResource("2_fo8ij")
+title = "L'électromagnétisme"
 questions = Array[ExtResource("1_58iur")]([SubResource("Resource_fym61"), SubResource("Resource_c4a61"), SubResource("Resource_lyh7u"), SubResource("Resource_hdjiv"), SubResource("Resource_ogfwu"), SubResource("Resource_lfu40"), SubResource("Resource_qbskb"), SubResource("Resource_tdge0"), SubResource("Resource_tnkj6"), SubResource("Resource_jvm7j"), SubResource("Resource_jqldd"), SubResource("Resource_shbf7"), SubResource("Resource_omiik"), SubResource("Resource_bf3ip")])

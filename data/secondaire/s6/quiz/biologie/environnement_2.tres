@@ -73,4 +73,5 @@ choices = Array[String](["Une espèce qui risque de s'éteindre.", "Une espèce 
 
 [resource]
 script = ExtResource("2_tdfnh")
+title = "L'humain et l'environnement"
 questions = Array[ExtResource("1_n3iuo")]([SubResource("Resource_knri7"), SubResource("Resource_4usuv"), SubResource("Resource_cku2p"), SubResource("Resource_mxg67"), SubResource("Resource_wfw0p"), SubResource("Resource_sy6nc"), SubResource("Resource_iu6gp"), SubResource("Resource_5uwvi"), SubResource("Resource_nqe0x"), SubResource("Resource_gh6w7"), SubResource("Resource_gsh10"), SubResource("Resource_q3nsn"), SubResource("Resource_gcyyv")])

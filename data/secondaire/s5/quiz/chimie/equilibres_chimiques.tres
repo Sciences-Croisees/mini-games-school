@@ -61,4 +61,5 @@ choices = Array[String](["Toutes ces réponses.", "Un mélange qui modifie la vi
 
 [resource]
 script = ExtResource("2_sxip8")
+title = "Les équilibres chimiques"
 questions = Array[ExtResource("1_d2fj7")]([SubResource("Resource_pp7bc"), SubResource("Resource_tgxpr"), SubResource("Resource_qd4pm"), SubResource("Resource_tsc8a"), SubResource("Resource_58u3o"), SubResource("Resource_q278e"), SubResource("Resource_78agc"), SubResource("Resource_h7i23"), SubResource("Resource_xm305"), SubResource("Resource_ocqij")])
