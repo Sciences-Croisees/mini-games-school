@@ -19,6 +19,8 @@ var level_data: LevelData
 var _game_manager: GameManager
 var _mini_game_index := 0
 var _title_font_size: int
+var _mini_game_ui: Control
+var _mini_game_kind: String
 
 func initialize(_level_index: int, _level_data: LevelData, game_manager: GameManager) -> void:
 	level_index = _level_index
@@ -68,7 +70,10 @@ func _show_current_mini_game() -> void:
 	mini_game_ui.completed.connect(_on_mini_game_completed)
 	mini_game_ui.progress_changed.connect(_on_mini_game_progress_changed)
 	progress_bar.show()
+	_mini_game_ui = mini_game_ui
+	_mini_game_kind = _kind_of(mini_game)
 	mini_game_ui.initialize(mini_game)
+	_restore_partial_progress()
 	if DebugHelper.instance != null:
 		DebugHelper.instance.bind(mini_game_ui, self)
 
@@ -99,9 +104,34 @@ func _prefab_for(mini_game: MiniGameData) -> PackedScene:
 		return crypto_prefab
 	return null
 
+func _kind_of(mini_game: MiniGameData) -> String:
+	if mini_game is CrosswordData:
+		return "crossword"
+	if mini_game is MemoData:
+		return "memo"
+	if mini_game is CryptoData:
+		return "crypto"
+	return ""
+
+func _save_partial_progress() -> void:
+	if _mini_game_ui == null or not _mini_game_ui.has_method("get_partial_state"):
+		return
+	_game_manager.game_state.save_partial_progress(level_index, _mini_game_kind, _mini_game_ui.get_partial_state())
+
+func _restore_partial_progress() -> void:
+	if _mini_game_ui == null or not _mini_game_ui.has_method("restore_partial_state"):
+		return
+	var saved: Dictionary = _game_manager.game_state.partial_progress(level_index)
+	if saved.is_empty():
+		return
+	var state: Variant = saved.get(GameState.SAVE_STATE_KEY, {})
+	if state is Dictionary:
+		_mini_game_ui.restore_partial_state(state)
+
 func _on_mini_game_progress_changed(completed_count: int, total_count: int) -> void:
 	progress_bar.max_value = total_count
 	create_tween().tween_property(progress_bar, "value", completed_count, PROGRESS_TWEEN_DURATION)
+	_save_partial_progress()
 
 func _on_mini_game_completed() -> void:
 	validate_button.text = "Jeu suivant" if _mini_game_index + 1 < level_data.mini_games.size() else "Valider le niveau"
@@ -117,5 +147,6 @@ func _on_validate_button_pressed() -> void:
 	queue_free()
 
 func _on_back_button_pressed() -> void:
+	_save_partial_progress()
 	_game_manager.game_ui_manager.show_menu()
 	queue_free()

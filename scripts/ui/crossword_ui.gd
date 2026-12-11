@@ -405,3 +405,42 @@ func _finish_if_completed() -> void:
 	var victory_duration := _play_victory_feedback()
 	await get_tree().create_timer(victory_duration).timeout
 	completed.emit()
+
+func _placement_id(placement: CrosswordWordPlacement) -> Dictionary:
+	return {"word": placement.word_data.word, "x": placement.start.x, "y": placement.start.y, "horizontal": placement.is_horizontal}
+
+func get_partial_state() -> Dictionary:
+	var letters := []
+	for pos in _letters:
+		letters.append([pos.x, pos.y, _letters[pos]])
+	var solved := []
+	for placement in _solved_placements:
+		solved.append(_placement_id(placement))
+	return {"letters": letters, "solved": solved, "cursor_index": _cursor_index}
+
+func restore_partial_state(state: Dictionary) -> void:
+	for pos in _letters.keys():
+		_set_letter(pos, "", false)
+	for pos in _locked_cells.keys():
+		if _cells.has(pos):
+			_cells[pos].theme = tile_letter_theme
+	_letters.clear()
+	_locked_cells.clear()
+	_solved_placements.clear()
+	for cell in _cells.values():
+		cell.text = ""
+		cell.theme = tile_letter_theme
+	for entry in state.get("letters", []):
+		var pos := Vector2i(entry[0], entry[1])
+		if _cells.has(pos):
+			_set_letter(pos, entry[2], false)
+	_cursor_index = state.get("cursor_index", 0)
+	for pid in state.get("solved", []):
+		for placement in _ordered_placements:
+			if _solved_placements.has(placement):
+				continue
+			if placement.word_data.word == pid.get("word") and placement.start == Vector2i(pid.get("x", 0), pid.get("y", 0)) and placement.is_horizontal == pid.get("horizontal", true):
+				_solve_placement(placement)
+				break
+	_refresh_colors()
+	_finish_if_completed()

@@ -17,7 +17,7 @@ correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_mkul1"]
 script = ExtResource("1_gwjci")
-question = "Comment se nomme ce moyen contraceptif ?"
+question = "Lequel de ces moyens contraceptifs s'insère dans le vagin ?"
 choices = Array[String](["Le stérilet.", "L'anneau vaginal.", "Le préservatif.", "La pilule contraceptive."])
 correct_choice_index = 1
 

@@ -25,8 +25,8 @@ text = "Le cycle utérin comprend la menstruation et la phase proliférative."
 
 [sub_resource type="Resource" id="Resource_b42th"]
 script = ExtResource("1_3uu0g")
-text = "Les hormones ovariennes (œstrogènes"
-hint = "progestérone) contrôlent l'utérus."
+text = "Les hormones ovariennes (œstrogènes et"
+hint = "progestérones) contrôlent l'utérus."
 
 [sub_resource type="Resource" id="Resource_hicp5"]
 script = ExtResource("1_3uu0g")
