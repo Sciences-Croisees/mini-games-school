@@ -9,7 +9,7 @@ text = "Mendel a établi les lois de la transmission des caractères."
 
 [sub_resource type="Resource" id="Resource_hw75b"]
 script = ExtResource("1_8rtfi")
-text = "Les allèles peuvent être dominants"
+text = "Les allèles peuvent être dominants,"
 hint = "récessifs ou codominants."
 
 [sub_resource type="Resource" id="Resource_h52pm"]
@@ -30,7 +30,7 @@ text = "La chromatide porte les gènes le long du chromosome."
 
 [sub_resource type="Resource" id="Resource_12jwq"]
 script = ExtResource("1_8rtfi")
-text = "Le caryotype met en anomalie le nombre de chromosomes."
+text = "Le caryotype met en évidence une anomalie du nombre de chromosomes."
 
 [sub_resource type="Resource" id="Resource_42fod"]
 script = ExtResource("1_8rtfi")

@@ -29,8 +29,8 @@ text = "Les mutations génétiques modifient la séquence des nucléotides."
 
 [sub_resource type="Resource" id="Resource_moumv"]
 script = ExtResource("1_nt7y8")
-text = "Une mutation peut être silencieuse"
-hint = "missens ou non-sens."
+text = "Une mutation peut être silencieuse,"
+hint = "non-sens ou faux-sens."
 
 [sub_resource type="Resource" id="Resource_8stvw"]
 script = ExtResource("1_nt7y8")
