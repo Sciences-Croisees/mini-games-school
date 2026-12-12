@@ -16,18 +16,18 @@ choices = Array[String](["C'est une force exercée par l'eau.", "C'est une force
 
 [sub_resource type="Resource" id="Resource_wvvhy"]
 script = ExtResource("1_fxtmy")
-question = "Dans la situation neutre, on peut dire..."
+question = "Un objet immergé reste immobile en équilibre entre deux eaux : que peut-on dire des forces qui s'exercent sur lui ?"
 choices = Array[String](["C'est l'équilibre.", "La poussée d'Archimède est sup. à la charge.", "La poussée d'Archimède est inf. à la charge.", "Rien ne peut remonter à la surface."])
 
 [sub_resource type="Resource" id="Resource_6rcje"]
 script = ExtResource("1_fxtmy")
-question = "Dans la situation négative, on peut dire..."
+question = "Un objet immergé descend vers le fond de l'eau : que peut-on dire des forces qui s'exercent sur lui ?"
 choices = Array[String](["C'est l'équilibre.", "La poussée d'Archimède est sup. à la charge.", "La poussée d'Archimède est inf. à la charge.", "Rien ne peut remonter à la surface."])
 correct_choice_index = 2
 
 [sub_resource type="Resource" id="Resource_wev7i"]
 script = ExtResource("1_fxtmy")
-question = "Dans la situation positive, on peut dire..."
+question = "Un objet immergé remonte vers la surface de l'eau : que peut-on dire des forces qui s'exercent sur lui ?"
 choices = Array[String](["C'est l'équilibre.", "La poussée d'Archimède est sup. à la charge.", "La poussée d'Archimède est inf. à la charge.", "Rien ne peut remonter à la surface."])
 correct_choice_index = 1
 
