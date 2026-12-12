@@ -66,7 +66,7 @@ correct_choice_index = 0
 [sub_resource type="Resource" id="q_6_fwej0t"]
 script = ExtResource("quiz_q_6_v1obe")
 question = "Pourquoi l'eau bout-elle à 100°C ?"
-choices = Array[String](["C'est une règle de la nature.", "Parce qu'on ajoute du sel.", "Parce qu'il fait froid.", "Parce qu'on est en montagne."])
+choices = Array[String](["Parce que, à pression atmosphérique normale, l'eau pure a un point d'ébullition de 100 °C.", "Parce qu'on ajoute du sel.", "Parce qu'il fait froid.", "Parce qu'on est en montagne."])
 correct_choice_index = 0
 
 [resource]

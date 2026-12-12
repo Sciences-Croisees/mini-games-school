@@ -34,7 +34,7 @@ correct_choice_index = 3
 [sub_resource type="Resource" id="Resource_7gv0e"]
 script = ExtResource("1_osmdx")
 question = "Quel est le résultat de la fécondation ?"
-choices = Array[String](["Un ovocyte.", "Un ovule.", "Un neurone.", "Un spermatozoide."])
+choices = Array[String](["Un ovocyte.", "Un zygote.", "Un neurone.", "Un spermatozoide."])
 correct_choice_index = 1
 
 [resource]

@@ -22,7 +22,7 @@ choices = Array[String](["C'est l'espace occupé par un objet.", "C'est l'espace
 
 [sub_resource type="Resource" id="Resource_hkan7"]
 script = ExtResource("1_begt3")
-question = "Nous appelons les variations de températures dans un système..."
+question = "Nous appelons le transfert de chaleur provoqué par le mouvement d'un fluide..."
 choices = Array[String](["La combustion.", "La convection.", "La conduction.", "La radiation."])
 correct_choice_index = 1
 

@@ -30,7 +30,7 @@ correct_choice_index = 0
 [sub_resource type="Resource" id="q_5_opj9ak"]
 script = ExtResource("quiz_q_5_1oaag")
 question = "Que signifie « courant électrique » ?"
-choices = Array[String](["Un trajet fermé parcouru par le courant.", "Une lampe cassée.", "Une pile vide.", "Un aimant."])
+choices = Array[String](["Le déplacement ordonné de charges électriques.", "Une lampe cassée.", "Une pile vide.", "Un aimant."])
 correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_5_9jws0i"]

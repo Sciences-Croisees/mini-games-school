@@ -7,7 +7,7 @@
 script = ExtResource("1_elj53")
 question = "Qu'est-ce qu'un dioptre ?"
 choices = Array[String](["Une surface séparant deux milieux transparents.", "La surface d'un lac.", "Une unité de mesure de la vergence des lentilles.", "Toutes ces réponses."])
-correct_choice_index = 3
+correct_choice_index = 0
 
 [sub_resource type="Resource" id="Resource_lxeax"]
 script = ExtResource("1_elj53")

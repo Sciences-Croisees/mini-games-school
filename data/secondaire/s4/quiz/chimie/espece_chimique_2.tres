@@ -7,7 +7,7 @@
 script = ExtResource("1_nli63")
 question = "Qu'est-ce que la conductibilité ?"
 choices = Array[String](["La capacité d'une espèce à conduire le courant..", "La capacité d'une espèce à absorber la chaleur..", "La transformation d'un métal en un non métal..", "La transformation d'un non métal en un métal.."])
-correct_choice_index = 1
+correct_choice_index = 0
 
 [sub_resource type="Resource" id="Resource_w1ebf"]
 script = ExtResource("1_nli63")

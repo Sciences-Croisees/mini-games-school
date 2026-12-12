@@ -24,7 +24,7 @@ grid_position = Vector2i(0, 2)
 [sub_resource type="Resource" id="Resource_q8rv2"]
 script = ExtResource("1_pxo6l")
 word = "BRUTE"
-hint = "Type de sève qui transporte les nutriments et les substances organiques élaborées entre les organes des plantes."
+hint = "Type de sève qui transporte l'eau et les sels minéraux des racines vers les feuilles."
 grid_position = Vector2i(10, 0)
 is_horizontal = false
 

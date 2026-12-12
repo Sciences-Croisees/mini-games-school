@@ -47,7 +47,7 @@ correct_choice_index = 2
 
 [sub_resource type="Resource" id="q_6_6qhopp"]
 script = ExtResource("quiz_q_6_ue63e")
-question = "Quel système apporte l’oxygène nécessaire au fonctionnement des organes ?"
+question = "Quel système distribue l’oxygène nécessaire au fonctionnement des organes ?"
 choices = Array[String](["Le système digestif.", "Le système circulatoire.", "Le système nerveux.", "Le système respiratoire."])
 correct_choice_index = 1
 

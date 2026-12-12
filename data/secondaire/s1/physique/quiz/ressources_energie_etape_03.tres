@@ -12,13 +12,13 @@ correct_choice_index = 2
 [sub_resource type="Resource" id="Resource_wtymn"]
 script = ExtResource("1_fxv47")
 question = "Qu'est-ce que le compostage ?"
-choices = Array[String](["Incapacité d'un produit à se décomposer naturellement.", "Produit qui nécessite une intervention humaine pour se décomposer.", "Capacité d'un produit à se décomposer naturellement.", "Recyclage des matériaux en fin de vie."])
+choices = Array[String](["Incapacité d'un produit à se décomposer naturellement.", "Procédé de valorisation des matières organiques par décomposition pour produire du compost.", "Capacité d'un produit à se décomposer naturellement.", "Recyclage des matériaux en fin de vie."])
 correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_8q67q"]
 script = ExtResource("1_fxv47")
 question = "Qu'est-ce que le recyclage ?"
-choices = Array[String](["Incapacité d'un produit à se décomposer naturellement.", "Produit qui nécessite une intervention humaine pour se décomposer.", "Capacité d'un produit à se décomposer naturellement.", "Produit que l'on peut utiliser une seconde fois."])
+choices = Array[String](["Incapacité d'un produit à se décomposer naturellement.", "Produit qui nécessite une intervention humaine pour se décomposer.", "Capacité d'un produit à se décomposer naturellement.", "Retraitement de déchets pour réintroduire des matériaux dans la production."])
 correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_hrq0s"]
@@ -33,7 +33,7 @@ choices = Array[String](["Dans les bijoux.", "Transporter la lumière.", "Comme 
 
 [sub_resource type="Resource" id="Resource_1nf53"]
 script = ExtResource("1_fxv47")
-question = "Quelle est l'utilisation de l'argent ?"
+question = "Quelle est une utilisation électrique de l'argent ?"
 choices = Array[String](["En optique.", "Transporter la lumière.", "Comme des isolants.", "Dans les câbles électriques."])
 correct_choice_index = 3
 

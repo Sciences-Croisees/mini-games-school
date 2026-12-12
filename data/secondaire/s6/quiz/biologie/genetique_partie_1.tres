@@ -38,7 +38,7 @@ choices = Array[String](["Composition allélique des gènes de l'individu.", "Ca
 [sub_resource type="Resource" id="Resource_r4m7g"]
 script = ExtResource("1_js1k2")
 question = "Que signifie le terme phénotype ?"
-choices = Array[String](["Composition allélique des gènes de l'individu.", "Caractéristiques physiques de l'espèce.", "Expression physique du visage du sujet.", "Ensemble des protéines."])
+choices = Array[String](["Composition allélique des gènes de l'individu.", "Caractéristiques observables de l'individu.", "Expression physique du visage du sujet.", "Ensemble des protéines."])
 correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_kjy8h"]

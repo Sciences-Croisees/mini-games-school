@@ -30,7 +30,7 @@ correct_choice_index = 3
 [sub_resource type="Resource" id="Resource_mjd66"]
 script = ExtResource("1_voafm")
 question = "De quoi dépend l'état physique d'un corps ?"
-choices = Array[String](["De sa position.", "De sa température.", "Du biotope.", "De sa source."])
+choices = Array[String](["De sa position.", "De sa température et de la pression.", "Du biotope.", "De sa source."])
 correct_choice_index = 1
 
 [resource]

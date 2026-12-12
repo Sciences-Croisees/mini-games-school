@@ -55,7 +55,7 @@ choices = Array[String](["B et T.", "K et L.", "T et C.", "N et K."])
 
 [sub_resource type="Resource" id="Resource_fxg0g"]
 script = ExtResource("1_pw847")
-question = "Qu’est-ce qu’une tumeur ?"
+question = "Qu’est-ce qu’une tumeur cancéreuse ?"
 choices = Array[String](["Un amas de graisses.", "Des cellules qui libèrent des substances inflammatoires.", "Une prolifération de cellules cancéreuses.", "Une réaction de l’immunité acquis."])
 correct_choice_index = 2
 

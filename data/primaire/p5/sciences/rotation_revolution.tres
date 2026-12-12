@@ -25,7 +25,7 @@ correct_choice_index = 3
 script = ExtResource("quiz_q_5_l172l")
 question = "À quoi correspond la révolution de la Terre ?"
 choices = Array[String](["Le mouvement de la Terre sur elle-même.", "Le mouvement de la Lune sur elle-même.", "Le mouvement de la Terre autour du Soleil.", "Le mouvement du Soleil autour de la Terre."])
-correct_choice_index = 3
+correct_choice_index = 2
 
 [sub_resource type="Resource" id="q_5_5izxas"]
 script = ExtResource("quiz_q_5_l172l")
