@@ -6,7 +6,7 @@
 [sub_resource type="Resource" id="Resource_858ln"]
 script = ExtResource("1_a3d2a")
 word = "ACIDE"
-hint = "Se dit d'une substance chimique capable de donner des protons, comme l'acide phosphorique."
+hint = "Se dit d'une substance chimique capable de donner des protons, comme le phosphate d'hydrogène."
 grid_position = Vector2i(4, 0)
 
 [sub_resource type="Resource" id="Resource_g4ge6"]
