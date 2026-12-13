@@ -8,6 +8,8 @@ Jeu éducatif réalisé avec **Godot 4.7** (GDScript) qui propose des mini-jeux 
 
 Le jeu est pensé en format portrait (540 × 960) et s'exporte vers Windows, Linux, le Web et Android.
 
+> N'hésitez pas à consulter la documentation officielle de Godot ou des autres services tiers pour en savoir plus concernant les différents concepts ou notions mentionnés dans ce README.
+
 ## Liens
 
 - **Jouer sur itch.io** : https://the-wasmans.itch.io/mini-game-school
