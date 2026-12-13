@@ -22,7 +22,7 @@ Le jeu est pensé en format portrait (540 × 960) et s'exporte vers Windows, Lin
    ```
 3. Ouvrir `project.godot` dans Godot, puis lancer le jeu avec **F5**. La scène principale est `scenes/main.tscn`.
 
-Le dépôt n'a ni tests automatisés ni linter : on vérifie les changements en lançant le projet dans l'éditeur.
+Le dépôt n'a pas de tests automatisés : on vérifie les changements en lançant le projet dans l'éditeur. Le style GDScript est vérifié par [gdstyle](https://github.com/atelico/gdstyle) (règles dans `gdstyle.toml`), en local via l'addon et sur chaque Pull Request via le workflow [`gdstyle.yml`](.github/workflows/gdstyle.yml).
 
 ## Organisation du contenu
 

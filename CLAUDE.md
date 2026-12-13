@@ -9,7 +9,7 @@ This is a Godot 4.6 project (`config/name="2026-godot-gdscript-template"`) using
 ## Development
 
 - Open the project folder in Godot 4.6 and press F5, or open directly to the main scene (`scenes/main.tscn`, set via `run/main_scene` in `project.godot`).
-- There is no CLI build/lint/test setup in this repo (no `.gd` unit tests, no CI config) — verification is done by running the project in the Godot editor.
+- There are no `.gd` unit tests — verification is done by running the project in the Godot editor. CI lives in `.github/workflows/`: `gdstyle.yml` lints the `.gd` files changed by each PR, `build-deploy.yml` exports all platforms and publishes to itch.io when a PR is merged into `develop`.
 - Input actions (`action_forward`, `action_backward`, `action_turn_left`, `action_turn_right`) are defined in `project.godot` under `[input]`, not hardcoded — check there before adding new input handling.
 
 ## Architecture
@@ -47,6 +47,7 @@ The project uses a **manager pattern**: a central `GameManager` owns a list of `
 - Scene organization follows the fixed top-level grouping: `Global` (singletons/managers), `Level` (gameplay), `Environment` (rendering), `Lighting` (lights).
 - GDScript uses PascalCase for `class_name` declarations.
 - **No `LineEdit` for gameplay text input** — mini-games read letters from the in-game `VirtualKeyboardUI` (`content/prefabs/ui/virtual_keyboard.tscn`, AZERTY, signals `letter_pressed`/`erase_pressed`; it also forwards physical keyboard input). The Android system keyboard is unreliable (dismissal, autocorrect, missing backspace events). Answers are compared accent-insensitively via `LetterNormalizer` (typing `E` matches `É`), and only letters `LetterNormalizer.is_typeable` can be hidden.
+- **GDScript style is enforced by gdstyle** (official Godot style guide) — rules live in `gdstyle.toml`; naming/format/order rules are errors, quality rules are warnings. The `gdstyle` PR check lints only the `.gd` files changed by the PR, so any touched file must pass `gdstyle fmt --check` and `gdstyle check` as a whole. The editor plugin (`addons/gdstyle/`) runs in CLI mode (no GDExtension, to keep Android/Web exports clean).
 - **Editor addons are never exported** — each editor-only addon is listed in the `exclude_filter` of every export preset (`addons/<name>/*`), and game code must never reference it. Runtime addons are exported normally. To add an editor addon, follow the README section *Ajouter un addon*.
 - **No comments in code** — never write comments in GDScript files. Names should be self-explanatory; if a comment feels necessary, rename the function/variable instead.
 - **Exports are always assigned** — `@export` variables are wired in the Godot Inspector and guaranteed to be set at runtime. Never add `if x == null` guards or null checks on exported variables.
