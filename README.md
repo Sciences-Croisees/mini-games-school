@@ -74,13 +74,21 @@ Le projet utilise un système de **managers** :
 | `scripts/helpers/` | Outils de debug et triches de test |
 | `content/` | Prefabs, thème, sprites, sons, shaders, matériaux |
 | `data/` | Ressources `GameData` et contenu pédagogique |
-| `addons/` | Plugins d'éditeur (mots croisés, import CSV) |
+| `addons/` | Addons (mots croisés, import CSV, gdstyle : addons d'éditeur exclus du build) |
 
 Pour les détails et conventions de code (pas de commentaires, enregistrement d'un nouveau manager, etc.), voir [CLAUDE.md](CLAUDE.md).
+
+## Ajouter un addon
+
+Lorsque vous ajoutez un addon, il faut déterminer s'il est prévu pour tourner uniquement dans l'éditeur (outil de génération, import, linter…) ou s'il est utilisé par le jeu (disponible dans le jeu final). Un addon d'éditeur doit impérativement être ignoré du build.
+
+- **Addon d'éditeur** : dans *Projet → Exporter*, pour chaque preset, onglet *Ressources*, ajouter `addons/<nom_addon>/*` au champ *Filtres pour exclure les fichiers/dossiers de l'exportation* (séparés par des virgules).
 
 ## Build et déploiement
 
 Les presets d'export (`export_presets.cfg`) produisent les builds dans `build/<plateforme>/`.
+
+> **Remarque** : les addons d'éditeur ne doivent pas être inclus dans le build (voir [Ajouter un addon](#ajouter-un-addon)).
 
 Le workflow GitHub Actions [`.github/workflows/build-deploy.yml`](.github/workflows/build-deploy.yml) se lance à chaque Pull Request mergée dans `develop`, ou à la main via *Run workflow*. Il exporte les quatre plateformes et les publie sur itch.io avec butler.
 
