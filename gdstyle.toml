@@ -1,0 +1,44 @@
+max_line_length = 100
+use_tabs = true
+max_function_length = 50
+max_file_length = 1000
+max_parameters = 5
+
+exclude = [".godot", "addons/gdstyle"]
+
+[rules]
+"naming/class-name-pascal-case" = "error"
+"naming/function-name-snake-case" = "error"
+"naming/variable-name-snake-case" = "error"
+"naming/constant-name-screaming-case" = "error"
+"naming/signal-name-snake-case" = "error"
+"naming/enum-name-pascal-case" = "error"
+"naming/enum-member-screaming-case" = "error"
+"naming/file-name-snake-case" = "error"
+"naming/signal-past-tense" = "error"
+"naming/private-underscore-prefix" = "error"
+"naming/node-name-pascal-case" = "error"
+
+"format/max-line-length" = "error"
+"format/trailing-whitespace" = "error"
+"format/trailing-newline" = "error"
+"format/no-tabs-as-spaces" = "error"
+"format/boolean-operators" = "error"
+"format/double-quotes" = "error"
+"format/comment-spacing" = "error"
+"format/no-unnecessary-parens" = "error"
+"format/number-literals" = "error"
+"format/one-statement-per-line" = "error"
+"format/blank-lines" = "error"
+"format/trailing-comma" = "error"
+"format/operator-spacing" = "error"
+"format/colon-spacing" = "error"
+"format/comma-spacing" = "error"
+"format/brace-spacing" = "error"
+"format/call-paren-spacing" = "error"
+"format/extra-spacing" = "error"
+"format/float-literal-zeros" = "error"
+"format/large-number-underscores" = "error"
+"format/enum-one-per-line" = "error"
+
+"order/class-member-order" = "error"

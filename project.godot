@@ -28,7 +28,7 @@ project/assembly_name="mini-games-school"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/crossword/plugin.cfg", "res://addons/csv_mini_game_importer/plugin.cfg")
+enabled=PackedStringArray("res://addons/crossword/plugin.cfg", "res://addons/csv_mini_game_importer/plugin.cfg", "res://addons/gdstyle/plugin.cfg")
 
 [gui]
 
