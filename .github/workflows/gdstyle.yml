@@ -1,0 +1,72 @@
+name: GDScript Style
+
+# Verifie le style GDScript (guide officiel Godot) des fichiers .gd modifies par la PR.
+# Regles et severites : gdstyle.toml a la racine du projet.
+# Pour corriger en local : gdstyle fmt <fichiers> puis gdstyle check --fix <fichiers>
+# (ou boutons "Format" / "Fix" du panneau gdstyle dans l'editeur Godot).
+
+on:
+  pull_request:
+    branches: [develop, main]
+    types: [opened, synchronize, reopened, ready_for_review]
+
+concurrency:
+  group: gdstyle-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  gdstyle:
+    name: gdstyle
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GDSTYLE_VERSION: v0.8.0
+      GDSTYLE_SHA256: 2d6611eef86fbdb8bac80685bedb9d936d8ceb4ad701995e34f50a558846f64f
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Installe gdstyle ${{ env.GDSTYLE_VERSION }}
+        run: |
+          set -euo pipefail
+          archive=gdstyle-x86_64-unknown-linux-gnu.tar.gz
+          curl -fsSL -o "$RUNNER_TEMP/$archive" \
+            "https://github.com/atelico/gdstyle/releases/download/$GDSTYLE_VERSION/$archive"
+          echo "$GDSTYLE_SHA256  $RUNNER_TEMP/$archive" | sha256sum -c -
+          tar xzf "$RUNNER_TEMP/$archive" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+
+      - name: Liste les fichiers .gd modifies
+        id: changed
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          git diff --name-only --diff-filter=ACMR "$BASE_SHA...$HEAD_SHA" -- '*.gd' \
+            | grep -v '^addons/gdstyle/' > "$RUNNER_TEMP/changed.txt" || true
+          echo "count=$(wc -l < "$RUNNER_TEMP/changed.txt")" >> "$GITHUB_OUTPUT"
+          echo "Fichiers verifies :"
+          cat "$RUNNER_TEMP/changed.txt"
+
+      - name: Lint (gdstyle check)
+        if: steps.changed.outputs.count != '0'
+        run: |
+          set -uo pipefail
+          xargs -d '\n' -a "$RUNNER_TEMP/changed.txt" gdstyle check --format json > "$RUNNER_TEMP/check.json"
+          status=$?
+          python3 .github/scripts/gdstyle_annotate.py "$RUNNER_TEMP/check.json"
+          exit $status
+
+      - name: Format (gdstyle fmt --check)
+        if: always() && steps.changed.outputs.count != '0'
+        run: |
+          set -uo pipefail
+          if ! xargs -d '\n' -a "$RUNNER_TEMP/changed.txt" gdstyle fmt --check --diff --no-color; then
+            echo "::error title=gdstyle fmt::Fichiers non formates. Lancer 'gdstyle fmt' sur les fichiers ci-dessus."
+            exit 1
+          fi
