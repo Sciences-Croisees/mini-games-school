@@ -211,6 +211,15 @@ func _on_subject_selected(subject_index: int) -> void:
 	_build_level_grid()
 	menu_levels.show()
 
+func show_subjects_menu() -> void:
+	menu_start.hide()
+	menu_study_levels.hide()
+	menu_school_years.hide()
+	menu_levels.hide()
+	menu_credits.hide()
+	menu_subjects.show()
+	show()
+
 func _on_menu_levels_back() -> void:
 	menu_levels.hide()
 	menu_subjects.show()

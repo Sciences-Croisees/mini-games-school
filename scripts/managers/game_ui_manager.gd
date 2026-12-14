@@ -13,3 +13,6 @@ func initialize(game_manager:GameManager):
 
 func show_menu() -> void:
 	_game_ui.show()
+
+func show_subjects_menu() -> void:
+	_game_ui.show_subjects_menu()

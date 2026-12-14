@@ -6,8 +6,46 @@
 [ext_resource type="PackedScene" uid="uid://bmemouiscn012" path="res://content/prefabs/ui/mini_games/memo_ui.tscn" id="4_memo"]
 [ext_resource type="PackedScene" uid="uid://ccryptuiscn12" path="res://content/prefabs/ui/mini_games/crypto_ui.tscn" id="5_crypto"]
 [ext_resource type="Texture2D" uid="uid://bssxvehr8hskc" path="res://content/sprites/ui/ui_icon_return.png" id="6_back"]
+[ext_resource type="Texture2D" uid="uid://s7iyxng6qtx2" path="res://content/sprites/ui/ui_icon_graduation_cap.svg" id="7_grad"]
+[ext_resource type="Texture2D" uid="uid://b1bs2p3rhr0jp" path="res://content/sprites/ui/ui_icon_subject_chemistry.svg" id="8_chem"]
+[ext_resource type="Texture2D" uid="uid://daht2jt280c0r" path="res://content/sprites/ui/ui_icon_subject_physics.svg" id="9_phys"]
+[ext_resource type="Texture2D" uid="uid://ddorefbf8udb3" path="res://content/sprites/ui/ui_icon_subject_biology.svg" id="10_bio"]
+[ext_resource type="Texture2D" uid="uid://ca8qfsb1dawov" path="res://content/sprites/ui/ui_icon_subject_generic.svg" id="11_gen"]
+[ext_resource type="Texture2D" uid="uid://gbmkx7mcqias" path="res://content/sprites/ui/ui_icon_chevron_down.svg" id="12_chev"]
 
-[node name="Level" type="Control" unique_id=1301094388 node_paths=PackedStringArray("mini_game_label", "mini_game_container", "progress_bar", "validate_button", "back_button")]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_context_pill"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+bg_color = Color(0.102, 0.141, 0.22, 0.82)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 0.55)
+corner_radius_top_left = 28
+corner_radius_top_right = 28
+corner_radius_bottom_right = 28
+corner_radius_bottom_left = 28
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_subject_normal"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_subject_hover"]
+bg_color = Color(1, 1, 1, 0.1)
+corner_radius_top_left = 21
+corner_radius_top_right = 21
+corner_radius_bottom_right = 21
+corner_radius_bottom_left = 21
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_subject_pressed"]
+bg_color = Color(1, 1, 1, 0.2)
+corner_radius_top_left = 21
+corner_radius_top_right = 21
+corner_radius_bottom_right = 21
+corner_radius_bottom_left = 21
+
+[node name="Level" type="Control" unique_id=1301094388 node_paths=PackedStringArray("mini_game_label", "mini_game_container", "progress_bar", "validate_button", "back_button", "school_year_label", "subject_icon", "subject_button")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -17,12 +55,19 @@ grow_vertical = 2
 script = ExtResource("1_8od4f")
 mini_game_label = NodePath("Layout/MiniGameLabel")
 mini_game_container = NodePath("Layout/MiniGameContainer")
-progress_bar = NodePath("Layout/TopBar/ProgressBar")
+progress_bar = NodePath("Layout/ProgressBar")
 crossword_prefab = ExtResource("2_xword")
 memo_prefab = ExtResource("4_memo")
 crypto_prefab = ExtResource("5_crypto")
 validate_button = NodePath("ValidateButton")
 back_button = NodePath("Layout/TopBar/BackButtonSlot/BackButton")
+school_year_label = NodePath("Layout/TopBar/ContextPillSlot/ContextPill/PillRow/SchoolYearLabel")
+subject_icon = NodePath("Layout/TopBar/ContextPillSlot/ContextPill/PillRow/SubjectButton/SubjectRow/SubjectIcon")
+subject_button = NodePath("Layout/TopBar/ContextPillSlot/ContextPill/PillRow/SubjectButton")
+chemistry_texture = ExtResource("8_chem")
+physics_texture = ExtResource("9_phys")
+biology_texture = ExtResource("10_bio")
+generic_subject_texture = ExtResource("11_gen")
 
 [node name="Background" type="TextureRect" parent="." unique_id=2094036631]
 layout_mode = 1
@@ -65,15 +110,84 @@ theme_override_font_sizes/font_size = 39
 icon = ExtResource("6_back")
 icon_alignment = 1
 
-[node name="ProgressBar" type="ProgressBar" parent="Layout/TopBar" unique_id=1075584870]
-custom_minimum_size = Vector2(0, 28)
+[node name="ContextPillSlot" type="CenterContainer" parent="Layout/TopBar" unique_id=1834562005]
 layout_mode = 2
 size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="ContextPill" type="PanelContainer" parent="Layout/TopBar/ContextPillSlot" unique_id=1834562006]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_context_pill")
+
+[node name="PillRow" type="HBoxContainer" parent="Layout/TopBar/ContextPillSlot/ContextPill" unique_id=1834562007]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="YearIcon" type="TextureRect" parent="Layout/TopBar/ContextPillSlot/ContextPill/PillRow" unique_id=1834562008]
+custom_minimum_size = Vector2(34, 34)
+layout_mode = 2
+mouse_filter = 2
 size_flags_vertical = 4
-max_value = 3.0
-step = 0.0
-value = 1.0
-show_percentage = false
+texture = ExtResource("7_grad")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SchoolYearLabel" type="Label" parent="Layout/TopBar/ContextPillSlot/ContextPill/PillRow" unique_id=1834562009]
+layout_mode = 2
+mouse_filter = 2
+size_flags_vertical = 4
+theme_override_font_sizes/font_size = 29
+text = "S4"
+vertical_alignment = 1
+
+[node name="Divider" type="ColorRect" parent="Layout/TopBar/ContextPillSlot/ContextPill/PillRow" unique_id=1834562010]
+custom_minimum_size = Vector2(2, 30)
+layout_mode = 2
+mouse_filter = 2
+size_flags_vertical = 4
+color = Color(1, 1, 1, 0.45)
+
+[node name="SubjectButton" type="Button" parent="Layout/TopBar/ContextPillSlot/ContextPill/PillRow" unique_id=1834562011]
+custom_minimum_size = Vector2(66, 42)
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_subject_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_subject_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_subject_pressed")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_subject_normal")
+flat = true
+tooltip_text = "Matière"
+
+[node name="SubjectRow" type="HBoxContainer" parent="Layout/TopBar/ContextPillSlot/ContextPill/PillRow/SubjectButton" unique_id=1834562012]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="SubjectIcon" type="TextureRect" parent="Layout/TopBar/ContextPillSlot/ContextPill/PillRow/SubjectButton/SubjectRow" unique_id=1834562013]
+custom_minimum_size = Vector2(34, 34)
+layout_mode = 2
+mouse_filter = 2
+size_flags_vertical = 4
+texture = ExtResource("8_chem")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ChevronIcon" type="TextureRect" parent="Layout/TopBar/ContextPillSlot/ContextPill/PillRow/SubjectButton/SubjectRow" unique_id=1834562014]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+mouse_filter = 2
+size_flags_vertical = 4
+texture = ExtResource("12_chev")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="MuteButtonSpace" type="Control" parent="Layout/TopBar" unique_id=1834562002]
 custom_minimum_size = Vector2(128, 0)
@@ -88,6 +202,16 @@ text = "LEVEL"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
+
+[node name="ProgressBar" type="ProgressBar" parent="Layout" unique_id=1075584870]
+custom_minimum_size = Vector2(340, 28)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+max_value = 3.0
+step = 0.0
+value = 1.0
+show_percentage = false
 
 [node name="MiniGameContainer" type="Control" parent="Layout" unique_id=1891193126]
 layout_mode = 2

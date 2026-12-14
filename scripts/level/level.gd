@@ -9,30 +9,57 @@ extends Control
 @export var crypto_prefab: PackedScene
 @export var validate_button: Button
 @export var back_button: Button
+@export var school_year_label: Label
+@export var subject_icon: TextureRect
+@export var subject_button: Button
+@export var chemistry_texture: Texture2D
+@export var physics_texture: Texture2D
+@export var biology_texture: Texture2D
+@export var generic_subject_texture: Texture2D
 
 const PROGRESS_TWEEN_DURATION := 0.3
 var level_index: int
 var level_data: LevelData
 var _game_manager: GameManager
 var _mini_game_index := 0
-var _title_font_size: int
 
 func initialize(_level_index: int, _level_data: LevelData, game_manager: GameManager) -> void:
 	level_index = _level_index
 	level_data = _level_data
 	_game_manager = game_manager
+	_update_context_pill()
 	_initialize_mini_game()
 
 func _initialize_mini_game() -> void:
 	validate_button.hide()
 	validate_button.pressed.connect(_on_validate_button_pressed)
 	back_button.pressed.connect(_on_back_button_pressed)
+	subject_button.pressed.connect(_on_subject_button_pressed)
 	progress_bar.hide()
 	progress_bar.value = 0
 	if level_data.mini_games.is_empty():
 		mini_game_label.text = "Level %d - Aucun mini-jeu" % (level_index + 1)
 		return
 	_show_current_mini_game()
+
+func _update_context_pill() -> void:
+	var game_state := _game_manager.game_state
+	var study_level := _game_manager.game_data.study_levels[game_state.current_study_level]
+	var school_year := study_level.school_years[game_state.current_school_year]
+	var subject := school_year.subjects[game_state.current_subject]
+	school_year_label.text = school_year.name
+	subject_icon.texture = _subject_icon_for(subject)
+	subject_button.tooltip_text = subject.name
+
+func _subject_icon_for(subject: SubjectData) -> Texture2D:
+	var normalized_name := LetterNormalizer.base_text(subject.name).to_lower()
+	if normalized_name.contains("chim"):
+		return chemistry_texture
+	if normalized_name.contains("phys"):
+		return physics_texture
+	if normalized_name.contains("bio"):
+		return biology_texture
+	return generic_subject_texture
 
 func _show_current_mini_game() -> void:
 	for child in mini_game_container.get_children():
@@ -62,14 +89,7 @@ func _mini_game_title(mini_game: MiniGameData) -> String:
 		var higher_subject := _game_manager.game_data.study_levels[game_state.current_study_level].school_years[game_state.current_school_year].subjects[game_state.current_subject]
 		if not higher_subject.display_title.is_empty():
 			return higher_subject.display_title
-	var study_level := _game_manager.game_data.study_levels[game_state.current_study_level]
-	var school_year := study_level.school_years[game_state.current_school_year]
-	var subject := school_year.subjects[game_state.current_subject]
-	var title_parts := PackedStringArray()
-	for title_part in [study_level.name, school_year.name, subject.name, mini_game.title]:
-		if not title_part.is_empty():
-			title_parts.append(title_part)
-	return " - ".join(title_parts)
+	return mini_game.title
 
 func validate() -> void:
 	_on_validate_button_pressed()
@@ -102,4 +122,8 @@ func _on_validate_button_pressed() -> void:
 
 func _on_back_button_pressed() -> void:
 	_game_manager.game_ui_manager.show_menu()
+	queue_free()
+
+func _on_subject_button_pressed() -> void:
+	_game_manager.game_ui_manager.show_subjects_menu()
 	queue_free()
