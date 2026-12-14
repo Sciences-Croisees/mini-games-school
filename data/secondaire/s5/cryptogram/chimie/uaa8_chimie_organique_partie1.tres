@@ -17,11 +17,11 @@ text = "Les alcanes sont des hydrocarbures saturés à liaisons simples."
 
 [sub_resource type="Resource" id="Resource_7j7uf"]
 script = ExtResource("1_grruk")
-text = "Les alcènes possèdent au moins une double liaison carbone."
+text = "Les alcènes possèdent au moins une double liaison carbone-carbone."
 
 [sub_resource type="Resource" id="Resource_c5glo"]
 script = ExtResource("1_grruk")
-text = "Les alcynes comportent au moins une triple liaison carbone."
+text = "Les alcynes comportent au moins une triple liaison carbone-carbone."
 
 [sub_resource type="Resource" id="Resource_jd52p"]
 script = ExtResource("1_grruk")

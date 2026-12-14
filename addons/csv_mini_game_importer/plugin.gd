@@ -250,7 +250,6 @@ func _build_crypto_data(rows: Array[PackedStringArray]) -> CryptoData:
 	var phrases: Array[CryptoPhraseData] = []
 	var report_rows: Array = []
 	var skipped := 0
-	var without_hint := 0
 	var ratio_from_csv := false
 	for row in rows:
 		var text := row[0].strip_edges() if not row.is_empty() else ""
@@ -264,22 +263,16 @@ func _build_crypto_data(rows: Array[PackedStringArray]) -> CryptoData:
 			continue
 		var phrase_data := CryptoPhraseData.new()
 		phrase_data.text = text
-		var hint := row[1].strip_edges() if row.size() >= 2 else ""
-		phrase_data.hint = hint
-		if hint.is_empty():
-			without_hint += 1
 		report_rows.append({
 			"label": _short(text, 62),
-			"status": "indice : %s" % hint if not hint.is_empty() else "pas d'indice",
-			"color": COLOR_OK if not hint.is_empty() else COLOR_NEUTRAL,
+			"status": "phrase importée",
+			"color": COLOR_OK,
 		})
 		phrases.append(phrase_data)
 
 	var warnings: PackedStringArray = PackedStringArray()
 	if skipped > 0:
 		warnings.append("%d ligne(s) ignorée(s)" % skipped)
-	if without_hint > 0:
-		warnings.append("%d phrase(s) sans indice" % without_hint)
 
 	var summary := "%d phrase(s) détectée(s)   —   masquage %d%%%s" % [
 		phrases.size(),

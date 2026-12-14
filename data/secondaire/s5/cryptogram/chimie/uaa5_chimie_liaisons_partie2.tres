@@ -13,8 +13,7 @@ text = "La répulsion des doublets électroniques minimise l'énergie moléculai
 
 [sub_resource type="Resource" id="Resource_fsdb3"]
 script = ExtResource("1_gtpa0")
-text = "Une structure tétraédrique présente un angle d'environ 109"
-hint = "5°."
+text = "Une structure tétraédrique présente un angle d'environ 109,5°."
 
 [sub_resource type="Resource" id="Resource_otdnq"]
 script = ExtResource("1_gtpa0")

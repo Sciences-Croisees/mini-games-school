@@ -13,8 +13,7 @@ text = "L'état d'équilibre chimique est atteint lorsque les vitesses directe e
 
 [sub_resource type="Resource" id="Resource_qecwk"]
 script = ExtResource("1_4i6ql")
-text = "À l'équilibre"
-hint = "les concentrations des réactifs et des produits restent constantes."
+text = "À l'équilibre, les concentrations des réactifs et des produits restent constantes."
 
 [sub_resource type="Resource" id="Resource_oiddf"]
 script = ExtResource("1_4i6ql")
@@ -26,8 +25,7 @@ text = "Le quotient de réaction Qr permet de prédire le sens d'évolution d'un
 
 [sub_resource type="Resource" id="Resource_7atbe"]
 script = ExtResource("1_4i6ql")
-text = "Si Qr < Kc"
-hint = "le système évolue dans le sens direct de la réaction."
+text = "Si Qr < Kc, le système évolue dans le sens direct de la réaction."
 
 [sub_resource type="Resource" id="Resource_vlsk3"]
 script = ExtResource("1_4i6ql")
