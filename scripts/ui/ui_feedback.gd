@@ -21,6 +21,7 @@ static func play_win(parent: Node) -> void:
 
 static func play_lose(parent: Node) -> void:
 	_play_result_sound(parent, LOSE_SOUND)
+	
 
 static func _play_result_sound(parent: Node, stream: AudioStream) -> void:
 	var player := AudioStreamPlayer.new()
