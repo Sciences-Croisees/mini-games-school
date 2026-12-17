@@ -79,4 +79,5 @@ grid_position = Vector2i(0, 10)
 
 [resource]
 script = ExtResource("2_uc2lo")
+title = "La matière et l'énergie"
 clues = Array[ExtResource("1_xogj3")]([SubResource("Resource_rlnhp"), SubResource("Resource_7g1l0"), SubResource("Resource_f7ew3"), SubResource("Resource_1527x"), SubResource("Resource_4oobr"), SubResource("Resource_1d7uu"), SubResource("Resource_ktjho"), SubResource("Resource_s05op"), SubResource("Resource_u6ytf"), SubResource("Resource_1eqsx"), SubResource("Resource_m1wvh")])

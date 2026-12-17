@@ -32,4 +32,5 @@ choices = Array[String](["Un caractère qui se transforme et passe d'un état à
 
 [resource]
 script = ExtResource("2_ww358")
+title = "La génétique et l'évolution"
 questions = Array[ExtResource("1_bkmga")]([SubResource("Resource_fw3c1"), SubResource("Resource_nuon6"), SubResource("Resource_5wmtq"), SubResource("Resource_2onax"), SubResource("Resource_6ca2q")])
