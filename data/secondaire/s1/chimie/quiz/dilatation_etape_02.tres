@@ -17,7 +17,7 @@ correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_3sagn"]
 script = ExtResource("1_pec14")
-question = "Nous appelons la réaction entre un combustible et un carburant..."
+question = "Nous appelons la réaction entre un combustible et un comburant..."
 choices = Array[String](["La combustion.", "La convection.", "La conduction.", "La radiation."])
 
 [sub_resource type="Resource" id="Resource_llo6v"]

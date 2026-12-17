@@ -18,7 +18,7 @@ correct_choice_index = 1
 [sub_resource type="Resource" id="q_6_a29ucd"]
 script = ExtResource("quiz_q_6_b0gqm")
 question = "Comment appelle-t-on les animaux qui n'ont pas de colonne vertébrale ?"
-choices = Array[String](["Les vertébrés.", "Les arthropodes", "Les mammifères.", "Les oiseaux."])
+choices = Array[String](["Les vertébrés.", "Les invertébrés.", "Les mammifères.", "Les oiseaux."])
 correct_choice_index = 1
 
 [sub_resource type="Resource" id="q_6_hxp7v5"]

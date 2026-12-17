@@ -29,7 +29,7 @@ correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_bidnd"]
 script = ExtResource("1_6la1u")
-question = "Quel est le premier modèle à parler d'électrons et de protons ?"
+question = "Quel est le premier modèle à proposer des électrons dans l'atome ?"
 choices = Array[String](["Bohr.", "Dalton.", "Thomson.", "Rutherford."])
 correct_choice_index = 2
 

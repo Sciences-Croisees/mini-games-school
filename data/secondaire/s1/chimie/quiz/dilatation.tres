@@ -22,8 +22,8 @@ choices = Array[String](["C'est l'espace occupé par un objet.", "C'est l'espace
 
 [sub_resource type="Resource" id="Resource_8x78e"]
 script = ExtResource("1_ich02")
-question = "Nous appelons les variations de températures dans un système..."
-choices = Array[String](["La combustion.", "La convection.", "La conduction.", "La radiation."])
+question = "Comment appelle-t-on l'augmentation du volume d'un corps lorsqu'il chauffe ?"
+choices = Array[String](["La fusion.", "La dilatation thermique.", "La conduction.", "La radiation."])
 correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_s1ea3"]
@@ -40,7 +40,7 @@ correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_o414s"]
 script = ExtResource("1_ich02")
-question = "Nous appelons la réaction entre un combustible et un carburant..."
+question = "Nous appelons la réaction entre un combustible et un comburant..."
 choices = Array[String](["La combustion.", "La convection.", "La conduction.", "La radiation."])
 
 [resource]

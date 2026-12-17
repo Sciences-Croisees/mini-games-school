@@ -47,9 +47,8 @@ correct_choice_index = 2
 
 [sub_resource type="Resource" id="q_5_7nogn1"]
 script = ExtResource("quiz_q_5_d9g97")
-question = "Quelle option montre un circuit fermé ?"
-choices = Array[String](["Circuit fermé avec ampoule allumée.", "Circuit ouvert avec ampoule éteinte.", "Une pile seule.", "Un fil coupé."])
-correct_choice_index = 0
+question = "Que se passe-t-il dans un circuit fermé ?"
+choices = Array[String](["Le courant circule et l'ampoule s'allume.", "Le courant ne circule pas et l'ampoule reste éteinte.", "La pile seule suffit, sans circuit fermé.", "Un fil coupé laisse circuler le courant."])
 
 [sub_resource type="Resource" id="q_5_g722ac"]
 script = ExtResource("quiz_q_5_d9g97")

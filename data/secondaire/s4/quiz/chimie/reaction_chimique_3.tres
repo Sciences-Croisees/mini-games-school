@@ -39,7 +39,7 @@ choices = Array[String](["Attribuer des éventuels coefficients pour équilibrer
 [sub_resource type="Resource" id="Resource_l71vb"]
 script = ExtResource("1_nbp1v")
 question = "Qu'est-ce que la mole ?"
-choices = Array[String](["C'est une quantité de matière exprimée en grammes.", "C'est une unité.", "C'est la quantité de moles d'un soluté par litre de solution.", "C'est la loi des gaz parfaits."])
+choices = Array[String](["C'est une quantité de matière exprimée en grammes.", "C'est l'unité de quantité de matière.", "C'est la quantité de moles d'un soluté par litre de solution.", "C'est la loi des gaz parfaits."])
 correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_qf14o"]
