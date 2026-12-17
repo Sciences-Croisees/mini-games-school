@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_20rl8"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_bye8s"]
+
+[sub_resource type="Resource" id="Resource_hfru0"]
+script = ExtResource("1_20rl8")
+word = "CALCIUM"
+hint = "Elément chimique dont la symbole est Ca."
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_zkb8f"]
+script = ExtResource("1_20rl8")
+word = "ARGENT"
+hint = "Elément chimique dont la symbole est Ag."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_lq2z1"]
+script = ExtResource("1_20rl8")
+word = "HG"
+hint = "Symbole chimique du mercure."
+grid_position = Vector2i(2, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_dkyb8"]
+script = ExtResource("1_20rl8")
+word = "CO"
+hint = "Symbole chimique du cobalt."
+grid_position = Vector2i(0, 3)
+
+[sub_resource type="Resource" id="Resource_mbfk3"]
+script = ExtResource("1_20rl8")
+word = "MG"
+hint = "Symbole chimique du magnésium."
+grid_position = Vector2i(0, 6)
+
+[resource]
+script = ExtResource("2_bye8s")
+clues = Array[ExtResource("1_20rl8")]([SubResource("Resource_hfru0"), SubResource("Resource_zkb8f"), SubResource("Resource_lq2z1"), SubResource("Resource_dkyb8"), SubResource("Resource_mbfk3")])
+school_year = "S2"
+title = "La concentration massique"

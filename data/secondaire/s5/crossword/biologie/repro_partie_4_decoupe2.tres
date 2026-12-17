@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_lxras"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_0mwig"]
+
+[sub_resource type="Resource" id="Resource_uu2x2"]
+script = ExtResource("1_lxras")
+word = "OVARIEN"
+hint = "Cycle se déroulant en trois phases successives : la phase folliculaire, l’ovulation et la phase lutéale."
+grid_position = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_bfjei"]
+script = ExtResource("1_lxras")
+word = "UTERUS"
+hint = "Partie de l'appareil reproducteur féminin dans lequel le bébé se développe."
+grid_position = Vector2i(9, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ngahc"]
+script = ExtResource("1_lxras")
+word = "LIBIDO"
+hint = "Désir sexuel qui se développe principalement à l'adolescence."
+grid_position = Vector2i(3, 5)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_dnzwn"]
+script = ExtResource("1_lxras")
+word = "MITOSE"
+hint = "Processus de division cellulaire permettant d'obtenir des cellules filles génétiquement identiques."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_lmeo1"]
+script = ExtResource("1_lxras")
+word = "MORULA"
+hint = "Nom donné à l'embryon à un stade très précoce de développement (16-32 cellules)."
+grid_position = Vector2i(6, 5)
+
+[sub_resource type="Resource" id="Resource_lrxll"]
+script = ExtResource("1_lxras")
+word = "CYCLE"
+hint = "Période mensuelle de la femme durant laquelle l'ensemble de l'appareil génital présente des transformations."
+grid_position = Vector2i(0, 5)
+
+[sub_resource type="Resource" id="Resource_rghj6"]
+script = ExtResource("1_lxras")
+word = "ML"
+hint = "Ordre de grandeur de la quantité de sperme libéré dans le vagin."
+grid_position = Vector2i(4, 0)
+
+[resource]
+script = ExtResource("2_0mwig")
+clues = Array[ExtResource("1_lxras")]([SubResource("Resource_uu2x2"), SubResource("Resource_bfjei"), SubResource("Resource_ngahc"), SubResource("Resource_dnzwn"), SubResource("Resource_lmeo1"), SubResource("Resource_lrxll"), SubResource("Resource_rghj6")])
+title = "La reproduction humaine"

@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_js1k2"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_x74hg"]
+
+[sub_resource type="Resource" id="Resource_0ube5"]
+script = ExtResource("1_js1k2")
+word = "DARWIN"
+hint = "Scientifique à l'origine du mécanisme de la sélection naturelle."
+grid_position = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_izbuv"]
+script = ExtResource("1_js1k2")
+word = "MEIOSE"
+hint = "Processus de division cellulaire permettant d'obtenir des cellules filles génétiquement différentes."
+grid_position = Vector2i(4, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_9o5pz"]
+script = ExtResource("1_js1k2")
+word = "CROSS"
+hint = "Nom du test représentant le croisement entre un individu au génotype inconnu et un individu homozygote récessif."
+grid_position = Vector2i(2, 7)
+
+[sub_resource type="Resource" id="Resource_w8a6v"]
+script = ExtResource("1_js1k2")
+word = "GENE"
+hint = "Portion d'ADN."
+grid_position = Vector2i(1, 5)
+
+[sub_resource type="Resource" id="Resource_2hpwk"]
+script = ExtResource("1_js1k2")
+word = "ATCG"
+hint = "Dans l'ordre : Adenine, Thymine, Cytosine et Guanine."
+grid_position = Vector2i(1, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_0kudy"]
+script = ExtResource("1_js1k2")
+word = "RACE"
+hint = "Sélection d'espèces par les humains pour des caractéristiques spécifiques."
+grid_position = Vector2i(1, 9)
+
+[sub_resource type="Resource" id="Resource_koub8"]
+script = ExtResource("1_js1k2")
+word = "ADN"
+hint = "Molécule formée de deux brins enroulés en une double hélice."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_x74hg")
+clues = Array[ExtResource("1_js1k2")]([SubResource("Resource_0ube5"), SubResource("Resource_izbuv"), SubResource("Resource_9o5pz"), SubResource("Resource_w8a6v"), SubResource("Resource_2hpwk"), SubResource("Resource_0kudy"), SubResource("Resource_koub8")])
+title = "La génétique et l'évolution"

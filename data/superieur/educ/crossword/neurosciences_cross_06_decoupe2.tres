@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_s7pum"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_0afb8"]
+
+[sub_resource type="Resource" id="Resource_91tgb"]
+script = ExtResource("1_s7pum")
+word = "CONTROLATERAL"
+hint = "Phénomène permettant l'inversion des fibres nerveuses entre le cerveau et le reste du corps."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_hdb9u"]
+script = ExtResource("1_s7pum")
+word = "AUTONOME"
+hint = "Se dit du système nerveux végétatif."
+grid_position = Vector2i(2, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_vnxzn"]
+script = ExtResource("1_s7pum")
+word = "DENDRITE"
+hint = "Zone de réception du neurone."
+grid_position = Vector2i(10, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ql6lc"]
+script = ExtResource("1_s7pum")
+word = "TRONC"
+hint = "Structure qui relie le cerveau à la moelle épinière."
+grid_position = Vector2i(7, 2)
+
+[sub_resource type="Resource" id="Resource_faai8"]
+script = ExtResource("1_s7pum")
+word = "FOLIE"
+hint = "Emotion intense qui peut se traduire par un dérèglement mental."
+grid_position = Vector2i(5, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_240f1"]
+script = ExtResource("1_s7pum")
+word = "NERF"
+hint = "Ensemble d'axones."
+grid_position = Vector2i(9, 7)
+
+[sub_resource type="Resource" id="Resource_wdlkk"]
+script = ExtResource("1_s7pum")
+word = "LCR"
+hint = "Liquide dans lequel baignent le cerveau et la moelle épinière."
+grid_position = Vector2i(8, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_0afb8")
+clues = Array[ExtResource("1_s7pum")]([SubResource("Resource_91tgb"), SubResource("Resource_hdb9u"), SubResource("Resource_vnxzn"), SubResource("Resource_ql6lc"), SubResource("Resource_faai8"), SubResource("Resource_240f1"), SubResource("Resource_wdlkk")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 6"

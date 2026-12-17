@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_u2wiv"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_6i4vr"]
+
+[sub_resource type="Resource" id="Resource_2onzi"]
+script = ExtResource("1_u2wiv")
+word = "ELONGATION"
+hint = "Etape de la formation de l'ARNm par l'ARN polymérase lors de la transcription."
+grid_position = Vector2i(9, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_38bme"]
+script = ExtResource("1_u2wiv")
+word = "REDONDANT"
+hint = "Terme qui signifie que plusieurs triplets peuvent coder pour le même acide aminé."
+grid_position = Vector2i(2, 9)
+
+[sub_resource type="Resource" id="Resource_7v0o8"]
+script = ExtResource("1_u2wiv")
+word = "EPISSAGE"
+hint = "Phase de rassemblement des exons et excision des introns."
+grid_position = Vector2i(3, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_cchn9"]
+script = ExtResource("1_u2wiv")
+word = "CODANT"
+hint = "Brin non transcrit, celui qui ne sert pas de modèle pour la copie."
+grid_position = Vector2i(0, 7)
+
+[sub_resource type="Resource" id="Resource_36iqy"]
+script = ExtResource("1_u2wiv")
+word = "CANCER"
+hint = "Maladie qui se caractérise par une prolifération anarchique de cellules dans le corps."
+grid_position = Vector2i(0, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_f0vea"]
+script = ExtResource("1_u2wiv")
+word = "VINGT"
+hint = "Nombre d'acides aminés au total."
+grid_position = Vector2i(5, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_kengj"]
+script = ExtResource("1_u2wiv")
+word = "SITE"
+hint = "Lieu de fixation d'une enzyme lors de la réplication de l'ADN."
+grid_position = Vector2i(0, 2)
+
+[resource]
+script = ExtResource("2_6i4vr")
+clues = Array[ExtResource("1_u2wiv")]([SubResource("Resource_2onzi"), SubResource("Resource_38bme"), SubResource("Resource_7v0o8"), SubResource("Resource_cchn9"), SubResource("Resource_36iqy"), SubResource("Resource_f0vea"), SubResource("Resource_kengj")])
+title = "La génétique et l'évolution"

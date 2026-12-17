@@ -3,86 +3,59 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_qsmbk"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_uf3j2"]
 
-[sub_resource type="Resource" id="Resource_6dv03"]
+[sub_resource type="Resource" id="Resource_myyhq"]
 script = ExtResource("1_qsmbk")
 word = "INTRASPECIFIQUE"
 hint = "Type de relation entre des organismes de la même espèce."
-grid_position = Vector2i(6, 2)
+grid_position = Vector2i(6, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_an4qj"]
-script = ExtResource("1_qsmbk")
-word = "COMPETITION"
-hint = "Suite au manque de ressources alimentaires, les mêmes espèces entrent en…"
-grid_position = Vector2i(12, 0)
-
-[sub_resource type="Resource" id="Resource_p7ex1"]
-script = ExtResource("1_qsmbk")
-word = "COMMENSALISME"
-hint = "Association entre deux êtres vivants dans laquelle l'un tire profit de l'autre sans lui porter préjudice."
-grid_position = Vector2i(12, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_p4n81"]
-script = ExtResource("1_qsmbk")
-word = "PREDATION"
-hint = "Relation de type alimentaire au cours de laquelle un prédateur se nourrit d’une proie."
-grid_position = Vector2i(0, 2)
-
-[sub_resource type="Resource" id="Resource_alvcd"]
-script = ExtResource("1_qsmbk")
-word = "CHAINE"
-hint = "Suite dans laquelle on présente de quoi se nourrit chacun des êtres vivants d'un écosystème."
-grid_position = Vector2i(1, 9)
-
-[sub_resource type="Resource" id="Resource_4ehvn"]
-script = ExtResource("1_qsmbk")
-word = "SYMBIOSE"
-hint = "Association qui profite aux deux espèces qui y participent."
-grid_position = Vector2i(8, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_qrts5"]
-script = ExtResource("1_qsmbk")
-word = "HERBIVORE"
-hint = "Se dit d'un  animal qui mange de l'herbe, des feuilles et d'autres végétaux."
-grid_position = Vector2i(17, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_c3l13"]
-script = ExtResource("1_qsmbk")
-word = "FLUX"
-hint = "Transfert de matière et/ou d'énergie d'un chainon à l'autre."
-grid_position = Vector2i(4, 15)
-
-[sub_resource type="Resource" id="Resource_6uye7"]
-script = ExtResource("1_qsmbk")
-word = "WWF"
-hint = "Acronyme de \"World Wildlife Fund\"."
-grid_position = Vector2i(4, 12)
-
-[sub_resource type="Resource" id="Resource_5bs7w"]
-script = ExtResource("1_qsmbk")
-word = "CHAINON"
-hint = "Elément d'une chaine alimentaire qui représente un niveau, autre terme que maillon."
-grid_position = Vector2i(10, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_o7ii2"]
-script = ExtResource("1_qsmbk")
-word = "CARNIVORE"
-hint = "Type de régime alimentaire où la viande se trouve au menu principal."
-grid_position = Vector2i(14, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ab46w"]
+[sub_resource type="Resource" id="Resource_6brew"]
 script = ExtResource("1_qsmbk")
 word = "PHYTOPLANCTON"
 hint = "Ensemble des végétaux unicellulaires présents dans les eaux de surface dans l'océan."
-grid_position = Vector2i(6, 8)
+grid_position = Vector2i(0, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_jok2o"]
+script = ExtResource("1_qsmbk")
+word = "COMMENSALISME"
+hint = "Association entre deux êtres vivants dans laquelle l'un tire profit de l'autre sans lui porter préjudice."
+grid_position = Vector2i(2, 14)
+
+[sub_resource type="Resource" id="Resource_95bj1"]
+script = ExtResource("1_qsmbk")
+word = "COMPETITION"
+hint = "Suite au manque de ressources alimentaires, les mêmes espèces entrent en…"
+grid_position = Vector2i(0, 11)
+
+[sub_resource type="Resource" id="Resource_2f7hb"]
+script = ExtResource("1_qsmbk")
+word = "PREDATION"
+hint = "Relation de type alimentaire au cours de laquelle un prédateur se nourrit d’une proie."
+grid_position = Vector2i(5, 3)
+
+[sub_resource type="Resource" id="Resource_61drl"]
+script = ExtResource("1_qsmbk")
+word = "HERBIVORE"
+hint = "Se dit d'un  animal qui mange de l'herbe, des feuilles et d'autres végétaux."
+grid_position = Vector2i(14, 6)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_8hkbh"]
+script = ExtResource("1_qsmbk")
+word = "SYMBIOSE"
+hint = "Association qui profite aux deux espèces qui y participent."
+grid_position = Vector2i(2, 9)
+
+[sub_resource type="Resource" id="Resource_6rhbe"]
+script = ExtResource("1_qsmbk")
+word = "CHAINON"
+hint = "Elément d'une chaine alimentaire qui représente un niveau, autre terme que maillon."
+grid_position = Vector2i(2, 1)
 
 [resource]
 script = ExtResource("2_uf3j2")
-clues = Array[ExtResource("1_qsmbk")]([SubResource("Resource_6dv03"), SubResource("Resource_an4qj"), SubResource("Resource_p7ex1"), SubResource("Resource_p4n81"), SubResource("Resource_alvcd"), SubResource("Resource_4ehvn"), SubResource("Resource_qrts5"), SubResource("Resource_c3l13"), SubResource("Resource_6uye7"), SubResource("Resource_5bs7w"), SubResource("Resource_o7ii2"), SubResource("Resource_ab46w")])
+clues = Array[ExtResource("1_qsmbk")]([SubResource("Resource_myyhq"), SubResource("Resource_6brew"), SubResource("Resource_jok2o"), SubResource("Resource_95bj1"), SubResource("Resource_2f7hb"), SubResource("Resource_61drl"), SubResource("Resource_8hkbh"), SubResource("Resource_6rhbe")])
 school_year = "S3"
 title = "La nutrition des plantes"

@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_qyqw8"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_hjqfh"]
+
+[sub_resource type="Resource" id="Resource_kcxwc"]
+script = ExtResource("1_qyqw8")
+word = "ADRENALINE"
+hint = "Hormone libérée lors d'un stress permettant de dilater les pupilles."
+grid_position = Vector2i(8, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_813hc"]
+script = ExtResource("1_qyqw8")
+word = "DYSPHASIE"
+hint = "Difficulté dans la communication orale."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_307oa"]
+script = ExtResource("1_qyqw8")
+word = "ILLUSION"
+hint = "Conflit entre la perception et la réalité."
+grid_position = Vector2i(2, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_qte01"]
+script = ExtResource("1_qyqw8")
+word = "VENTRALE"
+hint = "Voie nerveuse dans le bas du cerveau qui identifie les objets."
+grid_position = Vector2i(1, 10)
+
+[sub_resource type="Resource" id="Resource_6f0wn"]
+script = ExtResource("1_qyqw8")
+word = "DORSALE"
+hint = "Voie nerveuse dans le haut du cerveau qui localise les objets."
+grid_position = Vector2i(4, 1)
+
+[sub_resource type="Resource" id="Resource_w0fzh"]
+script = ExtResource("1_qyqw8")
+word = "ATAXIE"
+hint = "Trouble de la marche affectant le cervelet."
+grid_position = Vector2i(6, 6)
+
+[sub_resource type="Resource" id="Resource_kkhb4"]
+script = ExtResource("1_qyqw8")
+word = "FOIE"
+hint = "Organe qui stocke et donne le sucre lorsqu'il en faut."
+grid_position = Vector2i(6, 8)
+
+[resource]
+script = ExtResource("2_hjqfh")
+clues = Array[ExtResource("1_qyqw8")]([SubResource("Resource_kcxwc"), SubResource("Resource_813hc"), SubResource("Resource_307oa"), SubResource("Resource_qte01"), SubResource("Resource_6f0wn"), SubResource("Resource_w0fzh"), SubResource("Resource_kkhb4")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 8"

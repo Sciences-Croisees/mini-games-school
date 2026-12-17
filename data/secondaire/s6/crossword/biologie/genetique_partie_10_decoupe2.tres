@@ -1,0 +1,62 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_pfm2v"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_guceg"]
+
+[sub_resource type="Resource" id="Resource_wiie5"]
+script = ExtResource("1_pfm2v")
+word = "INNOVATION"
+hint = "Mutation qui permet une modification d'un caractère (phénotype) donnant un avantage à son porteur."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_ywq1o"]
+script = ExtResource("1_pfm2v")
+word = "DIOXYGENE"
+hint = "Molécule indispensable à la respiration des animaux."
+grid_position = Vector2i(2, 8)
+
+[sub_resource type="Resource" id="Resource_y0l6p"]
+script = ExtResource("1_pfm2v")
+word = "HOMOLOGUE"
+hint = "Se dit d'une structure identique partagée par deux organismes."
+grid_position = Vector2i(8, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_qpf3z"]
+script = ExtResource("1_pfm2v")
+word = "FIXISME"
+hint = "Théorie qui stipule que les espèces ont été créées par la main divine et sont immuables."
+grid_position = Vector2i(3, 5)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_o1vfj"]
+script = ExtResource("1_pfm2v")
+word = "MILLER"
+hint = "Scientifique à l'origine de l'expérience de la soupe primitive."
+grid_position = Vector2i(11, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_eeg9f"]
+script = ExtResource("1_pfm2v")
+word = "CLADE"
+hint = "Ancêtre commun avec tous ses descendants qui possèdent une même innovation évolutive."
+grid_position = Vector2i(7, 4)
+
+[sub_resource type="Resource" id="Resource_k05na"]
+script = ExtResource("1_pfm2v")
+word = "UV"
+hint = "Rayon provenant du Soleil et responsable du cancer de la peau."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_j6rxb"]
+script = ExtResource("1_pfm2v")
+word = "XY"
+hint = "Définit le sexe masculin au niveau génétique."
+grid_position = Vector2i(5, 8)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_guceg")
+clues = Array[ExtResource("1_pfm2v")]([SubResource("Resource_wiie5"), SubResource("Resource_ywq1o"), SubResource("Resource_y0l6p"), SubResource("Resource_qpf3z"), SubResource("Resource_o1vfj"), SubResource("Resource_eeg9f"), SubResource("Resource_k05na"), SubResource("Resource_j6rxb")])
+title = "La génétique et l'évolution"

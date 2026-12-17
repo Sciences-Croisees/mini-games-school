@@ -3,60 +3,59 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_yoqr4"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_688lt"]
 
-[sub_resource type="Resource" id="Resource_i324s"]
+[sub_resource type="Resource" id="Resource_c2iw1"]
 script = ExtResource("1_yoqr4")
 word = "CONCOMBRE"
 hint = "Plante potagère dont les fruits verts allongés et aqueux sont consommés en salade."
-grid_position = Vector2i(4, 5)
+grid_position = Vector2i(2, 0)
 
-[sub_resource type="Resource" id="Resource_xtr8d"]
+[sub_resource type="Resource" id="Resource_8ywfl"]
 script = ExtResource("1_yoqr4")
 word = "SAISON"
 hint = "Période qui correspond à l'été, l'hiver, l'automne ou le printemps."
-grid_position = Vector2i(5, 0)
+grid_position = Vector2i(0, 4)
 
-[sub_resource type="Resource" id="Resource_r2lmg"]
+[sub_resource type="Resource" id="Resource_u18rz"]
 script = ExtResource("1_yoqr4")
 word = "CULTIVER"
 hint = "Travailler la terre pour lui faire produire des plantes utiles aux besoins humains."
-grid_position = Vector2i(4, 5)
+grid_position = Vector2i(2, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_v2dtb"]
+[sub_resource type="Resource" id="Resource_eiv85"]
 script = ExtResource("1_yoqr4")
 word = "SALADE"
 hint = "Plante potagère souvent assaisonnée lors d'un repas."
-grid_position = Vector2i(12, 0)
-is_horizontal = false
+grid_position = Vector2i(6, 2)
 
-[sub_resource type="Resource" id="Resource_ii27l"]
+[sub_resource type="Resource" id="Resource_sdy72"]
 script = ExtResource("1_yoqr4")
 word = "ALIMENT"
 hint = "Se dit d'un élément que l'animal doit manger pour vivre."
-grid_position = Vector2i(6, 0)
+grid_position = Vector2i(7, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_ywq6j"]
+[sub_resource type="Resource" id="Resource_6lo3s"]
 script = ExtResource("1_yoqr4")
 word = "TOMATE"
 hint = "Fruit rouge que l'on mange dans une salade."
-grid_position = Vector2i(0, 8)
+grid_position = Vector2i(3, 8)
 
-[sub_resource type="Resource" id="Resource_hnx2t"]
+[sub_resource type="Resource" id="Resource_had5b"]
 script = ExtResource("1_yoqr4")
 word = "POIVRON"
 hint = "Variété de piment doux."
-grid_position = Vector2i(8, 4)
+grid_position = Vector2i(4, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_8420i"]
+[sub_resource type="Resource" id="Resource_mm1as"]
 script = ExtResource("1_yoqr4")
 word = "EAU"
 hint = "Aliment vital à l'être humain et aux êtres vivants de manière générale."
-grid_position = Vector2i(2, 6)
+grid_position = Vector2i(7, 6)
 
 [resource]
 script = ExtResource("2_688lt")
-clues = Array[ExtResource("1_yoqr4")]([SubResource("Resource_i324s"), SubResource("Resource_xtr8d"), SubResource("Resource_r2lmg"), SubResource("Resource_v2dtb"), SubResource("Resource_ii27l"), SubResource("Resource_ywq6j"), SubResource("Resource_hnx2t"), SubResource("Resource_8420i")])
+clues = Array[ExtResource("1_yoqr4")]([SubResource("Resource_c2iw1"), SubResource("Resource_8ywfl"), SubResource("Resource_u18rz"), SubResource("Resource_eiv85"), SubResource("Resource_sdy72"), SubResource("Resource_6lo3s"), SubResource("Resource_had5b"), SubResource("Resource_mm1as")])
 school_year = "P1"
 title = "L'alimentation"

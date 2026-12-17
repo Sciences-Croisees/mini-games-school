@@ -3,61 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_1kbxy"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_jhnwj"]
 
-[sub_resource type="Resource" id="Resource_ncoj6"]
+[sub_resource type="Resource" id="Resource_fnbaa"]
 script = ExtResource("1_1kbxy")
 word = "CATION"
 hint = "Elément chimique chargé positivement."
-grid_position = Vector2i(9, 0)
-is_horizontal = false
+grid_position = Vector2i(5, 2)
 
-[sub_resource type="Resource" id="Resource_nid24"]
+[sub_resource type="Resource" id="Resource_fztyt"]
 script = ExtResource("1_1kbxy")
 word = "ATOME"
 hint = "Constituant élémentaire de toutes les substances solides, liquides ou gazeuses."
-grid_position = Vector2i(14, 0)
-is_horizontal = false
+grid_position = Vector2i(6, 8)
 
-[sub_resource type="Resource" id="Resource_dxyg5"]
+[sub_resource type="Resource" id="Resource_bmkd3"]
 script = ExtResource("1_1kbxy")
 word = "ANION"
 hint = "Elément chimique chargé négativement."
-grid_position = Vector2i(3, 11)
+grid_position = Vector2i(6, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_8nut8"]
+[sub_resource type="Resource" id="Resource_ibbpg"]
 script = ExtResource("1_1kbxy")
 word = "MICROSCOPE"
 hint = "Outil de mesure basé sur des lentilles et permettant d'agrandir l'image d'un objet."
-grid_position = Vector2i(5, 4)
+grid_position = Vector2i(8, 1)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_u8hp2"]
+[sub_resource type="Resource" id="Resource_uh386"]
 script = ExtResource("1_1kbxy")
 word = "DEMOCRITE"
 hint = "Philosophe de l’Antiquité qui affirme que la matière est constituée de particules très petites."
-grid_position = Vector2i(7, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 10)
 
-[sub_resource type="Resource" id="Resource_cbd6u"]
+[sub_resource type="Resource" id="Resource_ji7o1"]
 script = ExtResource("1_1kbxy")
 word = "MENDELEIEV"
 hint = "Scientifique russe qui a proposé un classement périodique des éléments chimiques."
-grid_position = Vector2i(5, 4)
+grid_position = Vector2i(10, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_qdnwq"]
+[sub_resource type="Resource" id="Resource_skfzz"]
 script = ExtResource("1_1kbxy")
 word = "PROTON"
 hint = "Particule élémentaire du noyau atomique, de charge électrique positive."
-grid_position = Vector2i(12, 2)
-is_horizontal = false
+grid_position = Vector2i(1, 6)
 
-[sub_resource type="Resource" id="Resource_q3ta6"]
+[sub_resource type="Resource" id="Resource_v80a9"]
 script = ExtResource("1_1kbxy")
 word = "DALTON"
 hint = "Chimiste du 18ème siècle précisant que les atomes peuvent se combiner pour former une nouvelle substance (pense à Lucky Luke)."
-grid_position = Vector2i(0, 6)
+grid_position = Vector2i(3, 2)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_jhnwj")
-clues = Array[ExtResource("1_1kbxy")]([SubResource("Resource_ncoj6"), SubResource("Resource_nid24"), SubResource("Resource_dxyg5"), SubResource("Resource_8nut8"), SubResource("Resource_u8hp2"), SubResource("Resource_cbd6u"), SubResource("Resource_qdnwq"), SubResource("Resource_q3ta6")])
+clues = Array[ExtResource("1_1kbxy")]([SubResource("Resource_fnbaa"), SubResource("Resource_fztyt"), SubResource("Resource_bmkd3"), SubResource("Resource_ibbpg"), SubResource("Resource_uh386"), SubResource("Resource_ji7o1"), SubResource("Resource_skfzz"), SubResource("Resource_v80a9")])
 school_year = "S3"
 title = "Le tableau périodique"

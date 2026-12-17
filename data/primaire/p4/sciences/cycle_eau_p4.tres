@@ -3,75 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_7evj1"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_vpxhl"]
 
-[sub_resource type="Resource" id="Resource_0fjqi"]
-script = ExtResource("1_7evj1")
-word = "EVAPORATION"
-hint = "Changement progressif de l'état liquide vers l'état gazeux."
-grid_position = Vector2i(10, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_8hqk3"]
-script = ExtResource("1_7evj1")
-word = "DEGEL"
-hint = "Situation qui se produit lorsque la glace fond progressivement."
-grid_position = Vector2i(1, 12)
-
-[sub_resource type="Resource" id="Resource_nags6"]
-script = ExtResource("1_7evj1")
-word = "ENERGIE"
-hint = "Capacité à modifier un état ou à produire un travail entraînant un mouvement."
-grid_position = Vector2i(16, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_dxn1j"]
-script = ExtResource("1_7evj1")
-word = "EAU"
-hint = "Peut se trouver à l'état solide, liquide ou gazeux."
-grid_position = Vector2i(14, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ppqnb"]
+[sub_resource type="Resource" id="Resource_5aib2"]
 script = ExtResource("1_7evj1")
 word = "SOLIDIFICATION"
 hint = "Passage d'un corps de l'état liquide à l'état solide."
-grid_position = Vector2i(5, 8)
-
-[sub_resource type="Resource" id="Resource_os3k3"]
-script = ExtResource("1_7evj1")
-word = "EBULLITION"
-hint = "Formation de bulles lors du changement rapide d'un corps de l'état liquide vers l'état gazeux."
-grid_position = Vector2i(12, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_5yrhs"]
-script = ExtResource("1_7evj1")
-word = "SOLIDE"
-hint = "Etat de la matière caractérisé par l'absence de liberté entre les molécules, état organisé de la matière."
-grid_position = Vector2i(0, 10)
-
-[sub_resource type="Resource" id="Resource_vl0ui"]
-script = ExtResource("1_7evj1")
-word = "NEIGE"
-hint = "Eau congelée qui tombe des nuages en flocons blancs et légers."
-grid_position = Vector2i(18, 8)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_lgjqa"]
+[sub_resource type="Resource" id="Resource_ksl73"]
 script = ExtResource("1_7evj1")
 word = "RUISSELLEMENT"
 hint = "Ecoulement des eaux à la surface de la terre."
-grid_position = Vector2i(5, 5)
+grid_position = Vector2i(12, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_v6tkx"]
+[sub_resource type="Resource" id="Resource_383hu"]
 script = ExtResource("1_7evj1")
 word = "INFILTRATION"
 hint = "Processus physique par lequel l'eau pénètre dans les sols et alimente les nappes."
-grid_position = Vector2i(7, 4)
+grid_position = Vector2i(4, 0)
 is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_5s17d"]
+script = ExtResource("1_7evj1")
+word = "EVAPORATION"
+hint = "Changement progressif de l'état liquide vers l'état gazeux."
+grid_position = Vector2i(8, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_kwmr5"]
+script = ExtResource("1_7evj1")
+word = "EBULLITION"
+hint = "Formation de bulles lors du changement rapide d'un corps de l'état liquide vers l'état gazeux."
+grid_position = Vector2i(10, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_6c27n"]
+script = ExtResource("1_7evj1")
+word = "SOLIDE"
+hint = "Etat de la matière caractérisé par l'absence de liberté entre les molécules, état organisé de la matière."
+grid_position = Vector2i(7, 10)
+
+[sub_resource type="Resource" id="Resource_gxcey"]
+script = ExtResource("1_7evj1")
+word = "DEGEL"
+hint = "Situation qui se produit lorsque la glace fond progressivement."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_f3zwo"]
+script = ExtResource("1_7evj1")
+word = "NEIGE"
+hint = "Eau congelée qui tombe des nuages en flocons blancs et légers."
+grid_position = Vector2i(4, 1)
 
 [resource]
 script = ExtResource("2_vpxhl")
-clues = Array[ExtResource("1_7evj1")]([SubResource("Resource_0fjqi"), SubResource("Resource_8hqk3"), SubResource("Resource_nags6"), SubResource("Resource_dxn1j"), SubResource("Resource_ppqnb"), SubResource("Resource_os3k3"), SubResource("Resource_5yrhs"), SubResource("Resource_vl0ui"), SubResource("Resource_lgjqa"), SubResource("Resource_v6tkx")])
+clues = Array[ExtResource("1_7evj1")]([SubResource("Resource_5aib2"), SubResource("Resource_ksl73"), SubResource("Resource_383hu"), SubResource("Resource_5s17d"), SubResource("Resource_kwmr5"), SubResource("Resource_6c27n"), SubResource("Resource_gxcey"), SubResource("Resource_f3zwo")])
 school_year = "P4"
 title = "Le cycle de l'eau"

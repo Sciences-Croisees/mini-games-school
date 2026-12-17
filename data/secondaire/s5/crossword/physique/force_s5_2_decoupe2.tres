@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_xwc00"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_hwd78"]
+
+[sub_resource type="Resource" id="Resource_qlanl"]
+script = ExtResource("1_xwc00")
+word = "REFERENTIEL"
+hint = "Objet de référence fixe auquel on attache un système d’axes et par rapport auquel on étudie un mouvement."
+grid_position = Vector2i(2, 1)
+
+[sub_resource type="Resource" id="Resource_icmoi"]
+script = ExtResource("1_xwc00")
+word = "MRU"
+hint = "Mouvement en ligne droite (rectiligne), à vitesse constante (uniforme)."
+grid_position = Vector2i(2, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_u3lvh"]
+script = ExtResource("1_xwc00")
+word = "MCU"
+hint = "Mouvement sur un cercle avec une vitesse de valeur constante."
+grid_position = Vector2i(0, 2)
+
+[resource]
+script = ExtResource("2_hwd78")
+clues = Array[ExtResource("1_xwc00")]([SubResource("Resource_qlanl"), SubResource("Resource_icmoi"), SubResource("Resource_u3lvh")])
+title = "Les forces et les mouvements"

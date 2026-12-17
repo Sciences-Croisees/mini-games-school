@@ -3,63 +3,62 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_2u43q"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_mhwgj"]
 
-[sub_resource type="Resource" id="Resource_l56vk"]
+[sub_resource type="Resource" id="Resource_zz1o5"]
 script = ExtResource("1_2u43q")
 word = "VIEILLISSEMENT"
 hint = "Etape de la vie d'un animal après sa croissance, lorsqu'il prend de l'âge."
-grid_position = Vector2i(0, 8)
+grid_position = Vector2i(0, 7)
 
-[sub_resource type="Resource" id="Resource_j4kjp"]
+[sub_resource type="Resource" id="Resource_xfdnv"]
 script = ExtResource("1_2u43q")
 word = "CROISSANCE"
 hint = "Etape de la vie d'une espèce où elle grandit et change."
-grid_position = Vector2i(8, 4)
+grid_position = Vector2i(8, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_1s2v3"]
+[sub_resource type="Resource" id="Resource_xowkt"]
 script = ExtResource("1_2u43q")
 word = "NAITRE"
 hint = "Première étape de la vie d'un être vivant, lorsqu'il vit."
-grid_position = Vector2i(11, 3)
+grid_position = Vector2i(1, 5)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_efxay"]
+[sub_resource type="Resource" id="Resource_8ym7i"]
 script = ExtResource("1_2u43q")
 word = "FECONDATION"
 hint = "Fusion entre la cellule mâle et la cellule femelle pour donner un embryon."
-grid_position = Vector2i(6, 0)
+grid_position = Vector2i(13, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_7x5j1"]
+[sub_resource type="Resource" id="Resource_sbwhg"]
 script = ExtResource("1_2u43q")
 word = "METAMORPHOSE"
 hint = "Période de la vie d'un animal qui correspond au passage d'une forme larvaire à une forme juvénile ou adulte."
-grid_position = Vector2i(2, 7)
-is_horizontal = false
+grid_position = Vector2i(2, 1)
 
-[sub_resource type="Resource" id="Resource_vxujg"]
+[sub_resource type="Resource" id="Resource_puqnr"]
 script = ExtResource("1_2u43q")
 word = "VIVIPARE"
 hint = "Animal qui donne naissance à des petits, et qui ne pond pas des oeufs."
-grid_position = Vector2i(0, 8)
+grid_position = Vector2i(3, 4)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_mgtla"]
+[sub_resource type="Resource" id="Resource_clbvm"]
 script = ExtResource("1_2u43q")
 word = "VIVANT"
 hint = "Être qui peut naitre, grandir, manger et mourir."
-grid_position = Vector2i(13, 3)
+grid_position = Vector2i(6, 6)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_k3oqa"]
+[sub_resource type="Resource" id="Resource_ko9wt"]
 script = ExtResource("1_2u43q")
 word = "MOURIR"
 hint = "Dernière étape de la vie d'un vivant, lorsqu'il disparait pour toujours."
-grid_position = Vector2i(10, 8)
+grid_position = Vector2i(10, 7)
 is_horizontal = false
 
 [resource]
 script = ExtResource("2_mhwgj")
-clues = Array[ExtResource("1_2u43q")]([SubResource("Resource_l56vk"), SubResource("Resource_j4kjp"), SubResource("Resource_1s2v3"), SubResource("Resource_efxay"), SubResource("Resource_7x5j1"), SubResource("Resource_vxujg"), SubResource("Resource_mgtla"), SubResource("Resource_k3oqa")])
+clues = Array[ExtResource("1_2u43q")]([SubResource("Resource_zz1o5"), SubResource("Resource_xfdnv"), SubResource("Resource_xowkt"), SubResource("Resource_8ym7i"), SubResource("Resource_sbwhg"), SubResource("Resource_puqnr"), SubResource("Resource_clbvm"), SubResource("Resource_ko9wt")])
 school_year = "P2"
 title = "Le cycle de vie"

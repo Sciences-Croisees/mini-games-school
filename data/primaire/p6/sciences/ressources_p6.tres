@@ -3,94 +3,62 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_c4nwc"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_byjs3"]
 
-[sub_resource type="Resource" id="Resource_4rovi"]
-script = ExtResource("1_c4nwc")
-word = "SOLEIL"
-hint = "Source d'énergie naturelle qui fournit de la chaleur et qui permet de produire de l'électricité via des panneaux photovoltaïques."
-grid_position = Vector2i(0, 12)
-
-[sub_resource type="Resource" id="Resource_1nebd"]
-script = ExtResource("1_c4nwc")
-word = "CYCLE"
-hint = "Suite de phénomènes se renouvelant sans arrêt."
-grid_position = Vector2i(1, 16)
-
-[sub_resource type="Resource" id="Resource_5glpt"]
-script = ExtResource("1_c4nwc")
-word = "MECANIQUE"
-hint = "Correspond à l'énergie totale d'un corps, tenant compte de sa position et de son mouvement."
-grid_position = Vector2i(11, 8)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_1t7eu"]
-script = ExtResource("1_c4nwc")
-word = "LUMINEUSE"
-hint = "Forme d'énergie qui provient du Soleil ou d'une lampe."
-grid_position = Vector2i(15, 9)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_s1j1e"]
+[sub_resource type="Resource" id="Resource_h5v8f"]
 script = ExtResource("1_c4nwc")
 word = "RENOUVELABLE"
 hint = "Se dit d'une énergie provenant de sources naturelles qui se renouvelle à un rythme supérieur de sa consommation."
-grid_position = Vector2i(5, 9)
-
-[sub_resource type="Resource" id="Resource_qx3me"]
-script = ExtResource("1_c4nwc")
-word = "TRANSFERT"
-hint = "Terme utilisé pour traduire le déplacement d'énergie thermique d'un objet chaud à un objet froid."
-grid_position = Vector2i(13, 7)
+grid_position = Vector2i(13, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_vq0sk"]
-script = ExtResource("1_c4nwc")
-word = "ISOLANT"
-hint = "Matériau qui permet d'empêcher la chaleur ou le froid de s'échapper, comme le bois ou la laine."
-grid_position = Vector2i(6, 2)
-
-[sub_resource type="Resource" id="Resource_uobkx"]
-script = ExtResource("1_c4nwc")
-word = "ELECTRIQUE"
-hint = "Forme d'énergie qui permet d'alimenter, d'allumer un ordinateur ou un smartphone."
-grid_position = Vector2i(9, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_nmh83"]
-script = ExtResource("1_c4nwc")
-word = "CONDUCTEUR"
-hint = "Se dit d'un matériau qui transfert la chaleur, comme l'aluminium."
-grid_position = Vector2i(7, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_wgcqr"]
-script = ExtResource("1_c4nwc")
-word = "EOLIENNE"
-hint = "Technologie exploitant l'énergie cinétique du vent."
-grid_position = Vector2i(16, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_st211"]
+[sub_resource type="Resource" id="Resource_wnqpr"]
 script = ExtResource("1_c4nwc")
 word = "HYDRAULIQUE"
 hint = "Technologie exploitant l'énergie de l'eau en mouvement, utilisée notamment dans les barrages."
-grid_position = Vector2i(5, 6)
+grid_position = Vector2i(3, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_d0ulo"]
+[sub_resource type="Resource" id="Resource_p8x5h"]
 script = ExtResource("1_c4nwc")
-word = "VENT"
-hint = "Terme météorologique qui désigne le mouvement de l'air."
-grid_position = Vector2i(14, 17)
+word = "ELECTRIQUE"
+hint = "Forme d'énergie qui permet d'alimenter, d'allumer un ordinateur ou un smartphone."
+grid_position = Vector2i(0, 3)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_okiix"]
+[sub_resource type="Resource" id="Resource_jgrbw"]
 script = ExtResource("1_c4nwc")
-word = "BASSE"
-hint = "On parle de haute pression et de..."
-grid_position = Vector2i(7, 0)
+word = "LUMINEUSE"
+hint = "Forme d'énergie qui provient du Soleil ou d'une lampe."
+grid_position = Vector2i(5, 11)
+
+[sub_resource type="Resource" id="Resource_9epj5"]
+script = ExtResource("1_c4nwc")
+word = "ISOLANT"
+hint = "Matériau qui permet d'empêcher la chaleur ou le froid de s'échapper, comme le bois ou la laine."
+grid_position = Vector2i(0, 9)
+
+[sub_resource type="Resource" id="Resource_hlrbh"]
+script = ExtResource("1_c4nwc")
+word = "CONDUCTEUR"
+hint = "Se dit d'un matériau qui transfert la chaleur, comme l'aluminium."
+grid_position = Vector2i(6, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_mss6a"]
+script = ExtResource("1_c4nwc")
+word = "MECANIQUE"
+hint = "Correspond à l'énergie totale d'un corps, tenant compte de sa position et de son mouvement."
+grid_position = Vector2i(11, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_awc7f"]
+script = ExtResource("1_c4nwc")
+word = "EOLIENNE"
+hint = "Technologie exploitant l'énergie cinétique du vent."
+grid_position = Vector2i(9, 6)
 is_horizontal = false
 
 [resource]
 script = ExtResource("2_byjs3")
-clues = Array[ExtResource("1_c4nwc")]([SubResource("Resource_4rovi"), SubResource("Resource_1nebd"), SubResource("Resource_5glpt"), SubResource("Resource_1t7eu"), SubResource("Resource_s1j1e"), SubResource("Resource_qx3me"), SubResource("Resource_vq0sk"), SubResource("Resource_uobkx"), SubResource("Resource_nmh83"), SubResource("Resource_wgcqr"), SubResource("Resource_st211"), SubResource("Resource_d0ulo"), SubResource("Resource_okiix")])
+clues = Array[ExtResource("1_c4nwc")]([SubResource("Resource_h5v8f"), SubResource("Resource_wnqpr"), SubResource("Resource_p8x5h"), SubResource("Resource_jgrbw"), SubResource("Resource_9epj5"), SubResource("Resource_hlrbh"), SubResource("Resource_mss6a"), SubResource("Resource_awc7f")])
 school_year = "P6"
 title = "Les ressources et l'énergie"

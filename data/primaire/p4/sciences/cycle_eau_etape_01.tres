@@ -3,34 +3,41 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_x2o6h"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_18ntd"]
 
-[sub_resource type="Resource" id="Resource_vtlc3"]
+[sub_resource type="Resource" id="Resource_fnw12"]
 script = ExtResource("1_x2o6h")
 word = "EVAPORATION"
 hint = "Changement progressif de l'état liquide vers l'état gazeux."
-grid_position = Vector2i(3, 2)
-is_horizontal = false
+grid_position = Vector2i(0, 3)
 
-[sub_resource type="Resource" id="Resource_6xu1r"]
+[sub_resource type="Resource" id="Resource_pcrsr"]
 script = ExtResource("1_x2o6h")
 word = "DEGEL"
 hint = "Situation qui se produit lorsque la glace fond progressivement."
-grid_position = Vector2i(0, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_6fix3"]
+[sub_resource type="Resource" id="Resource_ju81e"]
 script = ExtResource("1_x2o6h")
 word = "ENERGIE"
 hint = "Capacité à modifier un état ou à produire un travail entraînant un mouvement."
-grid_position = Vector2i(1, 0)
+grid_position = Vector2i(10, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_htj08"]
+[sub_resource type="Resource" id="Resource_vt6mr"]
 script = ExtResource("1_x2o6h")
 word = "EAU"
 hint = "Peut se trouver à l'état solide, liquide ou gazeux."
-grid_position = Vector2i(1, 0)
+grid_position = Vector2i(6, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_oan8k"]
+script = ExtResource("1_x2o6h")
+word = "GAZ"
+hint = "Etat où la matière est complètement désorganisée, comme l'air."
+grid_position = Vector2i(2, 2)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_18ntd")
-clues = Array[ExtResource("1_x2o6h")]([SubResource("Resource_vtlc3"), SubResource("Resource_6xu1r"), SubResource("Resource_6fix3"), SubResource("Resource_htj08")])
+clues = Array[ExtResource("1_x2o6h")]([SubResource("Resource_fnw12"), SubResource("Resource_pcrsr"), SubResource("Resource_ju81e"), SubResource("Resource_vt6mr"), SubResource("Resource_oan8k")])
 school_year = "P4"
 title = "Le cycle de l'eau"

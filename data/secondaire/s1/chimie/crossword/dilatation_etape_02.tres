@@ -3,47 +3,46 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_vrwqc"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_yj0l6"]
 
-[sub_resource type="Resource" id="Resource_sw5hj"]
+[sub_resource type="Resource" id="Resource_l5tqq"]
 script = ExtResource("1_vrwqc")
 word = "DILATATION"
 hint = "Augmentation du volume d'un corps sous l'influence de la chaleur."
-grid_position = Vector2i(2, 2)
+grid_position = Vector2i(6, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_fuuc8"]
+[sub_resource type="Resource" id="Resource_8amm6"]
 script = ExtResource("1_vrwqc")
 word = "TEMPERATURE"
 hint = "Grandeur physique exprimée en degré Celsius."
-grid_position = Vector2i(6, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 6)
 
-[sub_resource type="Resource" id="Resource_572en"]
+[sub_resource type="Resource" id="Resource_bh435"]
 script = ExtResource("1_vrwqc")
 word = "EBULLITION"
 hint = "Formation de bulles lors du changement violent d’un corps de l’état liquide vers l’état gazeux."
-grid_position = Vector2i(4, 5)
-is_horizontal = false
+grid_position = Vector2i(0, 9)
 
-[sub_resource type="Resource" id="Resource_ctq7l"]
+[sub_resource type="Resource" id="Resource_9pi3e"]
 script = ExtResource("1_vrwqc")
 word = "FUSION"
 hint = "Passage de l'état solide à l'état liquide sous l'action de la chaleur."
-grid_position = Vector2i(0, 13)
+grid_position = Vector2i(3, 4)
 
-[sub_resource type="Resource" id="Resource_d20g3"]
+[sub_resource type="Resource" id="Resource_63kr5"]
 script = ExtResource("1_vrwqc")
 word = "SOLIDE"
 hint = "Etat de la matière dans lequel les molécules ont une forte cohésion, ce qui rend le composé résistant."
-grid_position = Vector2i(1, 10)
+grid_position = Vector2i(5, 11)
 
-[sub_resource type="Resource" id="Resource_omhkk"]
+[sub_resource type="Resource" id="Resource_l38q0"]
 script = ExtResource("1_vrwqc")
-word = "CHALEUR"
-hint = "Energie thermique."
-grid_position = Vector2i(0, 5)
+word = "LIQUIDE"
+hint = "Etat de la matière dans lequel les molécules ont une cohésion intermédiaire, ce qui la rend déformable."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_yj0l6")
-clues = Array[ExtResource("1_vrwqc")]([SubResource("Resource_sw5hj"), SubResource("Resource_fuuc8"), SubResource("Resource_572en"), SubResource("Resource_ctq7l"), SubResource("Resource_d20g3"), SubResource("Resource_omhkk")])
+clues = Array[ExtResource("1_vrwqc")]([SubResource("Resource_l5tqq"), SubResource("Resource_8amm6"), SubResource("Resource_bh435"), SubResource("Resource_9pi3e"), SubResource("Resource_63kr5"), SubResource("Resource_l38q0")])
 school_year = "S1"
 title = "La dilatation"

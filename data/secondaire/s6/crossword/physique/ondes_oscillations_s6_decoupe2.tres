@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_j8jlj"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_aww4h"]
+
+[sub_resource type="Resource" id="Resource_0a7h4"]
+script = ExtResource("1_j8jlj")
+word = "ELONGATION"
+hint = "Distance ou grandeur qui varie au cours du temps, se note y(x)=..."
+grid_position = Vector2i(0, 6)
+
+[sub_resource type="Resource" id="Resource_iyhxy"]
+script = ExtResource("1_j8jlj")
+word = "FREQUENCE"
+hint = "Nombre de tours effectués par unité de temps."
+grid_position = Vector2i(9, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_8dwfr"]
+script = ExtResource("1_j8jlj")
+word = "TORSION"
+hint = "Onde où les points du milieu tournent localement autour de la direction de propagation."
+grid_position = Vector2i(2, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_9n17e"]
+script = ExtResource("1_j8jlj")
+word = "PERIODE"
+hint = "Durée nécessaire pour que l’objet effectue un tour du cercle."
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_aww4h")
+clues = Array[ExtResource("1_j8jlj")]([SubResource("Resource_0a7h4"), SubResource("Resource_iyhxy"), SubResource("Resource_8dwfr"), SubResource("Resource_9n17e")])
+title = "Les ondes et oscillations"

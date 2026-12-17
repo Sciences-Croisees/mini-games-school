@@ -3,74 +3,61 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_a67yk"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_galne"]
 
-[sub_resource type="Resource" id="Resource_obdu5"]
-script = ExtResource("1_a67yk")
-word = "BRUME"
-hint = "Brouillard léger en suspension dans l'air."
-grid_position = Vector2i(0, 7)
-
-[sub_resource type="Resource" id="Resource_mqlew"]
-script = ExtResource("1_a67yk")
-word = "INSTRUMENT"
-hint = "Outil général qui permet de réaliser des mesures."
-grid_position = Vector2i(4, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_xthn8"]
-script = ExtResource("1_a67yk")
-word = "CALENDRIER"
-hint = "Système de repérage des dates en fonction du temps."
-grid_position = Vector2i(7, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ccg5e"]
-script = ExtResource("1_a67yk")
-word = "TONNERRE"
-hint = "Bruit qui se produit peu de temps après l'éclair."
-grid_position = Vector2i(9, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_h7inm"]
-script = ExtResource("1_a67yk")
-word = "SOLEIL"
-hint = "Etoile qui donne la lumière à notre planète Terre."
-grid_position = Vector2i(11, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_jg62a"]
-script = ExtResource("1_a67yk")
-word = "GLACE"
-hint = "Eau à l'état solide lorsque la température descend en dessous de 0°C."
-grid_position = Vector2i(3, 11)
-
-[sub_resource type="Resource" id="Resource_cllc0"]
+[sub_resource type="Resource" id="Resource_tdwsw"]
 script = ExtResource("1_a67yk")
 word = "METEOROLOGIE"
 hint = "Science qui étudie les phénomènes atmosphériques comme les nuages, la pluie ou le vent."
-grid_position = Vector2i(4, 6)
+grid_position = Vector2i(0, 11)
 
-[sub_resource type="Resource" id="Resource_3bx8e"]
+[sub_resource type="Resource" id="Resource_kdpe9"]
 script = ExtResource("1_a67yk")
-word = "VENT"
-hint = "Mouvement de l'air."
-grid_position = Vector2i(2, 1)
+word = "INSTRUMENT"
+hint = "Outil général qui permet de réaliser des mesures."
+grid_position = Vector2i(2, 5)
 
-[sub_resource type="Resource" id="Resource_ccjif"]
+[sub_resource type="Resource" id="Resource_62cv0"]
 script = ExtResource("1_a67yk")
-word = "NUAGE"
-hint = "Phénomène qui se forme lorsque la vapeur d'eau se condense en altitude."
-grid_position = Vector2i(2, 6)
+word = "CALENDRIER"
+hint = "Système de repérage des dates en fonction du temps."
+grid_position = Vector2i(0, 9)
+
+[sub_resource type="Resource" id="Resource_ne8ua"]
+script = ExtResource("1_a67yk")
+word = "BRUME"
+hint = "Brouillard léger en suspension dans l'air."
+grid_position = Vector2i(11, 7)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_4s4g5"]
+[sub_resource type="Resource" id="Resource_1k7u4"]
+script = ExtResource("1_a67yk")
+word = "TONNERRE"
+hint = "Bruit qui se produit peu de temps après l'éclair."
+grid_position = Vector2i(3, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_p7ofx"]
 script = ExtResource("1_a67yk")
 word = "ECLAIR"
 hint = "Phénomène lumineux qui apparait suite à une décharge électrique dans les nuages."
-grid_position = Vector2i(14, 2)
+grid_position = Vector2i(6, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_9fobq"]
+script = ExtResource("1_a67yk")
+word = "GLACE"
+hint = "Eau à l'état solide lorsque la température descend en dessous de 0°C."
+grid_position = Vector2i(1, 7)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_u3pw2"]
+script = ExtResource("1_a67yk")
+word = "NUAGE"
+hint = "Phénomène qui se forme lorsque la vapeur d'eau se condense en altitude."
+grid_position = Vector2i(9, 1)
 is_horizontal = false
 
 [resource]
 script = ExtResource("2_galne")
-clues = Array[ExtResource("1_a67yk")]([SubResource("Resource_obdu5"), SubResource("Resource_mqlew"), SubResource("Resource_xthn8"), SubResource("Resource_ccg5e"), SubResource("Resource_h7inm"), SubResource("Resource_jg62a"), SubResource("Resource_cllc0"), SubResource("Resource_3bx8e"), SubResource("Resource_ccjif"), SubResource("Resource_4s4g5")])
+clues = Array[ExtResource("1_a67yk")]([SubResource("Resource_tdwsw"), SubResource("Resource_kdpe9"), SubResource("Resource_62cv0"), SubResource("Resource_ne8ua"), SubResource("Resource_1k7u4"), SubResource("Resource_p7ofx"), SubResource("Resource_9fobq"), SubResource("Resource_u3pw2")])
 school_year = "P2"
 title = "La météo"

@@ -3,62 +3,59 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_27kml"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_vghy2"]
 
-[sub_resource type="Resource" id="Resource_hi0i6"]
+[sub_resource type="Resource" id="Resource_zxdvh"]
 script = ExtResource("1_27kml")
 word = "FLEUR"
 hint = "Partie de la plante qui est souvent odorante et contenant les organes reproducteurs."
-grid_position = Vector2i(0, 8)
+grid_position = Vector2i(3, 9)
 
-[sub_resource type="Resource" id="Resource_fmhcr"]
+[sub_resource type="Resource" id="Resource_y1k2m"]
 script = ExtResource("1_27kml")
 word = "POIRIER"
 hint = "Arbre dont le fruit est la poire."
-grid_position = Vector2i(4, 5)
+grid_position = Vector2i(0, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_3lkya"]
+[sub_resource type="Resource" id="Resource_3gz7h"]
 script = ExtResource("1_27kml")
 word = "ETAMINE"
 hint = "Partie mâle de la fleur contenant les grains de pollen."
-grid_position = Vector2i(8, 1)
+grid_position = Vector2i(5, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_rk3ae"]
+[sub_resource type="Resource" id="Resource_0f77r"]
 script = ExtResource("1_27kml")
 word = "POLLINISATION"
 hint = "Transport du pollen des étamines (partie mâle des fleurs) au pistil (partie femelle)."
-grid_position = Vector2i(4, 5)
+grid_position = Vector2i(0, 1)
 
-[sub_resource type="Resource" id="Resource_xo0mc"]
+[sub_resource type="Resource" id="Resource_k8n4g"]
 script = ExtResource("1_27kml")
 word = "POMMIER"
 hint = "Arbre dont le fruit est la pomme."
-grid_position = Vector2i(10, 1)
-is_horizontal = false
+grid_position = Vector2i(0, 3)
 
-[sub_resource type="Resource" id="Resource_shugc"]
+[sub_resource type="Resource" id="Resource_sf5kt"]
 script = ExtResource("1_27kml")
 word = "GRAINE"
 hint = "Partie de la plante qui, après avoir germé, assure sa reproduction."
-grid_position = Vector2i(12, 3)
-is_horizontal = false
+grid_position = Vector2i(3, 5)
 
-[sub_resource type="Resource" id="Resource_qgha3"]
+[sub_resource type="Resource" id="Resource_qxa51"]
 script = ExtResource("1_27kml")
 word = "RACINE"
 hint = "Partie invisible de la plante, qui s'enfonce dans le sol et lui permet de tenir."
-grid_position = Vector2i(14, 2)
+grid_position = Vector2i(8, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_kghl3"]
+[sub_resource type="Resource" id="Resource_libgu"]
 script = ExtResource("1_27kml")
 word = "PISTIL"
 hint = "Partie femelle de la fleur contenant l'ovaire."
-grid_position = Vector2i(6, 0)
-is_horizontal = false
+grid_position = Vector2i(4, 7)
 
 [resource]
 script = ExtResource("2_vghy2")
-clues = Array[ExtResource("1_27kml")]([SubResource("Resource_hi0i6"), SubResource("Resource_fmhcr"), SubResource("Resource_3lkya"), SubResource("Resource_rk3ae"), SubResource("Resource_xo0mc"), SubResource("Resource_shugc"), SubResource("Resource_qgha3"), SubResource("Resource_kghl3")])
+clues = Array[ExtResource("1_27kml")]([SubResource("Resource_zxdvh"), SubResource("Resource_y1k2m"), SubResource("Resource_3gz7h"), SubResource("Resource_0f77r"), SubResource("Resource_k8n4g"), SubResource("Resource_sf5kt"), SubResource("Resource_qxa51"), SubResource("Resource_libgu")])
 school_year = "P5"
 title = "La reproduction des plantes"

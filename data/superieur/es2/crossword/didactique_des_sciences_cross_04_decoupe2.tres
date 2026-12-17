@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_pvbrq"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_2wc3l"]
+
+[sub_resource type="Resource" id="Resource_r9w04"]
+script = ExtResource("1_pvbrq")
+word = "COMPETITION"
+hint = "Rivalité entre individus pour l'accès aux ressources."
+grid_position = Vector2i(10, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_mgls4"]
+script = ExtResource("1_pvbrq")
+word = "ADAPTATION"
+hint = "Transformation évolutive permettant à une espèce de survivre dans son milieu."
+grid_position = Vector2i(0, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_3p0m3"]
+script = ExtResource("1_pvbrq")
+word = "BIOCENOSE"
+hint = "Ensemble des êtres vivants peuplant un biotope donné."
+grid_position = Vector2i(8, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_vtreh"]
+script = ExtResource("1_pvbrq")
+word = "TROPHIQUE"
+hint = "Relatif à l'alimentation."
+grid_position = Vector2i(0, 6)
+
+[sub_resource type="Resource" id="Resource_485mc"]
+script = ExtResource("1_pvbrq")
+word = "ECOLOGIE"
+hint = "Étude des interactions des êtres vivants entre eux et avec leur milieu."
+grid_position = Vector2i(4, 8)
+
+[sub_resource type="Resource" id="Resource_5twbb"]
+script = ExtResource("1_pvbrq")
+word = "BIOTOPE"
+hint = "Lieu géographique présentant des conditions environnementales uniformes."
+grid_position = Vector2i(4, 4)
+
+[resource]
+script = ExtResource("2_2wc3l")
+clues = Array[ExtResource("1_pvbrq")]([SubResource("Resource_r9w04"), SubResource("Resource_mgls4"), SubResource("Resource_3p0m3"), SubResource("Resource_vtreh"), SubResource("Resource_485mc"), SubResource("Resource_5twbb")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 4"

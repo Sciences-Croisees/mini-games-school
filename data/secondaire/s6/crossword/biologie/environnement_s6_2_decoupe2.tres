@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_iq5cb"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_hynrj"]
+
+[sub_resource type="Resource" id="Resource_96xp9"]
+script = ExtResource("1_iq5cb")
+word = "ESPECE"
+hint = "Terme utilisé en écologie sur lequel les scientifiques ont du mal à s'accorder sur une définition unique."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_58vfk"]
+script = ExtResource("1_iq5cb")
+word = "TERRE"
+hint = "Planète bleue du système solaire où la vie est possible."
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_lxy2g"]
+script = ExtResource("1_iq5cb")
+word = "EXON"
+hint = "Séquence nucléotidique codante."
+grid_position = Vector2i(5, 1)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_hynrj")
+clues = Array[ExtResource("1_iq5cb")]([SubResource("Resource_96xp9"), SubResource("Resource_58vfk"), SubResource("Resource_lxy2g")])
+title = "L'humain et l'environnement"

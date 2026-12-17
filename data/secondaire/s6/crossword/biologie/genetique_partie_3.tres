@@ -3,102 +3,57 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_db8e2"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_bond4"]
 
-[sub_resource type="Resource" id="Resource_g1x3o"]
-script = ExtResource("1_db8e2")
-word = "ADAPTATION"
-hint = "Changement biologique et/ou physique d'une espèce par rapport à son environnement."
-grid_position = Vector2i(7, 10)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_1s1yf"]
-script = ExtResource("1_db8e2")
-word = "CHROMOSOME"
-hint = "Structure constituée d'ADN et de protéines."
-grid_position = Vector2i(9, 9)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_mlffs"]
+[sub_resource type="Resource" id="Resource_iwcmc"]
 script = ExtResource("1_db8e2")
 word = "NEODARWINISME"
 hint = "Théorie selon laquelle les espèces évoluent par sélection naturelle, sans hérédité des caractères acquis."
-grid_position = Vector2i(4, 11)
+grid_position = Vector2i(2, 0)
 
-[sub_resource type="Resource" id="Resource_lbdv6"]
-script = ExtResource("1_db8e2")
-word = "PHENOTYPE"
-hint = "Ensemble des caractères apparents d'un individu."
-grid_position = Vector2i(12, 8)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_umqjj"]
+[sub_resource type="Resource" id="Resource_5t5pb"]
 script = ExtResource("1_db8e2")
 word = "DIHYBRIDISME"
 hint = "L'étude de la transmission de deux caractères."
 grid_position = Vector2i(5, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_efinh"]
+[sub_resource type="Resource" id="Resource_x7l5w"]
 script = ExtResource("1_db8e2")
-word = "DERIVE"
-hint = "Phénomène en génétique qui se caractérise par l'évolution d'une espèce causée par des événements aléatoires."
-grid_position = Vector2i(3, 5)
+word = "ADAPTATION"
+hint = "Changement biologique et/ou physique d'une espèce par rapport à son environnement."
+grid_position = Vector2i(4, 7)
 
-[sub_resource type="Resource" id="Resource_pyyb8"]
-script = ExtResource("1_db8e2")
-word = "MORGAN"
-hint = "Scientifique qui a étudié le développement d'une petite mouche des fruits."
-grid_position = Vector2i(2, 19)
-
-[sub_resource type="Resource" id="Resource_2n42r"]
-script = ExtResource("1_db8e2")
-word = "LOCI"
-hint = "Endroits spécifiques où se situe un gène."
-grid_position = Vector2i(4, 17)
-
-[sub_resource type="Resource" id="Resource_ryi1b"]
-script = ExtResource("1_db8e2")
-word = "GRIPPE"
-hint = "Maladie provoquée par le virus Influenza, caractérisé par de la fièvre et de la fatigue."
-grid_position = Vector2i(3, 8)
-
-[sub_resource type="Resource" id="Resource_g7req"]
-script = ExtResource("1_db8e2")
-word = "PURE"
-hint = "Lignée comprenant des descendants homozygotes et qui proviennent d'individus ayant un patrimoine génétique similaire."
-grid_position = Vector2i(14, 6)
-
-[sub_resource type="Resource" id="Resource_mv1as"]
-script = ExtResource("1_db8e2")
-word = "XY"
-hint = "Définit le sexe masculin au niveau génétique."
-grid_position = Vector2i(4, 3)
-
-[sub_resource type="Resource" id="Resource_jhoya"]
-script = ExtResource("1_db8e2")
-word = "XX"
-hint = "Définit le sexe féminin au niveau génétique."
-grid_position = Vector2i(4, 21)
-
-[sub_resource type="Resource" id="Resource_opqv7"]
-script = ExtResource("1_db8e2")
-word = "RECESSIF"
-hint = "Se dit du caractère qui s'exprime uniquement s'il est présent sur les deux allèles."
-grid_position = Vector2i(16, 10)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_hurbr"]
+[sub_resource type="Resource" id="Resource_saeq6"]
 script = ExtResource("1_db8e2")
 word = "HYPOTHESE"
 hint = "Proposition visant à fournir une explication vraisemblable d'un ensemble de faits, et qui doit être soumise au contrôle de l'expérience."
-grid_position = Vector2i(14, 4)
+grid_position = Vector2i(1, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_7obdg"]
+[sub_resource type="Resource" id="Resource_w0f65"]
+script = ExtResource("1_db8e2")
+word = "CHROMOSOME"
+hint = "Structure constituée d'ADN et de protéines."
+grid_position = Vector2i(3, 5)
+
+[sub_resource type="Resource" id="Resource_t349m"]
+script = ExtResource("1_db8e2")
+word = "PHENOTYPE"
+hint = "Ensemble des caractères apparents d'un individu."
+grid_position = Vector2i(4, 2)
+
+[sub_resource type="Resource" id="Resource_09cgv"]
+script = ExtResource("1_db8e2")
+word = "RECESSIF"
+hint = "Se dit du caractère qui s'exprime uniquement s'il est présent sur les deux allèles."
+grid_position = Vector2i(0, 9)
+
+[sub_resource type="Resource" id="Resource_ak3my"]
 script = ExtResource("1_db8e2")
 word = "PEPTIDE"
 hint = "Courtes chaînes d'acides aminés."
+grid_position = Vector2i(4, 11)
 
 [resource]
 script = ExtResource("2_bond4")
+clues = Array[ExtResource("1_db8e2")]([SubResource("Resource_iwcmc"), SubResource("Resource_5t5pb"), SubResource("Resource_x7l5w"), SubResource("Resource_saeq6"), SubResource("Resource_w0f65"), SubResource("Resource_t349m"), SubResource("Resource_09cgv"), SubResource("Resource_ak3my")])
 title = "La génétique et l'évolution"
-clues = Array[ExtResource("1_db8e2")]([SubResource("Resource_g1x3o"), SubResource("Resource_1s1yf"), SubResource("Resource_mlffs"), SubResource("Resource_lbdv6"), SubResource("Resource_umqjj"), SubResource("Resource_efinh"), SubResource("Resource_pyyb8"), SubResource("Resource_2n42r"), SubResource("Resource_ryi1b"), SubResource("Resource_g7req"), SubResource("Resource_mv1as"), SubResource("Resource_jhoya"), SubResource("Resource_opqv7"), SubResource("Resource_hurbr"), SubResource("Resource_7obdg")])

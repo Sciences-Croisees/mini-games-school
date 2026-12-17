@@ -3,86 +3,61 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_ych2n"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_8ud63"]
 
-[sub_resource type="Resource" id="Resource_570op"]
-script = ExtResource("1_ych2n")
-word = "AGE"
-hint = "Une des causes engendrant une variation du nombre d'os."
-grid_position = Vector2i(14, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_rbyse"]
-script = ExtResource("1_ych2n")
-word = "STERNUM"
-hint = "Ensemble d'os qui permet de relier les côtes de la cage thoracique entre elles."
-grid_position = Vector2i(0, 9)
-
-[sub_resource type="Resource" id="Resource_roqcp"]
-script = ExtResource("1_ych2n")
-word = "PELVIENNE"
-hint = "Nom de la ceinture osseuse qui se situe dans le bas du corps."
-grid_position = Vector2i(8, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_tqc3l"]
-script = ExtResource("1_ych2n")
-word = "CARPE"
-hint = "Ensemble d'os qui se situent dans la main, au niveau du poignet."
-grid_position = Vector2i(2, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_rbngc"]
-script = ExtResource("1_ych2n")
-word = "COUDE"
-hint = "Articulation qui relie les os de l'avant-bras avec l'humérus du bras."
-grid_position = Vector2i(11, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_fb5sd"]
-script = ExtResource("1_ych2n")
-word = "VERTEBRE"
-hint = "Pièce osseuse que l'on retrouve au sein de la colonne vertébrale."
-grid_position = Vector2i(7, 7)
-
-[sub_resource type="Resource" id="Resource_77jty"]
-script = ExtResource("1_ych2n")
-word = "OS"
-hint = "Organe, tissu que l'on retrouve dans le squelette."
-grid_position = Vector2i(6, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_w0h2j"]
+[sub_resource type="Resource" id="Resource_aje2l"]
 script = ExtResource("1_ych2n")
 word = "LOCOMOTION"
 hint = "Action de se mouvoir, de se déplacer d'un lieu vers un autre."
-grid_position = Vector2i(4, 0)
+grid_position = Vector2i(7, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_4ofmi"]
-script = ExtResource("1_ych2n")
-word = "FORCE"
-hint = "Action qui se réalise suite à l'interaction entre deux objets."
-grid_position = Vector2i(3, 1)
-
-[sub_resource type="Resource" id="Resource_sj7pe"]
-script = ExtResource("1_ych2n")
-word = "AXIAL"
-hint = "Par opposition au squelette dit appendiculaire."
-grid_position = Vector2i(14, 5)
-
-[sub_resource type="Resource" id="Resource_tas7x"]
-script = ExtResource("1_ych2n")
-word = "EXTENSION"
-hint = "Mouvement d'un membre du corps qui s'étire, qui s'allonge."
-grid_position = Vector2i(8, 10)
-
-[sub_resource type="Resource" id="Resource_f5ixq"]
+[sub_resource type="Resource" id="Resource_47b3f"]
 script = ExtResource("1_ych2n")
 word = "MUSCLE"
 hint = "Ensemble de fibres musculaires."
-grid_position = Vector2i(4, 4)
+grid_position = Vector2i(2, 6)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_2v78k"]
+script = ExtResource("1_ych2n")
+word = "PELVIENNE"
+hint = "Nom de la ceinture osseuse qui se situe dans le bas du corps."
+grid_position = Vector2i(1, 11)
+
+[sub_resource type="Resource" id="Resource_v695k"]
+script = ExtResource("1_ych2n")
+word = "VERTEBRE"
+hint = "Pièce osseuse que l'on retrouve au sein de la colonne vertébrale."
+grid_position = Vector2i(11, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_8mdpr"]
+script = ExtResource("1_ych2n")
+word = "STERNUM"
+hint = "Ensemble d'os qui permet de relier les côtes de la cage thoracique entre elles."
+grid_position = Vector2i(9, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_7tphd"]
+script = ExtResource("1_ych2n")
+word = "AGE"
+hint = "Une des causes engendrant une variation du nombre d'os."
+grid_position = Vector2i(9, 9)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_vbqt6"]
+script = ExtResource("1_ych2n")
+word = "CARPE"
+hint = "Ensemble d'os qui se situent dans la main, au niveau du poignet."
+grid_position = Vector2i(7, 4)
+
+[sub_resource type="Resource" id="Resource_930rb"]
+script = ExtResource("1_ych2n")
+word = "COUDE"
+hint = "Articulation qui relie les os de l'avant-bras avec l'humérus du bras."
+grid_position = Vector2i(0, 7)
 
 [resource]
 script = ExtResource("2_8ud63")
-clues = Array[ExtResource("1_ych2n")]([SubResource("Resource_570op"), SubResource("Resource_rbyse"), SubResource("Resource_roqcp"), SubResource("Resource_tqc3l"), SubResource("Resource_rbngc"), SubResource("Resource_fb5sd"), SubResource("Resource_77jty"), SubResource("Resource_w0h2j"), SubResource("Resource_4ofmi"), SubResource("Resource_sj7pe"), SubResource("Resource_tas7x"), SubResource("Resource_f5ixq")])
+clues = Array[ExtResource("1_ych2n")]([SubResource("Resource_aje2l"), SubResource("Resource_47b3f"), SubResource("Resource_2v78k"), SubResource("Resource_v695k"), SubResource("Resource_8mdpr"), SubResource("Resource_7tphd"), SubResource("Resource_vbqt6"), SubResource("Resource_930rb")])
 school_year = "P4"
 title = "La locomotion"

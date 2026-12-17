@@ -4,7 +4,10 @@ extends RefCounted
 
 const MAX_ATTEMPTS := 100
 const MAX_GRID_COLUMNS := 12
+const MAX_GRID_ROWS := 12
 const COLUMN_OVERFLOW_PENALTY := 1000
+const ROW_OVERFLOW_PENALTY := 1000
+const LONGEST_DIMENSION_WEIGHT := 100
 
 static func regenerate(crossword_data: CrosswordData) -> void:
 	var placements := generate(crossword_data.clues)
@@ -99,7 +102,9 @@ static func _placements_bounds(placements: Array[CrosswordWordPlacement]) -> Rec
 
 static func _layout_score(bounds: Rect2i) -> int:
 	var column_overflow := maxi(0, bounds.size.x - MAX_GRID_COLUMNS)
-	return column_overflow * COLUMN_OVERFLOW_PENALTY + bounds.get_area()
+	var row_overflow := maxi(0, bounds.size.y - MAX_GRID_ROWS)
+	var longest_dimension := maxi(bounds.size.x, bounds.size.y)
+	return column_overflow * COLUMN_OVERFLOW_PENALTY + row_overflow * ROW_OVERFLOW_PENALTY + longest_dimension * LONGEST_DIMENSION_WEIGHT + bounds.get_area()
 
 static func _is_valid_placement(candidate: CrosswordWordPlacement, letters: Dictionary, same_direction_cells: Dictionary) -> bool:
 	var word := candidate.word_data.word

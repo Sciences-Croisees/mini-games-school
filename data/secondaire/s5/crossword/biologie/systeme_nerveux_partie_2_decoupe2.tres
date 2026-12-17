@@ -1,0 +1,61 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_8ixav"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cg5mh"]
+
+[sub_resource type="Resource" id="Resource_3zwo3"]
+script = ExtResource("1_8ixav")
+word = "TEMPORAL"
+hint = "Lobe du cerveau spécialisé dans l'audition."
+grid_position = Vector2i(7, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_spe69"]
+script = ExtResource("1_8ixav")
+word = "REPOS"
+hint = "Potentiel membranaire du neurone qui correspond à une valeur de -70 mV."
+grid_position = Vector2i(2, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_pozm9"]
+script = ExtResource("1_8ixav")
+word = "CERVELET"
+hint = "Partie du cerveau impliquée dans l'équilibre et le tonus musculaire."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_uq9gd"]
+script = ExtResource("1_8ixav")
+word = "CRANE"
+hint = "Ensemble de pièces osseuses qui protègent le cerveau."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_lnfa3"]
+script = ExtResource("1_8ixav")
+word = "ATP"
+hint = "Molécule énergétique de la cellule."
+grid_position = Vector2i(7, 10)
+
+[sub_resource type="Resource" id="Resource_eyjdl"]
+script = ExtResource("1_8ixav")
+word = "TEP"
+hint = "Acronyme de la tomographie par émission de positons."
+grid_position = Vector2i(9, 8)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_1ghdo"]
+script = ExtResource("1_8ixav")
+word = "SN"
+hint = "Terme qui simplifie le système nerveux."
+grid_position = Vector2i(2, 8)
+
+[sub_resource type="Resource" id="Resource_dy7bl"]
+script = ExtResource("1_8ixav")
+word = "ECT"
+hint = "Electro convulsivothérapie, traitement au cours duquel un courant électrique est envoyé au cerveau grâce à des électrodes placées au niveau de la tête."
+grid_position = Vector2i(7, 5)
+
+[resource]
+script = ExtResource("2_cg5mh")
+clues = Array[ExtResource("1_8ixav")]([SubResource("Resource_3zwo3"), SubResource("Resource_spe69"), SubResource("Resource_pozm9"), SubResource("Resource_uq9gd"), SubResource("Resource_lnfa3"), SubResource("Resource_eyjdl"), SubResource("Resource_1ghdo"), SubResource("Resource_dy7bl")])
+title = "Le système nerveux"

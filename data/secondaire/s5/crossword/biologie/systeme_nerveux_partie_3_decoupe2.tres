@@ -1,0 +1,47 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_ac0ta"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_qatvw"]
+
+[sub_resource type="Resource" id="Resource_izvnf"]
+script = ExtResource("1_ac0ta")
+word = "PARIETAL"
+hint = "Lobe du cerveau spécialisé dans la douleur."
+grid_position = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_0fe1z"]
+script = ExtResource("1_ac0ta")
+word = "DOUZE"
+hint = "Nombre de paires de nerfs crâniens."
+grid_position = Vector2i(5, 4)
+
+[sub_resource type="Resource" id="Resource_8er94"]
+script = ExtResource("1_ac0ta")
+word = "AXONE"
+hint = "Partie du neurone où le signal électrique se propage induisant parfois une inversion de charges."
+grid_position = Vector2i(6, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_tec5a"]
+script = ExtResource("1_ac0ta")
+word = "FER"
+hint = "Oligo-élément présent dans l’hémoglobine."
+grid_position = Vector2i(5, 6)
+
+[sub_resource type="Resource" id="Resource_ngwrx"]
+script = ExtResource("1_ac0ta")
+word = "SMT"
+hint = "Technique médicale qui consiste à stimuler le cerveau grâce à un champ magnétique."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_1yw7m"]
+script = ExtResource("1_ac0ta")
+word = "GSG"
+hint = "Correspond aux trois étapes chronologiques de l'interphase."
+grid_position = Vector2i(4, 0)
+
+[resource]
+script = ExtResource("2_qatvw")
+clues = Array[ExtResource("1_ac0ta")]([SubResource("Resource_izvnf"), SubResource("Resource_0fe1z"), SubResource("Resource_8er94"), SubResource("Resource_tec5a"), SubResource("Resource_ngwrx"), SubResource("Resource_1yw7m")])
+title = "Le système nerveux"

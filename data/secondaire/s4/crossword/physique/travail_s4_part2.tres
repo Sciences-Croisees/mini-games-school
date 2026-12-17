@@ -3,46 +3,48 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_iociy"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_kchkx"]
 
-[sub_resource type="Resource" id="Resource_x5gai"]
+[sub_resource type="Resource" id="Resource_dgtmv"]
 script = ExtResource("1_iociy")
 word = "CINETIQUE"
 hint = "Se dit d'une énergie liée au mouvement."
-grid_position = Vector2i(11, 3)
+grid_position = Vector2i(1, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_jgr3j"]
+[sub_resource type="Resource" id="Resource_77xx4"]
 script = ExtResource("1_iociy")
 word = "TRAVAIL"
 hint = "Energie fournie par une force lorsque son point d'application se déplace."
-grid_position = Vector2i(0, 9)
+grid_position = Vector2i(6, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_jixsh"]
+[sub_resource type="Resource" id="Resource_9ykgg"]
 script = ExtResource("1_iociy")
 word = "RESISTANT"
 hint = "Forme de travail négatif lorsque la force et le déplacement vont dans le sens opposé."
-grid_position = Vector2i(13, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 4)
 
-[sub_resource type="Resource" id="Resource_76mo3"]
+[sub_resource type="Resource" id="Resource_fs5y9"]
 script = ExtResource("1_iociy")
 word = "ACCELERATION"
 hint = "Correspond à la variation de la vitesse au cours du temps."
-grid_position = Vector2i(6, 6)
+grid_position = Vector2i(0, 1)
 
-[sub_resource type="Resource" id="Resource_0g5w4"]
+[sub_resource type="Resource" id="Resource_iz3m1"]
 script = ExtResource("1_iociy")
 word = "VITESSE"
 hint = "Rapport entre la distance parcourue et le temps."
-grid_position = Vector2i(10, 1)
+grid_position = Vector2i(3, 3)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_4dx7g"]
+[sub_resource type="Resource" id="Resource_6zm8j"]
 script = ExtResource("1_iociy")
 word = "MOTEUR"
 hint = "Forme de travail positif lorsque la force et le déplacement vont dans le même sens."
-grid_position = Vector2i(1, 5)
+grid_position = Vector2i(10, 0)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_kchkx")
-clues = Array[ExtResource("1_iociy")]([SubResource("Resource_x5gai"), SubResource("Resource_jgr3j"), SubResource("Resource_jixsh"), SubResource("Resource_76mo3"), SubResource("Resource_0g5w4"), SubResource("Resource_4dx7g")])
+clues = Array[ExtResource("1_iociy")]([SubResource("Resource_dgtmv"), SubResource("Resource_77xx4"), SubResource("Resource_9ykgg"), SubResource("Resource_fs5y9"), SubResource("Resource_iz3m1"), SubResource("Resource_6zm8j")])
 school_year = "S4"
 title = "Le travail"

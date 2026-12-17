@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_0123v"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_ugr45"]
+
+[sub_resource type="Resource" id="Resource_zn2dd"]
+script = ExtResource("1_0123v")
+word = "GRISE"
+hint = "Substance associée à la substance blanche dans le cerveau."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_wkm75"]
+script = ExtResource("1_0123v")
+word = "LEPRE"
+hint = "Maladie bactérienne chronique qui provoque des taches cutanées rouges sur la peau."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_aw6vn"]
+script = ExtResource("1_0123v")
+word = "AXONE"
+hint = "Partie du neurone où le signal électrique se propage induisant parfois une inversion de charges."
+grid_position = Vector2i(3, 7)
+
+[sub_resource type="Resource" id="Resource_v8vxu"]
+script = ExtResource("1_0123v")
+word = "ACTIF"
+hint = "Mode de transport d'éléments chimiques faisant intervenir de l'énergie."
+grid_position = Vector2i(3, 7)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_b0wfu"]
+script = ExtResource("1_0123v")
+word = "ANION"
+hint = "Elément chimique chargé négativement, comme le Cl-."
+grid_position = Vector2i(6, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_4dn5v"]
+script = ExtResource("1_0123v")
+word = "SIDA"
+hint = "Dernière stade provoqué par le VIH, aussi appelé syndrome d'immunodéficience acquis."
+grid_position = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_tvgbh"]
+script = ExtResource("1_0123v")
+word = "SMT"
+hint = "Technique médicale qui consiste à stimuler le cerveau grâce à un champ magnétique produit par une bobine."
+grid_position = Vector2i(1, 9)
+
+[resource]
+script = ExtResource("2_ugr45")
+clues = Array[ExtResource("1_0123v")]([SubResource("Resource_zn2dd"), SubResource("Resource_wkm75"), SubResource("Resource_aw6vn"), SubResource("Resource_v8vxu"), SubResource("Resource_b0wfu"), SubResource("Resource_4dn5v"), SubResource("Resource_tvgbh")])
+title = "Le système nerveux"

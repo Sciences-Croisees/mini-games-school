@@ -3,81 +3,59 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_35qcb"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_o00ry"]
 
-[sub_resource type="Resource" id="Resource_rcwr2"]
-script = ExtResource("1_35qcb")
-word = "MATIERE"
-hint = "Tout ce qui compose les corps qui nous entourent, tout ce qui a une masse et un volume."
-grid_position = Vector2i(8, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_7ru5q"]
-script = ExtResource("1_35qcb")
-word = "GAZ"
-hint = "Etat où la matière est complètement désorganisée, comme l'air."
-grid_position = Vector2i(9, 13)
-
-[sub_resource type="Resource" id="Resource_bjeek"]
-script = ExtResource("1_35qcb")
-word = "CONDENSATION"
-hint = "Phénomène physique de changement d'état de la matière d'un état gazeux à un état compact."
-grid_position = Vector2i(2, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_toxwl"]
-script = ExtResource("1_35qcb")
-word = "MER"
-hint = "L'eau des fleuves s'y jette."
-grid_position = Vector2i(8, 0)
-
-[sub_resource type="Resource" id="Resource_50j5p"]
-script = ExtResource("1_35qcb")
-word = "LIQUEFACTION"
-hint = "Changement d'état qui fait passer un corps de l'état gazeux à l'état liquide."
-grid_position = Vector2i(4, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_tk1sv"]
-script = ExtResource("1_35qcb")
-word = "SUBLIMATION"
-hint = "Passage de l'état solide à l'état gazeux de la matière."
-grid_position = Vector2i(6, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_6j865"]
-script = ExtResource("1_35qcb")
-word = "GELEE"
-hint = "Caractérise l'eau à l'état solide lorsqu'elle est glacée."
-grid_position = Vector2i(9, 13)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_4boq3"]
-script = ExtResource("1_35qcb")
-word = "FUSION"
-hint = "Passage de l'état solide vers l'état liquide."
-grid_position = Vector2i(12, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_y6jyi"]
+[sub_resource type="Resource" id="Resource_m7wcr"]
 script = ExtResource("1_35qcb")
 word = "PRECIPITATION"
 hint = "Terme qui caractérise toutes les formes de l'eau à l'état liquide ou solide provenant de l'atmosphère."
-grid_position = Vector2i(0, 6)
+grid_position = Vector2i(6, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_dxiud"]
+[sub_resource type="Resource" id="Resource_c9mt1"]
 script = ExtResource("1_35qcb")
-word = "LIQUIDE"
-hint = "Etat de la matière où les éléments sont faiblement liés, forme de fluide déformable."
-grid_position = Vector2i(3, 14)
+word = "LIQUEFACTION"
+hint = "Changement d'état qui fait passer un corps de l'état gazeux à l'état liquide."
+grid_position = Vector2i(12, 1)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_2kyft"]
+[sub_resource type="Resource" id="Resource_mupld"]
 script = ExtResource("1_35qcb")
 word = "REVERSIBLE"
 hint = "Caractérise une situation où il est possible de revenir à l'état initial, au départ."
-grid_position = Vector2i(10, 0)
+grid_position = Vector2i(0, 6)
+
+[sub_resource type="Resource" id="Resource_3sb9w"]
+script = ExtResource("1_35qcb")
+word = "LIQUIDE"
+hint = "Etat de la matière où les éléments sont faiblement liés, forme de fluide déformable."
+grid_position = Vector2i(2, 4)
+
+[sub_resource type="Resource" id="Resource_qln58"]
+script = ExtResource("1_35qcb")
+word = "GELEE"
+hint = "Caractérise l'eau à l'état solide lorsqu'elle est glacée."
+grid_position = Vector2i(9, 5)
 is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_qgg4s"]
+script = ExtResource("1_35qcb")
+word = "CONDENSATION"
+hint = "Phénomène physique de changement d'état de la matière d'un état gazeux à un état compact."
+grid_position = Vector2i(1, 12)
+
+[sub_resource type="Resource" id="Resource_si7go"]
+script = ExtResource("1_35qcb")
+word = "MATIERE"
+hint = "Tout ce qui compose les corps qui nous entourent, tout ce qui a une masse et un volume."
+grid_position = Vector2i(2, 2)
+
+[sub_resource type="Resource" id="Resource_mwbvg"]
+script = ExtResource("1_35qcb")
+word = "FUSION"
+hint = "Passage de l'état solide vers l'état liquide."
+grid_position = Vector2i(3, 10)
 
 [resource]
 script = ExtResource("2_o00ry")
-clues = Array[ExtResource("1_35qcb")]([SubResource("Resource_rcwr2"), SubResource("Resource_7ru5q"), SubResource("Resource_bjeek"), SubResource("Resource_toxwl"), SubResource("Resource_50j5p"), SubResource("Resource_tk1sv"), SubResource("Resource_6j865"), SubResource("Resource_4boq3"), SubResource("Resource_y6jyi"), SubResource("Resource_dxiud"), SubResource("Resource_2kyft")])
+clues = Array[ExtResource("1_35qcb")]([SubResource("Resource_m7wcr"), SubResource("Resource_c9mt1"), SubResource("Resource_mupld"), SubResource("Resource_3sb9w"), SubResource("Resource_qln58"), SubResource("Resource_qgg4s"), SubResource("Resource_si7go"), SubResource("Resource_mwbvg")])
 school_year = "P4"
 title = "Le cycle de l'eau"

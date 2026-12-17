@@ -3,104 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_e4igp"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_pf4gf"]
 
-[sub_resource type="Resource" id="Resource_tac6i"]
-script = ExtResource("1_e4igp")
-word = "MITOSE"
-hint = "Processus de division cellulaire permettant d'obtenir des cellules filles génétiquement identiques."
-grid_position = Vector2i(8, 2)
-
-[sub_resource type="Resource" id="Resource_qlft8"]
-script = ExtResource("1_e4igp")
-word = "RECOMBINES"
-hint = "Caractérise les individus qui sont différents des parents au niveau génétique."
-grid_position = Vector2i(18, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_b81xc"]
-script = ExtResource("1_e4igp")
-word = "ATP"
-hint = "Adénosine TriPhosphate."
-grid_position = Vector2i(13, 15)
-
-[sub_resource type="Resource" id="Resource_2if4m"]
-script = ExtResource("1_e4igp")
-word = "CARACTERE"
-hint = "Terme utilisé par Mendel avant la découverte des gènes."
-grid_position = Vector2i(16, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_fic3a"]
-script = ExtResource("1_e4igp")
-word = "DISJONCTION"
-hint = "Séparation des allèles au moment de la formation des gamètes."
-grid_position = Vector2i(12, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_v43kf"]
-script = ExtResource("1_e4igp")
-word = "VARIABILITE"
-hint = "Caractérise l'ensemble des différences entre les matériels génétiques des êtres vivants."
-grid_position = Vector2i(6, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_iykft"]
-script = ExtResource("1_e4igp")
-word = "MONOHYBRIDISME"
-hint = "L'étude de la transmission d’un caractère."
-grid_position = Vector2i(9, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_w17sc"]
-script = ExtResource("1_e4igp")
-word = "GRISE"
-hint = "Substance associée à la substance blanche dans le cerveau."
-grid_position = Vector2i(8, 12)
-
-[sub_resource type="Resource" id="Resource_a5fq4"]
-script = ExtResource("1_e4igp")
-word = "GENOTYPE"
-hint = "Information portée par le génome d'un organisme, différente du phénotype."
-grid_position = Vector2i(20, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_jkdln"]
-script = ExtResource("1_e4igp")
-word = "PUNNETT"
-hint = "Echiquier, diagramme qui permet de prédire le patrimoine génétique résultant d’un croisement entre parents."
-grid_position = Vector2i(5, 18)
-
-[sub_resource type="Resource" id="Resource_u7q3d"]
-script = ExtResource("1_e4igp")
-word = "ENJAMBEMENT"
-hint = "Autre terme utilisé pour les crossing-over, lorsque les chromatides s’entrecroisent et échangent des fragments."
-grid_position = Vector2i(14, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ufpoy"]
-script = ExtResource("1_e4igp")
-word = "HYBRIDE"
-hint = "Organisme issu du croisement de deux individus d'espèces différentes."
-grid_position = Vector2i(7, 0)
-
-[sub_resource type="Resource" id="Resource_2ib8d"]
-script = ExtResource("1_e4igp")
-word = "OGM"
-hint = "Organisme vivant dont le patrimoine génétique a été modifié par l'intervention humaine."
-grid_position = Vector2i(12, 9)
-
-[sub_resource type="Resource" id="Resource_swt54"]
-script = ExtResource("1_e4igp")
-word = "SAUVAGE"
-hint = "Phénotype que l'on caractérise comme étant le plus répandu."
-grid_position = Vector2i(0, 15)
-
-[sub_resource type="Resource" id="Resource_ehsbl"]
+[sub_resource type="Resource" id="Resource_tjw0b"]
 script = ExtResource("1_e4igp")
 word = "AUTOFECONDATION"
 hint = "Capacité de la plante à se reproduire seule de manière sexuée."
-grid_position = Vector2i(6, 6)
+grid_position = Vector2i(12, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ij2g0"]
+script = ExtResource("1_e4igp")
+word = "DISJONCTION"
+hint = "Séparation des allèles au moment de la formation des gamètes."
+grid_position = Vector2i(0, 9)
+
+[sub_resource type="Resource" id="Resource_5i1r3"]
+script = ExtResource("1_e4igp")
+word = "MONOHYBRIDISME"
+hint = "L'étude de la transmission d’un caractère."
+grid_position = Vector2i(1, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_7ux7d"]
+script = ExtResource("1_e4igp")
+word = "ENJAMBEMENT"
+hint = "Autre terme utilisé pour les crossing-over, lorsque les chromatides s’entrecroisent et échangent des fragments."
+grid_position = Vector2i(3, 14)
+
+[sub_resource type="Resource" id="Resource_peyed"]
+script = ExtResource("1_e4igp")
+word = "VARIABILITE"
+hint = "Caractérise l'ensemble des différences entre les matériels génétiques des êtres vivants."
+grid_position = Vector2i(3, 2)
+
+[sub_resource type="Resource" id="Resource_6lhl1"]
+script = ExtResource("1_e4igp")
+word = "OGM"
+hint = "Organisme vivant dont le patrimoine génétique a été modifié par l'intervention humaine."
+grid_position = Vector2i(9, 9)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_s5q0q"]
+script = ExtResource("1_e4igp")
+word = "RECOMBINES"
+hint = "Caractérise les individus qui sont différents des parents au niveau génétique."
+grid_position = Vector2i(5, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_czs70"]
+script = ExtResource("1_e4igp")
+word = "CARACTERE"
+hint = "Terme utilisé par Mendel avant la découverte des gènes."
+grid_position = Vector2i(7, 4)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_pf4gf")
+clues = Array[ExtResource("1_e4igp")]([SubResource("Resource_tjw0b"), SubResource("Resource_ij2g0"), SubResource("Resource_5i1r3"), SubResource("Resource_7ux7d"), SubResource("Resource_peyed"), SubResource("Resource_6lhl1"), SubResource("Resource_s5q0q"), SubResource("Resource_czs70")])
 title = "La génétique et l'évolution"
-clues = Array[ExtResource("1_e4igp")]([SubResource("Resource_tac6i"), SubResource("Resource_qlft8"), SubResource("Resource_b81xc"), SubResource("Resource_2if4m"), SubResource("Resource_fic3a"), SubResource("Resource_v43kf"), SubResource("Resource_iykft"), SubResource("Resource_w17sc"), SubResource("Resource_a5fq4"), SubResource("Resource_jkdln"), SubResource("Resource_u7q3d"), SubResource("Resource_ufpoy"), SubResource("Resource_2ib8d"), SubResource("Resource_swt54"), SubResource("Resource_ehsbl")])

@@ -3,86 +3,58 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_up4py"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_6v6v7"]
 
-[sub_resource type="Resource" id="Resource_h2avq"]
-script = ExtResource("1_up4py")
-word = "ACIDE"
-hint = "Se dit d'une substance chimique capable de donner des protons, comme l'acide phosphorique."
-grid_position = Vector2i(8, 13)
-
-[sub_resource type="Resource" id="Resource_sn28a"]
-script = ExtResource("1_up4py")
-word = "PICTOGRAMME"
-hint = "Elément visuel, figuratif, qui peut représenter une notion, un concept ou une idée de manière graphique."
-grid_position = Vector2i(8, 6)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_6oufm"]
-script = ExtResource("1_up4py")
-word = "COOLING"
-hint = "Technique de refroidissement qui consiste à faire couler de l'eau à 10-20 °C sur la brûlure pendant au moins 15 minutes."
-grid_position = Vector2i(14, 2)
-
-[sub_resource type="Resource" id="Resource_wjhpn"]
-script = ExtResource("1_up4py")
-word = "ACTIVATION"
-hint = "Se dit d'une énergie nécessaire pour surmonter la barrière énergétique entre les réactifs et les produits d'une réaction."
-grid_position = Vector2i(14, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_316hu"]
-script = ExtResource("1_up4py")
-word = "PONDERER"
-hint = "Méthode en chimie qui consiste à équilibrer des équations entre les réactifs et les produits."
-grid_position = Vector2i(4, 16)
-
-[sub_resource type="Resource" id="Resource_nqvax"]
-script = ExtResource("1_up4py")
-word = "COMBUSTION"
-hint = "Réaction de chaleur obtenue avec le mélange d'un combustible (gaz) et d'un comburant (dioxygène)."
-grid_position = Vector2i(16, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_blm3n"]
-script = ExtResource("1_up4py")
-word = "COEFFICIENT"
-hint = "Nombre que l'on indique devant une substance chimique dans une équation pour l'équilibrer."
-grid_position = Vector2i(11, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_duk5f"]
+[sub_resource type="Resource" id="Resource_pfodx"]
 script = ExtResource("1_up4py")
 word = "TRANSFORMATION"
 hint = "Opération par laquelle il y a du changement."
-grid_position = Vector2i(8, 9)
-
-[sub_resource type="Resource" id="Resource_n2rq1"]
-script = ExtResource("1_up4py")
-word = "CORROSION"
-hint = "Oxydation, altération d'un matériau par réaction chimique avec un oxydant."
-grid_position = Vector2i(20, 8)
+grid_position = Vector2i(9, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_2axnx"]
+[sub_resource type="Resource" id="Resource_khm6w"]
+script = ExtResource("1_up4py")
+word = "PICTOGRAMME"
+hint = "Elément visuel, figuratif, qui peut représenter une notion, un concept ou une idée de manière graphique."
+grid_position = Vector2i(2, 9)
+
+[sub_resource type="Resource" id="Resource_zrzog"]
+script = ExtResource("1_up4py")
+word = "COEFFICIENT"
+hint = "Nombre que l'on indique devant une substance chimique dans une équation pour l'équilibrer."
+grid_position = Vector2i(0, 3)
+
+[sub_resource type="Resource" id="Resource_7vj05"]
+script = ExtResource("1_up4py")
+word = "ACTIVATION"
+hint = "Se dit d'une énergie nécessaire pour surmonter la barrière énergétique entre les réactifs et les produits d'une réaction."
+grid_position = Vector2i(0, 13)
+
+[sub_resource type="Resource" id="Resource_j0cid"]
+script = ExtResource("1_up4py")
+word = "COMBUSTION"
+hint = "Réaction de chaleur obtenue avec le mélange d'un combustible (gaz) et d'un comburant (dioxygène)."
+grid_position = Vector2i(2, 11)
+
+[sub_resource type="Resource" id="Resource_keaem"]
 script = ExtResource("1_up4py")
 word = "ETIQUETAGE"
 hint = "Ensemble d'informations qui figurent sur une substance chimique afin de l'identifier et de la classer."
-grid_position = Vector2i(18, 8)
+grid_position = Vector2i(12, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_r5h57"]
+[sub_resource type="Resource" id="Resource_4t9wz"]
 script = ExtResource("1_up4py")
 word = "LAVOISIER"
 hint = "Célèbre chimiste français qui a proposé la théorie de la conservation de la matière."
-grid_position = Vector2i(0, 12)
+grid_position = Vector2i(1, 1)
 
-[sub_resource type="Resource" id="Resource_uwjpr"]
+[sub_resource type="Resource" id="Resource_qyooy"]
 script = ExtResource("1_up4py")
-word = "BASE"
-hint = "Se dit d'une substance chimique capable de prendre, d'accepter des protons, comme la soude caustique."
-grid_position = Vector2i(8, 2)
+word = "PONDERER"
+hint = "Méthode en chimie qui consiste à équilibrer des équations entre les réactifs et les produits."
+grid_position = Vector2i(2, 7)
 
 [resource]
 script = ExtResource("2_6v6v7")
-clues = Array[ExtResource("1_up4py")]([SubResource("Resource_h2avq"), SubResource("Resource_sn28a"), SubResource("Resource_6oufm"), SubResource("Resource_wjhpn"), SubResource("Resource_316hu"), SubResource("Resource_nqvax"), SubResource("Resource_blm3n"), SubResource("Resource_duk5f"), SubResource("Resource_n2rq1"), SubResource("Resource_2axnx"), SubResource("Resource_r5h57"), SubResource("Resource_uwjpr")])
+clues = Array[ExtResource("1_up4py")]([SubResource("Resource_pfodx"), SubResource("Resource_khm6w"), SubResource("Resource_zrzog"), SubResource("Resource_7vj05"), SubResource("Resource_j0cid"), SubResource("Resource_keaem"), SubResource("Resource_4t9wz"), SubResource("Resource_qyooy")])
 school_year = "S3"
 title = "Les transformations chimiques"

@@ -3,33 +3,27 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_fk0m0"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_fopgh"]
 
-[sub_resource type="Resource" id="Resource_7ves6"]
+[sub_resource type="Resource" id="Resource_380og"]
 script = ExtResource("1_fk0m0")
 word = "SE"
 hint = "Symbole chimique du sélénium."
 grid_position = Vector2i(5, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_0sx53"]
+[sub_resource type="Resource" id="Resource_ckw3x"]
 script = ExtResource("1_fk0m0")
 word = "ATOME"
 hint = "Plus petit élément chimique que l'on ne peut pas diviser, particule qui compose la molécule."
 grid_position = Vector2i(1, 1)
 
-[sub_resource type="Resource" id="Resource_w1n23"]
-script = ExtResource("1_fk0m0")
-word = "ZINC"
-hint = "Elément chimique dont le symbole est Zn."
-grid_position = Vector2i(1, 5)
-
-[sub_resource type="Resource" id="Resource_k4ar4"]
+[sub_resource type="Resource" id="Resource_pcbxn"]
 script = ExtResource("1_fk0m0")
 word = "AIR"
 hint = "Mélange de gaz contenant de l'azote, oxygène et hélium."
 grid_position = Vector2i(1, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_21egj"]
+[sub_resource type="Resource" id="Resource_5rn1r"]
 script = ExtResource("1_fk0m0")
 word = "LI"
 hint = "Symbole chimique du lithium."
@@ -37,6 +31,6 @@ grid_position = Vector2i(0, 2)
 
 [resource]
 script = ExtResource("2_fopgh")
-clues = Array[ExtResource("1_fk0m0")]([SubResource("Resource_7ves6"), SubResource("Resource_0sx53"), SubResource("Resource_w1n23"), SubResource("Resource_k4ar4"), SubResource("Resource_21egj")])
+clues = Array[ExtResource("1_fk0m0")]([SubResource("Resource_380og"), SubResource("Resource_ckw3x"), SubResource("Resource_pcbxn"), SubResource("Resource_5rn1r")])
 school_year = "S2"
 title = "Atomes et molécules"

@@ -3,104 +3,53 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_jeo1n"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_u31ds"]
 
-[sub_resource type="Resource" id="Resource_slgal"]
-script = ExtResource("1_jeo1n")
-word = "EMBRYON"
-hint = "On utilise ce terme jusqu'à 10 semaines de grossesse."
-grid_position = Vector2i(13, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_e5npy"]
-script = ExtResource("1_jeo1n")
-word = "PROSTATES"
-hint = "Glandes qui produisent le sperme."
-grid_position = Vector2i(9, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_2yvkx"]
+[sub_resource type="Resource" id="Resource_qiq4e"]
 script = ExtResource("1_jeo1n")
 word = "GAMETOGENESE"
 hint = "Différenciation des cellules reproductrices ou gamètes."
-grid_position = Vector2i(2, 7)
+grid_position = Vector2i(2, 11)
 
-[sub_resource type="Resource" id="Resource_5ixjt"]
-script = ExtResource("1_jeo1n")
-word = "PMA"
-hint = "Procréation médicalement assistée."
-grid_position = Vector2i(9, 0)
-
-[sub_resource type="Resource" id="Resource_k3ima"]
-script = ExtResource("1_jeo1n")
-word = "MENOPAUSE"
-hint = "Période d'arrêt définitif des menstruations chez la femme."
-grid_position = Vector2i(11, 6)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_jbjv5"]
+[sub_resource type="Resource" id="Resource_eugix"]
 script = ExtResource("1_jeo1n")
 word = "REPRODUCTION"
 hint = "Processus qui permet la production de nouveaux organismes, de descendants."
-grid_position = Vector2i(5, 6)
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_hu57s"]
+script = ExtResource("1_jeo1n")
+word = "PROSTATES"
+hint = "Glandes qui produisent le sperme."
+grid_position = Vector2i(8, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_043qm"]
+[sub_resource type="Resource" id="Resource_n8eur"]
 script = ExtResource("1_jeo1n")
 word = "TESTOSTERONE"
 hint = "Hormone stéroïdienne sécrétée par les testicules, qui stimule le développement des organes génitaux et des caractères sexuels secondaires."
-grid_position = Vector2i(7, 3)
+grid_position = Vector2i(13, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_7278x"]
+[sub_resource type="Resource" id="Resource_mzemg"]
 script = ExtResource("1_jeo1n")
-word = "FECONDATION"
-hint = "Fusion entre l'ovocyte mature et le spermatozoïde."
-grid_position = Vector2i(3, 1)
+word = "MENOPAUSE"
+hint = "Période d'arrêt définitif des menstruations chez la femme."
+grid_position = Vector2i(4, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_0i7ek"]
-script = ExtResource("1_jeo1n")
-word = "OVOCYTE"
-hint = "Gamète femelle, cellule reproductrice de la femme."
-grid_position = Vector2i(5, 16)
-
-[sub_resource type="Resource" id="Resource_nkqvu"]
+[sub_resource type="Resource" id="Resource_iukw2"]
 script = ExtResource("1_jeo1n")
 word = "TUBES"
 hint = "Canaux très fins et très longs pelotonnés les uns contre les autres localisés dans les testicules."
-grid_position = Vector2i(9, 4)
-
-[sub_resource type="Resource" id="Resource_eletu"]
-script = ExtResource("1_jeo1n")
-word = "FSH"
-hint = "Hormone folliculo-stimulante qui a pour fonction de stimuler les ovaires à produire des ovocytes et les testicules à produire des spermatozoïdes."
-grid_position = Vector2i(13, 3)
+grid_position = Vector2i(1, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_vrxqk"]
-script = ExtResource("1_jeo1n")
-word = "TEP"
-hint = "Méthode d'imagerie nucléaire permettant d'étudier le fonctionnement d'un organe."
-grid_position = Vector2i(9, 10)
-
-[sub_resource type="Resource" id="Resource_rl54p"]
-script = ExtResource("1_jeo1n")
-word = "MET"
-hint = "Technique de microscopie basée sur un faisceau d'électrons."
-grid_position = Vector2i(3, 14)
-
-[sub_resource type="Resource" id="Resource_irck6"]
+[sub_resource type="Resource" id="Resource_u73ww"]
 script = ExtResource("1_jeo1n")
 word = "OVULE"
 hint = "Equivalent de l'œuf fécondé, cellule reproductrice après la fécondation."
-grid_position = Vector2i(3, 4)
-
-[sub_resource type="Resource" id="Resource_o3x2s"]
-script = ExtResource("1_jeo1n")
-word = "PUBERTE"
-hint = "Moment de bouleversements physiologiques et psychologiques chez l'adolescent."
-grid_position = Vector2i(0, 2)
+grid_position = Vector2i(0, 9)
 
 [resource]
 script = ExtResource("2_u31ds")
+clues = Array[ExtResource("1_jeo1n")]([SubResource("Resource_qiq4e"), SubResource("Resource_eugix"), SubResource("Resource_hu57s"), SubResource("Resource_n8eur"), SubResource("Resource_mzemg"), SubResource("Resource_iukw2"), SubResource("Resource_u73ww")])
 title = "La reproduction humaine"
-clues = Array[ExtResource("1_jeo1n")]([SubResource("Resource_slgal"), SubResource("Resource_e5npy"), SubResource("Resource_2yvkx"), SubResource("Resource_5ixjt"), SubResource("Resource_k3ima"), SubResource("Resource_jbjv5"), SubResource("Resource_043qm"), SubResource("Resource_7278x"), SubResource("Resource_0i7ek"), SubResource("Resource_nkqvu"), SubResource("Resource_eletu"), SubResource("Resource_vrxqk"), SubResource("Resource_rl54p"), SubResource("Resource_irck6"), SubResource("Resource_o3x2s")])

@@ -3,34 +3,34 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_pgrbn"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_eo0hx"]
 
-[sub_resource type="Resource" id="Resource_bahb6"]
+[sub_resource type="Resource" id="Resource_5obol"]
 script = ExtResource("1_pgrbn")
 word = "OBJET"
 hint = "Caractérise tout élément qui n'est pas vivant, qui peut être naturel ou artificiel."
 grid_position = Vector2i(0, 4)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_84ulb"]
+[sub_resource type="Resource" id="Resource_gr3fu"]
 script = ExtResource("1_pgrbn")
 word = "EAU"
 hint = "Liquide naturel le plus répandu sur la surface de la Terre."
 grid_position = Vector2i(0, 7)
 
-[sub_resource type="Resource" id="Resource_2d8jm"]
-script = ExtResource("1_pgrbn")
-word = "LAC"
-hint = "Milieu de vie aquatique contenant une grande quantité d'eau et que l'on retrouve à certains lieux, comme à L'Eau d'Heure."
-grid_position = Vector2i(0, 11)
-
-[sub_resource type="Resource" id="Resource_pcici"]
+[sub_resource type="Resource" id="Resource_yeefm"]
 script = ExtResource("1_pgrbn")
 word = "NOURRITURE"
 hint = "Terme scientifique qui désigne l'aliment."
 grid_position = Vector2i(2, 0)
 is_horizontal = false
 
+[sub_resource type="Resource" id="Resource_giyyi"]
+script = ExtResource("1_pgrbn")
+word = "POULE"
+hint = "Oiseau domestiqué pour obtenir des œufs que l'on peut manger en omelette ou sur le plat."
+grid_position = Vector2i(0, 2)
+
 [resource]
 script = ExtResource("2_eo0hx")
-clues = Array[ExtResource("1_pgrbn")]([SubResource("Resource_bahb6"), SubResource("Resource_84ulb"), SubResource("Resource_2d8jm"), SubResource("Resource_pcici")])
+clues = Array[ExtResource("1_pgrbn")]([SubResource("Resource_5obol"), SubResource("Resource_gr3fu"), SubResource("Resource_yeefm"), SubResource("Resource_giyyi")])
 school_year = "P1"
 title = "Les animaux et leurs milieux"
