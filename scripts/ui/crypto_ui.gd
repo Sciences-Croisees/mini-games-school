@@ -19,7 +19,6 @@ const NO_SELECTION := -1
 const THEME_SLOT: Theme = preload("res://content/theme/mini_games/crypto/theme_crypto.tres")
 
 @export var flow_container: FlowContainer
-@export var hint_label: Label
 @export var fix_errors_button: Button
 @export var validate_button: Button
 @export var keyboard: VirtualKeyboardUI
@@ -52,7 +51,6 @@ func _load_puzzle() -> void:
 	_update_fix_errors_button()
 	validate_button.hide()
 	_puzzle = CryptoMasker.mask(_crypto_data.phrases[_puzzle_index], _crypto_data.hidden_letter_ratio)
-	hint_label.text = _puzzle.phrase_data.hint
 	var solution := _puzzle.solution()
 	var word_box: HBoxContainer = null
 	for character_index in solution.length():
