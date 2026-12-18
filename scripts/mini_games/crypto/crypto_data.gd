@@ -1,4 +1,3 @@
-@tool
 class_name CryptoData
 extends MiniGameData
 
