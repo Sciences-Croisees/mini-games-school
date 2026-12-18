@@ -47,7 +47,7 @@ correct_choice_index = 1
 [sub_resource type="Resource" id="Resource_cfaew"]
 script = ExtResource("1_a8h23")
 question = "De quoi est formé le SN autonome ?"
-choices = Array[String](["Du cerveau et du cervelet.", "Des nerfs moteurs et sensitifs.", "Des deux systèmes sympathiques.", "Du tronc cérébral."])
+choices = Array[String](["Du cerveau et du cervelet.", "Des nerfs moteurs et sensitifs.", "Des systèmes sympathique et parasympathique.", "Du tronc cérébral."])
 correct_choice_index = 2
 
 [sub_resource type="Resource" id="Resource_npme1"]

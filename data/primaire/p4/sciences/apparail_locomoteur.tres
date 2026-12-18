@@ -11,7 +11,7 @@ correct_choice_index = 1
 
 [sub_resource type="Resource" id="q_4_ube9xc"]
 script = ExtResource("quiz_q_4_b1s19")
-question = "Comment appelle-t-on les muscles qui travaillent ensemble ?"
+question = "Comment appelle-t-on les muscles qui travaillent en opposition ?"
 choices = Array[String](["Des muscles antagonistes.", "Des muscles solitaires.", "Des muscles inutiles.", "Des os."])
 correct_choice_index = 0
 

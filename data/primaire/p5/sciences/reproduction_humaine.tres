@@ -48,7 +48,7 @@ correct_choice_index = 1
 [sub_resource type="Resource" id="q_5_4h296r"]
 script = ExtResource("quiz_q_5_jq5bq")
 question = "Comment se nomme la cellule issue de la fécondation ?"
-choices = Array[String](["Spermatozoïde.", "Ovule.", "Ovocyte.", "Pollen."])
+choices = Array[String](["Spermatozoïde.", "Zygote.", "Ovocyte.", "Pollen."])
 correct_choice_index = 1
 
 [resource]

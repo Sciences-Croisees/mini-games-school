@@ -5,7 +5,7 @@
 
 [sub_resource type="Resource" id="Resource_02nfo"]
 script = ExtResource("1_k5b4q")
-text = "La puberté marque l'acquisition de la puberté et de la fertilité."
+text = "La puberté marque l'apparition des caractères sexuels secondaires et l'acquisition de la fertilité."
 
 [sub_resource type="Resource" id="Resource_fj473"]
 script = ExtResource("1_k5b4q")

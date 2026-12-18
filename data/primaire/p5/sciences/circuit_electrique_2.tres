@@ -47,7 +47,7 @@ correct_choice_index = 2
 
 [sub_resource type="Resource" id="q_5_7nogn1"]
 script = ExtResource("quiz_q_5_d9g97")
-question = "Quelle option montre un circuit fermé ?"
+question = "Quelle description correspond à un circuit fermé ?"
 choices = Array[String](["Circuit fermé avec ampoule allumée.", "Circuit ouvert avec ampoule éteinte.", "Une pile seule.", "Un fil coupé."])
 correct_choice_index = 0
 
