@@ -21,7 +21,7 @@ text = "Les acides et les hydroxydes caractérisent les solutions ioniques."
 
 [resource]
 script = ExtResource("2_4jcl7")
-hidden_letter_ratio = 0.05
+hidden_letter_ratio = 0.12
 phrases = Array[ExtResource("1_wfnc8")]([SubResource("Resource_2ma66"), SubResource("Resource_xodp5"), SubResource("Resource_gng46"), SubResource("Resource_dmr7u")])
 school_year = "S4"
 title = "Les réactions chimiques"

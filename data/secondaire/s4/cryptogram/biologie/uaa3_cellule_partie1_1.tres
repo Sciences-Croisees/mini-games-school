@@ -21,7 +21,7 @@ text = "La structure tridimensionnelle active la protéine."
 
 [resource]
 script = ExtResource("2_melpv")
-hidden_letter_ratio = 0.05
+hidden_letter_ratio = 0.17
 phrases = Array[ExtResource("1_mer2w")]([SubResource("Resource_cnw2c"), SubResource("Resource_i2s7w"), SubResource("Resource_xny73"), SubResource("Resource_i3ohy")])
 school_year = "S4"
 title = "La cellule"

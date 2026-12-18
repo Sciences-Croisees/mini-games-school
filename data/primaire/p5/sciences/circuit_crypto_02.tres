@@ -21,7 +21,7 @@ text = "Dans un circuit en série, le courant suit un seul chemin."
 
 [resource]
 script = ExtResource("2_0obgs")
-hidden_letter_ratio = 0.15
+hidden_letter_ratio = 0.1
 phrases = Array[ExtResource("1_k5tvw")]([SubResource("Resource_4hlnj"), SubResource("Resource_eemni"), SubResource("Resource_iffvl"), SubResource("Resource_rtbaa")])
 school_year = "P5"
 title = "Les circuits électriques"

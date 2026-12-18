@@ -21,7 +21,7 @@ text = "Protéger la nature préserve la biodiversité."
 
 [resource]
 script = ExtResource("2_1xkfw")
-hidden_letter_ratio = 0.17
+hidden_letter_ratio = 0.15
 phrases = Array[ExtResource("1_2rukl")]([SubResource("Resource_fi3qm"), SubResource("Resource_rgo38"), SubResource("Resource_ky750"), SubResource("Resource_pquvo")])
 school_year = "S1"
 title = "Les écosystèmes"

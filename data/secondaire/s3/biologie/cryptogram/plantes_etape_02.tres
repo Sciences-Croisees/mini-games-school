@@ -17,7 +17,7 @@ text = "La plante absorbe du dioxyde de carbone et rejette du dioxygène."
 
 [resource]
 script = ExtResource("2_qluw4")
-hidden_letter_ratio = 0.13
+hidden_letter_ratio = 0.16
 phrases = Array[ExtResource("1_gmjnl")]([SubResource("Resource_8bwma"), SubResource("Resource_domh2"), SubResource("Resource_8lmjx")])
 school_year = "S3"
 title = "La nutrition des plantes"

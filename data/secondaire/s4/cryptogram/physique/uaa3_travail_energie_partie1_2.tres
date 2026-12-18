@@ -21,7 +21,7 @@ text = "Les machines simples facilitent l'exécution d'un travail mécanique."
 
 [resource]
 script = ExtResource("2_oapf2")
-hidden_letter_ratio = 0.05
+hidden_letter_ratio = 0.13
 phrases = Array[ExtResource("1_nyo4a")]([SubResource("Resource_rafx6"), SubResource("Resource_tcrqe"), SubResource("Resource_lyvdi"), SubResource("Resource_3oecl")])
 school_year = "S4"
 title = "Travail et énergie"
