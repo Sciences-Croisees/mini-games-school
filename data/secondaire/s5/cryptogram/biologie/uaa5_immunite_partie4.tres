@@ -37,5 +37,6 @@ text = "L'abus d'antibiotiques favorise les résistances bactériennes."
 
 [resource]
 script = ExtResource("2_wwldx")
+title = "L'immunité"
 hidden_letter_ratio = 0.05
 phrases = Array[ExtResource("1_guh0k")]([SubResource("Resource_w53ex"), SubResource("Resource_uol6k"), SubResource("Resource_stm62"), SubResource("Resource_tdeip"), SubResource("Resource_pqmbo"), SubResource("Resource_76ltp"), SubResource("Resource_r3krm"), SubResource("Resource_58n8r")])

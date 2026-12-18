@@ -83,4 +83,5 @@ grid_position = Vector2i(2, 19)
 
 [resource]
 script = ExtResource("2_cfq0j")
+title = "Les ondes et oscillations"
 clues = Array[ExtResource("1_vvsm5")]([SubResource("Resource_h3onh"), SubResource("Resource_on6t1"), SubResource("Resource_3j4eu"), SubResource("Resource_auhuv"), SubResource("Resource_nh58a"), SubResource("Resource_6jwb8"), SubResource("Resource_3xsyj"), SubResource("Resource_leq7n"), SubResource("Resource_wppsm"), SubResource("Resource_0yy7p"), SubResource("Resource_xlijv"), SubResource("Resource_uv0e3")])

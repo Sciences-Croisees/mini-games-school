@@ -96,4 +96,5 @@ correct_choice_index = 3
 
 [resource]
 script = ExtResource("2_g6h8n")
+title = "L'immunité"
 questions = Array[ExtResource("1_pw847")]([SubResource("Resource_g62o2"), SubResource("Resource_oc5bu"), SubResource("Resource_wq7nf"), SubResource("Resource_fs4gt"), SubResource("Resource_gg7d1"), SubResource("Resource_82ui8"), SubResource("Resource_u1yd3"), SubResource("Resource_fvf31"), SubResource("Resource_lham6"), SubResource("Resource_fxg0g"), SubResource("Resource_06ya1"), SubResource("Resource_osyqq"), SubResource("Resource_vfetr"), SubResource("Resource_ahbcd"), SubResource("Resource_odl1a"), SubResource("Resource_p78kg")])

@@ -63,4 +63,5 @@ choices = Array[String](["1.", "2.", "3.", "5."])
 
 [resource]
 script = ExtResource("2_nmbe5")
+title = "La chimie organique"
 questions = Array[ExtResource("1_cu2hy")]([SubResource("Resource_sgn27"), SubResource("Resource_2vqdk"), SubResource("Resource_jukh4"), SubResource("Resource_umrhi"), SubResource("Resource_x3w3m"), SubResource("Resource_cq3lo"), SubResource("Resource_6of48"), SubResource("Resource_1ijiy"), SubResource("Resource_8gsyb"), SubResource("Resource_3vj2q")])

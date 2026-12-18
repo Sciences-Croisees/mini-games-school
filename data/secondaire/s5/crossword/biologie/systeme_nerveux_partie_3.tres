@@ -102,4 +102,5 @@ grid_position = Vector2i(8, 5)
 
 [resource]
 script = ExtResource("2_qatvw")
+title = "Le système nerveux"
 clues = Array[ExtResource("1_ac0ta")]([SubResource("Resource_sv1bp"), SubResource("Resource_0qnb6"), SubResource("Resource_wujas"), SubResource("Resource_1phhc"), SubResource("Resource_chcwb"), SubResource("Resource_3nxjw"), SubResource("Resource_h8x58"), SubResource("Resource_p0rnj"), SubResource("Resource_562dh"), SubResource("Resource_p0uua"), SubResource("Resource_uex77"), SubResource("Resource_iqge1"), SubResource("Resource_pvcnd"), SubResource("Resource_uk5ol"), SubResource("Resource_wo8if")])
