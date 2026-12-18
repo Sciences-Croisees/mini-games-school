@@ -56,4 +56,5 @@ grid_position = Vector2i(3, 5)
 
 [resource]
 script = ExtResource("2_cw")
+title = "L'immunité"
 clues = Array[ExtResource("1_word")]([SubResource("Resource_ehxix"), SubResource("Resource_cwain"), SubResource("Resource_eiejw"), SubResource("Resource_qllgm"), SubResource("Resource_1u4ng"), SubResource("Resource_an2ze"), SubResource("Resource_dphpx"), SubResource("Resource_5igyg")])

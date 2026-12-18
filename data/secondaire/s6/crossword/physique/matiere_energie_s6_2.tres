@@ -78,4 +78,5 @@ is_horizontal = false
 
 [resource]
 script = ExtResource("2_ug8d5")
+title = "La matière et l'énergie"
 clues = Array[ExtResource("1_cgn3r")]([SubResource("Resource_a3wf3"), SubResource("Resource_cqbr1"), SubResource("Resource_1hr3c"), SubResource("Resource_eg83f"), SubResource("Resource_5gnpj"), SubResource("Resource_6a7ll"), SubResource("Resource_vwsyh"), SubResource("Resource_vl2ag"), SubResource("Resource_2vfe8"), SubResource("Resource_i4nm0"), SubResource("Resource_lwn1f")])

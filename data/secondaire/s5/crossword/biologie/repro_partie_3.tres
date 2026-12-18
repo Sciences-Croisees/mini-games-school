@@ -56,4 +56,5 @@ is_horizontal = false
 
 [resource]
 script = ExtResource("2_cw")
+title = "La reproduction humaine"
 clues = Array[ExtResource("1_word")]([SubResource("Resource_wgccy"), SubResource("Resource_sksed"), SubResource("Resource_uayv0"), SubResource("Resource_pdgh5"), SubResource("Resource_m4vv5"), SubResource("Resource_4ajel"), SubResource("Resource_3c6fw"), SubResource("Resource_h8ndm")])

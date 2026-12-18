@@ -57,4 +57,5 @@ is_horizontal = false
 
 [resource]
 script = ExtResource("2_cw")
+title = "Les réactions de transfert"
 clues = Array[ExtResource("1_word")]([SubResource("Resource_gx30w"), SubResource("Resource_zidu8"), SubResource("Resource_bq5d3"), SubResource("Resource_lftdo"), SubResource("Resource_59zee"), SubResource("Resource_4k1at"), SubResource("Resource_ewagn"), SubResource("Resource_lahvd")])

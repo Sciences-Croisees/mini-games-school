@@ -57,4 +57,5 @@ is_horizontal = false
 
 [resource]
 script = ExtResource("2_cw")
+title = "La chimie organique"
 clues = Array[ExtResource("1_word")]([SubResource("Resource_4xcs0"), SubResource("Resource_61chi"), SubResource("Resource_ny29m"), SubResource("Resource_bss2r"), SubResource("Resource_velm7"), SubResource("Resource_1r9ap"), SubResource("Resource_sjods"), SubResource("Resource_sdixh")])

@@ -57,4 +57,5 @@ grid_position = Vector2i(0, 3)
 
 [resource]
 script = ExtResource("2_cw")
+title = "Les forces et les mouvements"
 clues = Array[ExtResource("1_word")]([SubResource("Resource_g4bbj"), SubResource("Resource_98jxn"), SubResource("Resource_6xq00"), SubResource("Resource_hitmi"), SubResource("Resource_nnq1l"), SubResource("Resource_et35f"), SubResource("Resource_r5e49"), SubResource("Resource_0f1oz")])

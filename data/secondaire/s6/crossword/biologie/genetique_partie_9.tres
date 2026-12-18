@@ -58,4 +58,5 @@ is_horizontal = false
 
 [resource]
 script = ExtResource("2_cw")
+title = "La génétique et l'évolution"
 clues = Array[ExtResource("1_word")]([SubResource("Resource_zv2aj"), SubResource("Resource_ueppw"), SubResource("Resource_bhspt"), SubResource("Resource_swz2g"), SubResource("Resource_4m8zb"), SubResource("Resource_hwpgh"), SubResource("Resource_ugaeo"), SubResource("Resource_kbxfz")])

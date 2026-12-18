@@ -58,4 +58,5 @@ grid_position = Vector2i(1, 3)
 
 [resource]
 script = ExtResource("2_cw")
+title = "La reproduction humaine"
 clues = Array[ExtResource("1_word")]([SubResource("Resource_vwyg1"), SubResource("Resource_j99t0"), SubResource("Resource_k5199"), SubResource("Resource_ba3x2"), SubResource("Resource_2x6o7"), SubResource("Resource_fq2i7"), SubResource("Resource_omswu"), SubResource("Resource_6n0da")])

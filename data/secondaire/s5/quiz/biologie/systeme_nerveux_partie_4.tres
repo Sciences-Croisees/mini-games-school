@@ -92,4 +92,5 @@ correct_choice_index = 2
 
 [resource]
 script = ExtResource("2_vaqw1")
+title = "Le système nerveux"
 questions = Array[ExtResource("1_vabrr")]([SubResource("Resource_bfs1m"), SubResource("Resource_y8bw6"), SubResource("Resource_gr2md"), SubResource("Resource_47slu"), SubResource("Resource_g5lei"), SubResource("Resource_jxd0l"), SubResource("Resource_xuk8w"), SubResource("Resource_p1ghx"), SubResource("Resource_j6sxn"), SubResource("Resource_v2tol"), SubResource("Resource_1ax7p"), SubResource("Resource_e52g4"), SubResource("Resource_gbnuo"), SubResource("Resource_p772c"), SubResource("Resource_8xpqk")])

@@ -85,4 +85,5 @@ choices = Array[String](["L’objet est en équilibre.", "L’objet accélère f
 
 [resource]
 script = ExtResource("2_e7nke")
+title = "Les forces et les mouvements"
 questions = Array[ExtResource("1_cjx8r")]([SubResource("Resource_7ireb"), SubResource("Resource_qtqje"), SubResource("Resource_8yetm"), SubResource("Resource_dct7c"), SubResource("Resource_sny7m"), SubResource("Resource_e15w6"), SubResource("Resource_j2jv1"), SubResource("Resource_n1ngk"), SubResource("Resource_d2bi3"), SubResource("Resource_pv41v"), SubResource("Resource_nxy1y"), SubResource("Resource_4ntr4"), SubResource("Resource_82g6y"), SubResource("Resource_h6oxk")])

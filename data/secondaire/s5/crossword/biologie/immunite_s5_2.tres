@@ -57,4 +57,5 @@ is_horizontal = false
 
 [resource]
 script = ExtResource("2_cw")
+title = "L'immunité"
 clues = Array[ExtResource("1_word")]([SubResource("Resource_5es0j"), SubResource("Resource_qqvy4"), SubResource("Resource_8wdqn"), SubResource("Resource_22dst"), SubResource("Resource_nwuaa"), SubResource("Resource_biu0s"), SubResource("Resource_ulxzw"), SubResource("Resource_lwbpk")])

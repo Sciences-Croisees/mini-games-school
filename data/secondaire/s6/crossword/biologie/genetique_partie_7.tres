@@ -58,4 +58,5 @@ grid_position = Vector2i(2, 6)
 
 [resource]
 script = ExtResource("2_cw")
+title = "La génétique et l'évolution"
 clues = Array[ExtResource("1_word")]([SubResource("Resource_ffr8q"), SubResource("Resource_iqzbd"), SubResource("Resource_y3vi4"), SubResource("Resource_n8t87"), SubResource("Resource_8zylv"), SubResource("Resource_e5llm"), SubResource("Resource_zjakh"), SubResource("Resource_d9enr")])

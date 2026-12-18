@@ -67,4 +67,5 @@ is_horizontal = false
 
 [resource]
 script = ExtResource("2_px0jf")
+title = "L'électromagnétisme"
 clues = Array[ExtResource("1_v0jva")]([SubResource("Resource_1twpm"), SubResource("Resource_8pncx"), SubResource("Resource_430yr"), SubResource("Resource_nvj35"), SubResource("Resource_5tdm5"), SubResource("Resource_cctks"), SubResource("Resource_dkmc1"), SubResource("Resource_rkq5i"), SubResource("Resource_exgif")])

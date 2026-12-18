@@ -65,4 +65,5 @@ choices = Array[String](["Ils expliquent l'apparition des molécules de la vie."
 
 [resource]
 script = ExtResource("2_bond4")
+title = "La génétique et l'évolution"
 questions = Array[ExtResource("1_db8e2")]([SubResource("Resource_g1x3o"), SubResource("Resource_1s1yf"), SubResource("Resource_mlffs"), SubResource("Resource_lbdv6"), SubResource("Resource_umqjj"), SubResource("Resource_efinh"), SubResource("Resource_pyyb8"), SubResource("Resource_2n42r"), SubResource("Resource_ryi1b"), SubResource("Resource_g7req"), SubResource("Resource_mv1as"), SubResource("Resource_jhoya")])

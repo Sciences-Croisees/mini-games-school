@@ -56,4 +56,5 @@ correct_choice_index = 2
 
 [resource]
 script = ExtResource("2_anar5")
+title = "La reproduction humaine"
 questions = Array[ExtResource("1_3e703")]([SubResource("Resource_nu0c0"), SubResource("Resource_kn2ik"), SubResource("Resource_h12be"), SubResource("Resource_aw3ex"), SubResource("Resource_e8f4e"), SubResource("Resource_s2hu5"), SubResource("Resource_al8h0"), SubResource("Resource_jr6wv"), SubResource("Resource_ws2qr")])

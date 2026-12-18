@@ -58,4 +58,5 @@ is_horizontal = false
 
 [resource]
 script = ExtResource("2_cw")
+title = "L'humain et l'environnement"
 clues = Array[ExtResource("1_word")]([SubResource("Resource_0afq4"), SubResource("Resource_pa6mb"), SubResource("Resource_9ptrf"), SubResource("Resource_3vwr8"), SubResource("Resource_c2olp"), SubResource("Resource_j0ikd"), SubResource("Resource_gcsep"), SubResource("Resource_8xifo")])

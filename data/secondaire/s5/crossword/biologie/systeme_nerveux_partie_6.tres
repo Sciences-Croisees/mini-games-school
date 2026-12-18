@@ -59,4 +59,5 @@ is_horizontal = false
 
 [resource]
 script = ExtResource("2_cw")
+title = "Le système nerveux"
 clues = Array[ExtResource("1_word")]([SubResource("Resource_rzcp1"), SubResource("Resource_frv86"), SubResource("Resource_qtvs3"), SubResource("Resource_v0c1m"), SubResource("Resource_idgj2"), SubResource("Resource_88ubz"), SubResource("Resource_qfj6j"), SubResource("Resource_fmivq")])
