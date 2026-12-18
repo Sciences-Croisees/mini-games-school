@@ -3,34 +3,40 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_lmpvx"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_p6gye"]
 
-[sub_resource type="Resource" id="Resource_q3smp"]
+[sub_resource type="Resource" id="Resource_q6mlg"]
 script = ExtResource("1_lmpvx")
 word = "SOLEIL"
 hint = "Etoile qui donne la lumière à notre planète Terre."
-grid_position = Vector2i(4, 4)
+grid_position = Vector2i(6, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_i18sm"]
+[sub_resource type="Resource" id="Resource_mmoll"]
 script = ExtResource("1_lmpvx")
 word = "GLACE"
 hint = "Eau à l'état solide lorsque la température descend en dessous de 0°C."
-grid_position = Vector2i(0, 7)
+grid_position = Vector2i(5, 6)
 
-[sub_resource type="Resource" id="Resource_johnt"]
+[sub_resource type="Resource" id="Resource_gvrp3"]
 script = ExtResource("1_lmpvx")
 word = "METEOROLOGIE"
 hint = "Science qui étudie les phénomènes atmosphériques comme les nuages, la pluie ou le vent."
-grid_position = Vector2i(1, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 2)
 
-[sub_resource type="Resource" id="Resource_wt6gr"]
+[sub_resource type="Resource" id="Resource_0rgw6"]
 script = ExtResource("1_lmpvx")
 word = "VENT"
 hint = "Mouvement de l'air."
-grid_position = Vector2i(0, 1)
+grid_position = Vector2i(5, 4)
+
+[sub_resource type="Resource" id="Resource_r7503"]
+script = ExtResource("1_lmpvx")
+word = "SAISON"
+hint = "Période de temps divisée en 4 parties : été, hiver, automne et printemps."
+grid_position = Vector2i(10, 0)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_p6gye")
-clues = Array[ExtResource("1_lmpvx")]([SubResource("Resource_q3smp"), SubResource("Resource_i18sm"), SubResource("Resource_johnt"), SubResource("Resource_wt6gr")])
+clues = Array[ExtResource("1_lmpvx")]([SubResource("Resource_q6mlg"), SubResource("Resource_mmoll"), SubResource("Resource_gvrp3"), SubResource("Resource_0rgw6"), SubResource("Resource_r7503")])
 school_year = "P2"
 title = "La météo"

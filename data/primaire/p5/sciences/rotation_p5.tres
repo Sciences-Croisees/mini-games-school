@@ -3,68 +3,59 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_nisja"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_te4rs"]
 
-[sub_resource type="Resource" id="Resource_kldii"]
-script = ExtResource("1_nisja")
-word = "SATURNE"
-hint = "Planète gazeuse composée d'un anneau visible au télescope."
-grid_position = Vector2i(8, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ucopl"]
-script = ExtResource("1_nisja")
-word = "ROCHE"
-hint = "Elément physique qui caractérise une planète tellurique."
-grid_position = Vector2i(0, 9)
-
-[sub_resource type="Resource" id="Resource_v608t"]
-script = ExtResource("1_nisja")
-word = "ROTATION"
-hint = "Mouvement d'un corps autour d'un point ou d'un axe."
-grid_position = Vector2i(6, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_c44j1"]
-script = ExtResource("1_nisja")
-word = "SOLEIL"
-hint = "Etoile jaune de taille moyenne au centre de notre système."
-grid_position = Vector2i(10, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_w606h"]
+[sub_resource type="Resource" id="Resource_1k6se"]
 script = ExtResource("1_nisja")
 word = "REVOLUTION"
 hint = "Trajectoire d'une planète autour d'une étoile, comme la Terre autour du Soleil."
-grid_position = Vector2i(3, 4)
+grid_position = Vector2i(0, 5)
 
-[sub_resource type="Resource" id="Resource_fdemx"]
-script = ExtResource("1_nisja")
-word = "MARS"
-hint = "Planète rouge dans laquelle il y a de fortes tempêtes de sables."
-grid_position = Vector2i(0, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_q1s2r"]
-script = ExtResource("1_nisja")
-word = "PLANETE"
-hint = "Astre qui tourne autour d'une étoile, comme Jupiter."
-grid_position = Vector2i(12, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_3xpoq"]
+[sub_resource type="Resource" id="Resource_gh2my"]
 script = ExtResource("1_nisja")
 word = "SATELLITE"
 hint = "Corps céleste gravitant autour d'une planète."
-grid_position = Vector2i(4, 1)
+grid_position = Vector2i(6, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_bq28s"]
+[sub_resource type="Resource" id="Resource_ct7in"]
+script = ExtResource("1_nisja")
+word = "ROCHE"
+hint = "Elément physique qui caractérise une planète tellurique."
+grid_position = Vector2i(2, 11)
+
+[sub_resource type="Resource" id="Resource_kpk9h"]
+script = ExtResource("1_nisja")
+word = "ROTATION"
+hint = "Mouvement d'un corps autour d'un point ou d'un axe."
+grid_position = Vector2i(1, 9)
+
+[sub_resource type="Resource" id="Resource_gkhab"]
+script = ExtResource("1_nisja")
+word = "SATURNE"
+hint = "Planète gazeuse composée d'un anneau visible au télescope."
+grid_position = Vector2i(9, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_v544r"]
+script = ExtResource("1_nisja")
+word = "SOLEIL"
+hint = "Etoile jaune de taille moyenne au centre de notre système."
+grid_position = Vector2i(1, 7)
+
+[sub_resource type="Resource" id="Resource_9mrxf"]
 script = ExtResource("1_nisja")
 word = "VENUS"
 hint = "Planète tellurique dont la température moyenne dépasse les 400°C."
-grid_position = Vector2i(0, 1)
+grid_position = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_7ec8n"]
+script = ExtResource("1_nisja")
+word = "MARS"
+hint = "Planète rouge dans laquelle il y a de fortes tempêtes de sables."
+grid_position = Vector2i(0, 3)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_te4rs")
-clues = Array[ExtResource("1_nisja")]([SubResource("Resource_kldii"), SubResource("Resource_ucopl"), SubResource("Resource_v608t"), SubResource("Resource_c44j1"), SubResource("Resource_w606h"), SubResource("Resource_fdemx"), SubResource("Resource_q1s2r"), SubResource("Resource_3xpoq"), SubResource("Resource_bq28s")])
+clues = Array[ExtResource("1_nisja")]([SubResource("Resource_1k6se"), SubResource("Resource_gh2my"), SubResource("Resource_ct7in"), SubResource("Resource_kpk9h"), SubResource("Resource_gkhab"), SubResource("Resource_v544r"), SubResource("Resource_9mrxf"), SubResource("Resource_7ec8n")])
 school_year = "P5"
 title = "Le système solaire"

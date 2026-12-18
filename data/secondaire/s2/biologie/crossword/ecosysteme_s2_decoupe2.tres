@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_7cgah"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_yngkc"]
+
+[sub_resource type="Resource" id="Resource_g9jdf"]
+script = ExtResource("1_7cgah")
+word = "SURPECHE"
+hint = "Action d'attraper trop de poissons avant qu'ils ne se reproduisent suffisamment."
+grid_position = Vector2i(6, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_mjr0t"]
+script = ExtResource("1_7cgah")
+word = "RESERVE"
+hint = "Espace naturel protégé d'une importance nationale ou internationale."
+grid_position = Vector2i(2, 2)
+
+[sub_resource type="Resource" id="Resource_natt9"]
+script = ExtResource("1_7cgah")
+word = "STEPPE"
+hint = "Etendue d'herbes dans un climat aride, considéré comme un biome."
+grid_position = Vector2i(4, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bl64e"]
+script = ExtResource("1_7cgah")
+word = "FLEUR"
+hint = "Partie de la plante qui est souvent odorante et contenant les organes reproducteurs."
+grid_position = Vector2i(2, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_hoifo"]
+script = ExtResource("1_7cgah")
+word = "FAUNE"
+hint = "Ensemble des espèces animales vivant dans un espace géographique."
+grid_position = Vector2i(0, 7)
+
+[sub_resource type="Resource" id="Resource_qi2d2"]
+script = ExtResource("1_7cgah")
+word = "MAIS"
+hint = "Plante tropicale cultivée comme céréale pour ses grains riches en amidon."
+grid_position = Vector2i(3, 0)
+
+[resource]
+script = ExtResource("2_yngkc")
+clues = Array[ExtResource("1_7cgah")]([SubResource("Resource_g9jdf"), SubResource("Resource_mjr0t"), SubResource("Resource_natt9"), SubResource("Resource_bl64e"), SubResource("Resource_hoifo"), SubResource("Resource_qi2d2")])
+school_year = "S2"
+title = "L'humain et l'environnement"

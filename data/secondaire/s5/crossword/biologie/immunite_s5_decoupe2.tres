@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_yfb0e"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_xc642"]
+
+[sub_resource type="Resource" id="Resource_cez6f"]
+script = ExtResource("1_yfb0e")
+word = "DIABETE"
+hint = "Maladie qui se caractérise par une variation anormale de la glycémie."
+grid_position = Vector2i(0, 5)
+
+[sub_resource type="Resource" id="Resource_iuoji"]
+script = ExtResource("1_yfb0e")
+word = "MOELLE"
+hint = "Structure contenant des os et intervenant dans la fabrication des cellules du sang."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_3hc0x"]
+script = ExtResource("1_yfb0e")
+word = "RAGE"
+hint = "Infection virale grave transmise en cas de morsure et provoquant de fortes fièvres."
+grid_position = Vector2i(6, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bouhc"]
+script = ExtResource("1_yfb0e")
+word = "GALE"
+hint = "Maladie parasitaire (acarien) de la peau très contagieuse qui provoque des démangeaisons intenses."
+grid_position = Vector2i(6, 4)
+
+[sub_resource type="Resource" id="Resource_81y3f"]
+script = ExtResource("1_yfb0e")
+word = "TEP"
+hint = "Acronyme de la tomographie par émission de positons."
+grid_position = Vector2i(5, 5)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_0o1nd"]
+script = ExtResource("1_yfb0e")
+word = "IRM"
+hint = "Acronyme d'imagerie par résonance magnétique."
+grid_position = Vector2i(2, 0)
+
+[sub_resource type="Resource" id="Resource_6zj0p"]
+script = ExtResource("1_yfb0e")
+word = "VIH"
+hint = "Virus de l'immunodéficience humaine."
+grid_position = Vector2i(1, 4)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_xc642")
+clues = Array[ExtResource("1_yfb0e")]([SubResource("Resource_cez6f"), SubResource("Resource_iuoji"), SubResource("Resource_3hc0x"), SubResource("Resource_bouhc"), SubResource("Resource_81y3f"), SubResource("Resource_0o1nd"), SubResource("Resource_6zj0p")])
+title = "L'immunité"

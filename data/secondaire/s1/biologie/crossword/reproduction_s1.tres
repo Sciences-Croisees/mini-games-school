@@ -3,79 +3,58 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_o4ma0"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_00kjl"]
 
-[sub_resource type="Resource" id="Resource_ysryn"]
-script = ExtResource("1_o4ma0")
-word = "UTERUS"
-hint = "Partie de l'appareil reproducteur féminin dans lequel le bébé se développe."
-grid_position = Vector2i(5, 11)
-
-[sub_resource type="Resource" id="Resource_m4tv2"]
-script = ExtResource("1_o4ma0")
-word = "PENIS"
-hint = "Organe musculaire qui libère le sperme."
-grid_position = Vector2i(6, 1)
-
-[sub_resource type="Resource" id="Resource_8vjcs"]
-script = ExtResource("1_o4ma0")
-word = "ENDOMETRE"
-hint = "Paroi interne de l'utérus."
-grid_position = Vector2i(6, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_kijvd"]
+[sub_resource type="Resource" id="Resource_5j0nw"]
 script = ExtResource("1_o4ma0")
 word = "SPERMIDUCTE"
 hint = "Aussi appelé canal déférent, conduit dans lequel circulent les spermatozoïdes."
-grid_position = Vector2i(4, 5)
 
-[sub_resource type="Resource" id="Resource_vbom8"]
+[sub_resource type="Resource" id="Resource_kk0ka"]
 script = ExtResource("1_o4ma0")
-word = "OVAIRE"
-hint = "Lieu de production des ovocytes."
-grid_position = Vector2i(1, 13)
+word = "ENDOMETRE"
+hint = "Paroi interne de l'utérus."
+grid_position = Vector2i(10, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_b4k42"]
+[sub_resource type="Resource" id="Resource_fy2p4"]
 script = ExtResource("1_o4ma0")
 word = "PROSTATE"
 hint = "Glande masculine dont la fonction principale est de produire un liquide qui entre dans la composition du sperme."
-grid_position = Vector2i(4, 2)
-is_horizontal = false
+grid_position = Vector2i(3, 8)
 
-[sub_resource type="Resource" id="Resource_6bhxp"]
+[sub_resource type="Resource" id="Resource_b6i11"]
 script = ExtResource("1_o4ma0")
 word = "ANATOMIE"
 hint = "Science qui a pour objet l'étude de la structure des organes."
-grid_position = Vector2i(8, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 2)
 
-[sub_resource type="Resource" id="Resource_dvx4b"]
+[sub_resource type="Resource" id="Resource_fo4by"]
 script = ExtResource("1_o4ma0")
 word = "CLITORIS"
 hint = "Organe érectile de l'appareil génital féminin situé à l'entrée de la vulve."
-grid_position = Vector2i(12, 5)
-is_horizontal = false
+grid_position = Vector2i(3, 10)
 
-[sub_resource type="Resource" id="Resource_fmvf1"]
-script = ExtResource("1_o4ma0")
-word = "VULVE"
-hint = "Ensemble des organes génitaux externes de la femme (clitoris, lèvres et vagin)."
-grid_position = Vector2i(0, 9)
-
-[sub_resource type="Resource" id="Resource_6vraa"]
+[sub_resource type="Resource" id="Resource_a5qvx"]
 script = ExtResource("1_o4ma0")
 word = "SYSTEME"
 hint = "Ensemble d'organes assurant des fonctions biologiques spécifiques."
-grid_position = Vector2i(14, 1)
+grid_position = Vector2i(1, 4)
+
+[sub_resource type="Resource" id="Resource_w2l3s"]
+script = ExtResource("1_o4ma0")
+word = "OVAIRE"
+hint = "Lieu de production des ovocytes."
+grid_position = Vector2i(8, 6)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_l3ogc"]
+[sub_resource type="Resource" id="Resource_r9d87"]
 script = ExtResource("1_o4ma0")
-word = "MUCUS"
-hint = "Sécrétions visqueuses et translucides, comme la glaire cervicale/vaginale."
-grid_position = Vector2i(6, 9)
+word = "PENIS"
+hint = "Organe musculaire qui libère le sperme."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_00kjl")
-clues = Array[ExtResource("1_o4ma0")]([SubResource("Resource_ysryn"), SubResource("Resource_m4tv2"), SubResource("Resource_8vjcs"), SubResource("Resource_kijvd"), SubResource("Resource_vbom8"), SubResource("Resource_b4k42"), SubResource("Resource_6bhxp"), SubResource("Resource_dvx4b"), SubResource("Resource_fmvf1"), SubResource("Resource_6vraa"), SubResource("Resource_l3ogc")])
+clues = Array[ExtResource("1_o4ma0")]([SubResource("Resource_5j0nw"), SubResource("Resource_kk0ka"), SubResource("Resource_fy2p4"), SubResource("Resource_b6i11"), SubResource("Resource_fo4by"), SubResource("Resource_a5qvx"), SubResource("Resource_w2l3s"), SubResource("Resource_r9d87")])
 school_year = "S1"
 title = "La reproduction humaine"

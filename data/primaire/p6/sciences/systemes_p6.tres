@@ -3,73 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_hl63x"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_njrhj"]
 
-[sub_resource type="Resource" id="Resource_l0vof"]
-script = ExtResource("1_hl63x")
-word = "OESOPHAGE"
-hint = "Tube séparant la bouche de l'estomac dans lequel la bouillie alimentaire circule."
-grid_position = Vector2i(9, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_2hq3i"]
-script = ExtResource("1_hl63x")
-word = "FOIE"
-hint = "Glande annexe au système digestif qui sécrète la bile et stocke le sucre."
-grid_position = Vector2i(11, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_jdy83"]
-script = ExtResource("1_hl63x")
-word = "NASAL"
-hint = "Terme scientifique qui caractérise la cavité du nez."
-grid_position = Vector2i(7, 2)
-
-[sub_resource type="Resource" id="Resource_frq3w"]
-script = ExtResource("1_hl63x")
-word = "EXPIRATION"
-hint = "Mécanisme respiratoire qui correspond à la sortie d'air."
-grid_position = Vector2i(4, 6)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_8gjt6"]
+[sub_resource type="Resource" id="Resource_90wfm"]
 script = ExtResource("1_hl63x")
 word = "VENTILATION"
 hint = "Terme scientifique qui correspond à la respiration."
-grid_position = Vector2i(3, 6)
-
-[sub_resource type="Resource" id="Resource_5xq01"]
-script = ExtResource("1_hl63x")
-word = "BUCCAL"
-hint = "Terme scientifique qui caractérise la cavité de la bouche."
-grid_position = Vector2i(0, 11)
-
-[sub_resource type="Resource" id="Resource_t07r6"]
-script = ExtResource("1_hl63x")
-word = "THORAX"
-hint = "Partie du squelette dans lequel on retrouve les poumons et le cœur."
-grid_position = Vector2i(7, 0)
-
-[sub_resource type="Resource" id="Resource_ae0wu"]
-script = ExtResource("1_hl63x")
-word = "SANG"
-hint = "Liquide biologique vital qui circule continuellement dans les vaisseaux sanguins."
-grid_position = Vector2i(2, 15)
-
-[sub_resource type="Resource" id="Resource_4s88m"]
-script = ExtResource("1_hl63x")
-word = "PANCREAS"
-hint = "Organe permettant de réguler le taux de sucre dans le sang."
-grid_position = Vector2i(13, 4)
+grid_position = Vector2i(9, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_daet5"]
+[sub_resource type="Resource" id="Resource_xqpuw"]
+script = ExtResource("1_hl63x")
+word = "EXPIRATION"
+hint = "Mécanisme respiratoire qui correspond à la sortie d'air."
+grid_position = Vector2i(2, 4)
+
+[sub_resource type="Resource" id="Resource_2ym0h"]
+script = ExtResource("1_hl63x")
+word = "OESOPHAGE"
+hint = "Tube séparant la bouche de l'estomac dans lequel la bouillie alimentaire circule."
+grid_position = Vector2i(0, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_z4yyy"]
 script = ExtResource("1_hl63x")
 word = "DIAPHRAGME"
 hint = "Muscle sous les poumons impliqué dans les mouvements respiratoires."
-grid_position = Vector2i(7, 5)
+grid_position = Vector2i(4, 1)
 is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_00ws6"]
+script = ExtResource("1_hl63x")
+word = "PANCREAS"
+hint = "Organe permettant de réguler le taux de sucre dans le sang."
+grid_position = Vector2i(0, 6)
+
+[sub_resource type="Resource" id="Resource_lstel"]
+script = ExtResource("1_hl63x")
+word = "THORAX"
+hint = "Partie du squelette dans lequel on retrouve les poumons et le cœur."
+grid_position = Vector2i(7, 9)
+
+[sub_resource type="Resource" id="Resource_nom6m"]
+script = ExtResource("1_hl63x")
+word = "NASAL"
+hint = "Terme scientifique qui caractérise la cavité du nez."
+grid_position = Vector2i(2, 6)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_qb59f"]
+script = ExtResource("1_hl63x")
+word = "FOIE"
+hint = "Glande annexe au système digestif qui sécrète la bile et stocke le sucre."
+grid_position = Vector2i(2, 2)
 
 [resource]
 script = ExtResource("2_njrhj")
-clues = Array[ExtResource("1_hl63x")]([SubResource("Resource_l0vof"), SubResource("Resource_2hq3i"), SubResource("Resource_jdy83"), SubResource("Resource_frq3w"), SubResource("Resource_8gjt6"), SubResource("Resource_5xq01"), SubResource("Resource_t07r6"), SubResource("Resource_ae0wu"), SubResource("Resource_4s88m"), SubResource("Resource_daet5")])
+clues = Array[ExtResource("1_hl63x")]([SubResource("Resource_90wfm"), SubResource("Resource_xqpuw"), SubResource("Resource_2ym0h"), SubResource("Resource_z4yyy"), SubResource("Resource_00ws6"), SubResource("Resource_lstel"), SubResource("Resource_nom6m"), SubResource("Resource_qb59f")])
 school_year = "P6"
 title = "Les systèmes du corps humain"

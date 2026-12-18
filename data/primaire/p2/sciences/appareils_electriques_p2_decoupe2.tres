@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_gmj5i"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_g5bds"]
+
+[sub_resource type="Resource" id="Resource_8enhc"]
+script = ExtResource("1_gmj5i")
+word = "LUMINEUSE"
+hint = "Energie liée à la lumière."
+grid_position = Vector2i(3, 4)
+
+[sub_resource type="Resource" id="Resource_godd9"]
+script = ExtResource("1_gmj5i")
+word = "IMAGES"
+hint = "Éléments visuels qui permettent de réaliser une vidéo lorsqu'on en accélère la lecture"
+grid_position = Vector2i(8, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_oahj2"]
+script = ExtResource("1_gmj5i")
+word = "SIMPLE"
+hint = "Circuit électrique qui contient une lampe, une pile et des câbles."
+grid_position = Vector2i(0, 6)
+
+[sub_resource type="Resource" id="Resource_s6dg6"]
+script = ExtResource("1_gmj5i")
+word = "LAMPE"
+hint = "Récepteur qui produit de la lumière."
+grid_position = Vector2i(5, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_h42u6"]
+script = ExtResource("1_gmj5i")
+word = "PILE"
+hint = "Appareil possédant une borne positive et une borne négative, transformant de l'énergie chimique en énergie électrique."
+grid_position = Vector2i(3, 2)
+
+[resource]
+script = ExtResource("2_g5bds")
+clues = Array[ExtResource("1_gmj5i")]([SubResource("Resource_8enhc"), SubResource("Resource_godd9"), SubResource("Resource_oahj2"), SubResource("Resource_s6dg6"), SubResource("Resource_h42u6")])
+school_year = "P2"
+title = "Les appareils électriques"

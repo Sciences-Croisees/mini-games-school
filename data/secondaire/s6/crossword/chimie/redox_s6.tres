@@ -3,92 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_pjbtm"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_ri0yk"]
 
-[sub_resource type="Resource" id="Resource_hfp44"]
-script = ExtResource("1_pjbtm")
-word = "TITRAGE"
-hint = "Méthode d’analyse chimique quantitative qui permet de mesurer la concentration d’un acide ou d’une base."
-grid_position = Vector2i(4, 0)
-
-[sub_resource type="Resource" id="Resource_6p075"]
-script = ExtResource("1_pjbtm")
-word = "PILE"
-hint = "Générateur de courant électrique continu, siège d’une réaction rédox spontanée."
-grid_position = Vector2i(0, 5)
-
-[sub_resource type="Resource" id="Resource_o2pgl"]
-script = ExtResource("1_pjbtm")
-word = "CATHODE"
-hint = "Electrode où se déroule la réduction, elle est négative."
-grid_position = Vector2i(8, 2)
-
-[sub_resource type="Resource" id="Resource_lhiq2"]
+[sub_resource type="Resource" id="Resource_q28ba"]
 script = ExtResource("1_pjbtm")
 word = "OXYDOREDUCTION"
 hint = "Réaction de transfert d'électrons entre un oxydant et un réducteur."
-grid_position = Vector2i(3, 11)
-
-[sub_resource type="Resource" id="Resource_u151l"]
-script = ExtResource("1_pjbtm")
-word = "ANODE"
-hint = "Electrode où se déroule l'oxydation, elle est positive."
-grid_position = Vector2i(8, 7)
-
-[sub_resource type="Resource" id="Resource_03c1k"]
-script = ExtResource("1_pjbtm")
-word = "CORROSION"
-hint = "Altération d'un matériau par réaction chimique avec un oxydant."
-grid_position = Vector2i(12, 11)
+grid_position = Vector2i(7, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_p7smr"]
-script = ExtResource("1_pjbtm")
-word = "REDUCTION"
-hint = "Transformation subie par l'oxydant."
-grid_position = Vector2i(6, 9)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_xlkt2"]
-script = ExtResource("1_pjbtm")
-word = "GAMMA"
-hint = "Règle qui permet de prévoir le sens d'une réaction d'oxydoréduction."
-grid_position = Vector2i(6, 4)
-
-[sub_resource type="Resource" id="Resource_qtgva"]
-script = ExtResource("1_pjbtm")
-word = "ELECTROLYSE"
-hint = "Méthode qui permet de forcer la réaction entre un réducteur et un oxydant."
-grid_position = Vector2i(3, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_3tvqb"]
+[sub_resource type="Resource" id="Resource_u8u4y"]
 script = ExtResource("1_pjbtm")
 word = "ACCUMULATEUR"
 hint = "Pile rechargeable au moyen du courant électrique, siège d’une réaction rédox non spontanée."
-grid_position = Vector2i(8, 0)
+grid_position = Vector2i(13, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_g25ac"]
+[sub_resource type="Resource" id="Resource_zjglt"]
+script = ExtResource("1_pjbtm")
+word = "ELECTROLYSE"
+hint = "Méthode qui permet de forcer la réaction entre un réducteur et un oxydant."
+grid_position = Vector2i(11, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_zztrz"]
+script = ExtResource("1_pjbtm")
+word = "CORROSION"
+hint = "Altération d'un matériau par réaction chimique avec un oxydant."
+
+[sub_resource type="Resource" id="Resource_ena19"]
+script = ExtResource("1_pjbtm")
+word = "REDUCTION"
+hint = "Transformation subie par l'oxydant."
+grid_position = Vector2i(9, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_0271g"]
 script = ExtResource("1_pjbtm")
 word = "REDUCTEUR"
 hint = "Elément donneur d’électrons."
-grid_position = Vector2i(10, 9)
+grid_position = Vector2i(2, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_flyy0"]
-script = ExtResource("1_pjbtm")
-word = "OXYDANT"
-hint = "Elément receveur d’électrons."
-grid_position = Vector2i(16, 6)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_uq285"]
+[sub_resource type="Resource" id="Resource_ozd97"]
 script = ExtResource("1_pjbtm")
 word = "OXYDATION"
 hint = "Transformation subie par le réducteur."
-grid_position = Vector2i(14, 5)
+grid_position = Vector2i(4, 0)
 is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_gxuf6"]
+script = ExtResource("1_pjbtm")
+word = "CATHODE"
+hint = "Electrode où se déroule la réduction, elle est négative."
+grid_position = Vector2i(7, 9)
 
 [resource]
 script = ExtResource("2_ri0yk")
+clues = Array[ExtResource("1_pjbtm")]([SubResource("Resource_q28ba"), SubResource("Resource_u8u4y"), SubResource("Resource_zjglt"), SubResource("Resource_zztrz"), SubResource("Resource_ena19"), SubResource("Resource_0271g"), SubResource("Resource_ozd97"), SubResource("Resource_gxuf6")])
 title = "Les réactions de transfert"
-clues = Array[ExtResource("1_pjbtm")]([SubResource("Resource_hfp44"), SubResource("Resource_6p075"), SubResource("Resource_o2pgl"), SubResource("Resource_lhiq2"), SubResource("Resource_u151l"), SubResource("Resource_03c1k"), SubResource("Resource_p7smr"), SubResource("Resource_xlkt2"), SubResource("Resource_qtgva"), SubResource("Resource_3tvqb"), SubResource("Resource_g25ac"), SubResource("Resource_flyy0"), SubResource("Resource_uq285")])

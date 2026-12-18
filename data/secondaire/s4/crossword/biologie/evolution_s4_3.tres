@@ -3,92 +3,62 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_igpiq"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_j83i6"]
 
-[sub_resource type="Resource" id="Resource_tn3mb"]
-script = ExtResource("1_igpiq")
-word = "BIODIVERSITE"
-hint = "Terme reflétant l'ensemble de la diversité du vivant."
-grid_position = Vector2i(17, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_esf1c"]
-script = ExtResource("1_igpiq")
-word = "EXTINCTION"
-hint = "Terme désignant la disparition définitive d'une espèce."
-grid_position = Vector2i(6, 20)
-
-[sub_resource type="Resource" id="Resource_01grt"]
-script = ExtResource("1_igpiq")
-word = "HOMOLOGUES"
-hint = "Structures qui peuvent différer d’apparence et de fonction mais qui dérivent toutes de la même partie du corps d’un ancêtre commun."
-grid_position = Vector2i(6, 22)
-
-[sub_resource type="Resource" id="Resource_qml0i"]
-script = ExtResource("1_igpiq")
-word = "INNOVATION"
-hint = "Nouveau caractère avantageux qui permet aux individus de se reproduire davantage, on parle d'... évolutive."
-grid_position = Vector2i(4, 5)
-
-[sub_resource type="Resource" id="Resource_n50c6"]
-script = ExtResource("1_igpiq")
-word = "RECHAUFFEMENT"
-hint = "Variation des températures du climat à la hausse."
-grid_position = Vector2i(9, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_vqcq6"]
-script = ExtResource("1_igpiq")
-word = "ADAPTATION"
-hint = "Mécanisme mis en place par les espèces pour survivre dans un environnement."
-grid_position = Vector2i(0, 12)
-
-[sub_resource type="Resource" id="Resource_sh8do"]
+[sub_resource type="Resource" id="Resource_1ox6a"]
 script = ExtResource("1_igpiq")
 word = "MONOPHYLETIQUE"
 hint = "Taxon comprenant une espèce et tous ses descendants."
-grid_position = Vector2i(9, 10)
-
-[sub_resource type="Resource" id="Resource_b3y84"]
-script = ExtResource("1_igpiq")
-word = "BIODIVERSITE"
-hint = "Terme reflétant l'ensemble de la diversité du vivant."
-grid_position = Vector2i(19, 9)
+grid_position = Vector2i(11, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_xq36x"]
+[sub_resource type="Resource" id="Resource_5f0ge"]
 script = ExtResource("1_igpiq")
-word = "VARIABILITE"
-hint = "Caractère de ce qui peut être changé, propriété de ce qui est instable dans une population."
-grid_position = Vector2i(22, 0)
-is_horizontal = false
+word = "RECHAUFFEMENT"
+hint = "Variation des températures du climat à la hausse."
+grid_position = Vector2i(1, 13)
 
-[sub_resource type="Resource" id="Resource_nax5o"]
-script = ExtResource("1_igpiq")
-word = "CLADE"
-hint = "Groupe de taxons ayant une origine phylétique commune."
-grid_position = Vector2i(5, 2)
-
-[sub_resource type="Resource" id="Resource_tgwhr"]
-script = ExtResource("1_igpiq")
-word = "CONVERGENCE"
-hint = "Acquisition de structures similaires au sein de lignées différentes, comme les ailes."
-grid_position = Vector2i(11, 8)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_5qm5e"]
+[sub_resource type="Resource" id="Resource_8thf9"]
 script = ExtResource("1_igpiq")
 word = "PARAPHYLETIQUE"
 hint = "Taxon comprenant une espèce et une partie de ses descendants."
-grid_position = Vector2i(13, 10)
+grid_position = Vector2i(2, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_0who8"]
+[sub_resource type="Resource" id="Resource_050v3"]
 script = ExtResource("1_igpiq")
-word = "RACE"
-hint = "Population animale résultant, par sélection, de la subdivision d'une même espèce pour des critères spécifiques."
+word = "BIODIVERSITE"
+hint = "Terme reflétant l'ensemble de la diversité du vivant."
+grid_position = Vector2i(7, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_nq8p6"]
+script = ExtResource("1_igpiq")
+word = "VARIABILITE"
+hint = "Caractère de ce qui peut être changé, propriété de ce qui est instable dans une population."
+grid_position = Vector2i(13, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_uek7h"]
+script = ExtResource("1_igpiq")
+word = "CONVERGENCE"
+hint = "Acquisition de structures similaires au sein de lignées différentes, comme les ailes."
 grid_position = Vector2i(9, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_598cg"]
+script = ExtResource("1_igpiq")
+word = "EXTINCTION"
+hint = "Terme désignant la disparition définitive d'une espèce."
+grid_position = Vector2i(0, 9)
+
+[sub_resource type="Resource" id="Resource_q4q2p"]
+script = ExtResource("1_igpiq")
+word = "HOMOLOGUES"
+hint = "Structures qui peuvent différer d’apparence et de fonction mais qui dérivent toutes de la même partie du corps d’un ancêtre commun."
+grid_position = Vector2i(0, 1)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_j83i6")
-clues = Array[ExtResource("1_igpiq")]([SubResource("Resource_tn3mb"), SubResource("Resource_esf1c"), SubResource("Resource_01grt"), SubResource("Resource_qml0i"), SubResource("Resource_n50c6"), SubResource("Resource_vqcq6"), SubResource("Resource_sh8do"), SubResource("Resource_b3y84"), SubResource("Resource_xq36x"), SubResource("Resource_nax5o"), SubResource("Resource_tgwhr"), SubResource("Resource_5qm5e"), SubResource("Resource_0who8")])
+clues = Array[ExtResource("1_igpiq")]([SubResource("Resource_1ox6a"), SubResource("Resource_5f0ge"), SubResource("Resource_8thf9"), SubResource("Resource_050v3"), SubResource("Resource_nq8p6"), SubResource("Resource_uek7h"), SubResource("Resource_598cg"), SubResource("Resource_q4q2p")])
 school_year = "S4"
 title = "L'évolution"

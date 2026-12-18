@@ -3,67 +3,61 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_6qwmx"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_1e7xc"]
 
-[sub_resource type="Resource" id="Resource_1f3qn"]
-script = ExtResource("1_6qwmx")
-word = "MARE"
-hint = "Milieu de vie naturel et aquatique aménagé par l'humain afin d'y voir des poissons et des grenouilles."
-grid_position = Vector2i(11, 1)
-
-[sub_resource type="Resource" id="Resource_tthj6"]
-script = ExtResource("1_6qwmx")
-word = "POULE"
-hint = "Oiseau domestiqué pour obtenir des œufs que l'on peut manger en omelette ou sur le plat."
-grid_position = Vector2i(5, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_7y7mn"]
-script = ExtResource("1_6qwmx")
-word = "TERRE"
-hint = "Elément solide qui permet à une plante de s'enraciner."
-grid_position = Vector2i(0, 8)
-
-[sub_resource type="Resource" id="Resource_o4db8"]
-script = ExtResource("1_6qwmx")
-word = "FORET"
-hint = "Milieu de vie naturel et terrestre dans nos régions où vivent des plantes, des animaux et des champignons."
-grid_position = Vector2i(1, 10)
-
-[sub_resource type="Resource" id="Resource_4erea"]
+[sub_resource type="Resource" id="Resource_1l6tm"]
 script = ExtResource("1_6qwmx")
 word = "RESPIRER"
 hint = "Action qui permet aux animaux de survivre en utilisant l'oxygène dans l'air."
-grid_position = Vector2i(4, 4)
+grid_position = Vector2i(0, 8)
 
-[sub_resource type="Resource" id="Resource_eah0f"]
+[sub_resource type="Resource" id="Resource_uzewe"]
 script = ExtResource("1_6qwmx")
 word = "RIVIERE"
 hint = "Milieu de vie aquatique que l'on retrouve dans une forêt ou dans un bois et qui se caractérise par un mouvement de l'eau."
-grid_position = Vector2i(4, 4)
+grid_position = Vector2i(5, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_ohw2l"]
-script = ExtResource("1_6qwmx")
-word = "VIVANT"
-hint = "Se dit d'un être qui peut grandir, naitre, mourir et manger."
-grid_position = Vector2i(8, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_plxeq"]
+[sub_resource type="Resource" id="Resource_emxxb"]
 script = ExtResource("1_6qwmx")
 word = "MOURIR"
 hint = "Verbe qui caractérise un être vivant qui disparait définitivement de son milieu de vie."
-grid_position = Vector2i(11, 1)
+grid_position = Vector2i(2, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_4uqd0"]
+[sub_resource type="Resource" id="Resource_umnip"]
+script = ExtResource("1_6qwmx")
+word = "TERRE"
+hint = "Elément solide qui permet à une plante de s'enraciner."
+grid_position = Vector2i(7, 6)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_hetx7"]
+script = ExtResource("1_6qwmx")
+word = "VIVANT"
+hint = "Se dit d'un être qui peut grandir, naitre, mourir et manger."
+grid_position = Vector2i(4, 4)
+
+[sub_resource type="Resource" id="Resource_yojfa"]
+script = ExtResource("1_6qwmx")
+word = "FORET"
+hint = "Milieu de vie naturel et terrestre dans nos régions où vivent des plantes, des animaux et des champignons."
+grid_position = Vector2i(9, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_jrjl7"]
+script = ExtResource("1_6qwmx")
+word = "MARE"
+hint = "Milieu de vie naturel et aquatique aménagé par l'humain afin d'y voir des poissons et des grenouilles."
+grid_position = Vector2i(0, 6)
+
+[sub_resource type="Resource" id="Resource_v4tx8"]
 script = ExtResource("1_6qwmx")
 word = "MER"
 hint = "Vaste étendue d'eau salée qui se jette dans les océans."
-grid_position = Vector2i(2, 6)
+grid_position = Vector2i(0, 6)
 is_horizontal = false
 
 [resource]
 script = ExtResource("2_1e7xc")
-clues = Array[ExtResource("1_6qwmx")]([SubResource("Resource_1f3qn"), SubResource("Resource_tthj6"), SubResource("Resource_7y7mn"), SubResource("Resource_o4db8"), SubResource("Resource_4erea"), SubResource("Resource_eah0f"), SubResource("Resource_ohw2l"), SubResource("Resource_plxeq"), SubResource("Resource_4uqd0")])
+clues = Array[ExtResource("1_6qwmx")]([SubResource("Resource_1l6tm"), SubResource("Resource_uzewe"), SubResource("Resource_emxxb"), SubResource("Resource_umnip"), SubResource("Resource_hetx7"), SubResource("Resource_yojfa"), SubResource("Resource_jrjl7"), SubResource("Resource_v4tx8")])
 school_year = "P1"
 title = "Les animaux et leurs milieux"

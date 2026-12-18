@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_univp"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_vyhyp"]
+
+[sub_resource type="Resource" id="Resource_371cu"]
+script = ExtResource("1_univp")
+word = "ORGANIQUE"
+hint = "Partie de la chimie qui étudie les composés carbonés naturels ou synthétiques."
+grid_position = Vector2i(0, 5)
+
+[sub_resource type="Resource" id="Resource_bbcrd"]
+script = ExtResource("1_univp")
+word = "TEP"
+hint = "Tonne d'Equivalent Pétrole."
+grid_position = Vector2i(8, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_m7xhm"]
+script = ExtResource("1_univp")
+word = "LIAISON"
+hint = "Energie à fournir à une mole de molécules pour les dissocier en leurs atomes constitutifs."
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_vyhyp")
+clues = Array[ExtResource("1_univp")]([SubResource("Resource_371cu"), SubResource("Resource_bbcrd"), SubResource("Resource_m7xhm")])
+title = "La chimie organique"

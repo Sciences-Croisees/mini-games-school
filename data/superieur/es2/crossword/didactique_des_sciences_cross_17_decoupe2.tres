@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_3ktun"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_1stwx"]
+
+[sub_resource type="Resource" id="Resource_f3fvm"]
+script = ExtResource("1_3ktun")
+word = "RETINE"
+hint = "Membrane interne de l'œil contenant les photorécepteurs."
+grid_position = Vector2i(0, 3)
+
+[sub_resource type="Resource" id="Resource_tilpi"]
+script = ExtResource("1_3ktun")
+word = "ARTERE"
+hint = "Vaisseau sanguin transportant le sang du cœur vers les organes."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_mwt5l"]
+script = ExtResource("1_3ktun")
+word = "VEINE"
+hint = "Vaisseau sanguin ramenant le sang des organes vers le cœur."
+grid_position = Vector2i(1, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_2hqae"]
+script = ExtResource("1_3ktun")
+word = "IRIS"
+hint = "Partie colorée de l'œil."
+grid_position = Vector2i(3, 1)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_1stwx")
+clues = Array[ExtResource("1_3ktun")]([SubResource("Resource_f3fvm"), SubResource("Resource_tilpi"), SubResource("Resource_mwt5l"), SubResource("Resource_2hqae")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 17"

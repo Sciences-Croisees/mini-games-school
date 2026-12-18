@@ -3,42 +3,47 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_o7j0t"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_fqorc"]
 
-[sub_resource type="Resource" id="Resource_fwjj1"]
+[sub_resource type="Resource" id="Resource_37h03"]
 script = ExtResource("1_o7j0t")
 word = "DILUTION"
 hint = "Procédé utilisé pour diminuer la concentration d'une solution en y ajoutant du solvant, sans changer la quantité de soluté."
-grid_position = Vector2i(0, 4)
-
-[sub_resource type="Resource" id="Resource_x1ckl"]
-script = ExtResource("1_o7j0t")
-word = "PHOSPHORE"
-hint = "Elément chimique dont la symbole est P."
-grid_position = Vector2i(6, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_8f6sr"]
-script = ExtResource("1_o7j0t")
-word = "SOLUTE"
-hint = "Se dit de la substance qui est dissoute par un solvant."
 grid_position = Vector2i(4, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_t31x7"]
+[sub_resource type="Resource" id="Resource_85ksa"]
+script = ExtResource("1_o7j0t")
+word = "SOLUTE"
+hint = "Se dit de la substance qui est dissoute par un solvant."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_3nvkf"]
 script = ExtResource("1_o7j0t")
 word = "CALCIUM"
 hint = "Elément chimique dont la symbole est Ca."
-grid_position = Vector2i(2, 2)
-is_horizontal = false
+grid_position = Vector2i(0, 1)
 
-[sub_resource type="Resource" id="Resource_81nva"]
+[sub_resource type="Resource" id="Resource_pfbgt"]
 script = ExtResource("1_o7j0t")
 word = "HYDROGENE"
 hint = "Elément chimique dont la symbole est H."
-grid_position = Vector2i(0, 2)
+grid_position = Vector2i(0, 6)
+
+[sub_resource type="Resource" id="Resource_vcm70"]
+script = ExtResource("1_o7j0t")
+word = "MG"
+hint = "Symbole chimique du magnésium."
+grid_position = Vector2i(6, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_foktk"]
+script = ExtResource("1_o7j0t")
+word = "FE"
+hint = "Symbole chimique du fer."
+grid_position = Vector2i(6, 5)
 is_horizontal = false
 
 [resource]
 script = ExtResource("2_fqorc")
-clues = Array[ExtResource("1_o7j0t")]([SubResource("Resource_fwjj1"), SubResource("Resource_x1ckl"), SubResource("Resource_8f6sr"), SubResource("Resource_t31x7"), SubResource("Resource_81nva")])
+clues = Array[ExtResource("1_o7j0t")]([SubResource("Resource_37h03"), SubResource("Resource_85ksa"), SubResource("Resource_3nvkf"), SubResource("Resource_pfbgt"), SubResource("Resource_vcm70"), SubResource("Resource_foktk")])
 school_year = "S2"
 title = "La concentration massique"

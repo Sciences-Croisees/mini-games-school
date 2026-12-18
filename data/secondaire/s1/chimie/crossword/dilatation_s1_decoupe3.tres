@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_qoaa8"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_lgiw0"]
+
+[sub_resource type="Resource" id="Resource_kqmav"]
+script = ExtResource("1_qoaa8")
+word = "GAZ"
+hint = "Etat de la matière dans lequel les molécules ont la plus faible cohésion, les atomes sont quasi indépendants."
+grid_position = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_mdg7f"]
+script = ExtResource("1_qoaa8")
+word = "CHALEUR"
+hint = "Energie thermique."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_lgiw0")
+clues = Array[ExtResource("1_qoaa8")]([SubResource("Resource_kqmav"), SubResource("Resource_mdg7f")])
+school_year = "S1"
+title = "La dilatation"

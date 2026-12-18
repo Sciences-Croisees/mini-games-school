@@ -3,47 +3,47 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_rcmhj"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_dkghk"]
 
-[sub_resource type="Resource" id="Resource_uxn4f"]
+[sub_resource type="Resource" id="Resource_peqyh"]
 script = ExtResource("1_rcmhj")
 word = "HYDROXYDE"
 hint = "Fonction chimique qui se note -OH."
-grid_position = Vector2i(1, 2)
-is_horizontal = false
+grid_position = Vector2i(2, 1)
 
-[sub_resource type="Resource" id="Resource_2p518"]
+[sub_resource type="Resource" id="Resource_am5rs"]
 script = ExtResource("1_rcmhj")
 word = "SODIUM"
 hint = "Elément chimique dont la symbole est Na."
 grid_position = Vector2i(5, 5)
-is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_610jw"]
+[sub_resource type="Resource" id="Resource_k1tvf"]
 script = ExtResource("1_rcmhj")
 word = "OR"
 hint = "Elément chimique dont la symbole est Au."
-grid_position = Vector2i(0, 5)
+grid_position = Vector2i(5, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_qgrs8"]
+[sub_resource type="Resource" id="Resource_5rz75"]
 script = ExtResource("1_rcmhj")
 word = "CONCENTRATION"
 hint = "Rapport entre la quantité de soluté présente dans une quantité donnée de solution."
-grid_position = Vector2i(3, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 3)
 
-[sub_resource type="Resource" id="Resource_rpg8e"]
+[sub_resource type="Resource" id="Resource_efr3y"]
 script = ExtResource("1_rcmhj")
 word = "HELIUM"
 hint = "Elément chimique dont la symbole est He."
-grid_position = Vector2i(0, 10)
+grid_position = Vector2i(10, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_x05h7"]
+[sub_resource type="Resource" id="Resource_j8jp7"]
 script = ExtResource("1_rcmhj")
 word = "NB"
 hint = "Symbole chimique du niobium."
-grid_position = Vector2i(3, 2)
+grid_position = Vector2i(12, 3)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_dkghk")
-clues = Array[ExtResource("1_rcmhj")]([SubResource("Resource_uxn4f"), SubResource("Resource_2p518"), SubResource("Resource_610jw"), SubResource("Resource_qgrs8"), SubResource("Resource_rpg8e"), SubResource("Resource_x05h7")])
+clues = Array[ExtResource("1_rcmhj")]([SubResource("Resource_peqyh"), SubResource("Resource_am5rs"), SubResource("Resource_k1tvf"), SubResource("Resource_5rz75"), SubResource("Resource_efr3y"), SubResource("Resource_j8jp7")])
 school_year = "S2"
 title = "La concentration massique"

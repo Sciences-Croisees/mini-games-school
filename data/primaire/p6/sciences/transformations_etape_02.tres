@@ -3,47 +3,45 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_3tnyr"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_ghljf"]
 
-[sub_resource type="Resource" id="Resource_g2mh5"]
+[sub_resource type="Resource" id="Resource_smovm"]
 script = ExtResource("1_3tnyr")
 word = "COMBURANT"
 hint = "Substance chimique qui permet la combustion d'un combustible, comme l'oxygène."
-grid_position = Vector2i(0, 1)
+grid_position = Vector2i(0, 2)
 
-[sub_resource type="Resource" id="Resource_ot2yy"]
+[sub_resource type="Resource" id="Resource_r98zy"]
 script = ExtResource("1_3tnyr")
 word = "TRANSFORMATION"
 hint = "Opération par laquelle il y a du changement."
-grid_position = Vector2i(5, 0)
-is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_drs1c"]
+[sub_resource type="Resource" id="Resource_b04cr"]
 script = ExtResource("1_3tnyr")
 word = "FORCE"
 hint = "Toute cause capable de modifier l'état de mouvement d'un corps ou de la déformer."
-grid_position = Vector2i(4, 6)
+grid_position = Vector2i(5, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_bqfk5"]
+[sub_resource type="Resource" id="Resource_xjz5x"]
 script = ExtResource("1_3tnyr")
 word = "PHYSIQUE"
 hint = "Se dit d'une transformation au cours de laquelle la matière n'est pas modifiée, comme l'eau en glace."
-grid_position = Vector2i(2, 4)
-is_horizontal = false
+grid_position = Vector2i(4, 8)
 
-[sub_resource type="Resource" id="Resource_36ins"]
+[sub_resource type="Resource" id="Resource_zlnmk"]
 script = ExtResource("1_3tnyr")
 word = "CHIMIQUE"
 hint = "Se dit d'une transformation au cours de laquelle la matière est modifiée, comme l'eau en vin."
-grid_position = Vector2i(0, 1)
+grid_position = Vector2i(10, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_ykdaq"]
+[sub_resource type="Resource" id="Resource_nx93l"]
 script = ExtResource("1_3tnyr")
 word = "ENERGIE"
 hint = "Capacité à modifier un état, comme la température, l'état physique ou encore le mouvement."
-grid_position = Vector2i(0, 11)
+grid_position = Vector2i(5, 4)
 
 [resource]
 script = ExtResource("2_ghljf")
-clues = Array[ExtResource("1_3tnyr")]([SubResource("Resource_g2mh5"), SubResource("Resource_ot2yy"), SubResource("Resource_drs1c"), SubResource("Resource_bqfk5"), SubResource("Resource_36ins"), SubResource("Resource_ykdaq")])
+clues = Array[ExtResource("1_3tnyr")]([SubResource("Resource_smovm"), SubResource("Resource_r98zy"), SubResource("Resource_b04cr"), SubResource("Resource_xjz5x"), SubResource("Resource_zlnmk"), SubResource("Resource_nx93l")])
 school_year = "P6"
 title = "Les transformations de la matière"

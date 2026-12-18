@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_5wgyb"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_5mnr6"]
+
+[sub_resource type="Resource" id="Resource_aujmx"]
+script = ExtResource("1_5wgyb")
+word = "DEFORMER"
+hint = "Changer la forme d’un objet."
+
+[sub_resource type="Resource" id="Resource_o2r6m"]
+script = ExtResource("1_5wgyb")
+word = "RUER"
+hint = "Se précipiter avec violence sur quelqu'un, sur quelque chose."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_5mnr6")
+clues = Array[ExtResource("1_5wgyb")]([SubResource("Resource_aujmx"), SubResource("Resource_o2r6m")])
+school_year = "P1"
+title = "Les objets et les forces"

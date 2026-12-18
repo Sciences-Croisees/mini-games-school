@@ -3,81 +3,58 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_u2faf"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_e0dcx"]
 
-[sub_resource type="Resource" id="Resource_7vcie"]
-script = ExtResource("1_u2faf")
-word = "CAPILLAIRES"
-hint = "Petits vaisseaux sanguins qui relient les veines aux artères."
-grid_position = Vector2i(4, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_2er8f"]
+[sub_resource type="Resource" id="Resource_2iekx"]
 script = ExtResource("1_u2faf")
 word = "PERISTALTISME"
 hint = "Mouvement de contraction automatique des organes lors de la digestion."
-grid_position = Vector2i(4, 5)
-
-[sub_resource type="Resource" id="Resource_1u08c"]
-script = ExtResource("1_u2faf")
-word = "ARTERE"
-hint = "Vaisseau sanguin à forte pression, dont les parois sont épaisses."
-grid_position = Vector2i(12, 3)
+grid_position = Vector2i(7, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_hex5h"]
+[sub_resource type="Resource" id="Resource_l3izp"]
 script = ExtResource("1_u2faf")
-word = "NUTRIMENT"
-hint = "Qui constitue l'aliment."
-grid_position = Vector2i(9, 3)
+word = "CAPILLAIRES"
+hint = "Petits vaisseaux sanguins qui relient les veines aux artères."
+grid_position = Vector2i(1, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_3fakb"]
-script = ExtResource("1_u2faf")
-word = "COEUR"
-hint = "Organe musculaire qui sert à pomper le sang dans le corps."
-grid_position = Vector2i(0, 11)
-
-[sub_resource type="Resource" id="Resource_pn1yk"]
+[sub_resource type="Resource" id="Resource_x6zk2"]
 script = ExtResource("1_u2faf")
 word = "SALIVE"
 hint = "Substance sécrétée par des glandes dans la bouche qui aide à la digestion."
-grid_position = Vector2i(14, 5)
-is_horizontal = false
+grid_position = Vector2i(5, 7)
 
-[sub_resource type="Resource" id="Resource_c3qh0"]
+[sub_resource type="Resource" id="Resource_4ychi"]
+script = ExtResource("1_u2faf")
+word = "COEUR"
+hint = "Organe musculaire qui sert à pomper le sang dans le corps."
+grid_position = Vector2i(5, 12)
+
+[sub_resource type="Resource" id="Resource_furkr"]
 script = ExtResource("1_u2faf")
 word = "CIRCULATION"
 hint = "Terme qui réfère à la manière dont le sang se déplace dans le corps, peut être pulmonaire ou générale."
-grid_position = Vector2i(6, 3)
-is_horizontal = false
+grid_position = Vector2i(0, 5)
 
-[sub_resource type="Resource" id="Resource_tvlkl"]
+[sub_resource type="Resource" id="Resource_6yxj5"]
+script = ExtResource("1_u2faf")
+word = "NUTRIMENT"
+hint = "Qui constitue l'aliment."
+grid_position = Vector2i(3, 9)
+
+[sub_resource type="Resource" id="Resource_f0fsx"]
 script = ExtResource("1_u2faf")
 word = "GLANDE"
 hint = "Organe dont la fonction est de sécréter des substances dans le corps ou à l'extérieur."
-grid_position = Vector2i(16, 0)
-is_horizontal = false
+grid_position = Vector2i(2, 1)
 
-[sub_resource type="Resource" id="Resource_1q4es"]
+[sub_resource type="Resource" id="Resource_hwson"]
 script = ExtResource("1_u2faf")
 word = "URINE"
 hint = "Substance contenue dans la vessie et qui s'élimine régulièrement."
-grid_position = Vector2i(2, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_bc8j7"]
-script = ExtResource("1_u2faf")
-word = "VEINE"
-hint = "Vaisseau sanguin à faible pression, dont les parois sont fines."
-grid_position = Vector2i(14, 9)
-
-[sub_resource type="Resource" id="Resource_rfojd"]
-script = ExtResource("1_u2faf")
-word = "POULS"
-hint = "Battement des artères produit par les vagues successives du sang projeté du cœur."
-grid_position = Vector2i(0, 13)
+grid_position = Vector2i(5, 3)
 
 [resource]
 script = ExtResource("2_e0dcx")
-clues = Array[ExtResource("1_u2faf")]([SubResource("Resource_7vcie"), SubResource("Resource_2er8f"), SubResource("Resource_1u08c"), SubResource("Resource_hex5h"), SubResource("Resource_3fakb"), SubResource("Resource_pn1yk"), SubResource("Resource_c3qh0"), SubResource("Resource_tvlkl"), SubResource("Resource_1q4es"), SubResource("Resource_bc8j7"), SubResource("Resource_rfojd")])
+clues = Array[ExtResource("1_u2faf")]([SubResource("Resource_2iekx"), SubResource("Resource_l3izp"), SubResource("Resource_x6zk2"), SubResource("Resource_4ychi"), SubResource("Resource_furkr"), SubResource("Resource_6yxj5"), SubResource("Resource_f0fsx"), SubResource("Resource_hwson")])
 school_year = "P6"
 title = "Les systèmes du corps humain"

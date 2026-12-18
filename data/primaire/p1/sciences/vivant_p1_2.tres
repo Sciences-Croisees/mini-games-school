@@ -3,59 +3,58 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_23jaj"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_423tr"]
 
-[sub_resource type="Resource" id="Resource_bet0j"]
+[sub_resource type="Resource" id="Resource_qgbgf"]
 script = ExtResource("1_23jaj")
 word = "CHAMPIGNON"
 hint = "Se dit d'un être vivant qui vit fixé sur un support, mais qui n'est pas un végétal."
-grid_position = Vector2i(3, 0)
-is_horizontal = false
+grid_position = Vector2i(1, 8)
 
-[sub_resource type="Resource" id="Resource_xlmui"]
+[sub_resource type="Resource" id="Resource_xrtbh"]
 script = ExtResource("1_23jaj")
 word = "VEGETAL"
 hint = "Être vivant qui vit fixé sur un support et utilise le Soleil comme énergie."
-grid_position = Vector2i(9, 0)
-is_horizontal = false
+grid_position = Vector2i(3, 3)
 
-[sub_resource type="Resource" id="Resource_idswn"]
+[sub_resource type="Resource" id="Resource_ntq0f"]
 script = ExtResource("1_23jaj")
 word = "TETE"
 hint = "Attribut qui caractérise l'animal."
-grid_position = Vector2i(12, 5)
+grid_position = Vector2i(1, 10)
 
-[sub_resource type="Resource" id="Resource_tjo3b"]
+[sub_resource type="Resource" id="Resource_lzbad"]
 script = ExtResource("1_23jaj")
 word = "REPRODUCTION"
 hint = "Etape de la vie d'un vivant qui lui permet d'avoir des enfants."
-grid_position = Vector2i(1, 4)
 
-[sub_resource type="Resource" id="Resource_3xdv5"]
+[sub_resource type="Resource" id="Resource_vz3j1"]
 script = ExtResource("1_23jaj")
 word = "VIVANT"
 hint = "Être qui peut naitre, grandir, manger et mourir."
-grid_position = Vector2i(0, 2)
+grid_position = Vector2i(3, 5)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_5ai01"]
+[sub_resource type="Resource" id="Resource_fg3pp"]
 script = ExtResource("1_23jaj")
 word = "ANTENNE"
 hint = "Attribut que possède un insecte au niveau de sa tête et qui lui permet de réagir à son environnement."
-grid_position = Vector2i(12, 3)
+grid_position = Vector2i(8, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_72meu"]
+[sub_resource type="Resource" id="Resource_3gi8h"]
 script = ExtResource("1_23jaj")
 word = "ANIMAL"
 hint = "Se dit d'un être vivant qui possède une bouche et/ou des yeux."
-grid_position = Vector2i(2, 7)
+grid_position = Vector2i(1, 6)
 
-[sub_resource type="Resource" id="Resource_ri472"]
+[sub_resource type="Resource" id="Resource_f9pp4"]
 script = ExtResource("1_23jaj")
 word = "OBJET"
 hint = "Caractérise tout élément qui n'est pas vivant, qui peut être naturel ou artificiel."
-grid_position = Vector2i(6, 1)
+grid_position = Vector2i(4, 0)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_423tr")
-clues = Array[ExtResource("1_23jaj")]([SubResource("Resource_bet0j"), SubResource("Resource_xlmui"), SubResource("Resource_idswn"), SubResource("Resource_tjo3b"), SubResource("Resource_3xdv5"), SubResource("Resource_5ai01"), SubResource("Resource_72meu"), SubResource("Resource_ri472")])
+clues = Array[ExtResource("1_23jaj")]([SubResource("Resource_qgbgf"), SubResource("Resource_xrtbh"), SubResource("Resource_ntq0f"), SubResource("Resource_lzbad"), SubResource("Resource_vz3j1"), SubResource("Resource_fg3pp"), SubResource("Resource_3gi8h"), SubResource("Resource_f9pp4")])
 school_year = "P1"
 title = "Le vivant"

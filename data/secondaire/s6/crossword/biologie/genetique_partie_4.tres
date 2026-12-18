@@ -3,103 +3,58 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_bkmga"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_ww358"]
 
-[sub_resource type="Resource" id="Resource_fw3c1"]
-script = ExtResource("1_bkmga")
-word = "PRION"
-hint = "Protéine qui peut devenir pathogène en changeant sa conformation dans l'espace."
-grid_position = Vector2i(0, 1)
-
-[sub_resource type="Resource" id="Resource_nuon6"]
-script = ExtResource("1_bkmga")
-word = "AMINE"
-hint = "Terme associé à l'acide qui constitue la protéine."
-grid_position = Vector2i(18, 7)
-
-[sub_resource type="Resource" id="Resource_5wmtq"]
+[sub_resource type="Resource" id="Resource_ayz7i"]
 script = ExtResource("1_bkmga")
 word = "ALLOPATRIQUE"
 hint = "Type de spéciation qui se déroule lorsque des populations sont isolées géographiquement."
-grid_position = Vector2i(9, 10)
+grid_position = Vector2i(0, 4)
 
-[sub_resource type="Resource" id="Resource_2onax"]
-script = ExtResource("1_bkmga")
-word = "MAJUSCULE"
-hint = "Façon d'écrire l'allèle dominant."
-grid_position = Vector2i(19, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_6ca2q"]
-script = ExtResource("1_bkmga")
-word = "CYTOLOGIE"
-hint = "Etude de la cellule, correspond à la biologie cellulaire."
-grid_position = Vector2i(1, 7)
-
-[sub_resource type="Resource" id="Resource_7dox7"]
-script = ExtResource("1_bkmga")
-word = "INSULINE"
-hint = "Protéine qui diminue le taux de glucose sanguin."
-grid_position = Vector2i(2, 16)
-
-[sub_resource type="Resource" id="Resource_y7xxv"]
-script = ExtResource("1_bkmga")
-word = "SYNTHESE"
-hint = "Terme utilisé pour refléter la production d'une molécule, sa fabrication."
-grid_position = Vector2i(6, 18)
-
-[sub_resource type="Resource" id="Resource_rjw81"]
-script = ExtResource("1_bkmga")
-word = "MUTATION"
-hint = "Modification de nucléotides au sein de l'ADN."
-grid_position = Vector2i(2, 11)
-
-[sub_resource type="Resource" id="Resource_djy03"]
-script = ExtResource("1_bkmga")
-word = "METABOLISME"
-hint = "Ensemble des réactions chimiques se déroulant au sein des cellules."
-grid_position = Vector2i(11, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ig6wy"]
-script = ExtResource("1_bkmga")
-word = "GENOME"
-hint = "Ensemble des gènes d'un individu."
-grid_position = Vector2i(7, 4)
-
-[sub_resource type="Resource" id="Resource_pf1w4"]
-script = ExtResource("1_bkmga")
-word = "CODOMINANCE"
-hint = "Se dit lorsque les deux allèles s'expriment conjointement."
-grid_position = Vector2i(14, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_mn1ms"]
-script = ExtResource("1_bkmga")
-word = "SYMPATRIQUE"
-hint = "Type de spéciation qui se fait par apparition d’une nouvelle espèce sur une aire de répartition."
-grid_position = Vector2i(16, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_vfkgb"]
+[sub_resource type="Resource" id="Resource_y6kup"]
 script = ExtResource("1_bkmga")
 word = "ETRANGLEMENT"
 hint = "Effet de réduction de la diversité génétique suite à des catastrophes."
-grid_position = Vector2i(9, 7)
+grid_position = Vector2i(7, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_mfs60"]
+[sub_resource type="Resource" id="Resource_aavif"]
+script = ExtResource("1_bkmga")
+word = "METABOLISME"
+hint = "Ensemble des réactions chimiques se déroulant au sein des cellules."
+grid_position = Vector2i(13, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_1530t"]
+script = ExtResource("1_bkmga")
+word = "MAJUSCULE"
+hint = "Façon d'écrire l'allèle dominant."
+grid_position = Vector2i(0, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_rygj2"]
+script = ExtResource("1_bkmga")
+word = "CYTOLOGIE"
+hint = "Etude de la cellule, correspond à la biologie cellulaire."
+grid_position = Vector2i(3, 8)
+
+[sub_resource type="Resource" id="Resource_aiokk"]
 script = ExtResource("1_bkmga")
 word = "DOMINANT"
 hint = "Se dit du caractère qui s'exprime, même s'il n'est présent que sur un seul allèle."
-grid_position = Vector2i(3, 0)
-is_horizontal = false
+grid_position = Vector2i(3, 6)
 
-[sub_resource type="Resource" id="Resource_5a8u3"]
+[sub_resource type="Resource" id="Resource_9wqox"]
 script = ExtResource("1_bkmga")
-word = "MINUSCULE"
-hint = "Façon d'écrire l'allèle récessif."
-grid_position = Vector2i(1, 14)
+word = "CODOMINANCE"
+hint = "Se dit lorsque les deux allèles s'expriment conjointement."
+grid_position = Vector2i(3, 10)
+
+[sub_resource type="Resource" id="Resource_3ldg4"]
+script = ExtResource("1_bkmga")
+word = "SYMPATRIQUE"
+hint = "Type de spéciation qui se fait par apparition d’une nouvelle espèce sur une aire de répartition."
+grid_position = Vector2i(2, 13)
 
 [resource]
 script = ExtResource("2_ww358")
+clues = Array[ExtResource("1_bkmga")]([SubResource("Resource_ayz7i"), SubResource("Resource_y6kup"), SubResource("Resource_aavif"), SubResource("Resource_1530t"), SubResource("Resource_rygj2"), SubResource("Resource_aiokk"), SubResource("Resource_9wqox"), SubResource("Resource_3ldg4")])
 title = "La génétique et l'évolution"
-clues = Array[ExtResource("1_bkmga")]([SubResource("Resource_fw3c1"), SubResource("Resource_nuon6"), SubResource("Resource_5wmtq"), SubResource("Resource_2onax"), SubResource("Resource_6ca2q"), SubResource("Resource_7dox7"), SubResource("Resource_y7xxv"), SubResource("Resource_rjw81"), SubResource("Resource_djy03"), SubResource("Resource_ig6wy"), SubResource("Resource_pf1w4"), SubResource("Resource_mn1ms"), SubResource("Resource_vfkgb"), SubResource("Resource_mfs60"), SubResource("Resource_5a8u3")])

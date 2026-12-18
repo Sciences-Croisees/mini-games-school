@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_chmy4"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_vm2e0"]
+
+[sub_resource type="Resource" id="Resource_hl30x"]
+script = ExtResource("1_chmy4")
+word = "SEBUM"
+hint = "Film lipidique sécrété par les glandes sébacées de la peau."
+grid_position = Vector2i(2, 3)
+
+[sub_resource type="Resource" id="Resource_4uzaj"]
+script = ExtResource("1_chmy4")
+word = "FLORE"
+hint = "Barrière biologique dite « commensale » en surface de la peau ou dans le tube digestif."
+grid_position = Vector2i(2, 6)
+
+[sub_resource type="Resource" id="Resource_hv9bz"]
+script = ExtResource("1_chmy4")
+word = "SUEUR"
+hint = "Terme médical correspondant à la transpiration."
+grid_position = Vector2i(5, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_9ims5"]
+script = ExtResource("1_chmy4")
+word = "RATE"
+hint = "Organe lymphatique qui stocke des globules blancs."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_qmjpz"]
+script = ExtResource("1_chmy4")
+word = "SIDA"
+hint = "Dernière stade provoqué par le VIH, aussi appelé syndrome d'immunodéficience acquis."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_x94v4"]
+script = ExtResource("1_chmy4")
+word = "LTB"
+hint = "Acronyme de lymphocytes permettant la fabrication d'anticorps."
+grid_position = Vector2i(2, 8)
+
+[sub_resource type="Resource" id="Resource_9zfa9"]
+script = ExtResource("1_chmy4")
+word = "LTT"
+hint = "Acronyme de lymphocytes capables de reconnaître un agent étrange et de l'éliminer."
+grid_position = Vector2i(3, 6)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_vm2e0")
+clues = Array[ExtResource("1_chmy4")]([SubResource("Resource_hl30x"), SubResource("Resource_4uzaj"), SubResource("Resource_hv9bz"), SubResource("Resource_9ims5"), SubResource("Resource_qmjpz"), SubResource("Resource_x94v4"), SubResource("Resource_9zfa9")])
+title = "L'immunité"

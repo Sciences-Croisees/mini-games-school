@@ -3,54 +3,53 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_gksar"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_anpbw"]
 
-[sub_resource type="Resource" id="Resource_xcmt1"]
+[sub_resource type="Resource" id="Resource_indjd"]
 script = ExtResource("1_gksar")
 word = "DISSEMINATION"
 hint = "Action de répandre, d'étaler des graines de plantes dans un champ."
-grid_position = Vector2i(2, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 10)
 
-[sub_resource type="Resource" id="Resource_ni42j"]
+[sub_resource type="Resource" id="Resource_18m6j"]
 script = ExtResource("1_gksar")
 word = "TIGE"
 hint = "Partie allongée des plantes qui porte les feuilles."
-grid_position = Vector2i(0, 9)
+grid_position = Vector2i(10, 9)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_1gpxt"]
+[sub_resource type="Resource" id="Resource_yp0b8"]
 script = ExtResource("1_gksar")
 word = "ABEILLE"
 hint = "Insecte pollinisateur qui permet d'obtenir du miel."
-grid_position = Vector2i(4, 5)
-is_horizontal = false
+grid_position = Vector2i(4, 7)
 
-[sub_resource type="Resource" id="Resource_xguqk"]
+[sub_resource type="Resource" id="Resource_46020"]
 script = ExtResource("1_gksar")
 word = "HYDROGAMIE"
 hint = "Transport des grains de pollen par l'eau."
+grid_position = Vector2i(0, 5)
 
-[sub_resource type="Resource" id="Resource_msot3"]
+[sub_resource type="Resource" id="Resource_xh7j5"]
 script = ExtResource("1_gksar")
 word = "ANEMOGAMIE"
 hint = "Transport des grains de pollen par le vent, l'air."
-grid_position = Vector2i(6, 0)
+grid_position = Vector2i(4, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_nhj2y"]
+[sub_resource type="Resource" id="Resource_laj0l"]
 script = ExtResource("1_gksar")
 word = "GROSEILLIER"
 hint = "Arbuste cultivé pour ses fruits, les groseilles."
-grid_position = Vector2i(0, 11)
+grid_position = Vector2i(1, 12)
 
-[sub_resource type="Resource" id="Resource_jhfch"]
+[sub_resource type="Resource" id="Resource_ld8a8"]
 script = ExtResource("1_gksar")
 word = "GERMINATION"
 hint = "Etapes par lesquelles une graine se développe et devient une plante."
-grid_position = Vector2i(8, 3)
+grid_position = Vector2i(12, 0)
 is_horizontal = false
 
 [resource]
 script = ExtResource("2_anpbw")
-clues = Array[ExtResource("1_gksar")]([SubResource("Resource_xcmt1"), SubResource("Resource_ni42j"), SubResource("Resource_1gpxt"), SubResource("Resource_xguqk"), SubResource("Resource_msot3"), SubResource("Resource_nhj2y"), SubResource("Resource_jhfch")])
+clues = Array[ExtResource("1_gksar")]([SubResource("Resource_indjd"), SubResource("Resource_18m6j"), SubResource("Resource_yp0b8"), SubResource("Resource_46020"), SubResource("Resource_xh7j5"), SubResource("Resource_laj0l"), SubResource("Resource_ld8a8")])
 school_year = "P5"
 title = "La reproduction des plantes"

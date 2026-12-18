@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_qgnov"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_k8urj"]
+
+[sub_resource type="Resource" id="Resource_ss4s1"]
+script = ExtResource("1_qgnov")
+word = "DOULEUR"
+hint = "Lors de la réaction inflammatoire, il y a rougeur, gonflement, chaleur et ?"
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_pleqd"]
+script = ExtResource("1_qgnov")
+word = "PRION"
+hint = "Protéine qui peut devenir pathogène en changeant sa conformation dans l'espace."
+grid_position = Vector2i(0, 6)
+
+[sub_resource type="Resource" id="Resource_ip1s4"]
+script = ExtResource("1_qgnov")
+word = "RATE"
+hint = "Organe lymphatique qui stocke des globules blancs."
+grid_position = Vector2i(6, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_6d5gy"]
+script = ExtResource("1_qgnov")
+word = "INNE"
+hint = "SI non spécifique, capable d'agir immédiatement."
+grid_position = Vector2i(4, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_uewfw"]
+script = ExtResource("1_qgnov")
+word = "SIDA"
+hint = "Dernière stade provoqué par le VIH, aussi appelé syndrome d'immunodéficience acquis."
+grid_position = Vector2i(3, 4)
+
+[sub_resource type="Resource" id="Resource_lzo35"]
+script = ExtResource("1_qgnov")
+word = "SOI"
+hint = "Se dit de ce qui appartient au corps, de ce qui est reconnu par le SI."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_b4e5c"]
+script = ExtResource("1_qgnov")
+word = "TEP"
+hint = "Acronyme de la tomographie par émission de positons."
+grid_position = Vector2i(6, 5)
+
+[resource]
+script = ExtResource("2_k8urj")
+clues = Array[ExtResource("1_qgnov")]([SubResource("Resource_ss4s1"), SubResource("Resource_pleqd"), SubResource("Resource_ip1s4"), SubResource("Resource_6d5gy"), SubResource("Resource_uewfw"), SubResource("Resource_lzo35"), SubResource("Resource_b4e5c")])
+title = "L'immunité"

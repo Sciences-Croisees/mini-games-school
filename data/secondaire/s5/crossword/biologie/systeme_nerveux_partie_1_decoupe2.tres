@@ -1,0 +1,48 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_a8h23"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_x0m5l"]
+
+[sub_resource type="Resource" id="Resource_ic41x"]
+script = ExtResource("1_a8h23")
+word = "GRISE"
+hint = "Substance associée à la substance blanche dans le cerveau."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_75kih"]
+script = ExtResource("1_a8h23")
+word = "GLIE"
+hint = "Sorte de \\\"glue\\\" qui aide les neurones à fonctionner."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_1pclv"]
+script = ExtResource("1_a8h23")
+word = "ARN"
+hint = "Intermédiaire chimique de l'ADN."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_tdsk6"]
+script = ExtResource("1_a8h23")
+word = "IRM"
+hint = "Technique médicale qui consiste à envoyer un champ magnétique sur un patient afin d'étudier un organe."
+grid_position = Vector2i(3, 2)
+
+[sub_resource type="Resource" id="Resource_pzhci"]
+script = ExtResource("1_a8h23")
+word = "RER"
+hint = "Organite qui assemble et transporte les protéines destinées aux membranes et à la sécrétion."
+grid_position = Vector2i(1, 1)
+
+[sub_resource type="Resource" id="Resource_7syxt"]
+script = ExtResource("1_a8h23")
+word = "LCR"
+hint = "Acronyme du liquide céphalo-rachidien."
+grid_position = Vector2i(1, 4)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_x0m5l")
+clues = Array[ExtResource("1_a8h23")]([SubResource("Resource_ic41x"), SubResource("Resource_75kih"), SubResource("Resource_1pclv"), SubResource("Resource_tdsk6"), SubResource("Resource_pzhci"), SubResource("Resource_7syxt")])
+title = "Le système nerveux"

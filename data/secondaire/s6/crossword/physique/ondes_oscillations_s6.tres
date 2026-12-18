@@ -3,85 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_j8jlj"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_aww4h"]
 
-[sub_resource type="Resource" id="Resource_rc3qr"]
-script = ExtResource("1_j8jlj")
-word = "PULSATION"
-hint = "Nombre de radians par seconde, autre que la fréquence."
-grid_position = Vector2i(0, 2)
-
-[sub_resource type="Resource" id="Resource_puggo"]
-script = ExtResource("1_j8jlj")
-word = "ELONGATION"
-hint = "Distance ou grandeur qui varie au cours du temps, se note y(x)=..."
-grid_position = Vector2i(18, 10)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_myfkm"]
+[sub_resource type="Resource" id="Resource_yoq4d"]
 script = ExtResource("1_j8jlj")
 word = "AMORTISSEMENT"
 hint = "Correspond à une diminution d’amplitude sans que la fréquence varie notablement."
-grid_position = Vector2i(8, 10)
+grid_position = Vector2i(0, 12)
 
-[sub_resource type="Resource" id="Resource_spdgb"]
-script = ExtResource("1_j8jlj")
-word = "TORSION"
-hint = "Onde où les points du milieu tournent localement autour de la direction de propagation."
-grid_position = Vector2i(4, 4)
-
-[sub_resource type="Resource" id="Resource_vwu0r"]
-script = ExtResource("1_j8jlj")
-word = "CONCORDANCE"
-hint = "Se dit lorsque deux points oscillent de la même manière sur une période."
-grid_position = Vector2i(16, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_h2rrv"]
-script = ExtResource("1_j8jlj")
-word = "PERIODE"
-hint = "Durée nécessaire pour que l’objet effectue un tour du cercle."
-grid_position = Vector2i(2, 12)
-
-[sub_resource type="Resource" id="Resource_1r6k3"]
-script = ExtResource("1_j8jlj")
-word = "FREQUENCE"
-hint = "Nombre de tours effectués par unité de temps."
-grid_position = Vector2i(4, 6)
-
-[sub_resource type="Resource" id="Resource_qabh4"]
-script = ExtResource("1_j8jlj")
-word = "QUADRATURE"
-hint = "Se dit lorsque deux points sont à mi-chemin l'un de l'autre au niveau de leur phase."
-grid_position = Vector2i(20, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ek6n3"]
-script = ExtResource("1_j8jlj")
-word = "TRANSVERSALE"
-hint = "Caractérise une onde qui produit une perturbation dans une direction perpendiculaire à la direction de propagation."
-grid_position = Vector2i(11, 9)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_cf7ko"]
-script = ExtResource("1_j8jlj")
-word = "OPPOSITION"
-hint = "Se dit lorsque deux points oscillent de manière opposée sur une période."
-grid_position = Vector2i(8, 1)
-
-[sub_resource type="Resource" id="Resource_cinyn"]
+[sub_resource type="Resource" id="Resource_41qp9"]
 script = ExtResource("1_j8jlj")
 word = "LONGITUDINALE"
 hint = "Caractérise une onde qui  produit une perturbation dans la direction de la propagation."
-grid_position = Vector2i(8, 0)
+grid_position = Vector2i(0, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_kr0cu"]
+[sub_resource type="Resource" id="Resource_45vy3"]
+script = ExtResource("1_j8jlj")
+word = "CONCORDANCE"
+hint = "Se dit lorsque deux points oscillent de la même manière sur une période."
+grid_position = Vector2i(2, 15)
+
+[sub_resource type="Resource" id="Resource_ox6ae"]
+script = ExtResource("1_j8jlj")
+word = "OPPOSITION"
+hint = "Se dit lorsque deux points oscillent de manière opposée sur une période."
+grid_position = Vector2i(10, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_1x0h9"]
+script = ExtResource("1_j8jlj")
+word = "TRANSVERSALE"
+hint = "Caractérise une onde qui produit une perturbation dans une direction perpendiculaire à la direction de propagation."
+grid_position = Vector2i(8, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_uv9qj"]
 script = ExtResource("1_j8jlj")
 word = "OSCILLATION"
 hint = "Mouvement répétitif d'une pièce mobile autour d'un point fixe d'équilibre."
-grid_position = Vector2i(13, 7)
+grid_position = Vector2i(6, 0)
 is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_7jpcy"]
+script = ExtResource("1_j8jlj")
+word = "QUADRATURE"
+hint = "Se dit lorsque deux points sont à mi-chemin l'un de l'autre au niveau de leur phase."
+grid_position = Vector2i(12, 6)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_w4vlm"]
+script = ExtResource("1_j8jlj")
+word = "PULSATION"
+hint = "Nombre de radians par seconde, autre que la fréquence."
+grid_position = Vector2i(3, 1)
 
 [resource]
 script = ExtResource("2_aww4h")
+clues = Array[ExtResource("1_j8jlj")]([SubResource("Resource_yoq4d"), SubResource("Resource_41qp9"), SubResource("Resource_45vy3"), SubResource("Resource_ox6ae"), SubResource("Resource_1x0h9"), SubResource("Resource_uv9qj"), SubResource("Resource_7jpcy"), SubResource("Resource_w4vlm")])
 title = "Les ondes et oscillations"
-clues = Array[ExtResource("1_j8jlj")]([SubResource("Resource_rc3qr"), SubResource("Resource_puggo"), SubResource("Resource_myfkm"), SubResource("Resource_spdgb"), SubResource("Resource_vwu0r"), SubResource("Resource_h2rrv"), SubResource("Resource_1r6k3"), SubResource("Resource_qabh4"), SubResource("Resource_ek6n3"), SubResource("Resource_cf7ko"), SubResource("Resource_cinyn"), SubResource("Resource_kr0cu")])

@@ -3,66 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_5etca"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_24tqq"]
 
-[sub_resource type="Resource" id="Resource_65jvl"]
-script = ExtResource("1_5etca")
-word = "VERGENCE"
-hint = "Capacité d’une lentille à faire dévier les rayons lumineux."
-grid_position = Vector2i(13, 8)
-
-[sub_resource type="Resource" id="Resource_krtvt"]
+[sub_resource type="Resource" id="Resource_l4m6x"]
 script = ExtResource("1_5etca")
 word = "REFRINGENCE"
 hint = "Capacité de réfracter la lumière."
-grid_position = Vector2i(4, 5)
+grid_position = Vector2i(1, 10)
 
-[sub_resource type="Resource" id="Resource_2ehx5"]
-script = ExtResource("1_5etca")
-word = "DIVERGENT"
-hint = "Se dit d'un faisceau lumineux dont les rayons qui le composent démarrent d'un même point et arrivent sur plusieurs points."
-grid_position = Vector2i(0, 11)
-
-[sub_resource type="Resource" id="Resource_xlhe3"]
-script = ExtResource("1_5etca")
-word = "DIOPTRE"
-hint = "Surface séparant deux milieux transparents."
-grid_position = Vector2i(8, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_6pc8g"]
-script = ExtResource("1_5etca")
-word = "THALES"
-hint = "Théorème qui permet de calculer des longueurs en trigonométrie, à condition de disposer de deux droites parallèles."
-grid_position = Vector2i(10, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_epl16"]
-script = ExtResource("1_5etca")
-word = "OPAQUE"
-hint = "Se dit d'un milieu qui ne laisse pas passer la lumière."
-grid_position = Vector2i(8, 9)
-
-[sub_resource type="Resource" id="Resource_hq6u1"]
+[sub_resource type="Resource" id="Resource_xry35"]
 script = ExtResource("1_5etca")
 word = "CONVERGENT"
 hint = "Se dit d'un faisceau lumineux dont les rayons qui le composent arrivent en un même point."
-grid_position = Vector2i(13, 5)
+grid_position = Vector2i(9, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_uxwc4"]
+[sub_resource type="Resource" id="Resource_usmps"]
+script = ExtResource("1_5etca")
+word = "OPAQUE"
+hint = "Se dit d'un milieu qui ne laisse pas passer la lumière."
+grid_position = Vector2i(4, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_uoup1"]
+script = ExtResource("1_5etca")
+word = "DIOPTRE"
+hint = "Surface séparant deux milieux transparents."
+grid_position = Vector2i(11, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_qda0a"]
+script = ExtResource("1_5etca")
+word = "DIVERGENT"
+hint = "Se dit d'un faisceau lumineux dont les rayons qui le composent démarrent d'un même point et arrivent sur plusieurs points."
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_a5r1u"]
+script = ExtResource("1_5etca")
+word = "THALES"
+hint = "Théorème qui permet de calculer des longueurs en trigonométrie, à condition de disposer de deux droites parallèles."
+grid_position = Vector2i(0, 8)
+
+[sub_resource type="Resource" id="Resource_0q54u"]
 script = ExtResource("1_5etca")
 word = "FOCALE"
 hint = "Se dit de la distance qui sépare le centre optique d'une lentille de son foyer image."
-grid_position = Vector2i(3, 13)
+grid_position = Vector2i(2, 5)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_rbd0r"]
+[sub_resource type="Resource" id="Resource_2s7bt"]
 script = ExtResource("1_5etca")
 word = "MYOPIE"
 hint = "Maladie oculaire qui se caractérise par un œil trop long."
-grid_position = Vector2i(5, 0)
-is_horizontal = false
+grid_position = Vector2i(2, 3)
 
 [resource]
 script = ExtResource("2_24tqq")
-clues = Array[ExtResource("1_5etca")]([SubResource("Resource_65jvl"), SubResource("Resource_krtvt"), SubResource("Resource_2ehx5"), SubResource("Resource_xlhe3"), SubResource("Resource_6pc8g"), SubResource("Resource_epl16"), SubResource("Resource_hq6u1"), SubResource("Resource_uxwc4"), SubResource("Resource_rbd0r")])
+clues = Array[ExtResource("1_5etca")]([SubResource("Resource_l4m6x"), SubResource("Resource_xry35"), SubResource("Resource_usmps"), SubResource("Resource_uoup1"), SubResource("Resource_qda0a"), SubResource("Resource_a5r1u"), SubResource("Resource_0q54u"), SubResource("Resource_2s7bt")])
 school_year = "S4"
 title = "La magie de l'image"

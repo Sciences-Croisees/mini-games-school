@@ -3,34 +3,35 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_k0kyh"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_yin1q"]
 
-[sub_resource type="Resource" id="Resource_ygh2j"]
+[sub_resource type="Resource" id="Resource_i7cet"]
 script = ExtResource("1_k0kyh")
 word = "FOIE"
 hint = "Glande annexe au système digestif qui sécrète la bile et stocke le sucre."
-grid_position = Vector2i(0, 9)
+grid_position = Vector2i(7, 1)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_fyqdg"]
+[sub_resource type="Resource" id="Resource_j15go"]
 script = ExtResource("1_k0kyh")
 word = "INTESTIN"
 hint = "Organe du système digestif qui permet l'absorption des nutriments dans le sang."
-grid_position = Vector2i(3, 0)
+grid_position = Vector2i(5, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_xe5oc"]
+[sub_resource type="Resource" id="Resource_4bdfg"]
 script = ExtResource("1_k0kyh")
 word = "BILE"
 hint = "Substance produite par le foie et libérée par la vésicule biliaire."
-grid_position = Vector2i(0, 3)
+grid_position = Vector2i(1, 1)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_2t330"]
+[sub_resource type="Resource" id="Resource_wznpf"]
 script = ExtResource("1_k0kyh")
 word = "DIGESTION"
 hint = "Processus de transformation des aliments en nutriments."
-grid_position = Vector2i(1, 2)
-is_horizontal = false
+grid_position = Vector2i(0, 2)
 
 [resource]
 script = ExtResource("2_yin1q")
-clues = Array[ExtResource("1_k0kyh")]([SubResource("Resource_ygh2j"), SubResource("Resource_fyqdg"), SubResource("Resource_xe5oc"), SubResource("Resource_2t330")])
+clues = Array[ExtResource("1_k0kyh")]([SubResource("Resource_i7cet"), SubResource("Resource_j15go"), SubResource("Resource_4bdfg"), SubResource("Resource_wznpf")])
 school_year = "P4"
 title = "La nutrition"

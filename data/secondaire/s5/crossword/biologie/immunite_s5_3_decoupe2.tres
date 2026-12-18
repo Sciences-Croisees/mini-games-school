@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_8uxcy"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_m808g"]
+
+[sub_resource type="Resource" id="Resource_atcaz"]
+script = ExtResource("1_8uxcy")
+word = "TOXEMIE"
+hint = "Accumulation de toxines d'origine endogène ou exogène dans le sang."
+grid_position = Vector2i(6, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_5rkhp"]
+script = ExtResource("1_8uxcy")
+word = "DIABETE"
+hint = "Maladie qui se caractérise par une variation anormale de la glycémie."
+grid_position = Vector2i(4, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_s7egg"]
+script = ExtResource("1_8uxcy")
+word = "LYMPHE"
+hint = "Liquide jaunâtre contenant des lymphocytes et intervenant dans l'immunité."
+grid_position = Vector2i(1, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_lhsdw"]
+script = ExtResource("1_8uxcy")
+word = "VIRION"
+hint = "Particule virale permettant de former un virus."
+grid_position = Vector2i(3, 5)
+
+[sub_resource type="Resource" id="Resource_fpjn8"]
+script = ExtResource("1_8uxcy")
+word = "RHUME"
+hint = "Infection virale de la muqueuse du nez, des sinus et de la gorge."
+grid_position = Vector2i(0, 8)
+
+[sub_resource type="Resource" id="Resource_j35rb"]
+script = ExtResource("1_8uxcy")
+word = "EAU"
+hint = "Molécule constituée de deux atomes d'hydrogène et d'un atome d'oxygène."
+grid_position = Vector2i(4, 10)
+
+[sub_resource type="Resource" id="Resource_8o9ku"]
+script = ExtResource("1_8uxcy")
+word = "ORI"
+hint = "Nom donné à l'origine de réplication de la bactérie."
+grid_position = Vector2i(6, 1)
+
+[resource]
+script = ExtResource("2_m808g")
+clues = Array[ExtResource("1_8uxcy")]([SubResource("Resource_atcaz"), SubResource("Resource_5rkhp"), SubResource("Resource_s7egg"), SubResource("Resource_lhsdw"), SubResource("Resource_fpjn8"), SubResource("Resource_j35rb"), SubResource("Resource_8o9ku")])
+title = "L'immunité"

@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_e4igp"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_pf4gf"]
+
+[sub_resource type="Resource" id="Resource_nclwa"]
+script = ExtResource("1_e4igp")
+word = "GENOTYPE"
+hint = "Information portée par le génome d'un organisme, différente du phénotype."
+grid_position = Vector2i(0, 5)
+
+[sub_resource type="Resource" id="Resource_q7vmo"]
+script = ExtResource("1_e4igp")
+word = "PUNNETT"
+hint = "Echiquier, diagramme qui permet de prédire le patrimoine génétique résultant d’un croisement entre parents."
+grid_position = Vector2i(2, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_x7yxk"]
+script = ExtResource("1_e4igp")
+word = "HYBRIDE"
+hint = "Organisme issu du croisement de deux individus d'espèces différentes."
+grid_position = Vector2i(4, 2)
+
+[sub_resource type="Resource" id="Resource_5a9hu"]
+script = ExtResource("1_e4igp")
+word = "SAUVAGE"
+hint = "Phénotype que l'on caractérise comme étant le plus répandu."
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_js6fy"]
+script = ExtResource("1_e4igp")
+word = "MITOSE"
+hint = "Processus de division cellulaire permettant d'obtenir des cellules filles génétiquement identiques."
+grid_position = Vector2i(0, 8)
+
+[sub_resource type="Resource" id="Resource_dplfb"]
+script = ExtResource("1_e4igp")
+word = "GRISE"
+hint = "Substance associée à la substance blanche dans le cerveau."
+grid_position = Vector2i(7, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_gulen"]
+script = ExtResource("1_e4igp")
+word = "ATP"
+hint = "Adénosine TriPhosphate."
+grid_position = Vector2i(4, 4)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_pf4gf")
+clues = Array[ExtResource("1_e4igp")]([SubResource("Resource_nclwa"), SubResource("Resource_q7vmo"), SubResource("Resource_x7yxk"), SubResource("Resource_5a9hu"), SubResource("Resource_js6fy"), SubResource("Resource_dplfb"), SubResource("Resource_gulen")])
+title = "La génétique et l'évolution"

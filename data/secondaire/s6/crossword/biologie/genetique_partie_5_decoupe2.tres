@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_tcq0c"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_w0ajb"]
+
+[sub_resource type="Resource" id="Resource_vtkio"]
+script = ExtResource("1_tcq0c")
+word = "CENTIMORGAN"
+hint = "Unité de mesure de distance entre deux gènes liés."
+grid_position = Vector2i(10, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_j9b1b"]
+script = ExtResource("1_tcq0c")
+word = "NUCLEOTIDE"
+hint = "Elément formé d'une base, d'un sucre et de l'acide phosphorique."
+grid_position = Vector2i(7, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ptqg7"]
+script = ExtResource("1_tcq0c")
+word = "COVALENTE"
+hint = "Type de liaisons qui se forment entre les bases de l'ADN et le squelette sucre-phosphate."
+grid_position = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_mfzgy"]
+script = ExtResource("1_tcq0c")
+word = "RIBOSOME"
+hint = "Organite composé de deux sous-unités intervenant dans la synthèse des protéines."
+grid_position = Vector2i(0, 9)
+
+[sub_resource type="Resource" id="Resource_mlx9r"]
+script = ExtResource("1_tcq0c")
+word = "NOYAU"
+hint = "Organite de taille imposante dans la cellule eucaryote."
+grid_position = Vector2i(3, 1)
+
+[sub_resource type="Resource" id="Resource_k7777"]
+script = ExtResource("1_tcq0c")
+word = "START"
+hint = "Nom du codon donnant le départ de la lecture d'un gène."
+grid_position = Vector2i(3, 6)
+
+[sub_resource type="Resource" id="Resource_57vg0"]
+script = ExtResource("1_tcq0c")
+word = "SEL"
+hint = "Chlorure de sodium utile au bon fonctionnement du corps."
+grid_position = Vector2i(9, 1)
+
+[resource]
+script = ExtResource("2_w0ajb")
+clues = Array[ExtResource("1_tcq0c")]([SubResource("Resource_vtkio"), SubResource("Resource_j9b1b"), SubResource("Resource_ptqg7"), SubResource("Resource_mfzgy"), SubResource("Resource_mlx9r"), SubResource("Resource_k7777"), SubResource("Resource_57vg0")])
+title = "La génétique et l'évolution"

@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_q8scp"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_3vutx"]
+
+[sub_resource type="Resource" id="Resource_5fbyd"]
+script = ExtResource("1_q8scp")
+word = "VIRAGE"
+hint = "Zone dans laquelle l'indicateur change de couleur."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_qgmqe"]
+script = ExtResource("1_q8scp")
+word = "ACIDE"
+hint = "Selon Arrhenius, c'est un corps pur qui libère des protons."
+grid_position = Vector2i(1, 5)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bh7aj"]
+script = ExtResource("1_q8scp")
+word = "FORT"
+hint = "Se dit d'un acide dont la réaction avec l’eau est complète."
+grid_position = Vector2i(1, 2)
+
+[sub_resource type="Resource" id="Resource_p0f9m"]
+script = ExtResource("1_q8scp")
+word = "BASE"
+hint = "Selon Arrhenius, c'est un corps pur qui libère des ions hydroxydes."
+grid_position = Vector2i(0, 5)
+
+[resource]
+script = ExtResource("2_3vutx")
+clues = Array[ExtResource("1_q8scp")]([SubResource("Resource_5fbyd"), SubResource("Resource_qgmqe"), SubResource("Resource_bh7aj"), SubResource("Resource_p0f9m")])
+title = "Les réactions de transfert"

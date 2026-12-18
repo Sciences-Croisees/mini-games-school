@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_bkmga"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_ww358"]
+
+[sub_resource type="Resource" id="Resource_lr0wl"]
+script = ExtResource("1_bkmga")
+word = "MINUSCULE"
+hint = "Façon d'écrire l'allèle récessif."
+grid_position = Vector2i(0, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_cny2y"]
+script = ExtResource("1_bkmga")
+word = "INSULINE"
+hint = "Protéine qui diminue le taux de glucose sanguin."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_pz8c9"]
+script = ExtResource("1_bkmga")
+word = "SYNTHESE"
+hint = "Terme utilisé pour refléter la production d'une molécule, sa fabrication."
+grid_position = Vector2i(0, 7)
+
+[sub_resource type="Resource" id="Resource_i1koc"]
+script = ExtResource("1_bkmga")
+word = "MUTATION"
+hint = "Modification de nucléotides au sein de l'ADN."
+grid_position = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_aboi7"]
+script = ExtResource("1_bkmga")
+word = "GENOME"
+hint = "Ensemble des gènes d'un individu."
+grid_position = Vector2i(11, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_1kx92"]
+script = ExtResource("1_bkmga")
+word = "PRION"
+hint = "Protéine qui peut devenir pathogène en changeant sa conformation dans l'espace."
+grid_position = Vector2i(2, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_sghzz"]
+script = ExtResource("1_bkmga")
+word = "AMINE"
+hint = "Terme associé à l'acide qui constitue la protéine."
+grid_position = Vector2i(3, 0)
+
+[resource]
+script = ExtResource("2_ww358")
+clues = Array[ExtResource("1_bkmga")]([SubResource("Resource_lr0wl"), SubResource("Resource_cny2y"), SubResource("Resource_pz8c9"), SubResource("Resource_i1koc"), SubResource("Resource_aboi7"), SubResource("Resource_1kx92"), SubResource("Resource_sghzz")])
+title = "La génétique et l'évolution"
