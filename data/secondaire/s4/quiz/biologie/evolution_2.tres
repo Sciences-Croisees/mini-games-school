@@ -35,7 +35,7 @@ correct_choice_index = 1
 [sub_resource type="Resource" id="Resource_ab4hf"]
 script = ExtResource("1_xw2px")
 question = "Que sait-on à propos des dinosaures ?"
-choices = Array[String](["Les descendants sont les oiseaux.", "Ce sont des mammifères.", "Ils ont vécu il y a 65 millions d'années.", "Toutes ces phrases sont justes."])
+choices = Array[String](["Les descendants sont les oiseaux.", "Ce sont des mammifères.", "Ils ont vécu uniquement en Amérique.", "Toutes ces phrases sont justes."])
 
 [sub_resource type="Resource" id="Resource_qfwca"]
 script = ExtResource("1_xw2px")
@@ -44,9 +44,9 @@ choices = Array[String](["Imiter des concepts en étudiant le monde du vivant.",
 
 [sub_resource type="Resource" id="Resource_3ckac"]
 script = ExtResource("1_xw2px")
-question = "Quelle est la définition exacte d'une espèce ?"
-choices = Array[String](["C'est un individu stérile.", "C'est une population.", "Il n'y a pas une définition exacte.", "C'est une communauté."])
-correct_choice_index = 2
+question = "Qu'est-ce qu'une espèce (concept biologique) ?"
+choices = Array[String](["C'est un individu stérile.", "Un ensemble de populations capables de se reproduire entre elles et de donner des descendants fertiles.", "Il n'y a pas de définition exacte.", "C'est une communauté."])
+correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_p0icf"]
 script = ExtResource("1_xw2px")

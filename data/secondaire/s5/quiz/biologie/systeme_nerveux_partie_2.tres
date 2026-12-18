@@ -58,8 +58,7 @@ correct_choice_index = 3
 [sub_resource type="Resource" id="Resource_bnu6u"]
 script = ExtResource("1_8ixav")
 question = "Quel symptôme est typique de l'Alzheimer?"
-choices = Array[String](["La perte de mémoire.", "Il n'existe pas un symptôme unique.", "La perte des émotions.", "Le retrait social."])
-correct_choice_index = 1
+choices = Array[String](["La perte de mémoire.", "La perte de l'audition.", "La perte des émotions.", "Le retrait social."])
 
 [sub_resource type="Resource" id="Resource_tl4lh"]
 script = ExtResource("1_8ixav")
@@ -82,7 +81,7 @@ correct_choice_index = 1
 script = ExtResource("1_8ixav")
 question = "Combien compte-on de nerfs crâniens ?"
 choices = Array[String](["18.", "6.", "24.", "12."])
-correct_choice_index = 2
+correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_pk81c"]
 script = ExtResource("1_8ixav")

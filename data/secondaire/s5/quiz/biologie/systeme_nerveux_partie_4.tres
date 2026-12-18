@@ -22,15 +22,14 @@ correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_47slu"]
 script = ExtResource("1_vabrr")
-question = "Quelle théorie est exacte?"
-choices = Array[String](["Le modèle de l'escalier de Piaget.", "La phrénologie.", "Toutes ces théories sont fausses.", "Le cerveau triunique."])
-correct_choice_index = 2
+question = "Que décrit le modèle du cerveau triunique de MacLean ?"
+choices = Array[String](["Un cerveau en trois parties correspondant à trois étapes de l'évolution.", "Un cerveau en une seule partie indivisible.", "Un cerveau dont chaque bosse du crâne révèle une faculté.", "Un cerveau qui fonctionne uniquement par réflexes."])
 
 [sub_resource type="Resource" id="Resource_g5lei"]
 script = ExtResource("1_vabrr")
 question = "Quel terme qualifie la réorganisation des neurones lors de l'adolescence?"
 choices = Array[String](["Epissage.", "Elagage.", "Clairvoyance.", "Maturation."])
-correct_choice_index = 3
+correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_jxd0l"]
 script = ExtResource("1_vabrr")

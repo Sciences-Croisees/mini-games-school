@@ -17,9 +17,8 @@ correct_choice_index = 2
 
 [sub_resource type="Resource" id="Resource_1by2p"]
 script = ExtResource("1_e2hb7")
-question = "Qui est le descendant du Megalodon ?"
-choices = Array[String](["L'ensemble des poissons.", "Le grand requin blanc.", "Le guppy.", "Le poisson clown."])
-correct_choice_index = 1
+question = "Qu'est-il arrivé au mégalodon ?"
+choices = Array[String](["Il s'est éteint il y a environ 3,6 millions d'années.", "Il a donné naissance au grand requin blanc.", "Il vit encore dans les océans profonds.", "Il est devenu le requin-baleine."])
 
 [sub_resource type="Resource" id="Resource_n621s"]
 script = ExtResource("1_e2hb7")
@@ -42,7 +41,7 @@ correct_choice_index = 2
 [sub_resource type="Resource" id="Resource_l3sdu"]
 script = ExtResource("1_e2hb7")
 question = "Durant quelle période s'est déroulée la première extinction ?"
-choices = Array[String](["Au crétacé.", "Au jurassique.", "Au silurien.", "Au trias."])
+choices = Array[String](["Au crétacé.", "Au jurassique.", "À la fin de l'ordovicien.", "Au trias."])
 correct_choice_index = 2
 
 [sub_resource type="Resource" id="Resource_k10td"]
@@ -59,7 +58,7 @@ correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_uxauv"]
 script = ExtResource("1_e2hb7")
-question = "Combien de groupes séparent les dinosaures ?"
+question = "En combien de grands groupes divise-t-on les dinosaures ?"
 choices = Array[String](["2.", "12.", "1000.", "2000."])
 
 [resource]
