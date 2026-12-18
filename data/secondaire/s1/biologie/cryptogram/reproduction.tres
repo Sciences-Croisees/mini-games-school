@@ -45,6 +45,7 @@ text = "Le choix responsable implique information et prévention."
 
 [resource]
 script = ExtResource("2_pfthu")
+hidden_letter_ratio = 0.12
 phrases = Array[ExtResource("1_p1uxn")]([SubResource("Resource_gmabr"), SubResource("Resource_22gbh"), SubResource("Resource_urjkh"), SubResource("Resource_3i7qq"), SubResource("Resource_dp2ni"), SubResource("Resource_kbsmr"), SubResource("Resource_mkco5"), SubResource("Resource_wtqce"), SubResource("Resource_1isr8"), SubResource("Resource_n75of")])
 school_year = "S1"
 title = "La reproduction humaine"
