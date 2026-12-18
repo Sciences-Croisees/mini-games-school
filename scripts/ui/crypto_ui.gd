@@ -41,7 +41,7 @@ func initialize(crypto_data: CryptoData) -> void:
 	keyboard.erase_pressed.connect(_on_erase_pressed)
 	_load_puzzle()
 
-func _load_puzzle() -> void:
+func _load_puzzle(restored_hidden_indices: Array = []) -> void:
 	for child in flow_container.get_children():
 		child.queue_free()
 	_slots.clear()
@@ -51,7 +51,10 @@ func _load_puzzle() -> void:
 	keyboard.set_enabled(true)
 	_update_fix_errors_button()
 	validate_button.hide()
-	_puzzle = CryptoMasker.mask(_crypto_data.phrases[_puzzle_index], _crypto_data.hidden_letter_ratio)
+	if restored_hidden_indices.is_empty():
+		_puzzle = CryptoMasker.mask(_crypto_data.phrases[_puzzle_index], _crypto_data.hidden_letter_ratio)
+	else:
+		_puzzle = CryptoPuzzle.new(_crypto_data.phrases[_puzzle_index], restored_hidden_indices)
 	hint_label.text = _puzzle.phrase_data.hint
 	var solution := _puzzle.solution()
 	var word_box: HBoxContainer = null
@@ -229,3 +232,25 @@ func _sorted_slot_indices() -> Array:
 	var indices := _slots.keys()
 	indices.sort()
 	return indices
+
+func get_partial_state() -> Dictionary:
+	var typed := []
+	for character_index in _slots:
+		var slot: CryptoSlot = _slots[character_index]
+		if slot.text != "":
+			typed.append([character_index, slot.text])
+	return {"puzzle_index": _puzzle_index, "hidden_indices": _puzzle.hidden_indices.duplicate(), "typed": typed}
+
+func restore_partial_state(state: Dictionary) -> void:
+	_puzzle_index = clampi(int(state.get("puzzle_index", 0)), 0, maxi(0, _crypto_data.phrases.size() - 1))
+	var hidden: Array = state.get("hidden_indices", [])
+	_load_puzzle(hidden)
+	for entry in state.get("typed", []):
+		var character_index: int = entry[0]
+		if _slots.has(character_index):
+			var slot: CryptoSlot = _slots[character_index]
+			slot.set_letter(entry[1])
+			_mark_slot_edited(character_index)
+	progress_changed.emit(_puzzle_index, _crypto_data.phrases.size())
+	if not _slots.is_empty():
+		_select_slot(_sorted_slot_indices()[0])

@@ -114,3 +114,11 @@ func _on_choice_pressed(choice_index: int) -> void:
 		return
 	await get_tree().create_timer(NEXT_DELAY).timeout
 	_show_question()
+
+func get_partial_state() -> Dictionary:
+	return {"question_index": _question_index}
+
+func restore_partial_state(state: Dictionary) -> void:
+	_question_index = clampi(int(state.get("question_index", 0)), 0, maxi(0, _questions.size() - 1))
+	_show_question()
+	progress_changed.emit(_question_index, _questions.size())
