@@ -27,6 +27,7 @@ var _mini_game_ui: Control
 var _mini_game_kind: String
 
 
+
 func initialize(_level_index: int, _level_data: LevelData, game_manager: GameManager) -> void:
 	level_index = _level_index
 	level_data = _level_data
@@ -156,36 +157,3 @@ func _restore_partial_progress() -> void:
 		_mini_game_ui.restore_partial_state(state)
 
 
-func _on_mini_game_progress_changed(completed_count: int, total_count: int) -> void:
-	progress_bar.max_value = total_count
-	create_tween().tween_property(progress_bar, "value", completed_count, PROGRESS_TWEEN_DURATION)
-	_save_partial_progress()
-
-
-func _on_mini_game_completed() -> void:
-	if _mini_game_index + 1 < level_data.mini_games.size():
-		validate_button.text = "Jeu suivant"
-	else:
-		validate_button.text = "Valider le niveau"
-	validate_button.show()
-
-
-func _on_validate_button_pressed() -> void:
-	if _mini_game_index + 1 < level_data.mini_games.size():
-		_mini_game_index += 1
-		_show_current_mini_game()
-		return
-	_game_manager.game_state.complete_level(level_index)
-	_game_manager.game_ui_manager.show_menu()
-	queue_free()
-
-
-func _on_back_button_pressed() -> void:
-	_save_partial_progress()
-	_game_manager.game_ui_manager.show_menu()
-	queue_free()
-
-
-func _on_subject_button_pressed() -> void:
-	_game_manager.game_ui_manager.show_subjects_menu()
-	queue_free()

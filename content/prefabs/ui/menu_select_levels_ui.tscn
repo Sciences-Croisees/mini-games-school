@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://c3upgh7dpfrhf" path="res://content/sprites/ui/ui_background.png" id="2_o0cqt"]
 [ext_resource type="Texture2D" uid="uid://bssxvehr8hskc" path="res://content/sprites/ui/ui_icon_return.png" id="3_2u3hs"]
 
-[node name="MenuLevelsUI" type="Control" unique_id=502033001 node_paths=PackedStringArray("title_label", "scrol_container", "grid_container")]
+[node name="MenuLevelsUI" type="Control" unique_id=502033001 node_paths=PackedStringArray("title_label", "completed_banner", "scrol_container", "grid_container")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -14,6 +14,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_lc1qx")
 title_label = NodePath("Layout/TitleLabel")
+completed_banner = NodePath("Layout/CompletedBanner")
 scrol_container = NodePath("Layout/ScrollContainer")
 grid_container = NodePath("Layout/ScrollContainer/GridContainer")
 
@@ -55,6 +56,14 @@ theme_override_font_sizes/font_size = 48
 text = "Secondaire - Biologie"
 horizontal_alignment = 1
 autowrap_mode = 3
+
+[node name="CompletedBanner" type="Label" parent="Layout" unique_id=1834562101]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 0.95, 0.55, 1)
+theme_override_font_sizes/font_size = 38
+text = "BRAVO ! Matière terminée !"
+horizontal_alignment = 1
 
 [node name="ScrollContainer" type="ScrollContainer" parent="Layout" unique_id=2033932151]
 custom_minimum_size = Vector2(400, 0)
