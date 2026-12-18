@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="MemoData" format=3]
+[gd_resource type="Resource" script_class="MemoData" format=3 uid="uid://3t4esbp1v0gu"]
 
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_5_d9g97"]
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://b6ekdfi06nmlm" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://bu15oyqfk3ofy" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_5_d9g97"]
 
 [sub_resource type="Resource" id="q_5_e3kxe3"]
 script = ExtResource("quiz_q_5_d9g97")
@@ -25,7 +25,6 @@ correct_choice_index = 2
 script = ExtResource("quiz_q_5_d9g97")
 question = "À quoi sert le fil électrique ?"
 choices = Array[String](["Transporter le courant.", "Éclairer.", "Couper le courant.", "Produire de l’électricité."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_5_2s830i"]
 script = ExtResource("quiz_q_5_d9g97")
@@ -37,7 +36,6 @@ correct_choice_index = 1
 script = ExtResource("quiz_q_5_d9g97")
 question = "Que permet un circuit fermé ?"
 choices = Array[String](["À l’électricité de circuler.", "D’éteindre définitivement une lampe.", "De casser le circuit.", "D’arrêter la pile."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_5_f4jdty"]
 script = ExtResource("quiz_q_5_d9g97")
@@ -49,7 +47,6 @@ correct_choice_index = 2
 script = ExtResource("quiz_q_5_d9g97")
 question = "Quelle option montre un circuit fermé ?"
 choices = Array[String](["Circuit fermé avec ampoule allumée.", "Circuit ouvert avec ampoule éteinte.", "Une pile seule.", "Un fil coupé."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_5_g722ac"]
 script = ExtResource("quiz_q_5_d9g97")
@@ -60,4 +57,3 @@ correct_choice_index = 2
 [resource]
 script = ExtResource("memo_data")
 questions = Array[ExtResource("quiz_q_5_d9g97")]([SubResource("q_5_e3kxe3"), SubResource("q_5_v137fs"), SubResource("q_5_lab79m"), SubResource("q_5_3n558r"), SubResource("q_5_2s830i"), SubResource("q_5_8y0gxb"), SubResource("q_5_f4jdty"), SubResource("q_5_7nogn1"), SubResource("q_5_g722ac")])
-

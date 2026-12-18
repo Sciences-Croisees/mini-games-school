@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://ow5xdwpc6bsp"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_82ar8"]
+script = ExtResource("1_word")
+word = "TRONC"
+hint = "Zone de connexion entre le cerveau et la moelle épinière."
+grid_position = Vector2i(2, 0)
+
+[sub_resource type="Resource" id="Resource_m4f1q"]
+script = ExtResource("1_word")
+word = "DOUZE"
+hint = "Nombre de paires de nerfs crâniens."
+grid_position = Vector2i(2, 5)
+
+[sub_resource type="Resource" id="Resource_5641x"]
+script = ExtResource("1_word")
+word = "PARIETAL"
+hint = "Lobe du cerveau spécialisé dans la douleur."
+grid_position = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_xxisb"]
+script = ExtResource("1_word")
+word = "CRANIEN"
+hint = "Groupe de nerfs situés uniquement dans le cerveau."
+grid_position = Vector2i(6, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_82ar8"), SubResource("Resource_m4f1q"), SubResource("Resource_5641x"), SubResource("Resource_xxisb")])

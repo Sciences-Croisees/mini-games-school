@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://kk2uoudrrunr"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_k8raj"]
+script = ExtResource("1_word")
+word = "SMT"
+hint = "Technique médicale qui consiste à stimuler le cerveau grâce à un champ magnétique produit par une bobine."
+grid_position = Vector2i(0, 3)
+
+[sub_resource type="Resource" id="Resource_lvkpu"]
+script = ExtResource("1_word")
+word = "DEPOLARISATION"
+hint = "Période d'inversion des charges au sein du neurone entrainant la libération de neurotransmetteurs."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_8ksqg"]
+script = ExtResource("1_word")
+word = "SIDA"
+hint = "Dernière stade provoqué par le VIH, aussi appelé syndrome d'immunodéficience acquis."
+grid_position = Vector2i(1, 9)
+
+[sub_resource type="Resource" id="Resource_vm0yb"]
+script = ExtResource("1_word")
+word = "PASSIF"
+hint = "Mode de transport d'éléments chimiques ne nécessitant pas d'énergie."
+grid_position = Vector2i(0, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_z9yk5"]
+script = ExtResource("1_word")
+word = "AXONE"
+hint = "Partie du neurone où le signal électrique se propage induisant parfois une inversion de charges."
+grid_position = Vector2i(0, 1)
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_k8raj"), SubResource("Resource_lvkpu"), SubResource("Resource_8ksqg"), SubResource("Resource_vm0yb"), SubResource("Resource_z9yk5")])
