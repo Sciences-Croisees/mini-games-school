@@ -90,4 +90,5 @@ grid_position = Vector2i(12, 11)
 
 [resource]
 script = ExtResource("2_3vutx")
+title = "Les réactions de transfert"
 clues = Array[ExtResource("1_q8scp")]([SubResource("Resource_6dfyk"), SubResource("Resource_4xynv"), SubResource("Resource_3wtrv"), SubResource("Resource_x7dab"), SubResource("Resource_n2ik8"), SubResource("Resource_yg12s"), SubResource("Resource_qfv3a"), SubResource("Resource_ymtqo"), SubResource("Resource_lxiad"), SubResource("Resource_e07rq"), SubResource("Resource_lwu5a"), SubResource("Resource_o1cch"), SubResource("Resource_d5p2w")])

@@ -81,4 +81,5 @@ choices = Array[String](["C'est la charge d'un atome.", "C'est le poids d'un ato
 
 [resource]
 script = ExtResource("2_sbbm3")
+title = "Les liaisons chimiques"
 questions = Array[ExtResource("1_puo22")]([SubResource("Resource_3unp2"), SubResource("Resource_nt1co"), SubResource("Resource_kg7qf"), SubResource("Resource_ki025"), SubResource("Resource_j4c1o"), SubResource("Resource_rosxr"), SubResource("Resource_nyrbf"), SubResource("Resource_31xga"), SubResource("Resource_j700w"), SubResource("Resource_yawtp"), SubResource("Resource_sa762"), SubResource("Resource_apd3n"), SubResource("Resource_nyxcc"), SubResource("Resource_xqwx7")])

@@ -83,4 +83,5 @@ is_horizontal = false
 
 [resource]
 script = ExtResource("2_aww4h")
+title = "Les ondes et oscillations"
 clues = Array[ExtResource("1_j8jlj")]([SubResource("Resource_rc3qr"), SubResource("Resource_puggo"), SubResource("Resource_myfkm"), SubResource("Resource_spdgb"), SubResource("Resource_vwu0r"), SubResource("Resource_h2rrv"), SubResource("Resource_1r6k3"), SubResource("Resource_qabh4"), SubResource("Resource_ek6n3"), SubResource("Resource_cf7ko"), SubResource("Resource_cinyn"), SubResource("Resource_kr0cu")])

@@ -96,4 +96,5 @@ choices = Array[String](["On l’appelle un oxydant.", "On l’appelle un réduc
 
 [resource]
 script = ExtResource("2_eof2t")
+title = "Les réactions de transfert"
 questions = Array[ExtResource("1_d51b1")]([SubResource("Resource_q8oew"), SubResource("Resource_2jqw2"), SubResource("Resource_kqblc"), SubResource("Resource_hvk45"), SubResource("Resource_3x83d"), SubResource("Resource_cwj4o"), SubResource("Resource_ttl77"), SubResource("Resource_srfxf"), SubResource("Resource_d0e0w"), SubResource("Resource_2gsib"), SubResource("Resource_f3mmn"), SubResource("Resource_stl4s"), SubResource("Resource_a3457"), SubResource("Resource_ft42y"), SubResource("Resource_dm7e4"), SubResource("Resource_o5kiv")])

@@ -79,4 +79,5 @@ grid_position = Vector2i(3, 10)
 
 [resource]
 script = ExtResource("2_ccjip")
+title = "Les équilibres chimiques"
 clues = Array[ExtResource("1_hq5pc")]([SubResource("Resource_sdrmm"), SubResource("Resource_v41pm"), SubResource("Resource_ctxrh"), SubResource("Resource_iontl"), SubResource("Resource_4bep4"), SubResource("Resource_aqkpb"), SubResource("Resource_6d8wh"), SubResource("Resource_iloaf"), SubResource("Resource_blytm"), SubResource("Resource_loauw"), SubResource("Resource_ctc0h")])
