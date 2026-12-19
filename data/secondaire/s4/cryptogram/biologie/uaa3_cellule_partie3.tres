@@ -17,7 +17,7 @@ text = "La réplication de l'ADN est semi-conservative."
 
 [sub_resource type="Resource" id="Resource_5rilo"]
 script = ExtResource("1_3dsvw")
-text = "Les yeux de réplication amorcent la copie."
+text = "Les fourches de réplication amorcent la copie."
 
 [sub_resource type="Resource" id="Resource_66dwo"]
 script = ExtResource("1_3dsvw")

@@ -3,12 +3,10 @@ extends EditorPlugin
 
 const MENU_ITEM := "Importer un mini-jeu (CSV)..."
 const MEMO_IMAGE_DIR := "res://content/sprites/memo/"
-
 const COLOR_OK := Color(0.45, 0.82, 0.5)
 const COLOR_NEUTRAL := Color(0.62, 0.62, 0.62)
 const COLOR_WARN := Color(1.0, 0.62, 0.35)
 const COLOR_ACCENT := Color(0.55, 0.75, 1.0)
-
 const GAME_NAMES := {
 	"crossword": "Mots croisés",
 	"memo": "Mémo (quiz)",
@@ -23,8 +21,10 @@ var _pending_resource: Resource
 var _pending_source_path: String
 var _report: Dictionary = {}
 
+
 func _enter_tree() -> void:
 	add_tool_menu_item(MENU_ITEM, _on_import_pressed)
+
 
 func _exit_tree() -> void:
 	remove_tool_menu_item(MENU_ITEM)
@@ -34,6 +34,7 @@ func _exit_tree() -> void:
 		_save_file_dialog.queue_free()
 	if _report_dialog != null:
 		_report_dialog.queue_free()
+
 
 func _on_import_pressed() -> void:
 	if _open_file_dialog == null:
@@ -45,11 +46,13 @@ func _on_import_pressed() -> void:
 		EditorInterface.get_base_control().add_child(_open_file_dialog)
 	_open_file_dialog.popup_centered_ratio(0.5)
 
+
 func _on_csv_selected(path: String) -> void:
 	_report = {}
 	_pending_source_path = path
 	_pending_resource = _build_resource(path)
 	_popup_report_dialog()
+
 
 func _build_resource(csv_path: String) -> Resource:
 	var rows := _read_csv_rows(csv_path)
@@ -66,7 +69,12 @@ func _build_resource(csv_path: String) -> Resource:
 			_report = {
 				"game": "Type non reconnu",
 				"game_color": COLOR_WARN,
-				"summary": "Impossible de détecter le type de mini-jeu.\n%d colonne(s), 1ʳᵉ ligne : %s" % [_max_columns(rows), first_line],
+				"summary": (
+					"Impossible de détecter le type de mini-jeu.\n%d colonne(s), 1ʳᵉ ligne : %s" % [
+					_max_columns(rows),
+					first_line,
+				]
+				),
 				"warnings": PackedStringArray(),
 				"rows": [],
 				"errors": PackedStringArray(),
@@ -74,6 +82,7 @@ func _build_resource(csv_path: String) -> Resource:
 			return null
 
 # --- Détection ---------------------------------------------------------------
+
 
 func _detect_game(rows: Array[PackedStringArray]) -> String:
 	if rows.is_empty():
@@ -99,22 +108,26 @@ func _detect_game(rows: Array[PackedStringArray]) -> String:
 		return "crypto" if _has_multiword_first_cell(rows) else "crossword"
 	return ""
 
+
 func _max_columns(rows: Array[PackedStringArray]) -> int:
 	var columns := 0
 	for row in rows:
 		columns = maxi(columns, row.size())
 	return columns
 
+
 func _has_multiword_first_cell(rows: Array[PackedStringArray]) -> bool:
 	for row in rows:
 		var text := row[0].strip_edges() if not row.is_empty() else ""
-		if text.is_empty() or text.to_lower() in ["mot", "word", "phrase", "phrases", "texte", "ratio"]:
+		if (text.is_empty()
+				or text.to_lower() in ["mot", "word", "phrase", "phrases", "texte", "ratio"]):
 			continue
 		if text.contains(" "):
 			return true
 	return false
 
 # --- Lecture CSV ------------------------------------------------------------
+
 
 func _read_csv_rows(csv_path: String) -> Array[PackedStringArray]:
 	var file := FileAccess.open(csv_path, FileAccess.READ)
@@ -130,12 +143,13 @@ func _read_csv_rows(csv_path: String) -> Array[PackedStringArray]:
 		if is_first_row:
 			is_first_row = false
 			if not row.is_empty():
-				row.set(0, row[0].trim_prefix(String.chr(0xFEFF)))
+				row.set(0, row[0].trim_prefix(String.chr(0xfeff)))
 		if row.size() == 1 and row[0].strip_edges().is_empty():
 			continue
 		rows.append(row)
 	file.close()
 	return rows
+
 
 func _detect_delimiter(first_line: String) -> String:
 	for delimiter in [";", "\t", ","]:
@@ -144,6 +158,7 @@ func _detect_delimiter(first_line: String) -> String:
 	return ","
 
 # --- Constructeurs de ressources ------------------------------------------
+
 
 func _build_crossword_data(rows: Array[PackedStringArray]) -> CrosswordData:
 	var clues: Array[WordData] = []
@@ -186,6 +201,7 @@ func _build_crossword_data(rows: Array[PackedStringArray]) -> CrosswordData:
 	CrosswordGenerator.regenerate(crossword_data)
 	return crossword_data
 
+
 func _build_memo_data(csv_path: String, rows: Array[PackedStringArray]) -> MemoData:
 	var csv_dir := csv_path.get_base_dir()
 	var questions: Array[MemoQuestionData] = []
@@ -223,7 +239,11 @@ func _build_memo_data(csv_path: String, rows: Array[PackedStringArray]) -> MemoD
 				missing_count += 1
 				status_text = "image manquante : %s" % image_name
 				status_color = COLOR_WARN
-		report_rows.append({"label": _short(question, 62), "status": status_text, "color": status_color})
+		report_rows.append({
+			"label": _short(question, 62),
+			"status": status_text,
+			"color": status_color,
+		})
 		questions.append(question_data)
 
 	var warnings: PackedStringArray = PackedStringArray()
@@ -245,12 +265,12 @@ func _build_memo_data(csv_path: String, rows: Array[PackedStringArray]) -> MemoD
 	memo_data.questions = questions
 	return memo_data
 
+
 func _build_crypto_data(rows: Array[PackedStringArray]) -> CryptoData:
 	var crypto_data := CryptoData.new()
 	var phrases: Array[CryptoPhraseData] = []
 	var report_rows: Array = []
 	var skipped := 0
-	var without_hint := 0
 	var ratio_from_csv := false
 	for row in rows:
 		var text := row[0].strip_edges() if not row.is_empty() else ""
@@ -264,22 +284,16 @@ func _build_crypto_data(rows: Array[PackedStringArray]) -> CryptoData:
 			continue
 		var phrase_data := CryptoPhraseData.new()
 		phrase_data.text = text
-		var hint := row[1].strip_edges() if row.size() >= 2 else ""
-		phrase_data.hint = hint
-		if hint.is_empty():
-			without_hint += 1
 		report_rows.append({
 			"label": _short(text, 62),
-			"status": "indice : %s" % hint if not hint.is_empty() else "pas d'indice",
-			"color": COLOR_OK if not hint.is_empty() else COLOR_NEUTRAL,
+			"status": "phrase importée",
+			"color": COLOR_OK,
 		})
 		phrases.append(phrase_data)
 
 	var warnings: PackedStringArray = PackedStringArray()
 	if skipped > 0:
 		warnings.append("%d ligne(s) ignorée(s)" % skipped)
-	if without_hint > 0:
-		warnings.append("%d phrase(s) sans indice" % without_hint)
 
 	var summary := "%d phrase(s) détectée(s)   —   masquage %d%%%s" % [
 		phrases.size(),
@@ -295,7 +309,14 @@ func _build_crypto_data(rows: Array[PackedStringArray]) -> CryptoData:
 	crypto_data.phrases = phrases
 	return crypto_data
 
-func _set_report(game: String, summary: String, warnings: PackedStringArray, rows: Array, errors: PackedStringArray) -> void:
+
+func _set_report(
+	game: String,
+	summary: String,
+	warnings: PackedStringArray,
+	rows: Array,
+	errors: PackedStringArray,
+) -> void:
 	_report = {
 		"game": GAME_NAMES.get(game, game),
 		"game_color": COLOR_ACCENT,
@@ -304,6 +325,7 @@ func _set_report(game: String, summary: String, warnings: PackedStringArray, row
 		"rows": rows,
 		"errors": errors,
 	}
+
 
 func _resolve_correct_index(answer: String, choices: Array[String]) -> int:
 	var letter := answer.to_upper()
@@ -314,12 +336,14 @@ func _resolve_correct_index(answer: String, choices: Array[String]) -> int:
 			return choice_index
 	return -1
 
+
 func _load_memo_texture(image_name: String, csv_dir: String) -> Texture2D:
 	for candidate in _memo_image_candidates(image_name, csv_dir):
 		var texture := _load_texture_from_path(candidate)
 		if texture != null:
 			return texture
 	return null
+
 
 func _memo_image_candidates(image_name: String, csv_dir: String) -> PackedStringArray:
 	var bases: PackedStringArray = PackedStringArray()
@@ -335,6 +359,7 @@ func _memo_image_candidates(image_name: String, csv_dir: String) -> PackedString
 			candidates.append(base + ".png")
 	return candidates
 
+
 func _load_texture_from_path(path: String) -> Texture2D:
 	var localized := path if path.begins_with("res://") else ProjectSettings.localize_path(path)
 	if localized.begins_with("res://"):
@@ -346,10 +371,12 @@ func _load_texture_from_path(path: String) -> Texture2D:
 		return null
 	return ImageTexture.create_from_image(image)
 
+
 func _short(text: String, limit := 45) -> String:
 	return text if text.length() <= limit else text.left(limit - 1) + "…"
 
 # --- Panneau de rapport ---------------------------------------------------
+
 
 func _popup_report_dialog() -> void:
 	if _report_dialog == null:
@@ -375,6 +402,7 @@ func _popup_report_dialog() -> void:
 	_report_dialog.max_size = dialog_size
 	_report_dialog.popup_centered(dialog_size)
 
+
 func _popup_save_file_dialog() -> void:
 	if _pending_resource == null:
 		return
@@ -385,8 +413,11 @@ func _popup_save_file_dialog() -> void:
 		_save_file_dialog.add_filter("*.tres", "Ressource Godot")
 		_save_file_dialog.file_selected.connect(_on_save_path_selected)
 		EditorInterface.get_base_control().add_child(_save_file_dialog)
-	_save_file_dialog.current_path = "res://data/%s.tres" % _pending_source_path.get_file().get_basename()
+	_save_file_dialog.current_path = "res://data/%s.tres" % (
+		_pending_source_path.get_file().get_basename()
+	)
 	_save_file_dialog.popup_centered_ratio(0.5)
+
 
 func _on_save_path_selected(path: String) -> void:
 	var error := ResourceSaver.save(_pending_resource, path)
@@ -394,6 +425,7 @@ func _on_save_path_selected(path: String) -> void:
 		push_error("Erreur lors de la sauvegarde de la ressource (%d) : %s" % [error, path])
 		return
 	EditorInterface.get_resource_filesystem().scan()
+
 
 func _build_report_panel() -> Control:
 	var root := VBoxContainer.new()
@@ -455,6 +487,7 @@ func _build_report_panel() -> Control:
 			list.add_child(error_label)
 
 	return root
+
 
 func _build_report_row(number: int, row: Dictionary) -> Control:
 	var line := HBoxContainer.new()

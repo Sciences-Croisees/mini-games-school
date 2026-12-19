@@ -29,8 +29,7 @@ text = "Les esters sont issus de la réaction entre un acide et un alcool."
 
 [sub_resource type="Resource" id="Resource_q4x47"]
 script = ExtResource("1_blawb")
-text = "Le squelette carboné peut être linéaire"
-hint = "ramifié ou cyclique."
+text = "Le squelette carboné peut être linéaire, ramifié ou cyclique."
 
 [sub_resource type="Resource" id="Resource_y4bj0"]
 script = ExtResource("1_blawb")
