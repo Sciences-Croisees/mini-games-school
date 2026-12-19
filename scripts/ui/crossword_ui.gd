@@ -46,6 +46,19 @@ var _default_hint: String
 var _ordered_placements: Array[CrosswordWordPlacement] = []
 var _is_peeking_hint := false
 
+
+func _input(event: InputEvent) -> void:
+	if not _is_peeking_hint:
+		return
+	var mouse_button := event as InputEventMouseButton
+	if (mouse_button == null
+			or mouse_button.button_index != MOUSE_BUTTON_LEFT
+			or mouse_button.pressed):
+		return
+	_is_peeking_hint = false
+	_set_keyboard_shown(true)
+
+
 func initialize(crossword_data: CrosswordData) -> void:
 	var placements := crossword_data.build_placements()
 	_word_count = placements.size()
@@ -69,28 +82,25 @@ func initialize(crossword_data: CrosswordData) -> void:
 	hint_line_scroll.gui_input.connect(_on_hint_line_gui_input)
 	_set_keyboard_shown(false)
 
+
 func _on_show_keyboard_pressed() -> void:
 	if _selected_placement == null:
 		_select_adjacent_word(1)
 	_set_keyboard_shown(true)
 
+
 func _on_hint_line_gui_input(event: InputEvent) -> void:
 	var mouse_button := event as InputEventMouseButton
-	if mouse_button == null or mouse_button.button_index != MOUSE_BUTTON_LEFT or not mouse_button.pressed or _is_completed:
+	if (mouse_button == null
+			or mouse_button.button_index != MOUSE_BUTTON_LEFT
+			or not mouse_button.pressed
+			or _is_completed):
 		return
 	_is_peeking_hint = true
 	keyboard.set_enabled(false)
 	keyboard_panel.visible = false
 	hint_frame.visible = true
 
-func _input(event: InputEvent) -> void:
-	if not _is_peeking_hint:
-		return
-	var mouse_button := event as InputEventMouseButton
-	if mouse_button == null or mouse_button.button_index != MOUSE_BUTTON_LEFT or mouse_button.pressed:
-		return
-	_is_peeking_hint = false
-	_set_keyboard_shown(true)
 
 func _is_before_in_reading_order(a: CrosswordWordPlacement, b: CrosswordWordPlacement) -> bool:
 	if a.start.y != b.start.y:
@@ -99,20 +109,33 @@ func _is_before_in_reading_order(a: CrosswordWordPlacement, b: CrosswordWordPlac
 		return a.start.x < b.start.x
 	return a.is_horizontal and not b.is_horizontal
 
+
 func _mirrored(texture: Texture2D) -> Texture2D:
 	var image := texture.get_image()
 	image.flip_x()
 	return ImageTexture.create_from_image(image)
 
+
 func _select_adjacent_word(step: int) -> void:
-	var unsolved := _ordered_placements.filter(func(placement: CrosswordWordPlacement) -> bool: return not _solved_placements.has(placement))
+	var unsolved := _ordered_placements.filter(
+		func(placement: CrosswordWordPlacement) -> bool:
+			return not _solved_placements.has(placement)
+	)
 	if unsolved.is_empty():
 		return
 	var current_index := unsolved.find(_selected_placement)
-	var next_index := (0 if step > 0 else unsolved.size() - 1) if current_index == -1 else posmod(current_index + step, unsolved.size())
+	var next_index := (
+		(0 if step > 0 else unsolved.size() - 1)
+		if current_index == -1
+		else posmod(current_index + step, unsolved.size())
+	)
 	var next_placement: CrosswordWordPlacement = unsolved[next_index]
-	_select_placement(next_placement, next_placement.cell_position(_first_open_index(next_placement)))
+	_select_placement(
+		next_placement,
+		next_placement.cell_position(_first_open_index(next_placement)),
+	)
 	_set_keyboard_shown(false)
+
 
 func _set_keyboard_shown(is_shown: bool) -> void:
 	keyboard.set_enabled(is_shown and not _is_completed)
@@ -120,32 +143,43 @@ func _set_keyboard_shown(is_shown: bool) -> void:
 	hint_frame.visible = not is_shown and not _is_completed
 	show_keyboard_button.visible = hint_frame.visible
 
+
 func _set_hint(text: String) -> void:
 	hint_label.text = text
 	hint_line_label.text = text
 	hint_line_scroll.scroll_horizontal = 0
 
+
 func _on_grid_area_gui_input(event: InputEvent) -> void:
 	var mouse_button := event as InputEventMouseButton
-	if mouse_button != null and mouse_button.pressed and mouse_button.button_index == MOUSE_BUTTON_LEFT:
+	if (mouse_button != null
+			and mouse_button.pressed
+			and mouse_button.button_index == MOUSE_BUTTON_LEFT):
 		_set_keyboard_shown(false)
+
 
 func is_placement_solved(placement: CrosswordWordPlacement) -> bool:
 	return _solved_placements.has(placement)
+
 
 func _fit_grid_to_area() -> void:
 	var grid_size := grid_container.get_combined_minimum_size()
 	if grid_size.x <= 0.0 or grid_size.y <= 0.0:
 		return
-	grid_container.set_anchors_and_offsets_preset(Control.PRESET_CENTER, Control.PRESET_MODE_MINSIZE)
+	grid_container.set_anchors_and_offsets_preset(
+		Control.PRESET_CENTER,
+		Control.PRESET_MODE_MINSIZE,
+	)
 	var fit_scale := minf(1.0, minf(grid_area.size.x / grid_size.x, grid_area.size.y / grid_size.y))
 	grid_container.pivot_offset = grid_size / 2.0
 	grid_container.scale = Vector2.ONE * fit_scale
+
 
 func _clear_grid() -> void:
 	for child in grid_container.get_children():
 		grid_container.remove_child(child)
 		child.queue_free()
+
 
 func _render_grid(placements: Array[CrosswordWordPlacement]) -> void:
 	_clear_grid()
@@ -181,6 +215,7 @@ func _render_grid(placements: Array[CrosswordWordPlacement]) -> void:
 				spacer.mouse_filter = Control.MOUSE_FILTER_IGNORE
 				grid_container.add_child(spacer)
 
+
 func _create_cell(pos: Vector2i) -> Button:
 	var cell := Button.new()
 	cell.custom_minimum_size = CELL_SIZE
@@ -193,9 +228,18 @@ func _create_cell(pos: Vector2i) -> Button:
 	_cells[pos] = cell
 	return cell
 
+
 func _apply_letter_color(cell: Button) -> void:
-	for state in ["font_color", "font_hover_color", "font_pressed_color", "font_focus_color", "font_hover_pressed_color", "font_disabled_color"]:
+	for state in [
+		"font_color",
+		"font_hover_color",
+		"font_pressed_color",
+		"font_focus_color",
+		"font_hover_pressed_color",
+		"font_disabled_color",
+	]:
 		cell.add_theme_color_override(state, Color.WHITE)
+
 
 func _on_cell_pressed(pos: Vector2i) -> void:
 	var candidates := _unsolved_placements_at(pos)
@@ -210,8 +254,13 @@ func _on_cell_pressed(pos: Vector2i) -> void:
 		return
 	_select_placement(candidates[0], pos)
 
+
 func _unsolved_placements_at(pos: Vector2i) -> Array:
-	return _cell_placements[pos].filter(func(placement: CrosswordWordPlacement) -> bool: return not _solved_placements.has(placement))
+	return _cell_placements[pos].filter(
+		func(placement: CrosswordWordPlacement) -> bool:
+			return not _solved_placements.has(placement)
+	)
+
 
 func _select_placement(placement: CrosswordWordPlacement, pos: Vector2i) -> void:
 	_selected_placement = placement
@@ -223,6 +272,7 @@ func _select_placement(placement: CrosswordWordPlacement, pos: Vector2i) -> void
 	_set_keyboard_shown(true)
 	_refresh_colors()
 
+
 func _move_cursor_to(pos: Vector2i) -> void:
 	_set_keyboard_shown(true)
 	if _locked_cells.has(pos):
@@ -230,11 +280,13 @@ func _move_cursor_to(pos: Vector2i) -> void:
 	_cursor_index = _index_in(_selected_placement, pos)
 	_refresh_colors()
 
+
 func _index_in(placement: CrosswordWordPlacement, pos: Vector2i) -> int:
 	for letter_index in placement.word_data.word.length():
 		if placement.cell_position(letter_index) == pos:
 			return letter_index
 	return 0
+
 
 func _first_open_index(placement: CrosswordWordPlacement) -> int:
 	var first_unlocked_index := -1
@@ -248,6 +300,7 @@ func _first_open_index(placement: CrosswordWordPlacement) -> int:
 			first_unlocked_index = letter_index
 	return maxi(first_unlocked_index, 0)
 
+
 func _next_open_index(from_index: int, step: int) -> int:
 	var letter_index := from_index + step
 	while letter_index >= 0 and letter_index < _selected_placement.word_data.word.length():
@@ -256,17 +309,21 @@ func _next_open_index(from_index: int, step: int) -> int:
 		letter_index += step
 	return -1
 
+
 func _cursor_position() -> Vector2i:
 	return _selected_placement.cell_position(_cursor_index)
+
 
 func _on_cell_mouse_entered(pos: Vector2i) -> void:
 	var candidates := _unsolved_placements_at(pos)
 	_hovered_placement = candidates[0] if not candidates.is_empty() else null
 	_refresh_colors()
 
+
 func _on_cell_mouse_exited(_pos: Vector2i) -> void:
 	_hovered_placement = null
 	_refresh_colors()
+
 
 func _refresh_colors() -> void:
 	for pos in _cells:
@@ -279,9 +336,11 @@ func _refresh_colors() -> void:
 		var pos := _selected_placement.cell_position(letter_index)
 		_cells[pos].modulate = CURRENT_COLOR if letter_index == _cursor_index else SELECTED_COLOR
 
+
 func _set_word_color(placement: CrosswordWordPlacement, color: Color) -> void:
 	for letter_index in placement.word_data.word.length():
 		_cells[placement.cell_position(letter_index)].modulate = color
+
 
 func _set_letter(pos: Vector2i, letter: String, animate: bool) -> void:
 	if letter.is_empty():
@@ -293,22 +352,37 @@ func _set_letter(pos: Vector2i, letter: String, animate: bool) -> void:
 		_animate_letter(cell)
 	cell.text = letter
 
+
 func _animate_letter(cell: Control) -> void:
 	var tween := UIFeedback.create_tween_for(cell)
 	cell.scale = Vector2(0.4, 0.4)
 	cell.modulate.a = 0.0
 	tween.set_parallel(true)
-	tween.tween_property(cell, "scale", Vector2.ONE, 0.25).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
-	tween.tween_property(cell, "modulate:a", 1.0, .15)
+	tween.tween_property(
+		cell,
+		"scale",
+		Vector2.ONE,
+		0.25,
+	).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	tween.tween_property(cell, "modulate:a", 1.0, 0.15)
+
 
 func _play_incorrect_feedback(placement: CrosswordWordPlacement) -> void:
 	for letter_index in placement.word_data.word.length():
 		UIFeedback.shake(_cells[placement.cell_position(letter_index)])
 
+
 func _play_success_feedback(placement: CrosswordWordPlacement) -> void:
 	for letter_index in placement.word_data.word.length():
 		var cell: Control = _cells[placement.cell_position(letter_index)]
-		UIFeedback.pop(cell, letter_index * SUCCESS_LETTER_STAGGER, SUCCESS_POP_SCALE, SUCCESS_FLASH_COLOR, NORMAL_COLOR)
+		UIFeedback.pop(
+			cell,
+			letter_index * SUCCESS_LETTER_STAGGER,
+			SUCCESS_POP_SCALE,
+			SUCCESS_FLASH_COLOR,
+			NORMAL_COLOR,
+		)
+
 
 func _play_victory_feedback() -> float:
 	var positions: Array = _cells.keys()
@@ -318,9 +392,20 @@ func _play_victory_feedback() -> float:
 		min_diagonal = mini(min_diagonal, pos.x + pos.y)
 		max_diagonal = maxi(max_diagonal, pos.x + pos.y)
 	for pos in positions:
-		UIFeedback.pop(_cells[pos], (pos.x + pos.y - min_diagonal) * VICTORY_WAVE_STAGGER, VICTORY_POP_SCALE, VICTORY_FLASH_COLOR, NORMAL_COLOR)
+		UIFeedback.pop(
+			_cells[pos],
+			(pos.x + pos.y - min_diagonal) * VICTORY_WAVE_STAGGER,
+			VICTORY_POP_SCALE,
+			VICTORY_FLASH_COLOR,
+			NORMAL_COLOR,
+		)
 	UIFeedback.spawn_confetti(self, UIFeedback.center_in(self, grid_area))
-	return (max_diagonal - min_diagonal) * VICTORY_WAVE_STAGGER + UIFeedback.POP_DURATION + VICTORY_END_DELAY
+	return (
+		(max_diagonal - min_diagonal) * VICTORY_WAVE_STAGGER
+		+ UIFeedback.POP_DURATION
+		+ VICTORY_END_DELAY
+	)
+
 
 func _on_letter_pressed(letter: String) -> void:
 	if _selected_placement == null:
@@ -334,6 +419,7 @@ func _on_letter_pressed(letter: String) -> void:
 		_cursor_index = next_index
 	_refresh_colors()
 	_check_placement(_selected_placement)
+
 
 func _on_erase_pressed() -> void:
 	if _selected_placement == null:
@@ -349,6 +435,7 @@ func _on_erase_pressed() -> void:
 		_set_letter(_cursor_position(), "", false)
 	_refresh_colors()
 
+
 func _typed_word(placement: CrosswordWordPlacement) -> String:
 	var typed := ""
 	for letter_index in placement.word_data.word.length():
@@ -357,6 +444,7 @@ func _typed_word(placement: CrosswordWordPlacement) -> String:
 			return ""
 		typed += _letters[pos]
 	return typed
+
 
 func _check_placement(placement: CrosswordWordPlacement) -> void:
 	var typed := _typed_word(placement)
@@ -370,6 +458,7 @@ func _check_placement(placement: CrosswordWordPlacement) -> void:
 	UIFeedback.play_win(self)
 	_solve_placement(placement)
 	_finish_if_completed()
+
 
 func _solve_placement(placement: CrosswordWordPlacement) -> void:
 	_solved_placements[placement] = true
@@ -388,6 +477,7 @@ func _solve_placement(placement: CrosswordWordPlacement) -> void:
 	progress_changed.emit(_solved_placements.size(), _word_count)
 	_solve_words_completed_by_crossings()
 
+
 func _solve_words_completed_by_crossings() -> void:
 	for placements in _cell_placements.values():
 		for placement: CrosswordWordPlacement in placements:
@@ -396,6 +486,7 @@ func _solve_words_completed_by_crossings() -> void:
 			var typed := _typed_word(placement)
 			if not typed.is_empty() and LetterNormalizer.matches(typed, placement.word_data.word):
 				_solve_placement(placement)
+
 
 func _finish_if_completed() -> void:
 	if _is_completed or _solved_placements.size() < _word_count:
@@ -406,8 +497,15 @@ func _finish_if_completed() -> void:
 	await get_tree().create_timer(victory_duration).timeout
 	completed.emit()
 
+
 func _placement_id(placement: CrosswordWordPlacement) -> Dictionary:
-	return {"word": placement.word_data.word, "x": placement.start.x, "y": placement.start.y, "horizontal": placement.is_horizontal}
+	return {
+		"word": placement.word_data.word,
+		"x": placement.start.x,
+		"y": placement.start.y,
+		"horizontal": placement.is_horizontal,
+	}
+
 
 func get_partial_state() -> Dictionary:
 	var letters := []
@@ -416,7 +514,8 @@ func get_partial_state() -> Dictionary:
 	var solved := []
 	for placement in _solved_placements:
 		solved.append(_placement_id(placement))
-	return {"letters": letters, "solved": solved, "cursor_index": _cursor_index}
+	return { "letters": letters, "solved": solved, "cursor_index": _cursor_index }
+
 
 func restore_partial_state(state: Dictionary) -> void:
 	for pos in _letters.keys():
@@ -439,7 +538,9 @@ func restore_partial_state(state: Dictionary) -> void:
 		for placement in _ordered_placements:
 			if _solved_placements.has(placement):
 				continue
-			if placement.word_data.word == pid.get("word") and placement.start == Vector2i(pid.get("x", 0), pid.get("y", 0)) and placement.is_horizontal == pid.get("horizontal", true):
+			if (placement.word_data.word == pid.get("word")
+					and placement.start == Vector2i(pid.get("x", 0), pid.get("y", 0))
+					and placement.is_horizontal == pid.get("horizontal", true)):
 				_solve_placement(placement)
 				break
 	_refresh_colors()
