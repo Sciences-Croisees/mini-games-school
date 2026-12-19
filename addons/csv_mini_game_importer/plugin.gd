@@ -73,7 +73,7 @@ func _build_resource(csv_path: String) -> Resource:
 					"Impossible de détecter le type de mini-jeu.\n%d colonne(s), 1ʳᵉ ligne : %s" % [
 					_max_columns(rows),
 					first_line,
-				],
+				]
 				),
 				"warnings": PackedStringArray(),
 				"rows": [],
