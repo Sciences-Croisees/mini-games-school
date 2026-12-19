@@ -6,3 +6,7 @@
 /build/
 /dist/
 *.keystore
+
+# gdstyle editor plugin: per-developer CLI binary and settings
+/addons/gdstyle/bin/
+/addons/gdstyle/settings.json
