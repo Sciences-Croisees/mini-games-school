@@ -31,6 +31,7 @@ var _incorrect_indices: Dictionary = {}
 var _selected_index: int = NO_SELECTION
 var _locked := false
 
+
 func initialize(crypto_data: CryptoData) -> void:
 	_crypto_data = crypto_data
 	progress_changed.emit(_puzzle_index, _crypto_data.phrases.size())
@@ -39,6 +40,7 @@ func initialize(crypto_data: CryptoData) -> void:
 	keyboard.letter_pressed.connect(_on_letter_pressed)
 	keyboard.erase_pressed.connect(_on_erase_pressed)
 	_load_puzzle()
+
 
 func _load_puzzle() -> void:
 	for child in flow_container.get_children():
@@ -50,7 +52,10 @@ func _load_puzzle() -> void:
 	keyboard.set_enabled(true)
 	_update_fix_errors_button()
 	validate_button.hide()
-	_puzzle = CryptoMasker.mask(_crypto_data.phrases[_puzzle_index], _crypto_data.hidden_letter_ratio)
+	_puzzle = CryptoMasker.mask(
+		_crypto_data.phrases[_puzzle_index],
+		_crypto_data.hidden_letter_ratio,
+	)
 	var solution := _puzzle.solution()
 	var word_box: HBoxContainer = null
 	for character_index in solution.length():
@@ -70,6 +75,7 @@ func _load_puzzle() -> void:
 		return
 	_select_slot(_sorted_slot_indices()[0])
 
+
 func _select_slot(character_index: int) -> void:
 	if _locked:
 		return
@@ -78,10 +84,12 @@ func _select_slot(character_index: int) -> void:
 	_selected_index = character_index
 	_slots[character_index].selected = true
 
+
 func _clear_selection() -> void:
 	if _slots.has(_selected_index):
 		_slots[_selected_index].selected = false
 	_selected_index = NO_SELECTION
+
 
 func _on_letter_pressed(letter: String) -> void:
 	if _locked or not _slots.has(_selected_index):
@@ -94,6 +102,7 @@ func _on_letter_pressed(letter: String) -> void:
 	_select_next_empty_slot(character_index)
 	if _is_complete():
 		_validate()
+
 
 func _on_erase_pressed() -> void:
 	if _locked or not _slots.has(_selected_index):
@@ -110,13 +119,16 @@ func _on_erase_pressed() -> void:
 	_clear_slot(previous_index)
 	_select_slot(previous_index)
 
+
 func _clear_slot(character_index: int) -> void:
 	_slots[character_index].set_letter("")
 	_mark_slot_edited(character_index)
 
+
 func _displayed_letter(letter: String, character_index: int) -> String:
 	var expected := _puzzle.solution()[character_index]
 	return letter.to_lower() if expected == expected.to_lower() else letter
+
 
 func _select_next_empty_slot(character_index: int) -> void:
 	var indices := _sorted_slot_indices()
@@ -127,6 +139,7 @@ func _select_next_empty_slot(character_index: int) -> void:
 			_select_slot(candidate)
 			return
 	_clear_selection()
+
 
 func _correct_errors() -> void:
 	var incorrect_indices := _incorrect_indices.keys()
@@ -139,23 +152,28 @@ func _correct_errors() -> void:
 	if not incorrect_indices.is_empty():
 		_select_slot(incorrect_indices[0])
 
+
 func _mark_slot_edited(character_index: int) -> void:
 	_slots[character_index].modulate = NORMAL_COLOR
 	_incorrect_indices.erase(character_index)
 	_update_fix_errors_button()
 
+
 func _update_fix_errors_button() -> void:
 	fix_errors_button.visible = not _incorrect_indices.is_empty()
+
 
 func _create_space() -> Control:
 	var spacer := Control.new()
 	spacer.custom_minimum_size = SPACE_SIZE
 	return spacer
 
+
 func _create_word_box() -> HBoxContainer:
 	var box := HBoxContainer.new()
 	box.add_theme_constant_override("separation", WORD_LETTER_SEPARATION)
 	return box
+
 
 func _create_letter(letter: String) -> Label:
 	var label := Label.new()
@@ -165,6 +183,7 @@ func _create_letter(letter: String) -> Label:
 	label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	return label
 
+
 func _create_slot(character_index: int) -> CryptoSlot:
 	var slot := CryptoSlot.new()
 	slot.theme = THEME_SLOT
@@ -172,11 +191,13 @@ func _create_slot(character_index: int) -> CryptoSlot:
 	_slots[character_index] = slot
 	return slot
 
+
 func _is_complete() -> bool:
 	for character_index in _slots:
 		if _slots[character_index].text == "":
 			return false
 	return true
+
 
 func _validate() -> void:
 	var solution := _puzzle.solution()
@@ -187,7 +208,13 @@ func _validate() -> void:
 		var slot: CryptoSlot = _slots[character_index]
 		if LetterNormalizer.matches(slot.text, solution[character_index]):
 			slot.set_letter(solution[character_index])
-			UIFeedback.pop(slot, slot_order * SUCCESS_LETTER_STAGGER, CORRECT_POP_SCALE, CORRECT_FLASH_COLOR, CORRECT_COLOR)
+			UIFeedback.pop(
+				slot,
+				slot_order * SUCCESS_LETTER_STAGGER,
+				CORRECT_POP_SCALE,
+				CORRECT_FLASH_COLOR,
+				CORRECT_COLOR,
+			)
 		else:
 			slot.modulate = INCORRECT_COLOR
 			UIFeedback.shake(slot)
@@ -211,9 +238,11 @@ func _validate() -> void:
 	UIFeedback.appear(validate_button, success_duration)
 	validate_button.grab_focus()
 
+
 func _on_validate_button_pressed() -> void:
 	validate_button.hide()
 	_advance()
+
 
 func _advance() -> void:
 	_puzzle_index += 1
@@ -222,6 +251,7 @@ func _advance() -> void:
 		completed.emit()
 		return
 	_load_puzzle()
+
 
 func _sorted_slot_indices() -> Array:
 	var indices := _slots.keys()
