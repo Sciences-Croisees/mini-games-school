@@ -13,7 +13,7 @@ text = "L'homéostasie maintient l'équilibre des conditions internes constantes
 
 [sub_resource type="Resource" id="phrase_3"]
 script = ExtResource("1_ds52a")
-text = "L'évolution s'observe dans l'adaptation des systèmes biologiques."
+text = "L'évolution résulte de l'adaptation des êtres vivants à leur milieu."
 
 [sub_resource type="Resource" id="phrase_4"]
 script = ExtResource("1_ds52a")
@@ -25,7 +25,7 @@ text = "L'inconscient influence nos comportements et nos décisions."
 
 [sub_resource type="Resource" id="phrase_6"]
 script = ExtResource("1_ds52a")
-text = "La place de l'humain dans la biodiversité en fait un animal responsable."
+text = "L'humain a une place dans la biodiversité : il doit protéger les autres espèces."
 
 [sub_resource type="Resource" id="phrase_7"]
 script = ExtResource("1_ds52a")
@@ -45,7 +45,7 @@ text = "L'écosystème repose sur l'interdépendance de tous les êtres vivants.
 
 [resource]
 script = ExtResource("2_iemqn")
-hidden_letter_ratio = 0.08
+hidden_letter_ratio = 0.20
 phrases = Array[ExtResource("1_ds52a")]([SubResource("phrase_1"), SubResource("phrase_2"), SubResource("phrase_3"), SubResource("phrase_4"), SubResource("phrase_5"), SubResource("phrase_6"), SubResource("phrase_7"), SubResource("phrase_8"), SubResource("phrase_9"), SubResource("phrase_10")])
 school_year = "Q1"
 title = "Didactique des sciences - Cryptogramme 10"
