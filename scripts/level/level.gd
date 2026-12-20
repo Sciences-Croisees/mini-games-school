@@ -17,7 +17,7 @@ extends Control
 @export var biology_texture: Texture2D
 @export var generic_subject_texture: Texture2D
 @export var coin_counter: CoinCounter
-@export var buy_letter_button: Button
+@export var indice_button: Button
 
 const PROGRESS_TWEEN_DURATION := 0.3
 var level_index: int
@@ -33,7 +33,7 @@ func initialize(_level_index: int, _level_data: LevelData, game_manager: GameMan
 	_game_manager = game_manager
 	coin_counter.set_coins(_game_manager.game_state.gold_coins)
 	_game_manager.game_state.coins_changed.connect(_on_coins_changed)
-	buy_letter_button.toggled.connect(_on_buy_letter_toggled)
+	indice_button.toggled.connect(_on_indice_toggled)
 	_update_context_pill()
 	_initialize_mini_game()
 
@@ -86,16 +86,16 @@ func _show_current_mini_game() -> void:
 	mini_game_ui.completed.connect(_on_mini_game_completed)
 	mini_game_ui.progress_changed.connect(_on_mini_game_progress_changed)
 	_current_mini_game_ui = mini_game_ui
-	buy_letter_button.visible = mini_game is CrosswordData or mini_game is CryptoData
+	indice_button.visible = mini_game is CrosswordData or mini_game is CryptoData
 	_buy_mode = false
-	buy_letter_button.set_pressed_no_signal(false)
+	indice_button.set_pressed_no_signal(false)
 	if mini_game_ui.has_method("set_buy_mode_enabled"):
 		mini_game_ui.call("set_buy_mode_enabled", false)
 	if mini_game is CryptoData and mini_game_ui.has_signal("buy_letter_requested"):
 		mini_game_ui.connect("buy_letter_requested", _on_buy_letter_requested_crypto)
 	elif mini_game is CrosswordData and mini_game_ui.has_signal("buy_letter_requested"):
 		mini_game_ui.connect("buy_letter_requested", _on_buy_letter_requested_crossword)
-	_refresh_buy_button()
+	_refresh_indice_button()
 	progress_bar.show()
 	mini_game_ui.initialize(mini_game)
 	if DebugHelper.instance != null:
@@ -149,20 +149,21 @@ func _on_subject_button_pressed() -> void:
 
 func _on_coins_changed() -> void:
 	coin_counter.set_coins(_game_manager.game_state.gold_coins)
-	_refresh_buy_button()
+	_refresh_indice_button()
 
-func _refresh_buy_button() -> void:
-	buy_letter_button.disabled = not _buy_mode and not _game_manager.game_state.has_coins(2)
+func _refresh_indice_button() -> void:
+	indice_button.disabled = not _buy_mode and not _game_manager.game_state.has_coins(2)
+	indice_button.modulate = Color(1.5, 1.25, 0.45) if _buy_mode else Color.WHITE
 
-func _on_buy_letter_toggled(pressed: bool) -> void:
+func _on_indice_toggled(pressed: bool) -> void:
 	if pressed and not _game_manager.game_state.has_coins(2):
-		buy_letter_button.set_pressed_no_signal(false)
+		indice_button.set_pressed_no_signal(false)
 		coin_counter.shake()
 		return
 	_buy_mode = pressed
 	if _current_mini_game_ui != null and _current_mini_game_ui.has_method("set_buy_mode_enabled"):
 		_current_mini_game_ui.call("set_buy_mode_enabled", pressed)
-	_refresh_buy_button()
+	_refresh_indice_button()
 
 func _on_buy_letter_requested_crypto(character_index: int) -> void:
 	if _current_mini_game_ui == null:
@@ -174,7 +175,7 @@ func _on_buy_letter_requested_crypto(character_index: int) -> void:
 		coin_counter.shake()
 		return
 	_current_mini_game_ui.call("reveal_slot", character_index)
-	_refresh_buy_button()
+	_refresh_indice_button()
 
 func _on_buy_letter_requested_crossword(pos: Vector2i) -> void:
 	if _current_mini_game_ui == null:
@@ -186,4 +187,4 @@ func _on_buy_letter_requested_crossword(pos: Vector2i) -> void:
 		coin_counter.shake()
 		return
 	_current_mini_game_ui.call("reveal_letter", pos)
-	_refresh_buy_button()
+	_refresh_indice_button()
