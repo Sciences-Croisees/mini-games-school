@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://8rjhqkb8brkww"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_kd2kd"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_tct7o"]
+
+[sub_resource type="Resource" id="Resource_wkwf2"]
+script = ExtResource("1_kd2kd")
+word = "BIODIVERSITE"
+hint = "Variété des formes de vie présentes sur Terre."
+
+[sub_resource type="Resource" id="Resource_pg7jq"]
+script = ExtResource("1_kd2kd")
+word = "TAXONOMIE"
+hint = "Science de la classification des organismes."
+grid_position = Vector2i(1, 5)
+
+[sub_resource type="Resource" id="Resource_oyik4"]
+script = ExtResource("1_kd2kd")
+word = "ESPECE"
+hint = "Groupe d'individus capables de se reproduire entre eux."
+grid_position = Vector2i(0, 7)
+
+[sub_resource type="Resource" id="Resource_fxcu4"]
+script = ExtResource("1_kd2kd")
+word = "ENDOTHERME"
+hint = "Animal capable de réguler sa propre température corporelle."
+grid_position = Vector2i(2, 9)
+
+[sub_resource type="Resource" id="Resource_d2l4e"]
+script = ExtResource("1_kd2kd")
+word = "ECTOTHERME"
+hint = "Animal dont la température corporelle dépend de l'environnement."
+grid_position = Vector2i(11, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_0wnye"]
+script = ExtResource("1_kd2kd")
+word = "VERTEBRES"
+hint = "Animaux possédant une colonne vertébrale, apparus vers 420 millions d'années."
+grid_position = Vector2i(0, 3)
+
+[sub_resource type="Resource" id="Resource_k2406"]
+script = ExtResource("1_kd2kd")
+word = "INSECTES"
+hint = "Groupe d'invertébrés terrestres apparus vers 410 millions d'années."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_tct7o")
+clues = Array[ExtResource("1_kd2kd")]([SubResource("Resource_wkwf2"), SubResource("Resource_pg7jq"), SubResource("Resource_oyik4"), SubResource("Resource_fxcu4"), SubResource("Resource_d2l4e"), SubResource("Resource_0wnye"), SubResource("Resource_k2406")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 2"

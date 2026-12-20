@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://bjxe51e248xmv"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_4dvui"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_texug"]
+
+[sub_resource type="Resource" id="Resource_q1esu"]
+script = ExtResource("1_4dvui")
+word = "SENSATION"
+hint = "Variation dans un milieu."
+grid_position = Vector2i(0, 9)
+
+[sub_resource type="Resource" id="Resource_grdbj"]
+script = ExtResource("1_4dvui")
+word = "DYSPHASIE"
+hint = "Difficulté dans la communication orale."
+grid_position = Vector2i(1, 1)
+
+[sub_resource type="Resource" id="Resource_5pfh7"]
+script = ExtResource("1_4dvui")
+word = "CAROTIDE"
+hint = "Artère du cou qui alimente le cerveau."
+grid_position = Vector2i(0, 5)
+
+[sub_resource type="Resource" id="Resource_lem0i"]
+script = ExtResource("1_4dvui")
+word = "FOIE"
+hint = "Organe qui stocke et donne le sucre lorsqu'il en faut."
+grid_position = Vector2i(11, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_40kwl"]
+script = ExtResource("1_4dvui")
+word = "DIASCHISIS"
+hint = "Perte de fonction cérébrale éloignée de la lésion."
+grid_position = Vector2i(0, 7)
+
+[sub_resource type="Resource" id="Resource_n15kd"]
+script = ExtResource("1_4dvui")
+word = "ADRENALINE"
+hint = "Hormone libérée lors d'un stress permettant de dilater les pupilles."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ibq6m"]
+script = ExtResource("1_4dvui")
+word = "HEMORRAGIQUE"
+hint = "Forme d'AVC qui se caractérise par une rupture d'anévrisme."
+grid_position = Vector2i(0, 3)
+
+[resource]
+script = ExtResource("2_texug")
+clues = Array[ExtResource("1_4dvui")]([SubResource("Resource_q1esu"), SubResource("Resource_grdbj"), SubResource("Resource_5pfh7"), SubResource("Resource_lem0i"), SubResource("Resource_40kwl"), SubResource("Resource_n15kd"), SubResource("Resource_ibq6m")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 8"

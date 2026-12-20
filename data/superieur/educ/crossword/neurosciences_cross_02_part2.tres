@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://9hu6lyro3txho"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_ufqo0"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_urps4"]
+
+[sub_resource type="Resource" id="Resource_ncvi1"]
+script = ExtResource("1_ufqo0")
+word = "TEP"
+hint = "Technique d'imagerie qui repose sur des rayonnements émis par un traceur radioactif."
+grid_position = Vector2i(4, 0)
+
+[sub_resource type="Resource" id="Resource_wjcq5"]
+script = ExtResource("1_ufqo0")
+word = "ALZHEIMER"
+hint = "Maladie neurodégénérative qui se caractérise par une perte de mémoire."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_jitgt"]
+script = ExtResource("1_ufqo0")
+word = "NEURONE"
+hint = "Cellule nerveuse impliquée dans diverses fonctions comme le raisonnement."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_4r1b1"]
+script = ExtResource("1_ufqo0")
+word = "SMT"
+hint = "Technique qui consiste à créer un champ magnétique autour du cerveau."
+grid_position = Vector2i(0, 6)
+
+[sub_resource type="Resource" id="Resource_pqheg"]
+script = ExtResource("1_ufqo0")
+word = "EMOTION"
+hint = "Ressenti psychologique et biologique subjectif d'une personne."
+grid_position = Vector2i(4, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_2kmlk"]
+script = ExtResource("1_ufqo0")
+word = "GLIE"
+hint = "Substance qui entoure les neurones."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_eysej"]
+script = ExtResource("1_ufqo0")
+word = "PARIETAL"
+hint = "Lobe du cerveau qui intervient dans la douleur."
+grid_position = Vector2i(6, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_urps4")
+clues = Array[ExtResource("1_ufqo0")]([SubResource("Resource_ncvi1"), SubResource("Resource_wjcq5"), SubResource("Resource_jitgt"), SubResource("Resource_4r1b1"), SubResource("Resource_pqheg"), SubResource("Resource_2kmlk"), SubResource("Resource_eysej")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 2"

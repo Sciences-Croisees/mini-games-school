@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://ry4kmh6m65h5k"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_omnq5"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_unurw"]
+
+[sub_resource type="Resource" id="Resource_fl0io"]
+script = ExtResource("1_omnq5")
+word = "ANTEROGRADE"
+hint = "Amnésie de type trouble de la consolidation."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_a6nv3"]
+script = ExtResource("1_omnq5")
+word = "SYLLABIQUE"
+hint = "Méthode de lecture où on enseigne les lettres, puis les mots."
+grid_position = Vector2i(0, 6)
+
+[sub_resource type="Resource" id="Resource_x25pa"]
+script = ExtResource("1_omnq5")
+word = "WERNICKE"
+hint = "Forme d'aphasie où le sujet utilise beaucoup de mots mais formulent des phrases insensées."
+grid_position = Vector2i(1, 8)
+
+[sub_resource type="Resource" id="Resource_wpvti"]
+script = ExtResource("1_omnq5")
+word = "EXPLICITE"
+hint = "Comprend les mémoires sémantique et épisodique."
+grid_position = Vector2i(1, 0)
+
+[sub_resource type="Resource" id="Resource_ovygm"]
+script = ExtResource("1_omnq5")
+word = "OPERANT"
+hint = "Forme de conditionnement qui implique des récompenses et des punitions."
+grid_position = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_h1s24"]
+script = ExtResource("1_omnq5")
+word = "EMPAN"
+hint = "Nombre d'éléments que l'on peut restituer après mémorisation."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bmjwu"]
+script = ExtResource("1_omnq5")
+word = "OUBLI"
+hint = "Processus naturel de la mémoire permettant de laisser la place à de nouveaux souvenirs."
+grid_position = Vector2i(5, 4)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_unurw")
+clues = Array[ExtResource("1_omnq5")]([SubResource("Resource_fl0io"), SubResource("Resource_a6nv3"), SubResource("Resource_x25pa"), SubResource("Resource_wpvti"), SubResource("Resource_ovygm"), SubResource("Resource_h1s24"), SubResource("Resource_bmjwu")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 10"

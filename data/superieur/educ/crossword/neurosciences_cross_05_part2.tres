@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://ecbed0md4tzby"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_igd5e"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_6mn1o"]
+
+[sub_resource type="Resource" id="Resource_gr2ai"]
+script = ExtResource("1_igd5e")
+word = "GOLGI"
+hint = "Scientifique qui propose la théorie réticulaire."
+grid_position = Vector2i(4, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_lxi3t"]
+script = ExtResource("1_igd5e")
+word = "EFFERENTE"
+hint = "Voie nerveuse qui démarre du cerveau et se dirige vers le sens."
+grid_position = Vector2i(5, 6)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ixp4c"]
+script = ExtResource("1_igd5e")
+word = "ASTROCYTE"
+hint = "Gliocyte de la barrière hémato encéphalique."
+grid_position = Vector2i(7, 5)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_gvvjo"]
+script = ExtResource("1_igd5e")
+word = "NEUROTRANSMETTEUR"
+hint = "Molécule de communication entre les neurones."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ac5ls"]
+script = ExtResource("1_igd5e")
+word = "NOYAU"
+hint = "Centre métabolique du neurone."
+grid_position = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_y0o05"]
+script = ExtResource("1_igd5e")
+word = "NEUROTOXINE"
+hint = "Substance toxique qui agit au niveau des neurones et peut provoquer la paralysie."
+grid_position = Vector2i(3, 6)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_pusux"]
+script = ExtResource("1_igd5e")
+word = "CRANIENS"
+hint = "Se dit des 24 nerfs qui se trouvent dans le cerveau."
+grid_position = Vector2i(0, 6)
+
+[resource]
+script = ExtResource("2_6mn1o")
+clues = Array[ExtResource("1_igd5e")]([SubResource("Resource_gr2ai"), SubResource("Resource_lxi3t"), SubResource("Resource_ixp4c"), SubResource("Resource_gvvjo"), SubResource("Resource_ac5ls"), SubResource("Resource_y0o05"), SubResource("Resource_pusux")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 5"

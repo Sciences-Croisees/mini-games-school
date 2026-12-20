@@ -1,0 +1,50 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://u2tir29y073nc"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_6qpb5"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_1hxg7"]
+
+[sub_resource type="Resource" id="Resource_xt4xx"]
+script = ExtResource("1_6qpb5")
+word = "HOMINIDES"
+hint = "Famille incluant l'espèce humaine, apparue il y a environ 7 millions d'années."
+grid_position = Vector2i(0, 9)
+
+[sub_resource type="Resource" id="Resource_c53a7"]
+script = ExtResource("1_6qpb5")
+word = "TRIAS"
+hint = "Période de l'ère secondaire située entre 251 et 200 millions d'années."
+grid_position = Vector2i(4, 1)
+
+[sub_resource type="Resource" id="Resource_j6dkj"]
+script = ExtResource("1_6qpb5")
+word = "JURASSIQUE"
+hint = "Période de l'ère secondaire située entre 200 et 145 millions d'années."
+grid_position = Vector2i(3, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_mcnr8"]
+script = ExtResource("1_6qpb5")
+word = "CRETACE"
+hint = "Période de l'ère secondaire située entre 145 et 65 millions d'années."
+grid_position = Vector2i(7, 7)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_0xdt2"]
+script = ExtResource("1_6qpb5")
+word = "ORNITISCHIENS"
+hint = "Lignée de dinosaures caractérisée par un régime alimentaire herbivore."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_y11ry"]
+script = ExtResource("1_6qpb5")
+word = "SAURISCHIENS"
+hint = "Lignée de dinosaures caractérisée par un mode de vie carnivore bipède."
+grid_position = Vector2i(0, 2)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_1hxg7")
+clues = Array[ExtResource("1_6qpb5")]([SubResource("Resource_xt4xx"), SubResource("Resource_c53a7"), SubResource("Resource_j6dkj"), SubResource("Resource_mcnr8"), SubResource("Resource_0xdt2"), SubResource("Resource_y11ry")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 1"

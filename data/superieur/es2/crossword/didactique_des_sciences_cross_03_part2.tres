@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://rwcqwseqyi7yi"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_wbk4n"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_8p45c"]
+
+[sub_resource type="Resource" id="Resource_4q8bl"]
+script = ExtResource("1_wbk4n")
+word = "CENOZOIQUE"
+hint = "Ère marquée par le développement des mammifères."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_jmgnt"]
+script = ExtResource("1_wbk4n")
+word = "QUADRUPEDE"
+hint = "Animal se déplaçant sur ses quatre membres."
+grid_position = Vector2i(0, 8)
+
+[sub_resource type="Resource" id="Resource_5ptc7"]
+script = ExtResource("1_wbk4n")
+word = "BIPEDE"
+hint = "Animal se déplaçant sur ses deux membres postérieurs."
+grid_position = Vector2i(4, 11)
+
+[sub_resource type="Resource" id="Resource_f38fd"]
+script = ExtResource("1_wbk4n")
+word = "CLADISTIQUE"
+hint = "Méthode de classification basée sur les relations de parenté."
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_roilf"]
+script = ExtResource("1_wbk4n")
+word = "PHYLOGENIE"
+hint = "Étude des relations évolutives entre les êtres vivants."
+grid_position = Vector2i(7, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_qeeqw"]
+script = ExtResource("1_wbk4n")
+word = "ADN"
+hint = "Molécule support de l'information génétique."
+grid_position = Vector2i(2, 8)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_27ena"]
+script = ExtResource("1_wbk4n")
+word = "GENETIQUE"
+hint = "Science étudiant l'hérédité et les gènes."
+grid_position = Vector2i(9, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_8p45c")
+clues = Array[ExtResource("1_wbk4n")]([SubResource("Resource_4q8bl"), SubResource("Resource_jmgnt"), SubResource("Resource_5ptc7"), SubResource("Resource_f38fd"), SubResource("Resource_roilf"), SubResource("Resource_qeeqw"), SubResource("Resource_27ena")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 3"

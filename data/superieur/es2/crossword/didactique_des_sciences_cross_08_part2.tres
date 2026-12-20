@@ -1,0 +1,50 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://n4asbvbkf2mxy"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_77soq"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_c6qhv"]
+
+[sub_resource type="Resource" id="Resource_hjnio"]
+script = ExtResource("1_77soq")
+word = "AUTOTROPHE"
+hint = "Organisme capable de produire sa propre matière organique."
+grid_position = Vector2i(5, 9)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_xunhl"]
+script = ExtResource("1_77soq")
+word = "EVAPOTRANSPIRATION"
+hint = "Mécanisme d'élimination d'eau par la plante."
+grid_position = Vector2i(2, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_xl2qm"]
+script = ExtResource("1_77soq")
+word = "TOUNDRA"
+hint = "Biome très froid caractérisé par un sol gelé en profondeur."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_xbtle"]
+script = ExtResource("1_77soq")
+word = "TAIGA"
+hint = "Vaste forêt de conifères propre aux régions froides."
+grid_position = Vector2i(1, 9)
+
+[sub_resource type="Resource" id="Resource_oclo2"]
+script = ExtResource("1_77soq")
+word = "SAVANE"
+hint = "Biome caractérisé par des herbes hautes et de grands mammifères."
+grid_position = Vector2i(0, 3)
+
+[sub_resource type="Resource" id="Resource_6uayy"]
+script = ExtResource("1_77soq")
+word = "STEPPE"
+hint = "Biome caractérisé par une végétation herbacée basse."
+grid_position = Vector2i(0, 3)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_c6qhv")
+clues = Array[ExtResource("1_77soq")]([SubResource("Resource_hjnio"), SubResource("Resource_xunhl"), SubResource("Resource_xl2qm"), SubResource("Resource_xbtle"), SubResource("Resource_oclo2"), SubResource("Resource_6uayy")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 8"

@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://xbdzfkvxd667m"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_jl08m"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_xw5t3"]
+
+[sub_resource type="Resource" id="Resource_aahah"]
+script = ExtResource("1_jl08m")
+word = "MITOSE"
+hint = "Division cellulaire permettant la multiplication des cellules."
+grid_position = Vector2i(0, 15)
+
+[sub_resource type="Resource" id="Resource_b6rep"]
+script = ExtResource("1_jl08m")
+word = "MEIOSE"
+hint = "Division cellulaire spécialisée dans la production de gamètes."
+grid_position = Vector2i(0, 5)
+
+[sub_resource type="Resource" id="Resource_onvn8"]
+script = ExtResource("1_jl08m")
+word = "GAMETE"
+hint = "Cellule reproductrice."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_n5swg"]
+script = ExtResource("1_jl08m")
+word = "FECONDATION"
+hint = "Fusion d'un gamète mâle et d'un gamète femelle."
+grid_position = Vector2i(1, 7)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_r6us1"]
+script = ExtResource("1_jl08m")
+word = "ZYGOTE"
+hint = "Cellule résultant de la fécondation."
+grid_position = Vector2i(3, 12)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ywgli"]
+script = ExtResource("1_jl08m")
+word = "EMBRYON"
+hint = "Stade précoce de développement d'un organisme après la fécondation."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_15psp"]
+script = ExtResource("1_jl08m")
+word = "METAMORPHOSE"
+hint = "Transformation biologique radicale au cours du développement."
+grid_position = Vector2i(5, 4)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_xw5t3")
+clues = Array[ExtResource("1_jl08m")]([SubResource("Resource_aahah"), SubResource("Resource_b6rep"), SubResource("Resource_onvn8"), SubResource("Resource_n5swg"), SubResource("Resource_r6us1"), SubResource("Resource_ywgli"), SubResource("Resource_15psp")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 5"

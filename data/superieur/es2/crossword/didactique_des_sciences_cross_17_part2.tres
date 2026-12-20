@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://qisav198d2eco"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_08nn7"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_wbhn5"]
+
+[sub_resource type="Resource" id="Resource_wbg20"]
+script = ExtResource("1_08nn7")
+word = "PAPILLE"
+hint = "Structure de la langue contenant les récepteurs sensoriels du goût."
+grid_position = Vector2i(0, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_6t6e2"]
+script = ExtResource("1_08nn7")
+word = "ARTERE"
+hint = "Vaisseau sanguin transportant le sang du cœur vers les organes."
+grid_position = Vector2i(5, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_p70a6"]
+script = ExtResource("1_08nn7")
+word = "VEINE"
+hint = "Vaisseau sanguin ramenant le sang des organes vers le cœur."
+grid_position = Vector2i(1, 9)
+
+[sub_resource type="Resource" id="Resource_h0t81"]
+script = ExtResource("1_08nn7")
+word = "CAPILLAIRE"
+hint = "Vaisseau sanguin microscopique où s'effectuent les échanges de gaz et de nutriments avec les tissus."
+grid_position = Vector2i(2, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_avpj4"]
+script = ExtResource("1_08nn7")
+word = "PLASMA"
+hint = "Partie liquide du sang composée d'eau et de protéines."
+grid_position = Vector2i(0, 1)
+
+[resource]
+script = ExtResource("2_wbhn5")
+clues = Array[ExtResource("1_08nn7")]([SubResource("Resource_wbg20"), SubResource("Resource_6t6e2"), SubResource("Resource_p70a6"), SubResource("Resource_h0t81"), SubResource("Resource_avpj4")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 17"
