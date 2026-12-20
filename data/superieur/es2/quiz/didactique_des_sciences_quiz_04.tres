@@ -43,9 +43,9 @@ correct_choice_index = 1
 
 [sub_resource type="Resource" id="question_8"]
 script = ExtResource("1_gdlgy")
-question = "Quelle température atteint environ le permafrost dans la toundra (comme au Groenland) ?"
-choices = Array[String](["0°C.", "-10°C.", "-50°C.", "-100°C."])
-correct_choice_index = 2
+question = "Comment définit-on le permafrost ?"
+choices = Array[String](["Un sol dont la température reste à 0 °C ou moins pendant au moins deux ans.", "Un sol qui atteint -50 °C en hiver.", "Un sol qui ne dégèle jamais, même à -100 °C.", "Un sol recouvert de neige toute l'année."])
+correct_choice_index = 0
 
 [sub_resource type="Resource" id="question_9"]
 script = ExtResource("1_gdlgy")
