@@ -3,6 +3,7 @@ extends Control
 
 signal completed
 signal progress_changed(completed_count: int, total_count: int)
+signal buy_letter_requested(pos: Vector2i)
 
 const CELL_SIZE := Vector2(40, 40)
 const NORMAL_COLOR := Color.WHITE
@@ -36,6 +37,7 @@ var _cells: Dictionary = {}
 var _cell_placements: Dictionary = {}
 var _letters: Dictionary = {}
 var _locked_cells: Dictionary = {}
+var _buy_mode_enabled := false
 var _solved_placements: Dictionary = {}
 var _selected_placement: CrosswordWordPlacement
 var _hovered_placement: CrosswordWordPlacement
@@ -198,6 +200,9 @@ func _apply_letter_color(cell: Button) -> void:
 		cell.add_theme_color_override(state, Color.WHITE)
 
 func _on_cell_pressed(pos: Vector2i) -> void:
+	if _buy_mode_enabled and not _locked_cells.has(pos):
+		buy_letter_requested.emit(pos)
+		return
 	var candidates := _unsolved_placements_at(pos)
 	if candidates.is_empty():
 		return
@@ -405,3 +410,28 @@ func _finish_if_completed() -> void:
 	var victory_duration := _play_victory_feedback()
 	await get_tree().create_timer(victory_duration).timeout
 	completed.emit()
+
+func set_buy_mode_enabled(enabled: bool) -> void:
+	_buy_mode_enabled = enabled
+
+func is_cell_correctly_filled(pos: Vector2i) -> bool:
+	if not _letters.has(pos):
+		return false
+	return LetterNormalizer.matches(_letters[pos], _correct_letter_at(pos))
+
+func _correct_letter_at(pos: Vector2i) -> String:
+	for placement in _cell_placements.get(pos, []):
+		return placement.word_data.word[_index_in(placement, pos)]
+	return ""
+
+func reveal_letter(pos: Vector2i) -> void:
+	if _locked_cells.has(pos):
+		return
+	var correct := _correct_letter_at(pos)
+	if correct.is_empty():
+		return
+	_set_letter(pos, correct.to_upper(), true)
+	_locked_cells[pos] = true
+	_refresh_colors()
+	for placement in _cell_placements.get(pos, []):
+		_check_placement(placement)
