@@ -42,7 +42,12 @@ func initialize(game_manager: GameManager) -> void:
 	_game_manager.game_state.level_unlocked.connect(_on_level_unlocked)
 	_game_manager.game_state.current_level_changed.connect(_on_current_level_changed)
 	_game_manager.game_state.all_levels_unlocked.connect(_on_all_levels_unlocked)
+	_game_manager.game_state.coins_changed.connect(_on_coins_changed)
+	menu_start.set_coins(_game_manager.game_state.gold_coins)
 	_populate_study_levels()
+
+func _on_coins_changed() -> void:
+	menu_start.set_coins(_game_manager.game_state.gold_coins)
 
 func _populate_study_levels() -> void:
 	var study_levels := _game_manager.game_data.study_levels

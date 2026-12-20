@@ -5,6 +5,7 @@ signal level_unlocked(level_index: int)
 signal current_level_changed(level_index: int)
 signal all_levels_unlocked
 signal progress_changed
+signal coins_changed
 
 const SAVE_COMPLETED_KEY := "completed"
 const SAVE_CURRENT_KEY := "current"
@@ -18,6 +19,8 @@ var are_all_levels_unlocked := false
 var _completed_levels: Dictionary = {}
 var _level_counts: Dictionary = {}
 var _subject_save_keys: Dictionary = {}
+var gold_coins: int = 0
+var _rewarded_mini_games: Dictionary = {}
 
 var current_level: int:
 	get:
@@ -115,6 +118,45 @@ func complete_level(level_index: int) -> void:
 		return
 	level_unlocked.emit(next_level_index)
 	select_level(next_level_index)
+
+func has_coins(amount: int) -> bool:
+	return gold_coins >= amount
+
+func add_coins(amount: int) -> void:
+	gold_coins += amount
+	coins_changed.emit()
+	progress_changed.emit()
+
+func try_spend_coins(amount: int) -> bool:
+	if not has_coins(amount):
+		return false
+	gold_coins -= amount
+	coins_changed.emit()
+	progress_changed.emit()
+	return true
+
+func reward_mini_game_completed(level_index: int, mini_game_index: int) -> bool:
+	var key := _reward_key(level_index, mini_game_index)
+	if _rewarded_mini_games.has(key):
+		return false
+	_rewarded_mini_games[key] = true
+	add_coins(1)
+	return true
+
+func save_coins_data() -> Dictionary:
+	return {"amount": gold_coins, "rewarded": _rewarded_mini_games.keys()}
+
+func load_coins_data(data: Variant) -> void:
+	if not data is Dictionary:
+		return
+	gold_coins = maxi(0, int(data.get("amount", 0)))
+	for key in data.get("rewarded", []):
+		_rewarded_mini_games[str(key)] = true
+	coins_changed.emit()
+
+func _reward_key(level_index: int, mini_game_index: int) -> String:
+	var key := _progress_key()
+	return "%d/%d/%d/%d/%d" % [key.x, key.y, key.z, level_index, mini_game_index]
 
 func _progress_key() -> Vector3i:
 	return Vector3i(current_study_level, current_school_year, current_subject)
