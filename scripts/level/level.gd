@@ -153,7 +153,12 @@ func _on_coins_changed() -> void:
 
 func _refresh_indice_button() -> void:
 	indice_button.disabled = not _buy_mode and not _game_manager.game_state.has_coins(2)
-	indice_button.modulate = Color(1.5, 1.25, 0.45) if _buy_mode else Color.WHITE
+	if _buy_mode:
+		indice_button.modulate = Color(1.5, 1.25, 0.45)
+	elif _game_manager.game_state.has_coins(2):
+		indice_button.modulate = Color.WHITE
+	else:
+		indice_button.modulate = Color(0.55, 0.55, 0.55)
 
 func _on_indice_toggled(pressed: bool) -> void:
 	if pressed and not _game_manager.game_state.has_coins(2):
