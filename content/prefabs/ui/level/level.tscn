@@ -258,11 +258,12 @@ anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
 offset_left = -85.0
-offset_top = 88.0
+offset_top = 106.0
 offset_right = 85.0
-offset_bottom = 122.0
+offset_bottom = 132.0
 grow_horizontal = 2
 theme_override_constants/separation = 10
+alignment = 1
 
 [node name="CoinCounter" type="HBoxContainer" parent="CoinCluster"]
 layout_mode = 2
@@ -270,11 +271,11 @@ script = ExtResource("coin_counter")
 
 [node name="IndiceButton" type="Button" parent="CoinCluster"]
 visible = false
-custom_minimum_size = Vector2(84, 30)
+custom_minimum_size = Vector2(70, 26)
 layout_mode = 2
 size_flags_horizontal = 3
 toggle_mode = true
-theme_override_font_sizes/font_size = 16
+theme_override_font_sizes/font_size = 14
 theme_override_styles/normal = SubResource("StyleBoxFlat_indice_normal")
 theme_override_styles/hover = SubResource("StyleBoxFlat_indice_normal")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_indice_pressed")
