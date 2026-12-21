@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="MemoData" format=3]
+[gd_resource type="Resource" script_class="MemoData" format=3 uid="uid://42r28cmkx77c"]
 
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_6_6vb0k"]
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://b6ekdfi06nmlm" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://bu15oyqfk3ofy" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_6_6vb0k"]
 
 [sub_resource type="Resource" id="q_6_iyhqy6"]
 script = ExtResource("quiz_q_6_6vb0k")
@@ -25,19 +25,16 @@ correct_choice_index = 1
 script = ExtResource("quiz_q_6_6vb0k")
 question = "Comment appelle-t-on la substance dissoute dans un solvant ?"
 choices = Array[String](["Un soluté.", "Un mélange.", "Une solution.", "Un résidu."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_6_ic5rk5"]
 script = ExtResource("quiz_q_6_6vb0k")
 question = "Qu'est-ce qu'une solution saturée ?"
 choices = Array[String](["Une solution où on ne peut plus dissoudre de soluté.", "Une solution très chaude.", "Une solution très froide.", "Une solution sans soluté."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_6_kn8k2n"]
 script = ExtResource("quiz_q_6_6vb0k")
 question = "Le cycle de l'eau utilise quelles transformations ?"
 choices = Array[String](["Fusion, évaporation, condensation.", "Solidification seulement.", "Fusion seulement.", "Combustion."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_6_qqkg9h"]
 script = ExtResource("quiz_q_6_6vb0k")
@@ -49,7 +46,6 @@ correct_choice_index = 1
 script = ExtResource("quiz_q_6_6vb0k")
 question = "Un glaçon dans un verre de jus d'orange est-il un mélange ?"
 choices = Array[String](["Oui, hétérogène.", "Non.", "C'est une réaction chimique.", "C'est une solution saturée."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_6_is523o"]
 script = ExtResource("quiz_q_6_6vb0k")
@@ -66,4 +62,3 @@ correct_choice_index = 1
 [resource]
 script = ExtResource("memo_data")
 questions = Array[ExtResource("quiz_q_6_6vb0k")]([SubResource("q_6_iyhqy6"), SubResource("q_6_jwjv1p"), SubResource("q_6_0tqic6"), SubResource("q_6_x3khh4"), SubResource("q_6_ic5rk5"), SubResource("q_6_kn8k2n"), SubResource("q_6_qqkg9h"), SubResource("q_6_p0mhzf"), SubResource("q_6_is523o"), SubResource("q_6_eh70o5")])
-

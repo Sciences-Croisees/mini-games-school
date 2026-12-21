@@ -1,13 +1,12 @@
-[gd_resource type="Resource" script_class="MemoData" format=3]
+[gd_resource type="Resource" script_class="MemoData" format=3 uid="uid://begkv2v6bwydr"]
 
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_5_1z8nh"]
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://b6ekdfi06nmlm" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://bu15oyqfk3ofy" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_5_1z8nh"]
 
 [sub_resource type="Resource" id="q_5_yz1ii5"]
 script = ExtResource("quiz_q_5_1z8nh")
 question = "Quelle unité sert à mesurer une masse ?"
 choices = Array[String](["Le kilogramme.", "Le litre.", "Le mètre.", "Le centimètre cube."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_5_aestca"]
 script = ExtResource("quiz_q_5_1z8nh")
@@ -19,7 +18,6 @@ correct_choice_index = 2
 script = ExtResource("quiz_q_5_1z8nh")
 question = "Quel instrument sert à mesurer une masse ?"
 choices = Array[String](["La balance.", "Le thermomètre.", "La règle.", "Le microscope."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_5_j9pu3i"]
 script = ExtResource("quiz_q_5_1z8nh")
@@ -31,7 +29,6 @@ correct_choice_index = 3
 script = ExtResource("quiz_q_5_1z8nh")
 question = "Quel objet permet de mesurer un volume de liquide ?"
 choices = Array[String](["Le mesureur gradué.", "La balance.", "La règle.", "L'horloge."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_5_864nk2"]
 script = ExtResource("quiz_q_5_1z8nh")
@@ -49,7 +46,6 @@ correct_choice_index = 3
 script = ExtResource("quiz_q_5_1z8nh")
 question = "Quelle unité est la plus adaptée pour mesurer une petite quantité de jus ?"
 choices = Array[String](["Le millilitre.", "Le kilogramme.", "Le litre.", "Le gramme."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_5_xqbdl3"]
 script = ExtResource("quiz_q_5_1z8nh")
@@ -72,4 +68,3 @@ correct_choice_index = 2
 [resource]
 script = ExtResource("memo_data")
 questions = Array[ExtResource("quiz_q_5_1z8nh")]([SubResource("q_5_yz1ii5"), SubResource("q_5_aestca"), SubResource("q_5_koyz6o"), SubResource("q_5_j9pu3i"), SubResource("q_5_a9on0h"), SubResource("q_5_864nk2"), SubResource("q_5_r64u5g"), SubResource("q_5_v060dz"), SubResource("q_5_xqbdl3"), SubResource("q_5_on39mo"), SubResource("q_5_9bq4x9")])
-
