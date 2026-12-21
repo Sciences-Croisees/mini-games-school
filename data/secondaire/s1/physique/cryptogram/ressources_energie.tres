@@ -13,8 +13,7 @@ text = "Les sources d'énergie renouvelables se régénèrent naturellement."
 
 [sub_resource type="Resource" id="Resource_sfb0y"]
 script = ExtResource("1_jv04s")
-text = "Le soleil"
-hint = "le vent et l'eau fournissent des énergies renouvelables."
+text = "Le soleil, le vent et l'eau fournissent des énergies renouvelables."
 
 [sub_resource type="Resource" id="Resource_x2cnn"]
 script = ExtResource("1_jv04s")
@@ -22,8 +21,7 @@ text = "Les combustibles fossiles sont issus de la décomposition d'organismes."
 
 [sub_resource type="Resource" id="Resource_p3enr"]
 script = ExtResource("1_jv04s")
-text = "Le pétrole"
-hint = "le charbon et le gaz sont des énergies non renouvelables."
+text = "Le pétrole, le charbon et le gaz sont des énergies non renouvelables."
 
 [sub_resource type="Resource" id="Resource_13abd"]
 script = ExtResource("1_jv04s")
