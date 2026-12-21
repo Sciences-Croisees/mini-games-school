@@ -27,6 +27,7 @@ var _mini_game_ui: Control
 var _mini_game_kind: String
 
 
+
 func initialize(_level_index: int, _level_data: LevelData, game_manager: GameManager) -> void:
 	level_index = _level_index
 	level_data = _level_data
@@ -160,6 +161,7 @@ func _on_mini_game_progress_changed(completed_count: int, total_count: int) -> v
 	progress_bar.max_value = total_count
 	create_tween().tween_property(progress_bar, "value", completed_count, PROGRESS_TWEEN_DURATION)
 	_save_partial_progress()
+
 
 
 func _on_mini_game_completed() -> void:

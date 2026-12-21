@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://ilqek503i6fj"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_x91n6"]
+script = ExtResource("1_word")
+word = "PILE"
+hint = "Générateur de courant électrique continu, siège d’une réaction rédox spontanée."
+grid_position = Vector2i(3, 0)
+
+[sub_resource type="Resource" id="Resource_wjne2"]
+script = ExtResource("1_word")
+word = "ELECTROLYSE"
+hint = "Méthode qui permet de forcer la réaction entre un réducteur et un oxydant."
+grid_position = Vector2i(6, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_4i9mf"]
+script = ExtResource("1_word")
+word = "REDUCTEUR"
+hint = "Elément donneur d’électrons."
+grid_position = Vector2i(0, 2)
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_x91n6"), SubResource("Resource_wjne2"), SubResource("Resource_4i9mf")])

@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://wewedwuy7cch"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_fd6xa"]
+script = ExtResource("1_word")
+word = "SPECIATION"
+hint = "Processus permettant à des populations d'une même espèce d'évoluer indépendamment pour former des espèces distinctes."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_jn8gn"]
+script = ExtResource("1_word")
+word = "RACE"
+hint = "Sélection d'espèces par les humains pour des caractéristiques spécifiques."
+grid_position = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_np8zu"]
+script = ExtResource("1_word")
+word = "DARWIN"
+hint = "Scientifique à l'origine du mécanisme de la sélection naturelle."
+grid_position = Vector2i(0, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_8sib7"]
+script = ExtResource("1_word")
+word = "ADN"
+hint = "Molécule formée de deux brins enroulés en une double hélice."
+grid_position = Vector2i(1, 9)
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_fd6xa"), SubResource("Resource_jn8gn"), SubResource("Resource_np8zu"), SubResource("Resource_8sib7")])
