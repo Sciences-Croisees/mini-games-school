@@ -1,20 +1,38 @@
-## Description
+## Le Problème
+_Quel problème essaies-tu de résoudre ? + Notion Task. Si il y a une tâche Notion pas besoin de redécrire tout le problème, tu peux indiquer le titre à la plae._
 
-<!-- Que change cette PR, et pourquoi ? Lier l'issue si elle existe : Closes #123 -->
+## La Solution
+_Comment as tu solutioné le problème ?_
+_Pourquoi choisir cette solution ?_
+_Autres solutions possibles_
 
 ## Type de changement
 
 - [ ] Fonctionnalité
 - [ ] Correction de bug
 - [ ] Contenu pédagogique (niveaux, quiz, mots croisés)
-- [ ] Refactoring
+- [ ] Refactoring/ Reformatage
 - [ ] CI, build, addon ou documentation
 
+## Autres changements (e.g. bug fixes, UI tweaks, small refactors, reformating)
+- other change 1
+- other change 2
+- ...
+
 ## Comment tester
+### Tes changement x
+1. Instructions 1
+2. Instructions 2
+3. ...
 
-<!-- Chemin dans le jeu et résultat attendu. Ex. : Secondaire > S4 > Biologie > niveau 2 -->
+_Additionnal informations_
 
-1.
+### Test changement y
+1. Instructions 1
+2. Instructions 2
+3. ...
+
+_Additionnal informations_
 
 ## Captures d'écran
 
@@ -27,3 +45,4 @@
 - [ ] Les fichiers `.gd` modifiés passent le linter [GDStyle](https://github.com/atelico/gdstyle)
 - [ ] Aucun changement qui ne soit pas lié à la PR (vérifier les faux changements)
 - [ ] Le contenu pédagogique a été vérifié (si concerné)
+- [ ] Vérifier la section `Files Changed`
