@@ -29,8 +29,7 @@ text = "L'unité de la résistance électrique est l'ohm."
 
 [sub_resource type="Resource" id="Resource_k2mmo"]
 script = ExtResource("1_3lqxp")
-text = "La loi d'Ohm relie la tension"
-hint = "l'intensité et la résistance."
+text = "La loi d'Ohm relie la tension, l'intensité et la résistance."
 
 [sub_resource type="Resource" id="Resource_wyqxw"]
 script = ExtResource("1_3lqxp")

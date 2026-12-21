@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="MemoData" format=3]
+[gd_resource type="Resource" script_class="MemoData" format=3 uid="uid://bx2f8wn23c5ij"]
 
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_5_l172l"]
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://b6ekdfi06nmlm" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://bu15oyqfk3ofy" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_5_l172l"]
 
 [sub_resource type="Resource" id="q_5_kldap5"]
 script = ExtResource("quiz_q_5_l172l")
@@ -13,7 +13,6 @@ correct_choice_index = 1
 script = ExtResource("quiz_q_5_l172l")
 question = "De quoi est composé le système solaire ?"
 choices = Array[String](["Du Soleil, des planètes et de la Lune.", "Seulement du Soleil.", "Seulement des planètes.", "Seulement de la Terre."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_5_ku8ays"]
 script = ExtResource("quiz_q_5_l172l")
@@ -43,7 +42,6 @@ correct_choice_index = 2
 script = ExtResource("quiz_q_5_l172l")
 question = "Comment s’appelle le mouvement de la Lune autour de la Terre ?"
 choices = Array[String](["La révolution.", "La rotation.", "La germination.", "La combustion."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_5_x4zbva"]
 script = ExtResource("quiz_q_5_l172l")
@@ -72,4 +70,3 @@ correct_choice_index = 1
 [resource]
 script = ExtResource("memo_data")
 questions = Array[ExtResource("quiz_q_5_l172l")]([SubResource("q_5_kldap5"), SubResource("q_5_cqhjtn"), SubResource("q_5_ku8ays"), SubResource("q_5_q77gni"), SubResource("q_5_5izxas"), SubResource("q_5_62cd9w"), SubResource("q_5_xt4t99"), SubResource("q_5_x4zbva"), SubResource("q_5_e2f4d4"), SubResource("q_5_zv4wj9"), SubResource("q_5_mescwz")])
-
