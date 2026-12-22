@@ -9,8 +9,7 @@ text = "L'être humain modifie profondément les écosystèmes par ses activité
 
 [sub_resource type="Resource" id="Resource_lxy4o"]
 script = ExtResource("1_vxkfy")
-text = "La pollution de l'air"
-hint = "de l'eau et des sols fragilise la nature."
+text = "La pollution de l'air, de l'eau et des sols fragilise la nature."
 
 [sub_resource type="Resource" id="Resource_4kpfh"]
 script = ExtResource("1_vxkfy")

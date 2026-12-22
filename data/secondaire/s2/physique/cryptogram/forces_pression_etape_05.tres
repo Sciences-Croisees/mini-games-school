@@ -17,7 +17,7 @@ text = "Les plongeurs subissent une pression croissante sous l'eau."
 
 [sub_resource type="Resource" id="Resource_3tr3a"]
 script = ExtResource("1_6qtui")
-text = "Une force pressante se calcule en divisant la force par la surface."
+text = "La pression se calcule en divisant la force pressante par la surface."
 
 [sub_resource type="Resource" id="Resource_4fbna"]
 script = ExtResource("1_6qtui")

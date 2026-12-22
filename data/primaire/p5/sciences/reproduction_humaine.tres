@@ -1,13 +1,12 @@
-[gd_resource type="Resource" script_class="MemoData" format=3]
+[gd_resource type="Resource" script_class="MemoData" format=3 uid="uid://cqsnhdandccir"]
 
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_5_jq5bq"]
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://b6ekdfi06nmlm" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://bu15oyqfk3ofy" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_5_jq5bq"]
 
 [sub_resource type="Resource" id="q_5_9g6iuh"]
 script = ExtResource("quiz_q_5_jq5bq")
 question = "Qu’est-ce que la fécondation ?"
 choices = Array[String](["La rencontre entre un spermatozoïde et un ovocyte.", "La naissance d’un bébé.", "Le développement des muscles.", "Le transport du sang."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_5_jgj3fq"]
 script = ExtResource("quiz_q_5_jq5bq")
@@ -54,4 +53,3 @@ correct_choice_index = 1
 [resource]
 script = ExtResource("memo_data")
 questions = Array[ExtResource("quiz_q_5_jq5bq")]([SubResource("q_5_9g6iuh"), SubResource("q_5_jgj3fq"), SubResource("q_5_2mm07j"), SubResource("q_5_67mirb"), SubResource("q_5_f9fko4"), SubResource("q_5_9pnt5u"), SubResource("q_5_nt2t8f"), SubResource("q_5_4h296r")])
-

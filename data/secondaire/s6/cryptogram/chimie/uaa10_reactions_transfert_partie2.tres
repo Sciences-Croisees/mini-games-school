@@ -17,7 +17,7 @@ text = "La constante Ka mesure la force d'un acide."
 
 [sub_resource type="Resource" id="Resource_rfq8e"]
 script = ExtResource("1_e0eje")
-text = "Le pKa caractérise un couple acide base."
+text = "Le pKa caractérise un couple acide-base."
 
 [resource]
 script = ExtResource("2_08bux")
