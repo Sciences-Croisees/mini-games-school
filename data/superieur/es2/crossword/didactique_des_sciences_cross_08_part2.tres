@@ -1,0 +1,44 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_0eid1"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_yqjcb"]
+
+[sub_resource type="Resource" id="Resource_e2g28"]
+script = ExtResource("1_0eid1")
+word = "PETIOLE"
+hint = "Portion par laquelle la feuille s'accroche à la tige."
+grid_position = Vector2i(0, 5)
+
+[sub_resource type="Resource" id="Resource_6dy1k"]
+script = ExtResource("1_0eid1")
+word = "XYLEME"
+hint = "Tissu conducteur transportant la sève brute."
+grid_position = Vector2i(1, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_j2lnk"]
+script = ExtResource("1_0eid1")
+word = "STEPPE"
+hint = "Biome caractérisé par une végétation herbacée basse."
+grid_position = Vector2i(6, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_86ddn"]
+script = ExtResource("1_0eid1")
+word = "LIMBE"
+hint = "Surface principale de la feuille."
+grid_position = Vector2i(5, 5)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_y66pr"]
+script = ExtResource("1_0eid1")
+word = "TAIGA"
+hint = "Vaste forêt de conifères propre aux régions froides."
+grid_position = Vector2i(3, 3)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_yqjcb")
+clues = Array[ExtResource("1_0eid1")]([SubResource("Resource_e2g28"), SubResource("Resource_6dy1k"), SubResource("Resource_j2lnk"), SubResource("Resource_86ddn"), SubResource("Resource_y66pr")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 8"

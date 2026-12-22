@@ -3,35 +3,33 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_t0bm2"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_w1hgy"]
 
-[sub_resource type="Resource" id="Resource_xgmyq"]
+[sub_resource type="Resource" id="Resource_waafh"]
 script = ExtResource("1_t0bm2")
 word = "TIGE"
 hint = "Partie allongée des plantes qui porte les feuilles."
-grid_position = Vector2i(0, 5)
+grid_position = Vector2i(2, 8)
 
-[sub_resource type="Resource" id="Resource_8sxt4"]
+[sub_resource type="Resource" id="Resource_pdpd6"]
 script = ExtResource("1_t0bm2")
 word = "PLANTE"
 hint = "Etre vivant qui est capable d'utiliser la lumière du Soleil pour se développer."
-grid_position = Vector2i(3, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 10)
 
-[sub_resource type="Resource" id="Resource_avvb0"]
+[sub_resource type="Resource" id="Resource_gv6c9"]
 script = ExtResource("1_t0bm2")
 word = "GERMINATION"
 hint = "Etapes par lesquelles une graine se développe et devient une plante."
-grid_position = Vector2i(2, 5)
+grid_position = Vector2i(3, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_a3w6n"]
+[sub_resource type="Resource" id="Resource_pbz21"]
 script = ExtResource("1_t0bm2")
 word = "FRUIT"
 hint = "Partie de la plante qui contient les graines et qui peut être comestible."
-grid_position = Vector2i(0, 1)
-is_horizontal = false
+grid_position = Vector2i(2, 2)
 
 [resource]
 script = ExtResource("2_w1hgy")
-clues = Array[ExtResource("1_t0bm2")]([SubResource("Resource_xgmyq"), SubResource("Resource_8sxt4"), SubResource("Resource_avvb0"), SubResource("Resource_a3w6n")])
+clues = Array[ExtResource("1_t0bm2")]([SubResource("Resource_waafh"), SubResource("Resource_pdpd6"), SubResource("Resource_gv6c9"), SubResource("Resource_pbz21")])
 school_year = "P3"
 title = "Les plantes"

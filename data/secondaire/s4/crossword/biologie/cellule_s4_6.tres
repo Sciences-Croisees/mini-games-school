@@ -3,79 +3,61 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_sjhve"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_nhuca"]
 
-[sub_resource type="Resource" id="Resource_aclus"]
+[sub_resource type="Resource" id="Resource_kgg85"]
 script = ExtResource("1_sjhve")
 word = "MITOCHONDRIE"
 hint = "Organite qui constitue le site principal de la respiration cellulaire."
-grid_position = Vector2i(6, 7)
-
-[sub_resource type="Resource" id="Resource_cd548"]
-script = ExtResource("1_sjhve")
-word = "PHAGOCYTOSE"
-hint = "Mécanisme biologique qui permet aux cellules d'internaliser et de digérer des particules et des micro-organismes."
-grid_position = Vector2i(8, 0)
+grid_position = Vector2i(3, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_sbutr"]
-script = ExtResource("1_sjhve")
-word = "VEGETALE"
-hint = "Type de cellule possédant une paroi pecto-cellulosique et une vacuole."
-grid_position = Vector2i(17, 6)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_sbm5p"]
-script = ExtResource("1_sjhve")
-word = "VACUOLE"
-hint = "Compartiment qui sert surtout au maintien de l’équilibre hydrique."
-grid_position = Vector2i(0, 8)
-
-[sub_resource type="Resource" id="Resource_elmn5"]
-script = ExtResource("1_sjhve")
-word = "CYTOSOL"
-hint = "Partie liquide du cytoplasme."
-grid_position = Vector2i(3, 4)
-
-[sub_resource type="Resource" id="Resource_6ydd1"]
-script = ExtResource("1_sjhve")
-word = "MUTATION"
-hint = "Modification de nucléotides au sein de l'ADN."
-grid_position = Vector2i(12, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_lo63e"]
-script = ExtResource("1_sjhve")
-word = "MEIOSE"
-hint = "Processus de division cellulaire permettant d'obtenir des cellules filles génétiquement différentes."
-grid_position = Vector2i(2, 11)
-
-[sub_resource type="Resource" id="Resource_xyjsg"]
+[sub_resource type="Resource" id="Resource_hm8wp"]
 script = ExtResource("1_sjhve")
 word = "POLYMERASE"
 hint = "Enzyme permettant la formation de chaque nouveau brin d'ADN lors de la réplication."
-grid_position = Vector2i(6, 3)
+grid_position = Vector2i(8, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_dox0b"]
+[sub_resource type="Resource" id="Resource_k5i93"]
 script = ExtResource("1_sjhve")
-word = "GENE"
-hint = "Portion d'ADN."
-grid_position = Vector2i(9, 16)
+word = "PHAGOCYTOSE"
+hint = "Mécanisme biologique qui permet aux cellules d'internaliser et de digérer des particules et des micro-organismes."
+grid_position = Vector2i(11, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_sbyhl"]
+[sub_resource type="Resource" id="Resource_bihsl"]
 script = ExtResource("1_sjhve")
 word = "CHROMOSOME"
 hint = "Structure constituée d'ADN et de protéines."
-grid_position = Vector2i(10, 7)
+grid_position = Vector2i(5, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_k3os1"]
+[sub_resource type="Resource" id="Resource_4vq0q"]
+script = ExtResource("1_sjhve")
+word = "MUTATION"
+hint = "Modification de nucléotides au sein de l'ADN."
+grid_position = Vector2i(5, 8)
+
+[sub_resource type="Resource" id="Resource_yvs9h"]
+script = ExtResource("1_sjhve")
+word = "CYTOSOL"
+hint = "Partie liquide du cytoplasme."
+grid_position = Vector2i(0, 3)
+
+[sub_resource type="Resource" id="Resource_pno27"]
+script = ExtResource("1_sjhve")
+word = "VACUOLE"
+hint = "Compartiment qui sert surtout au maintien de l’équilibre hydrique."
+grid_position = Vector2i(0, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_8hs4c"]
 script = ExtResource("1_sjhve")
 word = "ASEXUEE"
 hint = "Mode de reproduction qui n'implique pas les sexes."
-grid_position = Vector2i(8, 2)
+grid_position = Vector2i(1, 11)
 
 [resource]
 script = ExtResource("2_nhuca")
-clues = Array[ExtResource("1_sjhve")]([SubResource("Resource_aclus"), SubResource("Resource_cd548"), SubResource("Resource_sbutr"), SubResource("Resource_sbm5p"), SubResource("Resource_elmn5"), SubResource("Resource_6ydd1"), SubResource("Resource_lo63e"), SubResource("Resource_xyjsg"), SubResource("Resource_dox0b"), SubResource("Resource_sbyhl"), SubResource("Resource_k3os1")])
+clues = Array[ExtResource("1_sjhve")]([SubResource("Resource_kgg85"), SubResource("Resource_hm8wp"), SubResource("Resource_k5i93"), SubResource("Resource_bihsl"), SubResource("Resource_4vq0q"), SubResource("Resource_yvs9h"), SubResource("Resource_pno27"), SubResource("Resource_8hs4c")])
 school_year = "S4"
 title = "La cellule"

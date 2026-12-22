@@ -3,33 +3,41 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_pdlfh"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cug03"]
 
-[sub_resource type="Resource" id="Resource_q0esp"]
+[sub_resource type="Resource" id="Resource_cijbd"]
 script = ExtResource("1_pdlfh")
 word = "OESOPHAGE"
 hint = "Tube séparant la bouche de l'estomac dans lequel la bouillie alimentaire circule."
-grid_position = Vector2i(3, 3)
+grid_position = Vector2i(2, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_bp7w0"]
+[sub_resource type="Resource" id="Resource_pqn2y"]
 script = ExtResource("1_pdlfh")
 word = "FOIE"
 hint = "Glande annexe au système digestif qui sécrète la bile et stocke le sucre."
-grid_position = Vector2i(0, 11)
+grid_position = Vector2i(7, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_llp8v"]
+[sub_resource type="Resource" id="Resource_upro0"]
 script = ExtResource("1_pdlfh")
 word = "NASAL"
 hint = "Terme scientifique qui caractérise la cavité du nez."
-grid_position = Vector2i(0, 9)
+grid_position = Vector2i(5, 3)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_sggv7"]
+[sub_resource type="Resource" id="Resource_dlrni"]
 script = ExtResource("1_pdlfh")
 word = "EXPIRATION"
 hint = "Mécanisme respiratoire qui correspond à la sortie d'air."
-is_horizontal = false
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_092md"]
+script = ExtResource("1_pdlfh")
+word = "POULS"
+hint = "Battement des artères produit par les vagues successives du sang projeté du cœur."
+grid_position = Vector2i(1, 0)
 
 [resource]
 script = ExtResource("2_cug03")
-clues = Array[ExtResource("1_pdlfh")]([SubResource("Resource_q0esp"), SubResource("Resource_bp7w0"), SubResource("Resource_llp8v"), SubResource("Resource_sggv7")])
+clues = Array[ExtResource("1_pdlfh")]([SubResource("Resource_cijbd"), SubResource("Resource_pqn2y"), SubResource("Resource_upro0"), SubResource("Resource_dlrni"), SubResource("Resource_092md")])
 school_year = "P6"
 title = "Les systèmes du corps humain"

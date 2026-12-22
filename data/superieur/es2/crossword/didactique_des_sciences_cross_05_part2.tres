@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_rakh6"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_t1gw7"]
+
+[sub_resource type="Resource" id="Resource_i692m"]
+script = ExtResource("1_rakh6")
+word = "FECONDATION"
+hint = "Fusion d'un gamète mâle et d'un gamète femelle."
+grid_position = Vector2i(4, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_gey5u"]
+script = ExtResource("1_rakh6")
+word = "PRODUCTEUR"
+hint = "Organisme autotrophe à la base de la chaîne alimentaire."
+grid_position = Vector2i(2, 4)
+
+[sub_resource type="Resource" id="Resource_2a2ev"]
+script = ExtResource("1_rakh6")
+word = "ORGANITE"
+hint = "Structure spécialisée contenue dans le cytoplasme de la cellule."
+grid_position = Vector2i(0, 11)
+
+[sub_resource type="Resource" id="Resource_7f4m1"]
+script = ExtResource("1_rakh6")
+word = "CELLULE"
+hint = "Unité fondamentale structurale et fonctionnelle de tout vivant."
+grid_position = Vector2i(10, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_1bkgz"]
+script = ExtResource("1_rakh6")
+word = "GAMETE"
+hint = "Cellule reproductrice."
+grid_position = Vector2i(8, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_gzjq5"]
+script = ExtResource("1_rakh6")
+word = "ZYGOTE"
+hint = "Cellule résultant de la fécondation."
+grid_position = Vector2i(0, 8)
+
+[sub_resource type="Resource" id="Resource_lszr0"]
+script = ExtResource("1_rakh6")
+word = "NOYAU"
+hint = "Organite contenant le matériel génétique."
+grid_position = Vector2i(6, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_t1gw7")
+clues = Array[ExtResource("1_rakh6")]([SubResource("Resource_i692m"), SubResource("Resource_gey5u"), SubResource("Resource_2a2ev"), SubResource("Resource_7f4m1"), SubResource("Resource_1bkgz"), SubResource("Resource_gzjq5"), SubResource("Resource_lszr0")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 5"

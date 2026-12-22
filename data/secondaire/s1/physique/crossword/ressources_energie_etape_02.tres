@@ -3,48 +3,44 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_iajjm"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_itvy5"]
 
-[sub_resource type="Resource" id="Resource_evfaa"]
+[sub_resource type="Resource" id="Resource_tmx4v"]
 script = ExtResource("1_iajjm")
 word = "MINERALE"
 hint = "Matière non vivante, comme les roches."
-grid_position = Vector2i(8, 4)
-is_horizontal = false
+grid_position = Vector2i(3, 5)
 
-[sub_resource type="Resource" id="Resource_rbkus"]
+[sub_resource type="Resource" id="Resource_l3qsb"]
 script = ExtResource("1_iajjm")
 word = "ORGANIQUE"
 hint = "Matière vivante, comme les animaux."
-grid_position = Vector2i(0, 7)
+grid_position = Vector2i(3, 7)
 
-[sub_resource type="Resource" id="Resource_6o3bm"]
+[sub_resource type="Resource" id="Resource_cgni2"]
 script = ExtResource("1_iajjm")
 word = "SOL"
 hint = "Structure formée de roches minérales et organiques sur laquelle nous marchons."
-grid_position = Vector2i(1, 4)
+grid_position = Vector2i(6, 3)
 
-[sub_resource type="Resource" id="Resource_fafrp"]
+[sub_resource type="Resource" id="Resource_muz1y"]
 script = ExtResource("1_iajjm")
 word = "CONDUCTIVITE"
 hint = "Capacité d'un matériau à laisser passer le courant ou la chaleur."
-grid_position = Vector2i(5, 0)
-is_horizontal = false
+grid_position = Vector2i(1, 9)
 
-[sub_resource type="Resource" id="Resource_p1q41"]
+[sub_resource type="Resource" id="Resource_p5hli"]
 script = ExtResource("1_iajjm")
 word = "MALLEABILITE"
 hint = "Propriété d'un matériau à être déformé selon la température ou la pression."
-grid_position = Vector2i(3, 2)
+grid_position = Vector2i(8, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_sf1g1"]
+[sub_resource type="Resource" id="Resource_tqnbi"]
 script = ExtResource("1_iajjm")
 word = "TRANSFORMATION"
 hint = "Opération durant laquelle il y a du changement physique ou chimique."
-grid_position = Vector2i(1, 0)
-is_horizontal = false
 
 [resource]
 script = ExtResource("2_itvy5")
-clues = Array[ExtResource("1_iajjm")]([SubResource("Resource_evfaa"), SubResource("Resource_rbkus"), SubResource("Resource_6o3bm"), SubResource("Resource_fafrp"), SubResource("Resource_p1q41"), SubResource("Resource_sf1g1")])
+clues = Array[ExtResource("1_iajjm")]([SubResource("Resource_tmx4v"), SubResource("Resource_l3qsb"), SubResource("Resource_cgni2"), SubResource("Resource_muz1y"), SubResource("Resource_p5hli"), SubResource("Resource_tqnbi")])
 school_year = "S1"
 title = "Ressources et énergie"

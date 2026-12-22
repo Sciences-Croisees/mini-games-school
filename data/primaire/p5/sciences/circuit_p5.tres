@@ -3,62 +3,61 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_72w5h"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_qr3y8"]
 
-[sub_resource type="Resource" id="Resource_7rr3q"]
+[sub_resource type="Resource" id="Resource_yr55a"]
 script = ExtResource("1_72w5h")
 word = "LAMPE"
 hint = "Elément lumineux qui sert de récepteur dans un circuit simple."
-grid_position = Vector2i(11, 1)
-is_horizontal = false
+grid_position = Vector2i(1, 7)
 
-[sub_resource type="Resource" id="Resource_881bq"]
+[sub_resource type="Resource" id="Resource_q6eqe"]
 script = ExtResource("1_72w5h")
 word = "ISOLANT"
 hint = "Caractérise un matériau qui ne conduit pas le courant électrique, comme le plastique."
-grid_position = Vector2i(2, 0)
+grid_position = Vector2i(2, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_p3bif"]
+[sub_resource type="Resource" id="Resource_033k5"]
 script = ExtResource("1_72w5h")
 word = "OUVERT"
 hint = "Circuit dont le courant ne passe pas et le récepteur (lampe) se coupe (s'éteint)."
-grid_position = Vector2i(4, 4)
+grid_position = Vector2i(4, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_2bkbc"]
+[sub_resource type="Resource" id="Resource_cnuid"]
 script = ExtResource("1_72w5h")
 word = "FIL"
 hint = "Autre terme correspondant à des câbles électriques."
-grid_position = Vector2i(1, 0)
+grid_position = Vector2i(7, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_b80tk"]
+[sub_resource type="Resource" id="Resource_gh8ax"]
 script = ExtResource("1_72w5h")
 word = "PILE"
 hint = "Correspond au générateur dans un circuit électrique simple."
-grid_position = Vector2i(9, 4)
+grid_position = Vector2i(9, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_tbmh0"]
+[sub_resource type="Resource" id="Resource_fjjwe"]
 script = ExtResource("1_72w5h")
 word = "SERIE"
 hint = "Circuit dont le courant emprunte un seul chemin."
-grid_position = Vector2i(7, 2)
-is_horizontal = false
+grid_position = Vector2i(2, 4)
 
-[sub_resource type="Resource" id="Resource_qskix"]
+[sub_resource type="Resource" id="Resource_plhbn"]
 script = ExtResource("1_72w5h")
 word = "RECEPTEUR"
 hint = "Appareil qui reçoit des signaux électriques."
-grid_position = Vector2i(0, 3)
+grid_position = Vector2i(11, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_pysbs"]
+[sub_resource type="Resource" id="Resource_o8h3v"]
 script = ExtResource("1_72w5h")
 word = "CONDUCTIVITE"
 hint = "Valeur qui caractérise le passage du courant ou de la chaleur dans un matériau."
-grid_position = Vector2i(0, 5)
+grid_position = Vector2i(0, 1)
 
 [resource]
 script = ExtResource("2_qr3y8")
-clues = Array[ExtResource("1_72w5h")]([SubResource("Resource_7rr3q"), SubResource("Resource_881bq"), SubResource("Resource_p3bif"), SubResource("Resource_2bkbc"), SubResource("Resource_b80tk"), SubResource("Resource_tbmh0"), SubResource("Resource_qskix"), SubResource("Resource_pysbs")])
+clues = Array[ExtResource("1_72w5h")]([SubResource("Resource_yr55a"), SubResource("Resource_q6eqe"), SubResource("Resource_033k5"), SubResource("Resource_cnuid"), SubResource("Resource_gh8ax"), SubResource("Resource_fjjwe"), SubResource("Resource_plhbn"), SubResource("Resource_o8h3v")])
 school_year = "P5"
 title = "Les circuits électriques"

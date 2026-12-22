@@ -3,73 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_qoaa8"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_lgiw0"]
 
-[sub_resource type="Resource" id="Resource_h633f"]
-script = ExtResource("1_qoaa8")
-word = "LIQUIDE"
-hint = "Etat de la matière dans lequel les molécules ont une cohésion intermédiaire, ce qui la rend déformable."
-grid_position = Vector2i(0, 12)
-
-[sub_resource type="Resource" id="Resource_csht4"]
-script = ExtResource("1_qoaa8")
-word = "GAZ"
-hint = "Etat de la matière dans lequel les molécules ont la plus faible cohésion, les atomes sont quasi indépendants."
-grid_position = Vector2i(5, 14)
-
-[sub_resource type="Resource" id="Resource_u2rx2"]
+[sub_resource type="Resource" id="Resource_taypo"]
 script = ExtResource("1_qoaa8")
 word = "CONTRACTION"
 hint = "Diminution du volume d'un corps sous l'influence de la chaleur."
-grid_position = Vector2i(3, 8)
+grid_position = Vector2i(1, 9)
 
-[sub_resource type="Resource" id="Resource_f687y"]
-script = ExtResource("1_qoaa8")
-word = "ENTROPIE"
-hint = "Grandeur physique qui caractérise le degré de désorganisation d'un système."
-grid_position = Vector2i(12, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_b33x3"]
-script = ExtResource("1_qoaa8")
-word = "DILATATION"
-hint = "Augmentation du volume d'un corps sous l'influence de la chaleur."
-grid_position = Vector2i(4, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_tnohu"]
+[sub_resource type="Resource" id="Resource_6bot5"]
 script = ExtResource("1_qoaa8")
 word = "TEMPERATURE"
 hint = "Grandeur physique exprimée en degré Celsius."
-grid_position = Vector2i(6, 8)
-is_horizontal = false
+grid_position = Vector2i(1, 7)
 
-[sub_resource type="Resource" id="Resource_vdrti"]
+[sub_resource type="Resource" id="Resource_pjap0"]
+script = ExtResource("1_qoaa8")
+word = "DILATATION"
+hint = "Augmentation du volume d'un corps sous l'influence de la chaleur."
+grid_position = Vector2i(0, 11)
+
+[sub_resource type="Resource" id="Resource_1l8o2"]
 script = ExtResource("1_qoaa8")
 word = "EBULLITION"
 hint = "Formation de bulles lors du changement violent d’un corps de l’état liquide vers l’état gazeux."
-grid_position = Vector2i(10, 2)
+grid_position = Vector2i(2, 0)
+
+[sub_resource type="Resource" id="Resource_y2ezq"]
+script = ExtResource("1_qoaa8")
+word = "ENTROPIE"
+hint = "Grandeur physique qui caractérise le degré de désorganisation d'un système."
+grid_position = Vector2i(2, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_u7f31"]
-script = ExtResource("1_qoaa8")
-word = "FUSION"
-hint = "Passage de l'état solide à l'état liquide sous l'action de la chaleur."
-grid_position = Vector2i(5, 16)
-
-[sub_resource type="Resource" id="Resource_1xvnx"]
-script = ExtResource("1_qoaa8")
-word = "SOLIDE"
-hint = "Etat de la matière dans lequel les molécules ont une forte cohésion, ce qui rend le composé résistant."
-grid_position = Vector2i(1, 18)
-
-[sub_resource type="Resource" id="Resource_vqwvp"]
+[sub_resource type="Resource" id="Resource_avjsr"]
 script = ExtResource("1_qoaa8")
 word = "CHALEUR"
 hint = "Energie thermique."
-grid_position = Vector2i(7, 2)
+grid_position = Vector2i(5, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_qwbps"]
+script = ExtResource("1_qoaa8")
+word = "FUSION"
+hint = "Passage de l'état solide à l'état liquide sous l'action de la chaleur."
+grid_position = Vector2i(9, 6)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_dr86l"]
+script = ExtResource("1_qoaa8")
+word = "SOLIDE"
+hint = "Etat de la matière dans lequel les molécules ont une forte cohésion, ce qui rend le composé résistant."
+grid_position = Vector2i(11, 2)
 is_horizontal = false
 
 [resource]
 script = ExtResource("2_lgiw0")
-clues = Array[ExtResource("1_qoaa8")]([SubResource("Resource_h633f"), SubResource("Resource_csht4"), SubResource("Resource_u2rx2"), SubResource("Resource_f687y"), SubResource("Resource_b33x3"), SubResource("Resource_tnohu"), SubResource("Resource_vdrti"), SubResource("Resource_u7f31"), SubResource("Resource_1xvnx"), SubResource("Resource_vqwvp")])
+clues = Array[ExtResource("1_qoaa8")]([SubResource("Resource_taypo"), SubResource("Resource_6bot5"), SubResource("Resource_pjap0"), SubResource("Resource_1l8o2"), SubResource("Resource_y2ezq"), SubResource("Resource_avjsr"), SubResource("Resource_qwbps"), SubResource("Resource_dr86l")])
 school_year = "S1"
 title = "La dilatation"

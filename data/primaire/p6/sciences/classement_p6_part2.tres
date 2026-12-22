@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_j8clt"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_11hp1"]
+
+[sub_resource type="Resource" id="Resource_hq1tv"]
+script = ExtResource("1_j8clt")
+word = "RENARD"
+hint = "Mammifère qui vit dans nos campagnes et qui chasse, entre autres, les poules."
+grid_position = Vector2i(0, 3)
+
+[sub_resource type="Resource" id="Resource_9pt4t"]
+script = ExtResource("1_j8clt")
+word = "PUCE"
+hint = "Insecte sauteur, de couleur brune, parasite de l'être humain et de quelques animaux."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_5flzw"]
+script = ExtResource("1_j8clt")
+word = "VER"
+hint = "Animal décomposeur de nos jardins faisant partie des annélides."
+grid_position = Vector2i(4, 1)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_11hp1")
+clues = Array[ExtResource("1_j8clt")]([SubResource("Resource_hq1tv"), SubResource("Resource_9pt4t"), SubResource("Resource_5flzw")])
+school_year = "P6"
+title = "Le classement des animaux"

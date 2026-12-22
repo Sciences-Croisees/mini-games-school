@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_wfnf7"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_rko0w"]
+
+[sub_resource type="Resource" id="Resource_ons5k"]
+script = ExtResource("1_wfnf7")
+word = "PROTEASE"
+hint = "Enzyme qui décompose les protéines en acides aminés."
+
+[sub_resource type="Resource" id="Resource_rrdk6"]
+script = ExtResource("1_wfnf7")
+word = "RATE"
+hint = "Organe qui joue un rôle dans l'immunité des cellules sanguines."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_rko0w")
+clues = Array[ExtResource("1_wfnf7")]([SubResource("Resource_ons5k"), SubResource("Resource_rrdk6")])
+school_year = "S3"
+title = "La nutrition humaine"

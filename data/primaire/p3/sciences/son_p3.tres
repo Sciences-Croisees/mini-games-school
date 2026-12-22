@@ -3,99 +3,61 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_sk10u"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_2w11a"]
 
-[sub_resource type="Resource" id="Resource_jpmcq"]
-script = ExtResource("1_sk10u")
-word = "VISION"
-hint = "Fonction qui consiste à voir."
-grid_position = Vector2i(11, 10)
-
-[sub_resource type="Resource" id="Resource_bfkib"]
-script = ExtResource("1_sk10u")
-word = "TOUCHER"
-hint = "Sens dont l'organe utilisé est la peau."
-grid_position = Vector2i(7, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_lm7q5"]
-script = ExtResource("1_sk10u")
-word = "EMETTEUR"
-hint = "Appareil qui produit les informations."
-grid_position = Vector2i(5, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_nuoa5"]
-script = ExtResource("1_sk10u")
-word = "ODORAT"
-hint = "Sens dont l'organe utilisé est le nez."
-grid_position = Vector2i(0, 4)
-
-[sub_resource type="Resource" id="Resource_mxhw1"]
-script = ExtResource("1_sk10u")
-word = "NERF"
-hint = "Tube de transport des informations dans le corps."
-grid_position = Vector2i(6, 10)
-
-[sub_resource type="Resource" id="Resource_ekfy4"]
-script = ExtResource("1_sk10u")
-word = "SENS"
-hint = "Instruments de la perception du corps permettant d'éprouver des impressions."
-grid_position = Vector2i(13, 10)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_07xqi"]
-script = ExtResource("1_sk10u")
-word = "VUE"
-hint = "Sens dont l'organe utilisé est l'œil."
-grid_position = Vector2i(2, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ivfwq"]
-script = ExtResource("1_sk10u")
-word = "OUIE"
-hint = "Sens dont l'organe utilisé est l'oreille."
-grid_position = Vector2i(7, 6)
-
-[sub_resource type="Resource" id="Resource_htu4p"]
+[sub_resource type="Resource" id="Resource_wrjwo"]
 script = ExtResource("1_sk10u")
 word = "RECEPTEUR"
 hint = "Appareil qui reçoit les informations."
-grid_position = Vector2i(5, 8)
+grid_position = Vector2i(1, 1)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_uy63m"]
+[sub_resource type="Resource" id="Resource_b37qi"]
+script = ExtResource("1_sk10u")
+word = "EMETTEUR"
+hint = "Appareil qui produit les informations."
+grid_position = Vector2i(3, 9)
+
+[sub_resource type="Resource" id="Resource_i0xmk"]
+script = ExtResource("1_sk10u")
+word = "TOUCHER"
+hint = "Sens dont l'organe utilisé est la peau."
+grid_position = Vector2i(8, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_o8aom"]
 script = ExtResource("1_sk10u")
 word = "CERVEAU"
 hint = "Organe situé dans le crâne qui remplit de nombreuses fonctions essentielles."
-grid_position = Vector2i(11, 7)
-is_horizontal = false
+grid_position = Vector2i(0, 7)
 
-[sub_resource type="Resource" id="Resource_xacbu"]
+[sub_resource type="Resource" id="Resource_jhhq2"]
 script = ExtResource("1_sk10u")
-word = "GOUT"
-hint = "Sens dont l'organe utilisé est la langue."
-grid_position = Vector2i(15, 9)
+word = "VISION"
+hint = "Fonction qui consiste à voir."
+grid_position = Vector2i(3, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_nhn80"]
+[sub_resource type="Resource" id="Resource_ygtrd"]
 script = ExtResource("1_sk10u")
 word = "SOURCE"
 hint = "Point d'origine ou de provenance à partir duquel quelque chose se forme."
-grid_position = Vector2i(0, 1)
+grid_position = Vector2i(10, 6)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_34i55"]
+[sub_resource type="Resource" id="Resource_w7ojo"]
+script = ExtResource("1_sk10u")
+word = "ODORAT"
+hint = "Sens dont l'organe utilisé est le nez."
+grid_position = Vector2i(3, 4)
+
+[sub_resource type="Resource" id="Resource_v3big"]
 script = ExtResource("1_sk10u")
 word = "LASER"
 hint = "Instrument produisant un fin rayon lumineux."
-grid_position = Vector2i(13, 4)
+grid_position = Vector2i(5, 6)
 is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ysr18"]
-script = ExtResource("1_sk10u")
-word = "CASQUE"
-hint = "Objet que l'on porte sur les oreilles pour protéger contre les sons forts."
-grid_position = Vector2i(0, 6)
 
 [resource]
 script = ExtResource("2_2w11a")
-clues = Array[ExtResource("1_sk10u")]([SubResource("Resource_jpmcq"), SubResource("Resource_bfkib"), SubResource("Resource_lm7q5"), SubResource("Resource_nuoa5"), SubResource("Resource_mxhw1"), SubResource("Resource_ekfy4"), SubResource("Resource_07xqi"), SubResource("Resource_ivfwq"), SubResource("Resource_htu4p"), SubResource("Resource_uy63m"), SubResource("Resource_xacbu"), SubResource("Resource_nhn80"), SubResource("Resource_34i55"), SubResource("Resource_ysr18")])
+clues = Array[ExtResource("1_sk10u")]([SubResource("Resource_wrjwo"), SubResource("Resource_b37qi"), SubResource("Resource_i0xmk"), SubResource("Resource_o8aom"), SubResource("Resource_jhhq2"), SubResource("Resource_ygtrd"), SubResource("Resource_w7ojo"), SubResource("Resource_v3big")])
 school_year = "P3"
 title = "Les sens, le son et la lumière"

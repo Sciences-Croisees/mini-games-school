@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_db8e2"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_bond4"]
+
+[sub_resource type="Resource" id="Resource_bgbr3"]
+script = ExtResource("1_db8e2")
+word = "DERIVE"
+hint = "Phénomène en génétique qui se caractérise par l'évolution d'une espèce causée par des événements aléatoires."
+grid_position = Vector2i(1, 5)
+
+[sub_resource type="Resource" id="Resource_pza37"]
+script = ExtResource("1_db8e2")
+word = "MORGAN"
+hint = "Scientifique qui a étudié le développement d'une petite mouche des fruits."
+grid_position = Vector2i(1, 1)
+
+[sub_resource type="Resource" id="Resource_l7ca3"]
+script = ExtResource("1_db8e2")
+word = "GRIPPE"
+hint = "Maladie provoquée par le virus Influenza, caractérisé par de la fièvre et de la fatigue."
+grid_position = Vector2i(0, 3)
+
+[sub_resource type="Resource" id="Resource_tlboe"]
+script = ExtResource("1_db8e2")
+word = "LOCI"
+hint = "Endroits spécifiques où se situe un gène."
+grid_position = Vector2i(2, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_lh7fj"]
+script = ExtResource("1_db8e2")
+word = "PURE"
+hint = "Lignée comprenant des descendants homozygotes et qui proviennent d'individus ayant un patrimoine génétique similaire."
+grid_position = Vector2i(3, 3)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_bond4")
+clues = Array[ExtResource("1_db8e2")]([SubResource("Resource_bgbr3"), SubResource("Resource_pza37"), SubResource("Resource_l7ca3"), SubResource("Resource_tlboe"), SubResource("Resource_lh7fj")])
+title = "La génétique et l'évolution"

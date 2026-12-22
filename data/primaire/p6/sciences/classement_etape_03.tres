@@ -3,48 +3,47 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_klgab"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_7wg52"]
 
-[sub_resource type="Resource" id="Resource_0b63t"]
+[sub_resource type="Resource" id="Resource_n36in"]
 script = ExtResource("1_klgab")
 word = "PUCE"
 hint = "Insecte sauteur, de couleur brune, parasite de l'être humain et de quelques animaux."
-grid_position = Vector2i(0, 7)
+grid_position = Vector2i(1, 4)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_lsuj2"]
+[sub_resource type="Resource" id="Resource_jn5g1"]
 script = ExtResource("1_klgab")
 word = "CORAIL"
 hint = "Animal qui vit fixé dans le sable de l'eau de mer et qui filtre pour manger."
-grid_position = Vector2i(2, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_e8njo"]
-script = ExtResource("1_klgab")
-word = "MITE"
-hint = "Petit papillon blanchâtre de la famille des teignes, dont les larves rongent les étoffes et les fourrures."
-grid_position = Vector2i(0, 1)
-
-[sub_resource type="Resource" id="Resource_tqtb4"]
-script = ExtResource("1_klgab")
-word = "TIQUE"
-hint = "Arachnide acarien parasite des animaux se nourrissant de sang."
-grid_position = Vector2i(1, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_x021l"]
-script = ExtResource("1_klgab")
-word = "POISSONS"
-hint = "Groupe d'animaux qui vivent uniquement dans l'eau et possèdent des nageoires."
-grid_position = Vector2i(0, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_hhrqe"]
-script = ExtResource("1_klgab")
-word = "VERTEBRE"
-hint = "Animal qui possède un crâne et une colonne vertébrale."
 grid_position = Vector2i(3, 0)
 is_horizontal = false
 
+[sub_resource type="Resource" id="Resource_7749p"]
+script = ExtResource("1_klgab")
+word = "MITE"
+hint = "Petit papillon blanchâtre de la famille des teignes, dont les larves rongent les étoffes et les fourrures."
+grid_position = Vector2i(0, 11)
+
+[sub_resource type="Resource" id="Resource_lw7bw"]
+script = ExtResource("1_klgab")
+word = "TIQUE"
+hint = "Arachnide acarien parasite des animaux se nourrissant de sang."
+grid_position = Vector2i(3, 7)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ifmh4"]
+script = ExtResource("1_klgab")
+word = "POISSONS"
+hint = "Groupe d'animaux qui vivent uniquement dans l'eau et possèdent des nageoires."
+grid_position = Vector2i(1, 4)
+
+[sub_resource type="Resource" id="Resource_e4h5x"]
+script = ExtResource("1_klgab")
+word = "VERTEBRE"
+hint = "Animal qui possède un crâne et une colonne vertébrale."
+grid_position = Vector2i(0, 7)
+
 [resource]
 script = ExtResource("2_7wg52")
-clues = Array[ExtResource("1_klgab")]([SubResource("Resource_0b63t"), SubResource("Resource_lsuj2"), SubResource("Resource_e8njo"), SubResource("Resource_tqtb4"), SubResource("Resource_x021l"), SubResource("Resource_hhrqe")])
+clues = Array[ExtResource("1_klgab")]([SubResource("Resource_n36in"), SubResource("Resource_jn5g1"), SubResource("Resource_7749p"), SubResource("Resource_lw7bw"), SubResource("Resource_ifmh4"), SubResource("Resource_e4h5x")])
 school_year = "P6"
 title = "Le classement des animaux"

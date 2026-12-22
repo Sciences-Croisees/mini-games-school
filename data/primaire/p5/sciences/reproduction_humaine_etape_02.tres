@@ -3,41 +3,40 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_c46lq"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_2r4gd"]
 
-[sub_resource type="Resource" id="Resource_wpeu4"]
+[sub_resource type="Resource" id="Resource_u6dul"]
 script = ExtResource("1_c46lq")
 word = "PUBERTE"
 hint = "Moment de bouleversements physiologiques et psychologiques chez l'adolescent."
-grid_position = Vector2i(4, 6)
-is_horizontal = false
+grid_position = Vector2i(4, 4)
 
-[sub_resource type="Resource" id="Resource_uduyp"]
+[sub_resource type="Resource" id="Resource_l1k79"]
 script = ExtResource("1_c46lq")
 word = "MENSTRUATIONS"
 hint = "Pertes de sang régulières chez la femme permettant d'évacuer l'utérus."
-is_horizontal = false
+grid_position = Vector2i(0, 2)
 
-[sub_resource type="Resource" id="Resource_qq4i8"]
+[sub_resource type="Resource" id="Resource_nr69n"]
 script = ExtResource("1_c46lq")
 word = "PILOSITE"
 hint = "Ensemble des poils couvrant le corps."
-grid_position = Vector2i(2, 0)
-is_horizontal = false
+grid_position = Vector2i(3, 6)
 
-[sub_resource type="Resource" id="Resource_2kj02"]
+[sub_resource type="Resource" id="Resource_o3sis"]
 script = ExtResource("1_c46lq")
 word = "ASEXUEE"
 hint = "Mode de reproduction qui n'implique pas les sexes."
-grid_position = Vector2i(0, 7)
+grid_position = Vector2i(12, 1)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_ua0e3"]
+[sub_resource type="Resource" id="Resource_jiyyj"]
 script = ExtResource("1_c46lq")
 word = "PROTEGER"
 hint = "Terme à l'infinitif qui signifie que l'on se met en sécurité lors d'un rapport sexuel."
-grid_position = Vector2i(6, 3)
+grid_position = Vector2i(10, 0)
 is_horizontal = false
 
 [resource]
 script = ExtResource("2_2r4gd")
-clues = Array[ExtResource("1_c46lq")]([SubResource("Resource_wpeu4"), SubResource("Resource_uduyp"), SubResource("Resource_qq4i8"), SubResource("Resource_2kj02"), SubResource("Resource_ua0e3")])
+clues = Array[ExtResource("1_c46lq")]([SubResource("Resource_u6dul"), SubResource("Resource_l1k79"), SubResource("Resource_nr69n"), SubResource("Resource_o3sis"), SubResource("Resource_jiyyj")])
 school_year = "P5"
 title = "La reproduction humaine"

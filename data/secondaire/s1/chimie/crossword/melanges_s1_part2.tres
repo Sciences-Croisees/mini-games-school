@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_76uo7"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_j5trp"]
+
+[sub_resource type="Resource" id="Resource_iy6ae"]
+script = ExtResource("1_76uo7")
+word = "OXYGENE"
+hint = "Composé chimique noté O."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_sx57d"]
+script = ExtResource("1_76uo7")
+word = "CORPS"
+hint = "Elément constitué d'une seule espèce chimique."
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_14qg3"]
+script = ExtResource("1_76uo7")
+word = "FE"
+hint = "Symbole chimique du fer."
+grid_position = Vector2i(6, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_j5trp")
+clues = Array[ExtResource("1_76uo7")]([SubResource("Resource_iy6ae"), SubResource("Resource_sx57d"), SubResource("Resource_14qg3")])
+school_year = "S1"
+title = "Les mélanges"

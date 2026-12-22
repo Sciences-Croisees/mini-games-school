@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_a67yk"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_galne"]
+
+[sub_resource type="Resource" id="Resource_k22pj"]
+script = ExtResource("1_a67yk")
+word = "SOLEIL"
+hint = "Etoile qui donne la lumière à notre planète Terre."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_0sfl1"]
+script = ExtResource("1_a67yk")
+word = "VENT"
+hint = "Mouvement de l'air."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_galne")
+clues = Array[ExtResource("1_a67yk")]([SubResource("Resource_k22pj"), SubResource("Resource_0sfl1")])
+school_year = "P2"
+title = "La météo"

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_20rl8"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_bye8s"]
+
+[sub_resource type="Resource" id="Resource_r71zy"]
+script = ExtResource("1_20rl8")
+word = "XE"
+hint = "Symbole chimique du xénon."
+grid_position = Vector2i(0, 8)
+
+[sub_resource type="Resource" id="Resource_ofnx5"]
+script = ExtResource("1_20rl8")
+word = "PHOSPHORE"
+hint = "Elément chimique dont la symbole est P."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_bye8s")
+clues = Array[ExtResource("1_20rl8")]([SubResource("Resource_r71zy"), SubResource("Resource_ofnx5")])
+school_year = "S2"
+title = "La concentration massique"

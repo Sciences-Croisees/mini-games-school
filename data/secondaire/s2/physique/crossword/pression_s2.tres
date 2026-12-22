@@ -3,88 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_j8bvq"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_7l7l7"]
 
-[sub_resource type="Resource" id="Resource_5vp4a"]
-script = ExtResource("1_j8bvq")
-word = "POULIE"
-hint = "Dispositif constitué d'une pièce rigide, la roue, qui pivote autour d'un point d'appui, l'essieu."
-grid_position = Vector2i(10, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_cteb8"]
-script = ExtResource("1_j8bvq")
-word = "DYNAMOMETRE"
-hint = "Outil de mesure de la force."
-grid_position = Vector2i(4, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_spawi"]
-script = ExtResource("1_j8bvq")
-word = "POIDS"
-hint = "Force liée à la masse d'un corps, elle varie selon l'astre."
-grid_position = Vector2i(1, 1)
-
-[sub_resource type="Resource" id="Resource_q3bcf"]
-script = ExtResource("1_j8bvq")
-word = "LEVIER"
-hint = "Machine simple qui amplifie une force en utilisant un point d'appui."
-grid_position = Vector2i(15, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_imon7"]
-script = ExtResource("1_j8bvq")
-word = "ENGRENAGE"
-hint = "Dispositif mécanique comportant deux roues dentées engrenées qui permet la transmission d'un mouvement de rotation."
-grid_position = Vector2i(13, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_mtf0l"]
-script = ExtResource("1_j8bvq")
-word = "SI"
-hint = "Terme simplifié pour le système international des unités."
-grid_position = Vector2i(3, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_v1sl0"]
-script = ExtResource("1_j8bvq")
-word = "NEWTON"
-hint = "Unité de mesure de la force."
-grid_position = Vector2i(18, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_bb1np"]
+[sub_resource type="Resource" id="Resource_4em0o"]
 script = ExtResource("1_j8bvq")
 word = "ELECTROSTATIQUE"
 hint = "Branche de la physique qui étudie les phénomènes causés par les charges électriques au repos."
-grid_position = Vector2i(4, 8)
+grid_position = Vector2i(0, 12)
 
-[sub_resource type="Resource" id="Resource_d4pmg"]
+[sub_resource type="Resource" id="Resource_h4o1t"]
+script = ExtResource("1_j8bvq")
+word = "DYNAMOMETRE"
+hint = "Outil de mesure de la force."
+grid_position = Vector2i(4, 7)
+
+[sub_resource type="Resource" id="Resource_a54io"]
+script = ExtResource("1_j8bvq")
+word = "NEWTON"
+hint = "Unité de mesure de la force."
+grid_position = Vector2i(12, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_wrk74"]
+script = ExtResource("1_j8bvq")
+word = "POIDS"
+hint = "Force liée à la masse d'un corps, elle varie selon l'astre."
+grid_position = Vector2i(4, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_vyhrx"]
 script = ExtResource("1_j8bvq")
 word = "MAGNETISME"
 hint = "Partie de la physique qui étudie les propriétés des aimants et les phénomènes qui s'y rattachent."
-grid_position = Vector2i(6, 4)
+grid_position = Vector2i(14, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_lniou"]
+[sub_resource type="Resource" id="Resource_8hyqf"]
 script = ExtResource("1_j8bvq")
 word = "FROTTEMENT"
 hint = "Force créée par l'interaction de deux surfaces en contact qui glissent l'une sur l'autre et qui s'oppose au mouvement."
-grid_position = Vector2i(8, 5)
+grid_position = Vector2i(4, 1)
+
+[sub_resource type="Resource" id="Resource_ibwf7"]
+script = ExtResource("1_j8bvq")
+word = "POULIE"
+hint = "Dispositif constitué d'une pièce rigide, la roue, qui pivote autour d'un point d'appui, l'essieu."
+grid_position = Vector2i(4, 4)
+
+[sub_resource type="Resource" id="Resource_52u83"]
+script = ExtResource("1_j8bvq")
+word = "LEVIER"
+hint = "Machine simple qui amplifie une force en utilisant un point d'appui."
+grid_position = Vector2i(9, 0)
 is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_1juev"]
-script = ExtResource("1_j8bvq")
-word = "MASSE"
-hint = "Quantité de matière d'un corps, invariable."
-grid_position = Vector2i(0, 11)
-
-[sub_resource type="Resource" id="Resource_5sgvp"]
-script = ExtResource("1_j8bvq")
-word = "CORPS"
-hint = "Objet matériel caractérisé par ses propriétés physiques."
-grid_position = Vector2i(17, 11)
 
 [resource]
 script = ExtResource("2_7l7l7")
-clues = Array[ExtResource("1_j8bvq")]([SubResource("Resource_5vp4a"), SubResource("Resource_cteb8"), SubResource("Resource_spawi"), SubResource("Resource_q3bcf"), SubResource("Resource_imon7"), SubResource("Resource_mtf0l"), SubResource("Resource_v1sl0"), SubResource("Resource_bb1np"), SubResource("Resource_d4pmg"), SubResource("Resource_lniou"), SubResource("Resource_1juev"), SubResource("Resource_5sgvp")])
+clues = Array[ExtResource("1_j8bvq")]([SubResource("Resource_4em0o"), SubResource("Resource_h4o1t"), SubResource("Resource_a54io"), SubResource("Resource_wrk74"), SubResource("Resource_vyhrx"), SubResource("Resource_8hyqf"), SubResource("Resource_ibwf7"), SubResource("Resource_52u83")])
 school_year = "S2"
 title = "Forces et pression"
