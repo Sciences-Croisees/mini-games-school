@@ -11,7 +11,7 @@ correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_1vy7e"]
 script = ExtResource("1_e2hb7")
-question = "Quel groupe d’animaux sont utilisés pour la stratigraphie archéologique ?"
+question = "Quel groupe d’animaux est utilisé pour la biostratigraphie ?"
 choices = Array[String](["Requins.", "Pieuvres.", "Ammonites.", "Crustacés."])
 correct_choice_index = 2
 

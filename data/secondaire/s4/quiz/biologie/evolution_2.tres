@@ -34,7 +34,7 @@ correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_ab4hf"]
 script = ExtResource("1_xw2px")
-question = "Que sait-on à propos des dinosaures ?"
+question = "Que peut-on dire des descendants des dinosaures ?"
 choices = Array[String](["Les descendants sont les oiseaux.", "Ce sont des mammifères.", "Ils ont vécu il y a 65 millions d'années.", "Toutes ces phrases sont justes."])
 
 [sub_resource type="Resource" id="Resource_qfwca"]

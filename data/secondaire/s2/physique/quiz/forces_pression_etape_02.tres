@@ -18,7 +18,7 @@ correct_choice_index = 2
 [sub_resource type="Resource" id="Resource_bybb3"]
 script = ExtResource("1_q7pr6")
 question = "Qu'est-ce que la pression ?"
-choices = Array[String](["C'est le rapport entre la force sur une surface.", "C'est le produit entre la force sur une surface.", "C'est le rapport entre la force et le poids.", "C'est le produit entre la force et le poids."])
+choices = Array[String](["C'est le rapport entre la force exercée et la surface.", "C'est le produit entre la force sur une surface.", "C'est le rapport entre la force et le poids.", "C'est le produit entre la force et le poids."])
 
 [sub_resource type="Resource" id="Resource_cqtww"]
 script = ExtResource("1_q7pr6")

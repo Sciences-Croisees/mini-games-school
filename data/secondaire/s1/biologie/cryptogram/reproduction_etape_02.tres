@@ -5,7 +5,7 @@
 
 [sub_resource type="Resource" id="Resource_fxbxn"]
 script = ExtResource("1_yxeoq")
-text = "La fécondation unit un spermatozoïde et un ovule."
+text = "La fécondation unit un spermatozoïde et un ovocyte."
 
 [sub_resource type="Resource" id="Resource_tkmao"]
 script = ExtResource("1_yxeoq")

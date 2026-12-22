@@ -29,24 +29,24 @@ correct_choice_index = 3
 [sub_resource type="Resource" id="Resource_byalq"]
 script = ExtResource("1_yvghg")
 question = "Comment s'écrit l'acide chlorhydrique ?"
-choices = Array[String](["Hcl.", "NaOH.", "NaCl.", "KNO3."])
+choices = Array[String](["HCl.", "NaOH.", "NaCl.", "KNO3."])
 
 [sub_resource type="Resource" id="Resource_cc5rg"]
 script = ExtResource("1_yvghg")
 question = "Comment s'écrit l'hydroxyde de sodium ?"
-choices = Array[String](["Hcl.", "NaOH.", "NaCl.", "KNO3."])
+choices = Array[String](["HCl.", "NaOH.", "NaCl.", "KNO3."])
 correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_vl20q"]
 script = ExtResource("1_yvghg")
 question = "Comment s'écrit le chlorure de sodium ?"
-choices = Array[String](["Hcl.", "NaOH.", "NaCl.", "KNO3."])
+choices = Array[String](["HCl.", "NaOH.", "NaCl.", "KNO3."])
 correct_choice_index = 2
 
 [sub_resource type="Resource" id="Resource_6r7gn"]
 script = ExtResource("1_yvghg")
 question = "Comment s'écrit le nitrate de potassium ?"
-choices = Array[String](["Hcl.", "NaOH.", "NaCl.", "KNO3."])
+choices = Array[String](["HCl.", "NaOH.", "NaCl.", "KNO3."])
 correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_th1c3"]
