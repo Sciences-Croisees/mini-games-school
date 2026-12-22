@@ -8,6 +8,8 @@ Jeu éducatif réalisé avec **Godot 4.7** (GDScript) qui propose des mini-jeux 
 
 Le jeu est pensé en format portrait (540 × 960) et s'exporte vers Windows, Linux, le Web et Android.
 
+> N'hésitez pas à consulter la documentation officielle de Godot ou des autres services tiers pour en savoir plus concernant les différents concepts ou notions mentionnés dans ce README.
+
 ## Liens
 
 - **Jouer sur itch.io** : https://the-wasmans.itch.io/mini-game-school
@@ -22,7 +24,7 @@ Le jeu est pensé en format portrait (540 × 960) et s'exporte vers Windows, Lin
    ```
 3. Ouvrir `project.godot` dans Godot, puis lancer le jeu avec **F5**. La scène principale est `scenes/main.tscn`.
 
-Le dépôt n'a ni tests automatisés ni linter : on vérifie les changements en lançant le projet dans l'éditeur.
+Le dépôt n'a pas de tests automatisés : on vérifie les changements en lançant le projet dans l'éditeur. Le style GDScript est vérifié par [gdstyle](https://github.com/atelico/gdstyle) (règles dans `gdstyle.toml`), en local via l'addon et sur chaque Pull Request via le workflow [`gdstyle.yml`](.github/workflows/gdstyle.yml).
 
 ## Organisation du contenu
 
@@ -74,13 +76,21 @@ Le projet utilise un système de **managers** :
 | `scripts/helpers/` | Outils de debug et triches de test |
 | `content/` | Prefabs, thème, sprites, sons, shaders, matériaux |
 | `data/` | Ressources `GameData` et contenu pédagogique |
-| `addons/` | Plugins d'éditeur (mots croisés, import CSV) |
+| `addons/` | Addons (mots croisés, import CSV, gdstyle : addons d'éditeur exclus du build) |
 
 Pour les détails et conventions de code (pas de commentaires, enregistrement d'un nouveau manager, etc.), voir [CLAUDE.md](CLAUDE.md).
+
+## Ajouter un addon
+
+Lorsque vous ajoutez un addon, il faut déterminer s'il est prévu pour tourner uniquement dans l'éditeur (outil de génération, import, linter…) ou s'il est utilisé par le jeu (disponible dans le jeu final). Un addon d'éditeur doit impérativement être ignoré du build.
+
+- **Addon d'éditeur** : dans *Projet → Exporter*, pour chaque preset, onglet *Ressources*, ajouter `addons/<nom_addon>/*` au champ *Filtres pour exclure les fichiers/dossiers de l'exportation* (séparés par des virgules).
 
 ## Build et déploiement
 
 Les presets d'export (`export_presets.cfg`) produisent les builds dans `build/<plateforme>/`.
+
+> **Remarque** : les addons d'éditeur ne doivent pas être inclus dans le build (voir [Ajouter un addon](#ajouter-un-addon)).
 
 Le workflow GitHub Actions [`.github/workflows/build-deploy.yml`](.github/workflows/build-deploy.yml) se lance à chaque Pull Request mergée dans `develop`, ou à la main via *Run workflow*. Il exporte les quatre plateformes et les publie sur itch.io avec butler.
 

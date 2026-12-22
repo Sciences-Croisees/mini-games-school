@@ -20,3 +20,8 @@ func show_menu() -> void:
 
 func show_subjects_menu() -> void:
 	_game_ui.show_subjects_menu()
+
+
+func show_menu_with_completion_popup(year_complete: bool) -> void:
+	_game_ui.show()
+	_game_ui.show_subject_completion_popup(year_complete)

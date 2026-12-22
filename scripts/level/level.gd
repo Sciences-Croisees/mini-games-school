@@ -27,7 +27,6 @@ var _mini_game_ui: Control
 var _mini_game_kind: String
 
 
-
 func initialize(_level_index: int, _level_data: LevelData, game_manager: GameManager) -> void:
 	level_index = _level_index
 	level_data = _level_data
@@ -163,7 +162,6 @@ func _on_mini_game_progress_changed(completed_count: int, total_count: int) -> v
 	_save_partial_progress()
 
 
-
 func _on_mini_game_completed() -> void:
 	if _mini_game_index + 1 < level_data.mini_games.size():
 		validate_button.text = "Jeu suivant"
@@ -177,8 +175,26 @@ func _on_validate_button_pressed() -> void:
 		_mini_game_index += 1
 		_show_current_mini_game()
 		return
-	_game_manager.game_state.complete_level(level_index)
-	_game_manager.game_ui_manager.show_menu()
+	var game_state := _game_manager.game_state
+	var was_subject_complete := game_state.is_subject_complete(
+		game_state.current_study_level,
+		game_state.current_school_year,
+		game_state.current_subject
+	)
+	game_state.complete_level(level_index)
+	var is_subject_complete := game_state.is_subject_complete(
+		game_state.current_study_level,
+		game_state.current_school_year,
+		game_state.current_subject
+	)
+	if is_subject_complete and not was_subject_complete:
+		var year_complete := game_state.is_school_year_complete(
+			game_state.current_study_level,
+			game_state.current_school_year
+		)
+		_game_manager.game_ui_manager.show_menu_with_completion_popup(year_complete)
+	else:
+		_game_manager.game_ui_manager.show_menu()
 	queue_free()
 
 
