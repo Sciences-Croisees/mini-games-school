@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://ml2cchiv5xbo"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_croil"]
+script = ExtResource("1_word")
+word = "DROGUE"
+hint = "Substance addictive qui entraîne une tolérance."
+grid_position = Vector2i(0, 0)
+
+[sub_resource type="Resource" id="Resource_0fwng"]
+script = ExtResource("1_word")
+word = "GHB"
+hint = "Acide gammahydroxybutyrique, drogue de synthèse aux propriétés sédatives et amnésiantes."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_croil"), SubResource("Resource_0fwng")])

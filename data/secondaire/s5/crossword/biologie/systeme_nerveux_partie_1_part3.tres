@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://rhj3ewjyigfo"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_kqaid"]
+script = ExtResource("1_word")
+word = "ECT"
+hint = "Electro convulsivothérapie, traitement au cours duquel un courant électrique est envoyé au cerveau grâce à des électrodes placées au niveau de la tête."
+grid_position = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_t67g7"]
+script = ExtResource("1_word")
+word = "VEGETATIF"
+hint = "Autre nom pour caractériser le système nerveux autonome."
+grid_position = Vector2i(0, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ahy3o"]
+script = ExtResource("1_word")
+word = "CATION"
+hint = "Elément chimique chargé positivement, comme le Na+."
+grid_position = Vector2i(2, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_kqaid"), SubResource("Resource_t67g7"), SubResource("Resource_ahy3o")])
