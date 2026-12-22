@@ -6,7 +6,7 @@
 [sub_resource type="Resource" id="question_1"]
 script = ExtResource("1_lqr62")
 question = "Combien d'os possède environ un bébé à la naissance ?"
-choices = Array[String](["100", "200", "350", "500"])
+choices = Array[String](["100", "200", "300", "500"])
 correct_choice_index = 2
 
 [sub_resource type="Resource" id="question_2"]

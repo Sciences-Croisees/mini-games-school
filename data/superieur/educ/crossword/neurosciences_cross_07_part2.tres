@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://t7ynx6lp2vti1"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_ohpal"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_3sute"]
+
+[sub_resource type="Resource" id="Resource_y5pq5"]
+script = ExtResource("1_ohpal")
+word = "AVC"
+hint = "Acronyme d'accident vasculaire cérébral."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_powk0"]
+script = ExtResource("1_ohpal")
+word = "MALADIE"
+hint = "Terme commun pour désigner une pathologie."
+
+[sub_resource type="Resource" id="Resource_488w2"]
+script = ExtResource("1_ohpal")
+word = "CAPGRAS"
+hint = "Syndrome du délire d'illusions de sosies."
+grid_position = Vector2i(1, 2)
+
+[sub_resource type="Resource" id="Resource_dg83g"]
+script = ExtResource("1_ohpal")
+word = "DECONNEXION"
+hint = "Syndrome qui se caractérise par une séparation entre les deux hémisphères."
+grid_position = Vector2i(2, 5)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_o1q4t"]
+script = ExtResource("1_ohpal")
+word = "SCHIZOPHRENIE"
+hint = "Maladie psychiatrique où le patient perçoit une réalité différente et souffre d'hallucinations."
+grid_position = Vector2i(7, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_5t23v"]
+script = ExtResource("1_ohpal")
+word = "HALLUCINATION"
+hint = "Trouble dans lequel une personne voit ou entend des choses qui n'existent pas."
+grid_position = Vector2i(5, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_w56kx"]
+script = ExtResource("1_ohpal")
+word = "DEMENCE"
+hint = "Perte d'autonomie chez un patient."
+grid_position = Vector2i(1, 11)
+
+[resource]
+script = ExtResource("2_3sute")
+clues = Array[ExtResource("1_ohpal")]([SubResource("Resource_y5pq5"), SubResource("Resource_powk0"), SubResource("Resource_488w2"), SubResource("Resource_dg83g"), SubResource("Resource_o1q4t"), SubResource("Resource_5t23v"), SubResource("Resource_w56kx")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 7"

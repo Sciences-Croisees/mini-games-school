@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://f3fr7u8x3ak8f"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_uhhnr"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_fngln"]
+
+[sub_resource type="Resource" id="Resource_n4ptm"]
+script = ExtResource("1_uhhnr")
+word = "PREFRONTAL"
+hint = "Partie du cerveau mature vers 25 ans."
+
+[sub_resource type="Resource" id="Resource_rjvxv"]
+script = ExtResource("1_uhhnr")
+word = "PEUR"
+hint = "Joie, colère, surprise, dégoût, tristesse et..."
+grid_position = Vector2i(10, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_6u5o3"]
+script = ExtResource("1_uhhnr")
+word = "LIMBIQUE"
+hint = "Nom du système impliqué dans les états émotionnels et la mémoire."
+grid_position = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_a7gfw"]
+script = ExtResource("1_uhhnr")
+word = "DROGUE"
+hint = "Se dit d'une substance psychoactive qui module l'humeur."
+grid_position = Vector2i(3, 5)
+
+[sub_resource type="Resource" id="Resource_01p7k"]
+script = ExtResource("1_uhhnr")
+word = "STIMULATION"
+hint = "Technique mise en place avec l'âge pour travailler les fonctions cognitives, comme la mémoire."
+grid_position = Vector2i(1, 8)
+
+[sub_resource type="Resource" id="Resource_eidll"]
+script = ExtResource("1_uhhnr")
+word = "RECOMPENSE"
+hint = "Nom du système impliqué dans l'état de bien être."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_qxkcx"]
+script = ExtResource("1_uhhnr")
+word = "AMYGDALE"
+hint = "Structure cérébrale qui s'actionne lors d'un stress."
+grid_position = Vector2i(6, 2)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_fngln")
+clues = Array[ExtResource("1_uhhnr")]([SubResource("Resource_n4ptm"), SubResource("Resource_rjvxv"), SubResource("Resource_6u5o3"), SubResource("Resource_a7gfw"), SubResource("Resource_01p7k"), SubResource("Resource_eidll"), SubResource("Resource_qxkcx")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 4"

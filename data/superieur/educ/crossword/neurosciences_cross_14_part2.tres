@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://bxvy0bccmjqqj"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_jlrdx"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_2jysm"]
+
+[sub_resource type="Resource" id="Resource_uogn1"]
+script = ExtResource("1_jlrdx")
+word = "HISTERIE"
+hint = "Névrose caractérisée par une tendance aux manifestations émotives spectaculaires."
+grid_position = Vector2i(1, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_jx8wk"]
+script = ExtResource("1_jlrdx")
+word = "THYMOREGULATEUR"
+hint = "Médicament que l'on donne à un sujet bipolaire."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_xfb7s"]
+script = ExtResource("1_jlrdx")
+word = "BIPOLAIRE"
+hint = "Trouble de la régulation de l'humeur provoquant des phases d'euphorie et de dépression."
+grid_position = Vector2i(3, 5)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_tmqnq"]
+script = ExtResource("1_jlrdx")
+word = "DELIRE"
+hint = "Perte du sens de la réalité se traduisant par un ensemble de convictions fausses."
+grid_position = Vector2i(0, 6)
+
+[sub_resource type="Resource" id="Resource_afu6r"]
+script = ExtResource("1_jlrdx")
+word = "PICK"
+hint = "Maladie neurodégénérative où le sujet souffre de désinhibition et d'indifférence émotionnelle."
+grid_position = Vector2i(0, 3)
+
+[resource]
+script = ExtResource("2_2jysm")
+clues = Array[ExtResource("1_jlrdx")]([SubResource("Resource_uogn1"), SubResource("Resource_jx8wk"), SubResource("Resource_xfb7s"), SubResource("Resource_tmqnq"), SubResource("Resource_afu6r")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 14"

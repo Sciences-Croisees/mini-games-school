@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://jl0hywmr124cu"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_mv3ns"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_d8la4"]
+
+[sub_resource type="Resource" id="Resource_ce37r"]
+script = ExtResource("1_mv3ns")
+word = "BRONCHE"
+hint = "Conduits aériens principaux se ramifiant dans les poumons en bronchioles."
+grid_position = Vector2i(4, 1)
+
+[sub_resource type="Resource" id="Resource_l8whf"]
+script = ExtResource("1_mv3ns")
+word = "HORMONE"
+hint = "Messager chimique transporté par le sang pour réguler des fonctions physiologiques."
+grid_position = Vector2i(6, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_w37k8"]
+script = ExtResource("1_mv3ns")
+word = "THYROIDE"
+hint = "Glande endocrine du cou régulant le métabolisme général."
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_tlwbv"]
+script = ExtResource("1_mv3ns")
+word = "INSULINE"
+hint = "Hormone hypoglycémiante sécrétée par le pancréas."
+grid_position = Vector2i(0, 5)
+
+[sub_resource type="Resource" id="Resource_r42ul"]
+script = ExtResource("1_mv3ns")
+word = "NEURONE"
+hint = "Cellule nerveuse spécialisée dans la transmission des messages."
+grid_position = Vector2i(10, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_1yn0s"]
+script = ExtResource("1_mv3ns")
+word = "SYNAPSE"
+hint = "Zone de contact entre deux neurones."
+grid_position = Vector2i(2, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_d8la4")
+clues = Array[ExtResource("1_mv3ns")]([SubResource("Resource_ce37r"), SubResource("Resource_l8whf"), SubResource("Resource_w37k8"), SubResource("Resource_tlwbv"), SubResource("Resource_r42ul"), SubResource("Resource_1yn0s")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 18"

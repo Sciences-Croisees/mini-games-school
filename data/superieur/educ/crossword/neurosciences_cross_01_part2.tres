@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://w76u8klnx4k35"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_jcu4b"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_e4vcp"]
+
+[sub_resource type="Resource" id="Resource_xdsjf"]
+script = ExtResource("1_jcu4b")
+word = "RX"
+hint = "Type de rayons utilisés lors d'un scanner."
+grid_position = Vector2i(5, 3)
+
+[sub_resource type="Resource" id="Resource_7xid2"]
+script = ExtResource("1_jcu4b")
+word = "GALL"
+hint = "Fondateur de la phrénologie."
+grid_position = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_yo8j5"]
+script = ExtResource("1_jcu4b")
+word = "NEUROPLASTICITE"
+hint = "Capacité du système nerveux à se réorganiser."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_3bpt0"]
+script = ExtResource("1_jcu4b")
+word = "CARDIOCENTRISME"
+hint = "Le cœur est le centre de la conscience et des mécanismes mentaux."
+grid_position = Vector2i(1, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_3inxp"]
+script = ExtResource("1_jcu4b")
+word = "NEUROSCIENCES"
+hint = "Ensemble des études scientifiques qui concernent le système nerveux."
+grid_position = Vector2i(3, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_yyijw"]
+script = ExtResource("1_jcu4b")
+word = "MACLEAN"
+hint = "Scientifique qui propose l'hypothèse du cerveau triunique."
+grid_position = Vector2i(1, 14)
+
+[sub_resource type="Resource" id="Resource_mc4xe"]
+script = ExtResource("1_jcu4b")
+word = "HE"
+hint = "Symbole chimique de l'hélium, gaz utilisé dans l'IRM."
+grid_position = Vector2i(4, 1)
+
+[resource]
+script = ExtResource("2_e4vcp")
+clues = Array[ExtResource("1_jcu4b")]([SubResource("Resource_xdsjf"), SubResource("Resource_7xid2"), SubResource("Resource_yo8j5"), SubResource("Resource_3bpt0"), SubResource("Resource_3inxp"), SubResource("Resource_yyijw"), SubResource("Resource_mc4xe")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 1"

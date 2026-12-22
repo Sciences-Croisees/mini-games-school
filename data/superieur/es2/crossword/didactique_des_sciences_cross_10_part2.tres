@@ -1,0 +1,50 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://o4qgf0phkc1b6"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_0qvsp"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_5t4om"]
+
+[sub_resource type="Resource" id="Resource_ey4ef"]
+script = ExtResource("1_0qvsp")
+word = "ZOOCHORIE"
+hint = "Mode de pollinisation ou de dissémination assuré par les animaux."
+grid_position = Vector2i(4, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_o4s5v"]
+script = ExtResource("1_0qvsp")
+word = "ANEMOGAMIE"
+hint = "Mode de pollinisation assuré par le vent."
+grid_position = Vector2i(0, 6)
+
+[sub_resource type="Resource" id="Resource_61n6u"]
+script = ExtResource("1_0qvsp")
+word = "HYDROGAMIE"
+hint = "Mode de pollinisation assuré par l'eau."
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_1u3tu"]
+script = ExtResource("1_0qvsp")
+word = "CAROTENE"
+hint = "Pigment végétal absorbant principalement les longueurs d'onde bleues et vertes."
+grid_position = Vector2i(2, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_t4iul"]
+script = ExtResource("1_0qvsp")
+word = "ALGUE"
+hint = "Végétal aquatique primitif dépourvu de racines."
+grid_position = Vector2i(9, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_vs5y0"]
+script = ExtResource("1_0qvsp")
+word = "CRAMPON"
+hint = "Organe de fixation des algues sur le substrat."
+grid_position = Vector2i(7, 3)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_5t4om")
+clues = Array[ExtResource("1_0qvsp")]([SubResource("Resource_ey4ef"), SubResource("Resource_o4s5v"), SubResource("Resource_61n6u"), SubResource("Resource_1u3tu"), SubResource("Resource_t4iul"), SubResource("Resource_vs5y0")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 10"

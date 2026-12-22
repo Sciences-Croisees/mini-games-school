@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://pxl8so2rjtcp5"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_nuhfc"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_k1d13"]
+
+[sub_resource type="Resource" id="Resource_jl04p"]
+script = ExtResource("1_nuhfc")
+word = "SCLEROSE"
+hint = "Maladie auto-immune où des macrophages détruisent la gaine de myéline."
+grid_position = Vector2i(0, 15)
+
+[sub_resource type="Resource" id="Resource_e3ahf"]
+script = ExtResource("1_nuhfc")
+word = "PRADER"
+hint = "Maladie très rare provoquant de l'hyperphagie et de l'hypotonie chez le bébé."
+grid_position = Vector2i(3, 6)
+
+[sub_resource type="Resource" id="Resource_x66gm"]
+script = ExtResource("1_nuhfc")
+word = "ANGOISSE"
+hint = "Grande anxiété qui se traduit par une rupture de la personne."
+grid_position = Vector2i(0, 12)
+
+[sub_resource type="Resource" id="Resource_h1psq"]
+script = ExtResource("1_nuhfc")
+word = "KLINEFELTER"
+hint = "Trisomie touchant exclusivement les hommes et provoquant l'infertilité."
+grid_position = Vector2i(7, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ac71n"]
+script = ExtResource("1_nuhfc")
+word = "AUTISME"
+hint = "Trouble qui se caractérise par de la stéréotypie, des difficultés de communication et de sociabilité."
+grid_position = Vector2i(1, 4)
+
+[sub_resource type="Resource" id="Resource_pbnhc"]
+script = ExtResource("1_nuhfc")
+word = "CHARCOT"
+hint = "Forme de sclérose paralysante suite à une dégénérescence des motoneurones."
+grid_position = Vector2i(1, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_q45ta"]
+script = ExtResource("1_nuhfc")
+word = "HISTOPATHOLOGIE"
+hint = "Technique permettant de distinguer certaines neuropathologies sur base des protéines."
+grid_position = Vector2i(3, 1)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_k1d13")
+clues = Array[ExtResource("1_nuhfc")]([SubResource("Resource_jl04p"), SubResource("Resource_e3ahf"), SubResource("Resource_x66gm"), SubResource("Resource_h1psq"), SubResource("Resource_ac71n"), SubResource("Resource_pbnhc"), SubResource("Resource_q45ta")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 13"

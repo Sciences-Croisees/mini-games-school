@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://0475nj99d94i8"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_hh81x"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_6mntt"]
+
+[sub_resource type="Resource" id="Resource_kla7h"]
+script = ExtResource("1_hh81x")
+word = "ENDOSCOPIE"
+hint = "Technique d'exploration visuelle de l'intérieur d'un organe à l'aide d'une sonde."
+grid_position = Vector2i(0, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_yxkwo"]
+script = ExtResource("1_hh81x")
+word = "CHROMOSOMES"
+hint = "Structures constituées d'ADN et de protéines, porteuses des gènes."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_lsatg"]
+script = ExtResource("1_hh81x")
+word = "HAPLOIDE"
+hint = "Cellule possédant un seul jeu de chromosomes."
+grid_position = Vector2i(2, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_h3ppi"]
+script = ExtResource("1_hh81x")
+word = "DIPLOIDE"
+hint = "Cellule possédant deux jeux de chromosomes."
+grid_position = Vector2i(0, 3)
+
+[resource]
+script = ExtResource("2_6mntt")
+clues = Array[ExtResource("1_hh81x")]([SubResource("Resource_kla7h"), SubResource("Resource_yxkwo"), SubResource("Resource_lsatg"), SubResource("Resource_h3ppi")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 12"

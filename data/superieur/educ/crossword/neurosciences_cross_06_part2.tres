@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://irra58p0gfckx"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_n1c2f"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_chxa3"]
+
+[sub_resource type="Resource" id="Resource_5wkrs"]
+script = ExtResource("1_n1c2f")
+word = "NERF"
+hint = "Ensemble d'axones."
+grid_position = Vector2i(5, 4)
+
+[sub_resource type="Resource" id="Resource_bjffw"]
+script = ExtResource("1_n1c2f")
+word = "AUTONOME"
+hint = "Se dit du système nerveux végétatif."
+grid_position = Vector2i(0, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ej7xy"]
+script = ExtResource("1_n1c2f")
+word = "DENDRITE"
+hint = "Zone de réception du neurone."
+grid_position = Vector2i(5, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_1tpml"]
+script = ExtResource("1_n1c2f")
+word = "FOLIE"
+hint = "Emotion intense qui peut se traduire par un dérèglement mental."
+grid_position = Vector2i(1, 3)
+
+[sub_resource type="Resource" id="Resource_125g8"]
+script = ExtResource("1_n1c2f")
+word = "OCCIPITAL"
+hint = "Lobe impliqué dans la vision."
+grid_position = Vector2i(0, 7)
+
+[sub_resource type="Resource" id="Resource_hpr53"]
+script = ExtResource("1_n1c2f")
+word = "EPILEPSIE"
+hint = "Trouble neurologique résultant d'une activité électrique anormale dans le cerveau."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_pqk8c"]
+script = ExtResource("1_n1c2f")
+word = "CONTROLATERAL"
+hint = "Phénomène permettant l'inversion des fibres nerveuses entre le cerveau et le reste du corps."
+grid_position = Vector2i(7, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_chxa3")
+clues = Array[ExtResource("1_n1c2f")]([SubResource("Resource_5wkrs"), SubResource("Resource_bjffw"), SubResource("Resource_ej7xy"), SubResource("Resource_1tpml"), SubResource("Resource_125g8"), SubResource("Resource_hpr53"), SubResource("Resource_pqk8c")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 6"

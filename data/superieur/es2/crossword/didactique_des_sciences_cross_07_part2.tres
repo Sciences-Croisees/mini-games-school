@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://n2jict4405a74"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_e71j0"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_hnbv5"]
+
+[sub_resource type="Resource" id="Resource_mnf7a"]
+script = ExtResource("1_e71j0")
+word = "HERMAPHRODITE"
+hint = "Organisme possédant à la fois des organes reproducteurs mâles et femelles."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_mak51"]
+script = ExtResource("1_e71j0")
+word = "POLLINISATION"
+hint = "Transport du pollen des organes mâles vers les organes femelles des fleurs."
+grid_position = Vector2i(9, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_g647o"]
+script = ExtResource("1_e71j0")
+word = "GERMINATION"
+hint = "Développement d'une graine pour donner une nouvelle plante."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_oy2vi"]
+script = ExtResource("1_e71j0")
+word = "SEQUOIA"
+hint = "Végétal massif et géant pouvant atteindre 111 mètres de haut."
+grid_position = Vector2i(5, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_w8k3v"]
+script = ExtResource("1_e71j0")
+word = "FEUILLE"
+hint = "Organe des plantes assurant principalement la photosynthèse."
+grid_position = Vector2i(0, 12)
+
+[sub_resource type="Resource" id="Resource_eucqu"]
+script = ExtResource("1_e71j0")
+word = "TIGE"
+hint = "Organe de la plante assurant sa structure et le support aérien."
+grid_position = Vector2i(0, 10)
+
+[sub_resource type="Resource" id="Resource_1kdlc"]
+script = ExtResource("1_e71j0")
+word = "RACINE"
+hint = "Organe de la plante assurant la nutrition et la fixation au sol."
+grid_position = Vector2i(0, 4)
+
+[resource]
+script = ExtResource("2_hnbv5")
+clues = Array[ExtResource("1_e71j0")]([SubResource("Resource_mnf7a"), SubResource("Resource_mak51"), SubResource("Resource_g647o"), SubResource("Resource_oy2vi"), SubResource("Resource_w8k3v"), SubResource("Resource_eucqu"), SubResource("Resource_1kdlc")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 7"

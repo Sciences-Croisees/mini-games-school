@@ -9,7 +9,7 @@ text = "Aristote disait que le cerveau servait à refroidir le sang du cœur."
 
 [sub_resource type="Resource" id="phrase_2"]
 script = ExtResource("1_guutr")
-text = "Franz Joseph Gall a fondé la phrénologie et suggéré des emplacements mentaux."
+text = "Franz Joseph Gall a fondé la phrénologie et suggéré que les facultés mentales sont localisées dans le cerveau."
 
 [sub_resource type="Resource" id="phrase_3"]
 script = ExtResource("1_guutr")
@@ -17,7 +17,7 @@ text = "L'imagerie par résonance magnétique fonctionnelle mesure les variation
 
 [sub_resource type="Resource" id="phrase_4"]
 script = ExtResource("1_guutr")
-text = "L'IRM de diffusion montre la connexion entre les neurones et la substance blanche."
+text = "L'IRM de diffusion montre les connexions entre les neurones dans la substance blanche."
 
 [sub_resource type="Resource" id="phrase_5"]
 script = ExtResource("1_guutr")
@@ -25,7 +25,7 @@ text = "La tomographie par émission de positrons utilise un traceur faiblement 
 
 [sub_resource type="Resource" id="phrase_6"]
 script = ExtResource("1_guutr")
-text = "La technique des potentiels évoqués mesure la modification de l'activité électrique."
+text = "La technique des potentiels évoqués mesure la modification de l'activité électrique en réponse à un stimulus."
 
 [sub_resource type="Resource" id="phrase_7"]
 script = ExtResource("1_guutr")
@@ -37,7 +37,7 @@ text = "La stimulation magnétique transcrânienne crée un champ magnétique au
 
 [sub_resource type="Resource" id="phrase_9"]
 script = ExtResource("1_guutr")
-text = "La stimulation cérébrale profonde implante chirurgicalement des électrodes dans le cerveau."
+text = "La stimulation cérébrale profonde consiste à implanter chirurgicalement des électrodes dans le cerveau."
 
 [sub_resource type="Resource" id="phrase_10"]
 script = ExtResource("1_guutr")

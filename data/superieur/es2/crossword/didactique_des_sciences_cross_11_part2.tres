@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://hv6vbwhg8v9g4"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_qeshy"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_6ihdn"]
+
+[sub_resource type="Resource" id="Resource_k3gxa"]
+script = ExtResource("1_qeshy")
+word = "MYCELIUM"
+hint = "Réseau souterrain dense constitué de filaments chez les champignons."
+grid_position = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_rg3w3"]
+script = ExtResource("1_qeshy")
+word = "HYPHE"
+hint = "Filament microscopique constituant la structure des champignons."
+grid_position = Vector2i(1, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_uo3w8"]
+script = ExtResource("1_qeshy")
+word = "CHAPEAU"
+hint = "Partie supérieure du champignon abritant les spores."
+grid_position = Vector2i(4, 0)
+
+[sub_resource type="Resource" id="Resource_hda36"]
+script = ExtResource("1_qeshy")
+word = "PEDONCULE"
+hint = "Tige ou pied soutenant le chapeau du champignon."
+grid_position = Vector2i(0, 5)
+
+[sub_resource type="Resource" id="Resource_iaykk"]
+script = ExtResource("1_qeshy")
+word = "ANNEAU"
+hint = "Collerette résiduelle entourant le pied de certains champignons."
+grid_position = Vector2i(6, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_6ihdn")
+clues = Array[ExtResource("1_qeshy")]([SubResource("Resource_k3gxa"), SubResource("Resource_rg3w3"), SubResource("Resource_uo3w8"), SubResource("Resource_hda36"), SubResource("Resource_iaykk")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 11"

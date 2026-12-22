@@ -25,12 +25,6 @@ question = "Comment appelle-t-on la chirurgie cartographiant le cerveau d'un pat
 choices = Array[String](["La stimulation profonde.", "La chirurgie éveillée.", "La stimulation magnétique.", "L'hypnosédation."])
 correct_choice_index = 1
 
-[sub_resource type="Resource" id="question_5"]
-script = ExtResource("1_av2gt")
-question = "Quel robot possède un cerveau biologique de 100 000 neurones de rat ?"
-choices = Array[String](["Le robot HRP-4C.", "Le robot Gordon.", "Le robot Diabetio.", "Le robot Cardiocube."])
-correct_choice_index = 1
-
 [sub_resource type="Resource" id="question_6"]
 script = ExtResource("1_av2gt")
 question = "Quel est le volume moyen du cerveau humain adulte ?"
@@ -62,6 +56,6 @@ choices = Array[String](["La lipofuscine.", "La mélatonine.", "La rhodopsine.",
 
 [resource]
 script = ExtResource("2_awiyu")
-questions = Array[ExtResource("1_av2gt")]([SubResource("question_1"), SubResource("question_2"), SubResource("question_3"), SubResource("question_4"), SubResource("question_5"), SubResource("question_6"), SubResource("question_7"), SubResource("question_8"), SubResource("question_9"), SubResource("question_10")])
+questions = Array[ExtResource("1_av2gt")]([SubResource("question_1"), SubResource("question_2"), SubResource("question_3"), SubResource("question_4"), SubResource("question_6"), SubResource("question_7"), SubResource("question_8"), SubResource("question_9"), SubResource("question_10")])
 school_year = "Q1"
 title = "Neurosciences - Quiz 2"

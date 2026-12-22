@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://3lpz5v9mzio9v"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_7ah7t"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_fbm51"]
+
+[sub_resource type="Resource" id="Resource_6g1sx"]
+script = ExtResource("1_7ah7t")
+word = "FILAMENT"
+hint = "Pédoncule soutenant l'anthère de l'étamine."
+grid_position = Vector2i(7, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_v0q3x"]
+script = ExtResource("1_7ah7t")
+word = "POLLEN"
+hint = "Cellule sexuelle masculine microscopique de la plante."
+grid_position = Vector2i(10, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ecrax"]
+script = ExtResource("1_7ah7t")
+word = "PISTIL"
+hint = "Organe reproducteur féminin de la fleur."
+grid_position = Vector2i(3, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_auyuf"]
+script = ExtResource("1_7ah7t")
+word = "STIGMATE"
+hint = "Pointe collante du pistil recevant les grains de pollen."
+grid_position = Vector2i(3, 4)
+
+[sub_resource type="Resource" id="Resource_hr772"]
+script = ExtResource("1_7ah7t")
+word = "STYLE"
+hint = "Tube reliant le stigmate à l'ovaire."
+grid_position = Vector2i(6, 7)
+
+[sub_resource type="Resource" id="Resource_p8sx4"]
+script = ExtResource("1_7ah7t")
+word = "OVAIRE"
+hint = "Partie de la fleur abritant les ovules et se transformant en fruit."
+grid_position = Vector2i(5, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_f2rcm"]
+script = ExtResource("1_7ah7t")
+word = "OVULE"
+hint = "Cellule sexuelle féminine contenue dans l'ovaire."
+grid_position = Vector2i(0, 7)
+
+[resource]
+script = ExtResource("2_fbm51")
+clues = Array[ExtResource("1_7ah7t")]([SubResource("Resource_6g1sx"), SubResource("Resource_v0q3x"), SubResource("Resource_ecrax"), SubResource("Resource_auyuf"), SubResource("Resource_hr772"), SubResource("Resource_p8sx4"), SubResource("Resource_f2rcm")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 9"
