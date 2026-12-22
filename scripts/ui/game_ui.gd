@@ -423,6 +423,7 @@ func _populate_higher_topic() -> void:
 	_refresh_subject_progress()
 
 
+
 func _has_school_year_choice() -> bool:
 	var study_level := _game_manager.game_data.study_levels[
 		_game_manager.game_state.current_study_level
@@ -461,10 +462,9 @@ func _on_subject_selected(subject_index: int) -> void:
 	var school_year := study_level.school_years[game_state.current_school_year]
 	if _is_higher_navigation:
 		var subject := school_year.subjects[subject_index]
-		if not subject.display_title.is_empty():
-			menu_levels.title_label.text = subject.display_title
-		else:
-			menu_levels.title_label.text = subject.name
+		menu_levels.title_label.text = (
+			subject.display_title if not subject.display_title.is_empty() else subject.name
+		)
 	else:
 		menu_levels.title_label.text = "%s - %s - %s" % [
 			study_level.name,
@@ -554,6 +554,7 @@ func _build_level_grid() -> void:
 	if not _level_buttons.is_empty():
 		_level_buttons[_game_manager.game_state.current_level].set_current(true)
 	_refresh_level_completion_feedback()
+
 
 
 func _add_level_button(level_index: int) -> void:

@@ -13,7 +13,7 @@ text = "Une base capte des protons."
 
 [sub_resource type="Resource" id="Resource_jb0ta"]
 script = ExtResource("1_butqd")
-text = "Un couple acide base échange un proton."
+text = "Un couple acide-base échange un proton."
 
 [sub_resource type="Resource" id="Resource_qtnmd"]
 script = ExtResource("1_butqd")

@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://dyyetxjnkus7c" path="res://content/prefabs/ui/mini_games/placeholders/crypto_placeholder_phrase.tscn" id="2_placeholder_phrase"]
 [ext_resource type="PackedScene" path="res://content/prefabs/ui/virtual_keyboard.tscn" id="3_keyboard"]
 
-[node name="CryptoUI" type="Control" unique_id=763304351 node_paths=PackedStringArray("flow_container", "hint_label", "fix_errors_button", "validate_button", "keyboard")]
+[node name="CryptoUI" type="Control" unique_id=763304351 node_paths=PackedStringArray("flow_container", "fix_errors_button", "validate_button", "keyboard")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -13,7 +13,6 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_crypto")
 flow_container = NodePath("VBoxContainer/PhraseArea/FlowContainer")
-hint_label = NodePath("VBoxContainer/PhraseArea/HintLabel")
 fix_errors_button = NodePath("VBoxContainer/PhraseArea/FixErrorsButton")
 validate_button = NodePath("VBoxContainer/PhraseArea/ValidateButton")
 keyboard = NodePath("VBoxContainer/VirtualKeyboard")
@@ -39,14 +38,6 @@ alignment = 1
 
 [node name="FlowContainer" parent="VBoxContainer/PhraseArea" unique_id=243756574 instance=ExtResource("2_placeholder_phrase")]
 layout_mode = 2
-
-[node name="HintLabel" type="Label" parent="VBoxContainer/PhraseArea" unique_id=800877155]
-custom_minimum_size = Vector2(0, 50)
-layout_mode = 2
-text = "Un animal fait la sieste"
-horizontal_alignment = 1
-vertical_alignment = 1
-autowrap_mode = 3
 
 [node name="FixErrorsButton" type="Button" parent="VBoxContainer/PhraseArea" unique_id=280260667]
 visible = false

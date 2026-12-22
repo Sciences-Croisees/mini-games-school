@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://bviiv2s2xxh"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_9h84y"]
+script = ExtResource("1_word")
+word = "ATP"
+hint = "Molécule énergétique de la cellule."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_2bbg6"]
+script = ExtResource("1_word")
+word = "OCCIPITAL"
+hint = "Lobe du cerveau spécialisé dans la vision."
+grid_position = Vector2i(0, 2)
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_9h84y"), SubResource("Resource_2bbg6")])

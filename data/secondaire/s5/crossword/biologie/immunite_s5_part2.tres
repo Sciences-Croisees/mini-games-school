@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://pfxjrtwid2qv"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_bv413"]
+script = ExtResource("1_word")
+word = "IRM"
+hint = "Acronyme d'imagerie par résonance magnétique."
+grid_position = Vector2i(7, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_1l7tg"]
+script = ExtResource("1_word")
+word = "ANTIVIRAL"
+hint = "Médicament utilisé pour agir contre un virus."
+grid_position = Vector2i(1, 1)
+
+[sub_resource type="Resource" id="Resource_h11zl"]
+script = ExtResource("1_word")
+word = "MICROBE"
+hint = "Synonyme de micro-organisme, être vivant microscopique."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_69mxa"]
+script = ExtResource("1_word")
+word = "PATHOGENE"
+hint = "Se dit d'un agent infectieux qui est responsable d'une maladie."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_ugtd6"]
+script = ExtResource("1_word")
+word = "DIABETE"
+hint = "Maladie qui se caractérise par une variation anormale de la glycémie."
+grid_position = Vector2i(0, 6)
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_bv413"), SubResource("Resource_1l7tg"), SubResource("Resource_h11zl"), SubResource("Resource_69mxa"), SubResource("Resource_ugtd6")])
