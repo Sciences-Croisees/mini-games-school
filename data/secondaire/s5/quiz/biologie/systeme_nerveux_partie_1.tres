@@ -10,7 +10,7 @@ choices = Array[String](["Dans la boîte crânienne.", "Dans la moelle épinièr
 
 [sub_resource type="Resource" id="Resource_v4nu2"]
 script = ExtResource("1_a8h23")
-question = "En combien de partie se divise le système nerveux ?"
+question = "En combien de parties se divise le système nerveux ?"
 choices = Array[String](["5.", "2.", "4.", "3."])
 correct_choice_index = 1
 
