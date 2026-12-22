@@ -21,7 +21,7 @@ text = "L'eau est un corps pur composé associant hydrogène et oxygène."
 
 [resource]
 script = ExtResource("2_w0s2f")
-hidden_letter_ratio = 0.17
+hidden_letter_ratio = 0.12
 phrases = Array[ExtResource("1_uvxdp")]([SubResource("Resource_3qq47"), SubResource("Resource_8qttm"), SubResource("Resource_hufea"), SubResource("Resource_sk7gr")])
 school_year = "S2"
 title = "Atomes et molécules"

@@ -21,7 +21,7 @@ text = "La masse molaire correspond à la masse d'une mole de substance."
 
 [resource]
 script = ExtResource("2_dogtw")
-hidden_letter_ratio = 0.05
+hidden_letter_ratio = 0.11
 phrases = Array[ExtResource("1_1mxlp")]([SubResource("Resource_20dm6"), SubResource("Resource_li6x8"), SubResource("Resource_3uubx"), SubResource("Resource_x1u3k")])
 school_year = "S4"
 title = "Les réactions chimiques"

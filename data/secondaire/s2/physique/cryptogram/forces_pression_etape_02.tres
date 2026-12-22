@@ -21,7 +21,7 @@ text = "Le plan incliné réduit l'effort nécessaire pour élever une charge."
 
 [resource]
 script = ExtResource("2_4ev6w")
-hidden_letter_ratio = 0.12
+hidden_letter_ratio = 0.1
 phrases = Array[ExtResource("1_8m0k0")]([SubResource("Resource_nftg1"), SubResource("Resource_yiquc"), SubResource("Resource_bohna"), SubResource("Resource_jhdbc")])
 school_year = "S2"
 title = "Forces et pression"

@@ -21,7 +21,7 @@ text = "L'évolution se lit à travers les générations."
 
 [resource]
 script = ExtResource("2_oky76")
-hidden_letter_ratio = 0.05
+hidden_letter_ratio = 0.2
 phrases = Array[ExtResource("1_je7kc")]([SubResource("Resource_ecicr"), SubResource("Resource_3xm0p"), SubResource("Resource_aphkc"), SubResource("Resource_om03n")])
 school_year = "S4"
 title = "L'évolution"
