@@ -26,7 +26,7 @@ choices = Array[String](["C'est la même chose que les structures analogues.", "
 [sub_resource type="Resource" id="Resource_gi1hn"]
 script = ExtResource("1_s66me")
 question = "Pourquoi parlons-nous de chaînon manquant en biologie évolutive ?"
-choices = Array[String](["Car il existe toujours des formes intermédiaires entre des espèces.", "Car la chaîne se casse toujours lors de l'évolution.", "Car peu d'espèces sont correctement identifiées.", "Car il existe toujours une absence de fonction dans l'évolution."])
+choices = Array[String](["Car certains maillons ou formes intermédiaires sont absents.", "Car la chaîne se casse toujours lors de l'évolution.", "Car peu d'espèces sont correctement identifiées.", "Car il existe toujours une absence de fonction dans l'évolution."])
 
 [sub_resource type="Resource" id="Resource_ulsra"]
 script = ExtResource("1_s66me")

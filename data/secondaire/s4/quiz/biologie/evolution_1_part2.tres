@@ -23,7 +23,7 @@ correct_choice_index = 1
 [sub_resource type="Resource" id="Resource_ob35g"]
 script = ExtResource("1_0cxbm")
 question = "Qu'est-ce que la dérive génétique ?"
-choices = Array[String](["La création de nouvelles espèces à partir de populations d'individus.", "C'est l'évolution d'une population de manière orientée.", "Un principe reposant sur l'innovation évolutive.", "Des homologies entre espèces."])
+choices = Array[String](["La variation aléatoire des fréquences des allèles dans une population.", "C'est l'évolution d'une population de manière orientée.", "Un principe reposant sur l'innovation évolutive.", "Des homologies entre espèces."])
 
 [sub_resource type="Resource" id="Resource_v3a0q"]
 script = ExtResource("1_0cxbm")

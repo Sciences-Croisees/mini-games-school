@@ -72,7 +72,7 @@ choices = Array[String](["Les liaisons chimiques.", "La composition des atomes."
 script = ExtResource("1_puo22")
 question = "Quelle structure possède une forme sphérique ?"
 choices = Array[String](["Graphite.", "Fullerène.", "Diamant.", "Les trois."])
-correct_choice_index = 2
+correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_xqwx7"]
 script = ExtResource("1_puo22")

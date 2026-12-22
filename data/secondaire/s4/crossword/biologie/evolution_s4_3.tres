@@ -47,13 +47,6 @@ word = "MONOPHYLETIQUE"
 hint = "Taxon comprenant une espèce et tous ses descendants."
 grid_position = Vector2i(9, 10)
 
-[sub_resource type="Resource" id="Resource_b3y84"]
-script = ExtResource("1_igpiq")
-word = "BIODIVERSITE"
-hint = "Terme reflétant l'ensemble de la diversité du vivant."
-grid_position = Vector2i(19, 9)
-is_horizontal = false
-
 [sub_resource type="Resource" id="Resource_xq36x"]
 script = ExtResource("1_igpiq")
 word = "VARIABILITE"
@@ -89,6 +82,6 @@ grid_position = Vector2i(9, 1)
 
 [resource]
 script = ExtResource("2_j83i6")
-clues = Array[ExtResource("1_igpiq")]([SubResource("Resource_tn3mb"), SubResource("Resource_esf1c"), SubResource("Resource_01grt"), SubResource("Resource_qml0i"), SubResource("Resource_n50c6"), SubResource("Resource_vqcq6"), SubResource("Resource_sh8do"), SubResource("Resource_b3y84"), SubResource("Resource_xq36x"), SubResource("Resource_nax5o"), SubResource("Resource_tgwhr"), SubResource("Resource_5qm5e"), SubResource("Resource_0who8")])
+clues = Array[ExtResource("1_igpiq")]([SubResource("Resource_tn3mb"), SubResource("Resource_esf1c"), SubResource("Resource_01grt"), SubResource("Resource_qml0i"), SubResource("Resource_n50c6"), SubResource("Resource_vqcq6"), SubResource("Resource_sh8do"), SubResource("Resource_xq36x"), SubResource("Resource_nax5o"), SubResource("Resource_tgwhr"), SubResource("Resource_5qm5e"), SubResource("Resource_0who8")])
 school_year = "S4"
 title = "L'évolution"

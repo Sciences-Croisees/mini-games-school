@@ -33,7 +33,7 @@ choices = Array[String](["C'est la mesure de l'énergie totale d'un système.", 
 [sub_resource type="Resource" id="Resource_gssmh"]
 script = ExtResource("1_t7niv")
 question = "Lorsque la variation d'enthalpie est négative et que le désordre augmente…"
-choices = Array[String](["La réaction est réversible.", "La réaction est irréversible.", "La réaction est terminée.", "La réaction est désordonnée."])
+choices = Array[String](["La réaction est réversible.", "La réaction est spontanée.", "La réaction est terminée.", "La réaction est désordonnée."])
 correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_k2r2x"]

@@ -21,7 +21,7 @@ choices = Array[String](["Mastication et salivation.", "Peristaltisme et absorpt
 
 [sub_resource type="Resource" id="Resource_y5tja"]
 script = ExtResource("1_vlwgj")
-question = "Combien de glandes salivaires avons-nous ?"
+question = "Combien de principales glandes salivaires avons-nous ?"
 choices = Array[String](["8.", "6.", "3.", "9."])
 correct_choice_index = 1
 
@@ -74,12 +74,12 @@ correct_choice_index = 3
 [sub_resource type="Resource" id="Resource_qvxv8"]
 script = ExtResource("1_vlwgj")
 question = "Qu'est-ce que l'épiglotte ?"
-choices = Array[String](["Un clapet.", "Une structure qui se ferme lors de la digestion.", "Une structure qui s'ouvre lors de la respiration.", "Toutes ces réponses sont justes."])
+choices = Array[String](["Un clapet.", "Une structure qui se ferme lors de la déglutition.", "Une structure qui s'ouvre lors de la respiration.", "Toutes ces réponses sont justes."])
 correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_qe7ag"]
 script = ExtResource("1_vlwgj")
-question = "Comment peut-on appeler les deux organes représentés en rouge ?"
+question = "Comment se nomment les deux organes qui filtrent le sang ?"
 choices = Array[String](["Les testicules.", "Les reins.", "Les poumons.", "Deux os de la colonne."])
 correct_choice_index = 1
 
