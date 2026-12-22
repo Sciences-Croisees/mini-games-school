@@ -16,7 +16,7 @@ choices = Array[String](["L'acide peut donner des protons, la base prend les pro
 [sub_resource type="Resource" id="Resource_r00bf"]
 script = ExtResource("1_ijjg2")
 question = "Dans quel cas parlons-nous d'une transformation chimique ?"
-choices = Array[String](["Lorsque la situation est réversible (eau en glace).", "Lorsque la situation est irréversible (eau en vin).", "Lorsque le produit est différent des réactifs.", "Lorsque deux molécules s'associent."])
+choices = Array[String](["Lorsque la situation est réversible (eau en glace).", "Lorsqu'une nouvelle substance est formée (eau en vin).", "Lorsque le produit est différent des réactifs.", "Lorsque deux molécules s'associent."])
 correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_rvjtq"]

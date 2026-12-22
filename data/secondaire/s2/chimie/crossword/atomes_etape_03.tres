@@ -1,42 +1,81 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://b3okg08upm4bc"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_fk0m0"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_fopgh"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
 
-[sub_resource type="Resource" id="Resource_7ves6"]
-script = ExtResource("1_fk0m0")
+[sub_resource type="Resource" id="Resource_bm5tj"]
+script = ExtResource("1_word")
 word = "SE"
 hint = "Symbole chimique du sélénium."
-grid_position = Vector2i(5, 0)
+grid_position = Vector2i(9, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_0sx53"]
-script = ExtResource("1_fk0m0")
+[sub_resource type="Resource" id="Resource_uq8xt"]
+script = ExtResource("1_word")
 word = "ATOME"
 hint = "Plus petit élément chimique que l'on ne peut pas diviser, particule qui compose la molécule."
-grid_position = Vector2i(1, 1)
-
-[sub_resource type="Resource" id="Resource_w1n23"]
-script = ExtResource("1_fk0m0")
-word = "ZINC"
-hint = "Elément chimique dont le symbole est Zn."
-grid_position = Vector2i(1, 5)
-
-[sub_resource type="Resource" id="Resource_k4ar4"]
-script = ExtResource("1_fk0m0")
-word = "AIR"
-hint = "Mélange de gaz contenant de l'azote, oxygène et hélium."
-grid_position = Vector2i(1, 1)
+grid_position = Vector2i(7, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_21egj"]
-script = ExtResource("1_fk0m0")
+[sub_resource type="Resource" id="Resource_ekbj0"]
+script = ExtResource("1_word")
+word = "ZINC"
+hint = "Elément chimique dont le symbole est Zn."
+grid_position = Vector2i(0, 0)
+
+[sub_resource type="Resource" id="Resource_bk5gv"]
+script = ExtResource("1_word")
+word = "AIR"
+hint = "Mélange de gaz contenant de l'azote, oxygène et hélium."
+grid_position = Vector2i(7, 0)
+
+[sub_resource type="Resource" id="Resource_nghe6"]
+script = ExtResource("1_word")
 word = "LI"
 hint = "Symbole chimique du lithium."
 grid_position = Vector2i(0, 2)
 
+[sub_resource type="Resource" id="Resource_2d5oo"]
+script = ExtResource("1_word")
+word = "SN"
+hint = "Symbole chimique de l'étain."
+grid_position = Vector2i(9, 3)
+
+[sub_resource type="Resource" id="Resource_8h1w1"]
+script = ExtResource("1_word")
+word = "MN"
+hint = "Symbole chimique du manganèse."
+grid_position = Vector2i(10, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_v34du"]
+script = ExtResource("1_word")
+word = "IODE"
+hint = "Elément chimique dont le symbole est I."
+grid_position = Vector2i(1, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_boeym"]
+script = ExtResource("1_word")
+word = "DIOXYGENE"
+hint = "Corps pur simple présent dans l'air et qui nous permet de respirer."
+grid_position = Vector2i(1, 4)
+
+[sub_resource type="Resource" id="Resource_5j7l4"]
+script = ExtResource("1_word")
+word = "COMPOSE"
+hint = "Se dit d'un corps pur qui possède plusieurs types d'atomes, comme le NaCl."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_geiux"]
+script = ExtResource("1_word")
+word = "XENON"
+hint = "Gaz rare dont le symbole chimique est Xe."
+grid_position = Vector2i(2, 6)
+
 [resource]
-script = ExtResource("2_fopgh")
-clues = Array[ExtResource("1_fk0m0")]([SubResource("Resource_7ves6"), SubResource("Resource_0sx53"), SubResource("Resource_w1n23"), SubResource("Resource_k4ar4"), SubResource("Resource_21egj")])
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_bm5tj"), SubResource("Resource_uq8xt"), SubResource("Resource_ekbj0"), SubResource("Resource_bk5gv"), SubResource("Resource_nghe6"), SubResource("Resource_2d5oo"), SubResource("Resource_8h1w1"), SubResource("Resource_v34du"), SubResource("Resource_boeym"), SubResource("Resource_5j7l4"), SubResource("Resource_geiux")])
 school_year = "S2"
 title = "Atomes et molécules"

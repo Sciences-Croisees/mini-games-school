@@ -24,7 +24,7 @@ correct_choice_index = 3
 [sub_resource type="Resource" id="Resource_0kard"]
 script = ExtResource("1_2ktab")
 question = "Comment se nomme la respiration chez les plantes ?"
-choices = Array[String](["La phototransduction.", "La photorespiration.", "La photosynthèse.", "Les plantes ne respirent pas."])
+choices = Array[String](["La phototransduction.", "La respiration cellulaire.", "La photosynthèse.", "Les plantes ne respirent pas."])
 correct_choice_index = 1
 
 [resource]

@@ -51,7 +51,7 @@ correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_b0ys3"]
 script = ExtResource("1_8ixav")
-question = "Quelle glande s'active lors d'un stress ?"
+question = "Quelles structures interviennent dans la réaction au stress ?"
 choices = Array[String](["L'amygdale.", "Les reins.", "L'hypothalamus.", "Les trois propositions."])
 correct_choice_index = 3
 
@@ -80,7 +80,7 @@ correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_6sjl2"]
 script = ExtResource("1_8ixav")
-question = "Combien compte-on de nerfs crâniens ?"
+question = "Combien compte-on de nerfs crâniens au total, droits et gauches ?"
 choices = Array[String](["18.", "6.", "24.", "12."])
 correct_choice_index = 2
 

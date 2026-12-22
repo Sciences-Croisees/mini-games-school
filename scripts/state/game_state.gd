@@ -1,5 +1,5 @@
-extends Object
 class_name GameState
+extends Object
 
 signal level_unlocked(level_index: int)
 signal current_level_changed(level_index: int)
@@ -9,6 +9,9 @@ signal coins_changed
 
 const SAVE_COMPLETED_KEY := "completed"
 const SAVE_CURRENT_KEY := "current"
+const SAVE_PARTIAL_KEY := "partial"
+const SAVE_KIND_KEY := "kind"
+const SAVE_STATE_KEY := "state"
 const HIGHER_PROGRESS_REVISION := "higher-order-v2"
 
 var current_study_level: int
@@ -19,12 +22,14 @@ var are_all_levels_unlocked := false
 var _completed_levels: Dictionary = {}
 var _level_counts: Dictionary = {}
 var _subject_save_keys: Dictionary = {}
+var _partial_progress: Dictionary = {}
 var gold_coins: int = 0
 var _rewarded_mini_games: Dictionary = {}
 
 var current_level: int:
 	get:
 		return _current_levels.get(_progress_key(), 0)
+
 
 func _init(game_data: GameData) -> void:
 	current_study_level = 0
@@ -41,10 +46,15 @@ func _init(game_data: GameData) -> void:
 				_current_levels[key] = 0
 				_completed_levels[key] = {}
 				_level_counts[key] = subjects[subject_index].levels.size()
-				var save_key := "%s/%s/%s" % [study_level.name, school_year.name, subjects[subject_index].name]
+				var save_key := "%s/%s/%s" % [
+					study_level.name,
+					school_year.name,
+					subjects[subject_index].name,
+				]
 				if study_level_index == 2:
 					save_key += "/%s" % HIGHER_PROGRESS_REVISION
 				_subject_save_keys[key] = save_key
+
 
 func save_data() -> Dictionary:
 	var subjects := {}
@@ -52,8 +62,12 @@ func save_data() -> Dictionary:
 		var completed_levels: Array = _completed_levels[key].keys()
 		if completed_levels.is_empty() and _current_levels[key] == 0:
 			continue
-		subjects[_subject_save_keys[key]] = {SAVE_COMPLETED_KEY: completed_levels, SAVE_CURRENT_KEY: _current_levels[key]}
+		subjects[_subject_save_keys[key]] = {
+			SAVE_COMPLETED_KEY: completed_levels,
+			SAVE_CURRENT_KEY: _current_levels[key],
+		}
 	return subjects
+
 
 func load_save_data(subjects: Dictionary) -> void:
 	for key: Vector3i in _subject_save_keys:
@@ -67,25 +81,33 @@ func load_save_data(subjects: Dictionary) -> void:
 				var level_index := int(saved_level_index)
 				if level_index >= 0 and level_index < level_count_of_subject:
 					_completed_levels[key][level_index] = true
-		_current_levels[key] = clampi(int(saved_subject.get(SAVE_CURRENT_KEY, 0)), 0, maxi(0, level_count_of_subject - 1))
+		_current_levels[key] = clampi(
+			int(saved_subject.get(SAVE_CURRENT_KEY, 0)), 0, maxi(0, level_count_of_subject - 1)
+		)
+
 
 func select_study_level(study_level_index: int) -> void:
 	current_study_level = study_level_index
 
+
 func select_school_year(school_year_index: int) -> void:
 	current_school_year = school_year_index
 
+
 func select_subject(subject_index: int) -> void:
 	current_subject = subject_index
+
 
 func is_level_unlocked(level_index: int) -> bool:
 	if are_all_levels_unlocked or level_index == 0:
 		return true
 	return _completed_levels[_progress_key()].has(level_index - 1)
 
+
 func unlock_all_levels() -> void:
 	are_all_levels_unlocked = true
 	all_levels_unlocked.emit()
+
 
 func completed_level_count(study_level_index: int) -> int:
 	var total := 0
@@ -94,6 +116,7 @@ func completed_level_count(study_level_index: int) -> int:
 			total += _completed_levels[key].size()
 	return total
 
+
 func level_count(study_level_index: int) -> int:
 	var total := 0
 	for key: Vector3i in _level_counts:
@@ -101,14 +124,17 @@ func level_count(study_level_index: int) -> int:
 			total += _level_counts[key]
 	return total
 
+
 func select_level(level_index: int) -> void:
 	_current_levels[_progress_key()] = level_index
 	current_level_changed.emit(level_index)
 	progress_changed.emit()
 
+
 func complete_level(level_index: int) -> void:
 	var key := _progress_key()
 	var completed_levels: Dictionary = _completed_levels[key]
+	_partial_progress.erase(_partial_key(level_index))
 	if completed_levels.has(level_index):
 		return
 	completed_levels[level_index] = true
@@ -119,13 +145,16 @@ func complete_level(level_index: int) -> void:
 	level_unlocked.emit(next_level_index)
 	select_level(next_level_index)
 
+
 func has_coins(amount: int) -> bool:
 	return gold_coins >= amount
+
 
 func add_coins(amount: int) -> void:
 	gold_coins += amount
 	coins_changed.emit()
 	progress_changed.emit()
+
 
 func try_spend_coins(amount: int) -> bool:
 	if not has_coins(amount):
@@ -135,6 +164,7 @@ func try_spend_coins(amount: int) -> bool:
 	progress_changed.emit()
 	return true
 
+
 func reward_mini_game_completed(level_index: int, mini_game_index: int) -> bool:
 	var key := _reward_key(level_index, mini_game_index)
 	if _rewarded_mini_games.has(key):
@@ -143,8 +173,10 @@ func reward_mini_game_completed(level_index: int, mini_game_index: int) -> bool:
 	add_coins(1)
 	return true
 
+
 func save_coins_data() -> Dictionary:
 	return {"amount": gold_coins, "rewarded": _rewarded_mini_games.keys()}
+
 
 func load_coins_data(data: Variant) -> void:
 	if not data is Dictionary:
@@ -154,9 +186,46 @@ func load_coins_data(data: Variant) -> void:
 		_rewarded_mini_games[str(key)] = true
 	coins_changed.emit()
 
+
 func _reward_key(level_index: int, mini_game_index: int) -> String:
 	var key := _progress_key()
 	return "%d/%d/%d/%d/%d" % [key.x, key.y, key.z, level_index, mini_game_index]
 
+
 func _progress_key() -> Vector3i:
 	return Vector3i(current_study_level, current_school_year, current_subject)
+
+
+func _partial_key(level_index: int) -> String:
+	var key := _progress_key()
+	return "%d/%d/%d/%d" % [key.x, key.y, key.z, level_index]
+
+
+func save_partial_progress(level_index: int, kind: String, state: Dictionary) -> void:
+	_partial_progress[_partial_key(level_index)] = { SAVE_KIND_KEY: kind, SAVE_STATE_KEY: state }
+	progress_changed.emit()
+
+
+func partial_progress(level_index: int) -> Dictionary:
+	return _partial_progress.get(_partial_key(level_index), {})
+
+
+func clear_partial_progress(level_index: int) -> void:
+	if not _partial_progress.has(_partial_key(level_index)):
+		return
+	_partial_progress.erase(_partial_key(level_index))
+	progress_changed.emit()
+
+
+func partial_progress_data() -> Dictionary:
+	return _partial_progress.duplicate(true)
+
+
+func load_partial_progress(data: Variant) -> void:
+	if not data is Dictionary:
+		return
+	for key: Variant in data:
+		var entry: Variant = data[key]
+		if not entry is Dictionary:
+			continue
+		_partial_progress[key] = entry

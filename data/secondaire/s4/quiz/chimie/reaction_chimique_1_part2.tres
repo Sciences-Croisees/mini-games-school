@@ -40,7 +40,7 @@ correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_x6uh0"]
 script = ExtResource("1_gc5mq")
-question = "Quel est l'objectif de la dilution ?"
+question = "Quel est l'effet recherché par la dilution sur la concentration ?"
 choices = Array[String](["Diminuer la concentration d'une solution en y ajoutant du solvant.", "Augmenter la concentration d'une solution en y ajoutant du solvant.", "Augmenter la quantité de solvant.", "Transformer un corps solide en liquide."])
 
 [resource]

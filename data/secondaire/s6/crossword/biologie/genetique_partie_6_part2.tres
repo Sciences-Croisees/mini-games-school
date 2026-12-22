@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://nl5j3fxm6sh3"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_nv4h0"]
+script = ExtResource("1_word")
+word = "MUTE"
+hint = "Se dit d'un gène lorsqu'il a subi une modification génétique anormale."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_xcej6"]
+script = ExtResource("1_word")
+word = "ENZYME"
+hint = "Protéine, catalyseur qui permet de modifier une réaction chimique sans se transformer."
+grid_position = Vector2i(0, 0)
+
+[sub_resource type="Resource" id="Resource_smsw0"]
+script = ExtResource("1_word")
+word = "STOP"
+hint = "Nom du codon donnant la fin de la lecture d'un gène."
+grid_position = Vector2i(6, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_g6oyo"]
+script = ExtResource("1_word")
+word = "TATA"
+hint = "Région de nucléotides qui influencent la transcription des gènes eucaryotes."
+grid_position = Vector2i(4, 2)
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_nv4h0"), SubResource("Resource_xcej6"), SubResource("Resource_smsw0"), SubResource("Resource_g6oyo")])

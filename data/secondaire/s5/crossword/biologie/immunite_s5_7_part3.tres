@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://pk5mb6yvwrjk"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_vnyph"]
+script = ExtResource("1_word")
+word = "TUBERCULOSE"
+hint = "Maladie bactérienne qui infecte l’appareil respiratoire, provoquée la bacille de Koch."
+grid_position = Vector2i(0, 0)
+
+[sub_resource type="Resource" id="Resource_nd7rr"]
+script = ExtResource("1_word")
+word = "TEP"
+hint = "Acronyme de la tomographie par émission de positons."
+grid_position = Vector2i(0, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_vnyph"), SubResource("Resource_nd7rr")])

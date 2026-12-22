@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://3xwdy0s3twno"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_e2vhs"]
+script = ExtResource("1_word")
+word = "REDONDANT"
+hint = "Terme qui signifie que plusieurs triplets peuvent coder pour le même acide aminé."
+grid_position = Vector2i(0, 0)
+
+[sub_resource type="Resource" id="Resource_cmynp"]
+script = ExtResource("1_word")
+word = "EPISSAGE"
+hint = "Phase de rassemblement des exons et excision des introns."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_e2vhs"), SubResource("Resource_cmynp")])
