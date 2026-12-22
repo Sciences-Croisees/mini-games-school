@@ -93,7 +93,7 @@ correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_xk7wb"]
 script = ExtResource("1_n7ib3")
-question = "Quelle glande endocrine sécrète la GnRH qui régule l'axe reproducteur ?"
+question = "Quelle structure sécrète la GnRH qui régule l'axe reproducteur ?"
 choices = Array[String](["L'hypothalamus.", "La thyroïde.", "Le pancréas.", "La surrénale."])
 
 [resource]

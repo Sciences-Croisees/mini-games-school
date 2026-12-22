@@ -5,7 +5,7 @@
 
 [sub_resource type="Resource" id="Resource_x6uh0"]
 script = ExtResource("1_1uptb")
-question = "Quel est l'objectif de la dilution ?"
+question = "Quel est l'effet recherché par la dilution sur la concentration ?"
 choices = Array[String](["Diminuer la concentration d'une solution en y ajoutant du solvant.", "Augmenter la concentration d'une solution en y ajoutant du solvant.", "Augmenter la quantité de solvant.", "Transformer un corps solide en liquide."])
 
 [sub_resource type="Resource" id="Resource_0jlhk"]
@@ -28,7 +28,7 @@ correct_choice_index = 2
 [sub_resource type="Resource" id="Resource_ap2u7"]
 script = ExtResource("1_1uptb")
 question = "Qu'est-ce qu'un ion ?"
-choices = Array[String](["Un atome chargé.", "Un atome neutre.", "Un gaz rare.", "Une molécule instable."])
+choices = Array[String](["Un atome ou un groupe d'atomes chargé.", "Un atome neutre.", "Un gaz rare.", "Une molécule instable."])
 
 [sub_resource type="Resource" id="Resource_ibjpj"]
 script = ExtResource("1_1uptb")

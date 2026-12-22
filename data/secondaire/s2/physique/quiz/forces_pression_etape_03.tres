@@ -13,6 +13,7 @@ correct_choice_index = 1
 script = ExtResource("1_2fqt0")
 question = "Comment est le temps lors d'un anticyclone ?"
 choices = Array[String](["Il y a des nuages et de la pluie.", "Il fait sec et parfois ensolleilé.", "Il y a toujours de l'orage.", "Il y a toujours des cyclones."])
+correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_yaocc"]
 script = ExtResource("1_2fqt0")

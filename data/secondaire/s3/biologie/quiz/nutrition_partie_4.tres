@@ -21,7 +21,7 @@ choices = Array[String](["Pour favoriser le transit intestinal.", "Pour donner d
 
 [sub_resource type="Resource" id="Resource_m7xjq"]
 script = ExtResource("1_u3kgq")
-question = "Qu'est-ce qu'une \"ration alimentaire\" ?"
+question = "Qu'est-ce qu'une ration alimentaire pour un repas ?"
 choices = Array[String](["La quantité de nourriture consommée en une fois.", "Le nom d'un aliment.", "Le prix d'un repas.", "Un type de régime."])
 
 [sub_resource type="Resource" id="Resource_8q0w0"]

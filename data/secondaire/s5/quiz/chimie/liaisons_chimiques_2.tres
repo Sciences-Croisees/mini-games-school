@@ -23,11 +23,11 @@ correct_choice_index = 1
 script = ExtResource("1_jh6lj")
 question = "Qu'est-ce que l'octet ?"
 choices = Array[String](["Le fait d'avoir 8 électrons sur la couche externe.", "Le fait de ne plus avoir d'électrons.", "Le fait d'être très électronégatif.", "Le fait d'être instable."])
-correct_choice_index = 3
+correct_choice_index = 0
 
 [sub_resource type="Resource" id="Resource_sd321"]
 script = ExtResource("1_jh6lj")
-question = "Que représente cette structure ?"
+question = "Si les propositions « un cristal solide », « une structure microscopique » et « le chlorure de sodium » sont vraies, quelle réponse les reprend toutes ?"
 choices = Array[String](["Un cristal solide.", "Une structure microscopique.", "Le chlorure de sodium.", "L'ensemble de ces éléments."])
 correct_choice_index = 3
 

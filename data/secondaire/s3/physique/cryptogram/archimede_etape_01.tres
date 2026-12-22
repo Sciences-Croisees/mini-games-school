@@ -13,7 +13,7 @@ text = "La poussée d'Archimède s'exerce de bas en haut sur les objets immergé
 
 [sub_resource type="Resource" id="Resource_1pylm"]
 script = ExtResource("1_ab8ov")
-text = "Cette force est égale au poids du volume de fluide déplacé par l'objet."
+text = "La force est égale au poids du volume de fluide déplacé par l'objet."
 
 [resource]
 script = ExtResource("2_oii2w")
