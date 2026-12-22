@@ -11,7 +11,8 @@ choices = Array[String](["Représentation simplifiée de la réalité d'un phén
 [sub_resource type="Resource" id="Resource_yfbw7"]
 script = ExtResource("1_wxthl")
 question = "De quoi est composée la matière ?"
-choices = Array[String](["Tout ce qui compose les corps, les molécules.", "Tout ce qui se trouve sous la terre.", "Tout ce qui se trouve dans l'espace.", "Tout ce qui possède une masse et une position."])
+choices = Array[String](["Tout ce qui compose les corps, les molécules.", "Tout ce qui se trouve sous la terre.", "Tout ce qui se trouve dans l'espace.", "Tout ce qui a une masse et occupe un espace."])
+correct_choice_index = 3
 
 [sub_resource type="Resource" id="Resource_iiqbk"]
 script = ExtResource("1_wxthl")

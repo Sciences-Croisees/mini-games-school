@@ -18,7 +18,7 @@ correct_choice_index = 2
 [sub_resource type="Resource" id="Resource_mpeo2"]
 script = ExtResource("1_qgp8s")
 question = "Durant quelle période s'est déroulée la première extinction ?"
-choices = Array[String](["Au crétacé.", "Au jurassique.", "Au silurien.", "Au trias."])
+choices = Array[String](["Au crétacé.", "Au jurassique.", "À la fin de l'ordovicien.", "Au trias."])
 correct_choice_index = 2
 
 [sub_resource type="Resource" id="Resource_y0vn1"]

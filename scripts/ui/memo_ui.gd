@@ -27,6 +27,7 @@ const CHOICE_MIN_FONT_SIZE := 16
 
 var _questions: Array[MemoQuestionData] = []
 var _question_index: int = 0
+var _correct_display_index: int = 0
 var _default_image: Texture2D
 var _question_font_size: int
 var _choice_font_size: int
@@ -51,9 +52,14 @@ func _show_question() -> void:
 	question_label.text = question_data.question
 	_fit_question()
 	image_rect.texture = question_data.image if question_data.image != null else _default_image
+	var display_order: Array[int] = []
+	for data_choice_index in question_data.choices.size():
+		display_order.append(data_choice_index)
+	display_order.shuffle()
+	_correct_display_index = display_order.find(question_data.correct_choice_index)
 	for choice_index in choice_buttons.size():
 		var button := choice_buttons[choice_index]
-		button.text = question_data.choices[choice_index]
+		button.text = question_data.choices[display_order[choice_index]]
 		_fit_choice(button)
 		button.disabled = false
 		button.modulate = Color.WHITE
@@ -126,7 +132,7 @@ func _question_text_height(font: Font, text_width: float, font_size: int) -> flo
 
 func _on_choice_pressed(choice_index: int) -> void:
 	var question_data := _questions[_question_index]
-	if choice_index != question_data.correct_choice_index:
+	if choice_index != _correct_display_index:
 		UIFeedback.play_lose(self)
 		var wrong_button := choice_buttons[choice_index]
 		wrong_button.disabled = true
@@ -137,7 +143,7 @@ func _on_choice_pressed(choice_index: int) -> void:
 		button.disabled = true
 	UIFeedback.play_win(self)
 	UIFeedback.pop(
-		choice_buttons[question_data.correct_choice_index],
+		choice_buttons[_correct_display_index],
 		0.0,
 		CORRECT_POP_SCALE,
 		CORRECT_FLASH_COLOR,

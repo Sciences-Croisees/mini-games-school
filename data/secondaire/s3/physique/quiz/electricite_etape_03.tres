@@ -5,13 +5,13 @@
 
 [sub_resource type="Resource" id="Resource_8mba1"]
 script = ExtResource("1_6djnr")
-question = "Quel élément représente le générateur ?"
+question = "Quel élément est le générateur dans un circuit simple ?"
 choices = Array[String](["La lampe.", "La pile.", "L'interrupteur.", "Les fils."])
 correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_cnv5n"]
 script = ExtResource("1_6djnr")
-question = "Quel élément représente le récepteur ?"
+question = "Quel élément est le récepteur dans un circuit simple ?"
 choices = Array[String](["La lampe.", "La pile.", "L'interrupteur.", "Les fils."])
 
 [sub_resource type="Resource" id="Resource_2jo2y"]
