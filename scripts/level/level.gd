@@ -27,7 +27,6 @@ var _mini_game_ui: Control
 var _mini_game_kind: String
 
 
-
 func initialize(_level_index: int, _level_data: LevelData, game_manager: GameManager) -> void:
 	level_index = _level_index
 	level_data = _level_data
@@ -155,5 +154,3 @@ func _restore_partial_progress() -> void:
 	var state: Variant = saved.get(GameState.SAVE_STATE_KEY, {})
 	if state is Dictionary:
 		_mini_game_ui.restore_partial_state(state)
-
-
