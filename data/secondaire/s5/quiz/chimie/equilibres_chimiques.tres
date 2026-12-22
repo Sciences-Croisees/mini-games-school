@@ -58,6 +58,7 @@ correct_choice_index = 1
 script = ExtResource("1_d2fj7")
 question = "Que représente le catalyseur ?"
 choices = Array[String](["Toutes ces réponses.", "Un mélange qui modifie la vitesse d’une réaction chimique.", "Une protéine.", "Un corps qui reste inchangé en fin de réaction."])
+correct_choice_index = 3
 
 [resource]
 script = ExtResource("2_sxip8")

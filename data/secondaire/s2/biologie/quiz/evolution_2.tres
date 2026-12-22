@@ -35,12 +35,13 @@ correct_choice_index = 1
 [sub_resource type="Resource" id="Resource_7ltmj"]
 script = ExtResource("1_qdkx3")
 question = "Qu'est-ce qu'un volcan ?"
-choices = Array[String](["Une montagne de roches.", "Une montagne de lave.", "Un geyser.", "Une montagne d'astéroïdes."])
+choices = Array[String](["Une montagne de roches.", "Une montagne formée par l'accumulation de lave.", "Un geyser.", "Une montagne d'astéroïdes."])
+correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_k7jyf"]
 script = ExtResource("1_qdkx3")
 question = "Quels sont les deux types de volcans ?"
-choices = Array[String](["Il existe une centaine de types.", "Les brûleurs et les consommateurs.", "Les rouges et les gris.", "Il n'existe qu'un type."])
+choices = Array[String](["Il existe une centaine de types.", "Les brûleurs et les consommateurs.", "Les effusifs et les explosifs.", "Il n'existe qu'un type."])
 correct_choice_index = 2
 
 [sub_resource type="Resource" id="Resource_j12fx"]

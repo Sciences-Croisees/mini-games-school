@@ -17,7 +17,7 @@ choices = Array[String](["Sa masse volumique est inf. à celle de l'eau liquide.
 [sub_resource type="Resource" id="Resource_xwu6y"]
 script = ExtResource("1_cbtjh")
 question = "Qu'est-ce que la densité ?"
-choices = Array[String](["Un synonyme de la masse volumique.", "Le rapport de la masse volumique d'une substance par rapport à une référence.", "L'équivalent de la concentration massique.", "Aucune de ces réponses."])
+choices = Array[String](["Un rapport sans unité entre deux masses volumiques.", "Le rapport de la masse volumique d'une substance par rapport à une référence.", "L'équivalent de la concentration massique.", "Aucune de ces réponses."])
 correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_acdlm"]
@@ -38,19 +38,19 @@ choices = Array[String](["C'est une force exercée par l'eau.", "C'est une force
 
 [sub_resource type="Resource" id="Resource_chhgk"]
 script = ExtResource("1_cbtjh")
-question = "Un objet immergé reste immobile en équilibre entre deux eaux : que peut-on dire des forces qui s'exercent sur lui ?"
-choices = Array[String](["C'est l'équilibre.", "La poussée d'Archimède est sup. à la charge.", "La poussée d'Archimède est inf. à la charge.", "Rien ne peut remonter à la surface."])
+question = "Que se passe-t-il quand la poussée d'Archimède est égale au poids de l'objet ?"
+choices = Array[String](["L'objet est en équilibre entre deux eaux.", "L'objet remonte vers la surface.", "L'objet coule vers le fond.", "Rien ne peut remonter à la surface."])
 
 [sub_resource type="Resource" id="Resource_h7x0f"]
 script = ExtResource("1_cbtjh")
-question = "Un objet immergé descend vers le fond de l'eau : que peut-on dire des forces qui s'exercent sur lui ?"
-choices = Array[String](["C'est l'équilibre.", "La poussée d'Archimède est sup. à la charge.", "La poussée d'Archimède est inf. à la charge.", "Rien ne peut remonter à la surface."])
+question = "Que se passe-t-il quand la poussée d'Archimède est inférieure au poids de l'objet ?"
+choices = Array[String](["L'objet est en équilibre.", "L'objet remonte vers la surface.", "L'objet coule vers le fond.", "Rien ne peut remonter à la surface."])
 correct_choice_index = 2
 
 [sub_resource type="Resource" id="Resource_toy85"]
 script = ExtResource("1_cbtjh")
-question = "Un objet immergé remonte vers la surface de l'eau : que peut-on dire des forces qui s'exercent sur lui ?"
-choices = Array[String](["C'est l'équilibre.", "La poussée d'Archimède est sup. à la charge.", "La poussée d'Archimède est inf. à la charge.", "Rien ne peut remonter à la surface."])
+question = "Que se passe-t-il quand la poussée d'Archimède est supérieure au poids de l'objet ?"
+choices = Array[String](["L'objet est en équilibre.", "L'objet remonte vers la surface.", "L'objet coule vers le fond.", "Rien ne peut remonter à la surface."])
 correct_choice_index = 1
 
 [resource]

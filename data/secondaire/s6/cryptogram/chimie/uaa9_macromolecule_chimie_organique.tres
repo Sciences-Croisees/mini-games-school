@@ -21,7 +21,7 @@ text = "Les protéines associent des acides aminés."
 
 [sub_resource type="Resource" id="Resource_0f7qh"]
 script = ExtResource("1_q5e4o")
-text = "L'ADN et l'ARN sont des nucléotides."
+text = "L'ADN et l'ARN sont des polymères de nucléotides."
 
 [sub_resource type="Resource" id="Resource_wcgfn"]
 script = ExtResource("1_q5e4o")
