@@ -37,8 +37,7 @@ text = "La roue et l'essieu transmettent et amplifient les forces en rotation."
 
 [sub_resource type="Resource" id="Resource_3dpli"]
 script = ExtResource("1_wf81n")
-text = "Une machine simple ne diminue pas le travail total"
-hint = "mais réduit l'effort."
+text = "Une machine simple ne diminue pas le travail total, mais réduit l'effort."
 
 [sub_resource type="Resource" id="Resource_g6r5d"]
 script = ExtResource("1_wf81n")

@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="MemoData" format=3]
+[gd_resource type="Resource" script_class="MemoData" format=3 uid="uid://dl7phssougcso"]
 
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_6_jynze"]
-[ext_resource type="Script" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://b6ekdfi06nmlm" path="res://scripts/mini_games/memo/memo_data.gd" id="memo_data"]
+[ext_resource type="Script" uid="uid://bu15oyqfk3ofy" path="res://scripts/mini_games/memo/memo_question_data.gd" id="quiz_q_6_jynze"]
 
 [sub_resource type="Resource" id="q_6_cyoq0z"]
 script = ExtResource("quiz_q_6_jynze")
@@ -13,7 +13,6 @@ correct_choice_index = 3
 script = ExtResource("quiz_q_6_jynze")
 question = "Pourquoi devons-nous respirer ?"
 choices = Array[String](["Pour renouveler l’oxygène et évacuer le CO2.", "Pour digérer plus rapidement les aliments.", "Pour se réchauffer.", "Pour renouveler le CO2 et évacuer l’oxygène."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_6_af6cl9"]
 script = ExtResource("quiz_q_6_jynze")
@@ -37,7 +36,6 @@ correct_choice_index = 1
 script = ExtResource("quiz_q_6_jynze")
 question = "Quel terme désigne les conduits où circule le sang ?"
 choices = Array[String](["Les vaisseaux sanguins.", "Les bronches.", "Les poumons.", "Les os."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="q_6_gq5kjv"]
 script = ExtResource("quiz_q_6_jynze")
@@ -66,4 +64,3 @@ correct_choice_index = 1
 [resource]
 script = ExtResource("memo_data")
 questions = Array[ExtResource("quiz_q_6_jynze")]([SubResource("q_6_cyoq0z"), SubResource("q_6_6cldkn"), SubResource("q_6_af6cl9"), SubResource("q_6_8re5no"), SubResource("q_6_hjg4p0"), SubResource("q_6_hmct5k"), SubResource("q_6_gq5kjv"), SubResource("q_6_7bhh98"), SubResource("q_6_vnw3eh"), SubResource("q_6_h7j71j")])
-

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://l0mhno6mnhwx"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_5i2lq"]
+script = ExtResource("1_word")
+word = "HLA"
+hint = "Système de l'Human Leukocyte Antigen, appelé en français CMH."
+grid_position = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_dq3vf"]
+script = ExtResource("1_word")
+word = "FSH"
+hint = "Hormone folliculo-stimulante qui a pour fonction de stimuler les ovaires à produire des ovocytes et les testicules à produire des spermatozoïdes."
+grid_position = Vector2i(0, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_5i2lq"), SubResource("Resource_dq3vf")])

@@ -9,13 +9,11 @@ text = "La dilution consiste à ajouter du solvant pour diminuer la concentratio
 
 [sub_resource type="Resource" id="Resource_6yy5c"]
 script = ExtResource("1_u5d4y")
-text = "Lors d'une dilution"
-hint = "la masse de soluté dissous reste constante."
+text = "Lors d'une dilution, la masse de soluté dissous reste constante."
 
 [sub_resource type="Resource" id="Resource_v3uda"]
 script = ExtResource("1_u5d4y")
-text = "Plus une solution est concentrée"
-hint = "plus sa couleur est intense."
+text = "Plus une solution est concentrée, plus sa couleur est intense."
 
 [sub_resource type="Resource" id="Resource_qp0a8"]
 script = ExtResource("1_u5d4y")

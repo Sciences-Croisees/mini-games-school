@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://4f0puhn62w5g"]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+
+[sub_resource type="Resource" id="Resource_x1ld9"]
+script = ExtResource("1_word")
+word = "METABOLISME"
+hint = "Ensemble des réactions chimiques se déroulant au sein des cellules."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_kz81r"]
+script = ExtResource("1_word")
+word = "GENOME"
+hint = "Ensemble des gènes d'un individu."
+grid_position = Vector2i(0, 10)
+
+[sub_resource type="Resource" id="Resource_xj5gg"]
+script = ExtResource("1_word")
+word = "CODOMINANCE"
+hint = "Se dit lorsque les deux allèles s'expriment conjointement."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_cw")
+clues = Array[ExtResource("1_word")]([SubResource("Resource_x1ld9"), SubResource("Resource_kz81r"), SubResource("Resource_xj5gg")])

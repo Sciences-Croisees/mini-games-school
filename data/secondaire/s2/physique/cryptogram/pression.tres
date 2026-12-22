@@ -13,8 +13,7 @@ text = "L'unité légale de pression est le pascal."
 
 [sub_resource type="Resource" id="Resource_my0hq"]
 script = ExtResource("1_qw2q8")
-text = "Plus la surface de contact est petite"
-hint = "plus la pression est grande."
+text = "Plus la surface de contact est petite, plus la pression est grande."
 
 [sub_resource type="Resource" id="Resource_2ev4o"]
 script = ExtResource("1_qw2q8")
@@ -38,7 +37,7 @@ text = "Les plongeurs subissent une pression croissante sous l'eau."
 
 [sub_resource type="Resource" id="Resource_rqf0k"]
 script = ExtResource("1_qw2q8")
-text = "Une force pressante se calcule en divisant la force par la surface."
+text = "La pression se calcule en divisant la force pressante par la surface."
 
 [sub_resource type="Resource" id="Resource_3qc3m"]
 script = ExtResource("1_qw2q8")

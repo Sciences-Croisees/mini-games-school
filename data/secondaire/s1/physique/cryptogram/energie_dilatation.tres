@@ -17,8 +17,7 @@ text = "La dilatation thermique augmente le volume d'un corps lorsqu'il chauffe.
 
 [sub_resource type="Resource" id="Resource_rud0h"]
 script = ExtResource("1_epmu4")
-text = "La matière existe sous trois états principaux : solide"
-hint = "liquide et gazeux."
+text = "La matière existe sous trois états principaux : solide, liquide et gazeux."
 
 [sub_resource type="Resource" id="Resource_v3dob"]
 script = ExtResource("1_epmu4")

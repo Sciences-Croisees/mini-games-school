@@ -21,8 +21,7 @@ text = "L'unité usuelle de la concentration massique est le gramme par litre."
 
 [sub_resource type="Resource" id="Resource_dxice"]
 script = ExtResource("1_rtt4k")
-text = "Pour calculer la concentration"
-hint = "on divise la masse par le volume."
+text = "Pour calculer la concentration, on divise la masse par le volume."
 
 [sub_resource type="Resource" id="Resource_hx6if"]
 script = ExtResource("1_rtt4k")
@@ -34,13 +33,11 @@ text = "La dilution consiste à ajouter du solvant pour diminuer la concentratio
 
 [sub_resource type="Resource" id="Resource_ray2i"]
 script = ExtResource("1_rtt4k")
-text = "Lors d'une dilution"
-hint = "la masse de soluté dissous reste constante."
+text = "Lors d'une dilution, la masse de soluté dissous reste constante."
 
 [sub_resource type="Resource" id="Resource_hynf1"]
 script = ExtResource("1_rtt4k")
-text = "Plus une solution est concentrée"
-hint = "plus sa couleur est intense."
+text = "Plus une solution est concentrée, plus sa couleur est intense."
 
 [sub_resource type="Resource" id="Resource_1s6do"]
 script = ExtResource("1_rtt4k")
