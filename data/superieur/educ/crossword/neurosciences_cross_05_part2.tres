@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_e8gf6"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_fg4xs"]
+
+[sub_resource type="Resource" id="Resource_tzlox"]
+script = ExtResource("1_e8gf6")
+word = "AMPHETAMINE"
+hint = "Drogue stimulante que l'on retrouve dans le traitement des TDA."
+grid_position = Vector2i(9, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_jb1xp"]
+script = ExtResource("1_e8gf6")
+word = "MATURATION"
+hint = "Terme qui réfère à la réorganisation cérébrale des connexions cérébrales lors de l'adolescence."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_3i87b"]
+script = ExtResource("1_e8gf6")
+word = "CANNABIS"
+hint = "Drogue sédative contenant du THC."
+grid_position = Vector2i(3, 9)
+
+[sub_resource type="Resource" id="Resource_qz13k"]
+script = ExtResource("1_e8gf6")
+word = "CRANIENS"
+hint = "Se dit des 24 nerfs qui se trouvent dans le cerveau."
+grid_position = Vector2i(4, 11)
+
+[sub_resource type="Resource" id="Resource_gf9p9"]
+script = ExtResource("1_e8gf6")
+word = "CENTRAL"
+hint = "Système nerveux comprenant l'encéphale et la moelle épinière."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_xdttc"]
+script = ExtResource("1_e8gf6")
+word = "GOLGI"
+hint = "Scientifique qui propose la théorie réticulaire."
+grid_position = Vector2i(1, 7)
+
+[sub_resource type="Resource" id="Resource_807tt"]
+script = ExtResource("1_e8gf6")
+word = "NOYAU"
+hint = "Centre métabolique du neurone."
+grid_position = Vector2i(2, 5)
+
+[resource]
+script = ExtResource("2_fg4xs")
+clues = Array[ExtResource("1_e8gf6")]([SubResource("Resource_tzlox"), SubResource("Resource_jb1xp"), SubResource("Resource_3i87b"), SubResource("Resource_qz13k"), SubResource("Resource_gf9p9"), SubResource("Resource_xdttc"), SubResource("Resource_807tt")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 5"

@@ -3,41 +3,39 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_hx1x2"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_6h54e"]
 
-[sub_resource type="Resource" id="Resource_acmnm"]
+[sub_resource type="Resource" id="Resource_x9e1f"]
 script = ExtResource("1_hx1x2")
 word = "SPECTATEUR"
 hint = "Se dit d'un ion qui n'est pas impliqué dans la réaction de précipitation."
+grid_position = Vector2i(6, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_5cx4k"]
+[sub_resource type="Resource" id="Resource_53lrq"]
 script = ExtResource("1_hx1x2")
 word = "AQUEUSE"
 hint = "Se dit d'une solution contenant de l'eau."
-grid_position = Vector2i(0, 5)
+grid_position = Vector2i(4, 8)
 
-[sub_resource type="Resource" id="Resource_pgtcs"]
+[sub_resource type="Resource" id="Resource_9dr04"]
 script = ExtResource("1_hx1x2")
 word = "ACTEUR"
 hint = "Se dit d'un ion impliqué dans la réaction de précipitation."
-grid_position = Vector2i(4, 1)
-is_horizontal = false
+grid_position = Vector2i(5, 3)
 
-[sub_resource type="Resource" id="Resource_mb3bo"]
+[sub_resource type="Resource" id="Resource_0pf5p"]
 script = ExtResource("1_hx1x2")
 word = "CONDUCTIBILITE"
 hint = "Propriété qu'ont les corps de transmettre la chaleur, l'électricité, autre terme que la conductivité."
-grid_position = Vector2i(2, 1)
-is_horizontal = false
+grid_position = Vector2i(0, 6)
 
-[sub_resource type="Resource" id="Resource_cw3vg"]
+[sub_resource type="Resource" id="Resource_zlff5"]
 script = ExtResource("1_hx1x2")
 word = "PRECIPITATION"
 hint = "Réaction chimique durant laquelle un produit très peu soluble est formé."
-grid_position = Vector2i(6, 3)
-is_horizontal = false
+grid_position = Vector2i(1, 1)
 
 [resource]
 script = ExtResource("2_6h54e")
-clues = Array[ExtResource("1_hx1x2")]([SubResource("Resource_acmnm"), SubResource("Resource_5cx4k"), SubResource("Resource_pgtcs"), SubResource("Resource_mb3bo"), SubResource("Resource_cw3vg")])
+clues = Array[ExtResource("1_hx1x2")]([SubResource("Resource_x9e1f"), SubResource("Resource_53lrq"), SubResource("Resource_9dr04"), SubResource("Resource_0pf5p"), SubResource("Resource_zlff5")])
 school_year = "S4"
 title = "Les espèces chimiques"

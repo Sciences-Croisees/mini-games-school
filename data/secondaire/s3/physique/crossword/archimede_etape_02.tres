@@ -3,41 +3,41 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_js4n1"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_duben"]
 
-[sub_resource type="Resource" id="Resource_nvffj"]
+[sub_resource type="Resource" id="Resource_wo4hp"]
 script = ExtResource("1_js4n1")
 word = "PRINCIPE"
 hint = "Loi physique apparente, qu'aucune expérience n'a invalidée jusqu'à ce jour."
-grid_position = Vector2i(3, 2)
+grid_position = Vector2i(9, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_8ijij"]
+[sub_resource type="Resource" id="Resource_2zvze"]
 script = ExtResource("1_js4n1")
 word = "FLUIDE"
 hint = "Substance déformable lorsqu'elle est soumise à une force, capable de prendre la forme du contenant dans lequel elle se trouve."
-grid_position = Vector2i(0, 4)
+grid_position = Vector2i(3, 5)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_45axl"]
+[sub_resource type="Resource" id="Resource_f3l6e"]
 script = ExtResource("1_js4n1")
 word = "RESULTANTE"
 hint = "Ensemble des forces appliquées sur l'objet."
-grid_position = Vector2i(1, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 7)
 
-[sub_resource type="Resource" id="Resource_xyq4l"]
+[sub_resource type="Resource" id="Resource_isnig"]
 script = ExtResource("1_js4n1")
 word = "VOLUME"
 hint = "Espace occupé par un objet, dont l'unité est le mètre cube."
-grid_position = Vector2i(0, 12)
+grid_position = Vector2i(1, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_v5uhq"]
+[sub_resource type="Resource" id="Resource_iyj6t"]
 script = ExtResource("1_js4n1")
 word = "EQUILIBRE"
 hint = "Situation où les forces agissant sur un objet se compensent parfaitement, résultant en une absence de mouvement."
-grid_position = Vector2i(5, 4)
-is_horizontal = false
+grid_position = Vector2i(3, 10)
 
 [resource]
 script = ExtResource("2_duben")
-clues = Array[ExtResource("1_js4n1")]([SubResource("Resource_nvffj"), SubResource("Resource_8ijij"), SubResource("Resource_45axl"), SubResource("Resource_xyq4l"), SubResource("Resource_v5uhq")])
+clues = Array[ExtResource("1_js4n1")]([SubResource("Resource_wo4hp"), SubResource("Resource_2zvze"), SubResource("Resource_f3l6e"), SubResource("Resource_isnig"), SubResource("Resource_iyj6t")])
 school_year = "S3"
 title = "La poussée d'Archimède"

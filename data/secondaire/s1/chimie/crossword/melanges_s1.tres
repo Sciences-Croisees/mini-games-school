@@ -3,79 +3,59 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_76uo7"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_j5trp"]
 
-[sub_resource type="Resource" id="Resource_5f5ag"]
-script = ExtResource("1_76uo7")
-word = "FE"
-hint = "Symbole chimique du fer."
-grid_position = Vector2i(8, 11)
-
-[sub_resource type="Resource" id="Resource_f5bly"]
-script = ExtResource("1_76uo7")
-word = "MOLECULE"
-hint = "Ensemble d'atomes, structure de base de la matière comme l'eau."
-grid_position = Vector2i(2, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_bh7ng"]
-script = ExtResource("1_76uo7")
-word = "SOLUTION"
-hint = "Résultat obtenu lorsqu'un solvant décompose un soluté."
-grid_position = Vector2i(4, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_g3i7e"]
-script = ExtResource("1_76uo7")
-word = "SOLUTE"
-hint = "Se dit de la substance qui est dissoute par un solvant."
-grid_position = Vector2i(8, 9)
-
-[sub_resource type="Resource" id="Resource_vsups"]
-script = ExtResource("1_76uo7")
-word = "SOLVANT"
-hint = "Se dit d'une substance qui permet de dissoudre, comme l'eau."
-grid_position = Vector2i(6, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_wonnt"]
+[sub_resource type="Resource" id="Resource_gelg8"]
 script = ExtResource("1_76uo7")
 word = "AIMANTATION"
 hint = "Procédé par lequel un métal est séparé d’un autre constituant par attirance magnétique."
-grid_position = Vector2i(0, 7)
+grid_position = Vector2i(2, 8)
 
-[sub_resource type="Resource" id="Resource_00lcd"]
+[sub_resource type="Resource" id="Resource_8y3me"]
+script = ExtResource("1_76uo7")
+word = "MOLECULE"
+hint = "Ensemble d'atomes, structure de base de la matière comme l'eau."
+grid_position = Vector2i(5, 0)
+
+[sub_resource type="Resource" id="Resource_qnz93"]
 script = ExtResource("1_76uo7")
 word = "HOMOGENE"
 hint = "Mélange dont on ne peut pas distinguer les constituants à l’œil nu après agitation."
-grid_position = Vector2i(9, 6)
-is_horizontal = false
+grid_position = Vector2i(5, 2)
 
-[sub_resource type="Resource" id="Resource_lssqe"]
+[sub_resource type="Resource" id="Resource_akzh7"]
+script = ExtResource("1_76uo7")
+word = "SOLUTION"
+hint = "Résultat obtenu lorsqu'un solvant décompose un soluté."
+grid_position = Vector2i(0, 6)
+
+[sub_resource type="Resource" id="Resource_etbke"]
 script = ExtResource("1_76uo7")
 word = "TAMISAGE"
 hint = "Opération qui consiste à faire passer un élément sur un tamis pour en extraire les plus fines particules."
-grid_position = Vector2i(0, 6)
+grid_position = Vector2i(5, 4)
+
+[sub_resource type="Resource" id="Resource_rh9gl"]
+script = ExtResource("1_76uo7")
+word = "SOLVANT"
+hint = "Se dit d'une substance qui permet de dissoudre, comme l'eau."
+grid_position = Vector2i(2, 4)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_syb6q"]
-script = ExtResource("1_76uo7")
-word = "CORPS"
-hint = "Elément constitué d'une seule espèce chimique."
-grid_position = Vector2i(2, 11)
-
-[sub_resource type="Resource" id="Resource_hb6qw"]
-script = ExtResource("1_76uo7")
-word = "OXYGENE"
-hint = "Composé chimique noté O."
-grid_position = Vector2i(4, 1)
-
-[sub_resource type="Resource" id="Resource_odu6m"]
+[sub_resource type="Resource" id="Resource_q5em4"]
 script = ExtResource("1_76uo7")
 word = "ELEMENT"
 hint = "Substance chimique du tableau périodique de Mendeleïev."
-grid_position = Vector2i(2, 14)
+grid_position = Vector2i(12, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ojsnh"]
+script = ExtResource("1_76uo7")
+word = "SOLUTE"
+hint = "Se dit de la substance qui est dissoute par un solvant."
+grid_position = Vector2i(9, 4)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_j5trp")
-clues = Array[ExtResource("1_76uo7")]([SubResource("Resource_5f5ag"), SubResource("Resource_f5bly"), SubResource("Resource_bh7ng"), SubResource("Resource_g3i7e"), SubResource("Resource_vsups"), SubResource("Resource_wonnt"), SubResource("Resource_00lcd"), SubResource("Resource_lssqe"), SubResource("Resource_syb6q"), SubResource("Resource_hb6qw"), SubResource("Resource_odu6m")])
+clues = Array[ExtResource("1_76uo7")]([SubResource("Resource_gelg8"), SubResource("Resource_8y3me"), SubResource("Resource_qnz93"), SubResource("Resource_akzh7"), SubResource("Resource_etbke"), SubResource("Resource_rh9gl"), SubResource("Resource_q5em4"), SubResource("Resource_ojsnh")])
 school_year = "S1"
 title = "Les mélanges"

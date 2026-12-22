@@ -3,80 +3,61 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_lwgd2"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_qc8ib"]
 
-[sub_resource type="Resource" id="Resource_ydsdd"]
-script = ExtResource("1_lwgd2")
-word = "COLON"
-hint = "Lieu où se déroule la fabrication de la matière fécale."
-grid_position = Vector2i(3, 11)
-
-[sub_resource type="Resource" id="Resource_wxbkl"]
-script = ExtResource("1_lwgd2")
-word = "ESTOMAC"
-hint = "Organe de stockage du bol alimentaire."
-grid_position = Vector2i(7, 16)
-
-[sub_resource type="Resource" id="Resource_u7pxr"]
-script = ExtResource("1_lwgd2")
-word = "FERMENTATION"
-hint = "Processus de transformation d'énergie sans oxygène réalisé par des bactéries et des levures."
-grid_position = Vector2i(9, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_qfel2"]
-script = ExtResource("1_lwgd2")
-word = "DIOXYGENE"
-hint = "Gaz indispensable à toute forme de vie animale."
-grid_position = Vector2i(18, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_sdceb"]
-script = ExtResource("1_lwgd2")
-word = "LACTIQUE"
-hint = "Type de fermentation permettant de produire des yaourts, des saucissons ou encore de la choucroute."
-grid_position = Vector2i(5, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_cdkhr"]
-script = ExtResource("1_lwgd2")
-word = "BACTERIE"
-hint = "Etre vivant faisant partie du monde des procaryotes."
-grid_position = Vector2i(0, 14)
-
-[sub_resource type="Resource" id="Resource_huvqp"]
-script = ExtResource("1_lwgd2")
-word = "CHYME"
-hint = "Bouillie formée par la masse alimentaire au moment où elle passe dans l'intestin."
-grid_position = Vector2i(11, 1)
-
-[sub_resource type="Resource" id="Resource_6bfpe"]
+[sub_resource type="Resource" id="Resource_jy71c"]
 script = ExtResource("1_lwgd2")
 word = "ULTRASTRUCTURE"
 hint = "Structure de cellules ou de tissus observés au microscope électronique."
-grid_position = Vector2i(5, 7)
-
-[sub_resource type="Resource" id="Resource_hoboq"]
-script = ExtResource("1_lwgd2")
-word = "MASTICATION"
-hint = "Etape de la digestion qui se déroule dans la bouche avec la salivation."
-grid_position = Vector2i(11, 4)
+grid_position = Vector2i(6, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_npxvv"]
-script = ExtResource("1_lwgd2")
-word = "RESPIRATION"
-hint = "Mécanisme cellulaire réalisé au sein de la mitochondrie et permettant la fabrication d'ATP."
-grid_position = Vector2i(15, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_vnh8s"]
+[sub_resource type="Resource" id="Resource_rd1nz"]
 script = ExtResource("1_lwgd2")
 word = "PHOTOSYNTHESE"
 hint = "Processus de transformation de l'énergie lumineuse en glucides au sein du chloroplaste."
-grid_position = Vector2i(7, 4)
+grid_position = Vector2i(8, 1)
 is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_3wbmu"]
+script = ExtResource("1_lwgd2")
+word = "RESPIRATION"
+hint = "Mécanisme cellulaire réalisé au sein de la mitochondrie et permettant la fabrication d'ATP."
+grid_position = Vector2i(10, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_xw56f"]
+script = ExtResource("1_lwgd2")
+word = "FERMENTATION"
+hint = "Processus de transformation d'énergie sans oxygène réalisé par des bactéries et des levures."
+grid_position = Vector2i(12, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_1bd44"]
+script = ExtResource("1_lwgd2")
+word = "MASTICATION"
+hint = "Etape de la digestion qui se déroule dans la bouche avec la salivation."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_fwhvv"]
+script = ExtResource("1_lwgd2")
+word = "DIOXYGENE"
+hint = "Gaz indispensable à toute forme de vie animale."
+grid_position = Vector2i(0, 13)
+
+[sub_resource type="Resource" id="Resource_swbbw"]
+script = ExtResource("1_lwgd2")
+word = "BACTERIE"
+hint = "Etre vivant faisant partie du monde des procaryotes."
+grid_position = Vector2i(5, 4)
+
+[sub_resource type="Resource" id="Resource_uxqrz"]
+script = ExtResource("1_lwgd2")
+word = "ESTOMAC"
+hint = "Organe de stockage du bol alimentaire."
+grid_position = Vector2i(0, 9)
 
 [resource]
 script = ExtResource("2_qc8ib")
-clues = Array[ExtResource("1_lwgd2")]([SubResource("Resource_ydsdd"), SubResource("Resource_wxbkl"), SubResource("Resource_u7pxr"), SubResource("Resource_qfel2"), SubResource("Resource_sdceb"), SubResource("Resource_cdkhr"), SubResource("Resource_huvqp"), SubResource("Resource_6bfpe"), SubResource("Resource_hoboq"), SubResource("Resource_npxvv"), SubResource("Resource_vnh8s")])
+clues = Array[ExtResource("1_lwgd2")]([SubResource("Resource_jy71c"), SubResource("Resource_rd1nz"), SubResource("Resource_3wbmu"), SubResource("Resource_xw56f"), SubResource("Resource_1bd44"), SubResource("Resource_fwhvv"), SubResource("Resource_swbbw"), SubResource("Resource_uxqrz")])
 school_year = "S3"
 title = "La nutrition humaine"

@@ -3,53 +3,54 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_mhi6y"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_u3hnp"]
 
-[sub_resource type="Resource" id="Resource_wdjg8"]
+[sub_resource type="Resource" id="Resource_y19ww"]
 script = ExtResource("1_mhi6y")
 word = "MN"
 hint = "Symbole chimique du manganèse."
-grid_position = Vector2i(0, 8)
+grid_position = Vector2i(10, 6)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_s35ph"]
+[sub_resource type="Resource" id="Resource_3owq0"]
 script = ExtResource("1_mhi6y")
 word = "DECANTATION"
 hint = "Technique de séparation basée sur la gravité pour que les substances plus lourdes coulent."
-grid_position = Vector2i(1, 4)
-is_horizontal = false
+grid_position = Vector2i(0, 7)
 
-[sub_resource type="Resource" id="Resource_qfytk"]
+[sub_resource type="Resource" id="Resource_g7403"]
 script = ExtResource("1_mhi6y")
 word = "HETEROGENE"
 hint = "Mélange où l'on peut distinguer les constituants à l’œil nu après agitation."
-grid_position = Vector2i(6, 4)
+grid_position = Vector2i(1, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_rhfgu"]
+[sub_resource type="Resource" id="Resource_bk83w"]
 script = ExtResource("1_mhi6y")
 word = "FILTRATION"
 hint = "Opération consistant à passer un liquide à travers une membrane pour le débarrasser de ses particules solides."
-grid_position = Vector2i(3, 0)
+grid_position = Vector2i(8, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_k6unc"]
+[sub_resource type="Resource" id="Resource_m4b89"]
 script = ExtResource("1_mhi6y")
 word = "SEL"
 hint = "Composé chimique constitué de cations et d'anions formant un ensemble électriquement neutre."
-grid_position = Vector2i(1, 2)
+grid_position = Vector2i(2, 10)
 
-[sub_resource type="Resource" id="Resource_l3r08"]
+[sub_resource type="Resource" id="Resource_mwa18"]
 script = ExtResource("1_mhi6y")
 word = "NI"
 hint = "Symbole chimique du nickel."
-grid_position = Vector2i(3, 9)
+grid_position = Vector2i(8, 9)
 
-[sub_resource type="Resource" id="Resource_2laxc"]
+[sub_resource type="Resource" id="Resource_fmjvk"]
 script = ExtResource("1_mhi6y")
 word = "MELANGE"
 hint = "Elément constitué de plusieurs espèces chimiques."
-grid_position = Vector2i(0, 5)
+grid_position = Vector2i(3, 4)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_u3hnp")
-clues = Array[ExtResource("1_mhi6y")]([SubResource("Resource_wdjg8"), SubResource("Resource_s35ph"), SubResource("Resource_qfytk"), SubResource("Resource_rhfgu"), SubResource("Resource_k6unc"), SubResource("Resource_l3r08"), SubResource("Resource_2laxc")])
+clues = Array[ExtResource("1_mhi6y")]([SubResource("Resource_y19ww"), SubResource("Resource_3owq0"), SubResource("Resource_g7403"), SubResource("Resource_bk83w"), SubResource("Resource_m4b89"), SubResource("Resource_mwa18"), SubResource("Resource_fmjvk")])
 school_year = "S1"
 title = "Les mélanges"

@@ -3,40 +3,47 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_pxo6l"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_sdrbs"]
 
-[sub_resource type="Resource" id="Resource_kcsbb"]
+[sub_resource type="Resource" id="Resource_fx4e4"]
 script = ExtResource("1_pxo6l")
 word = "VACUOLE"
 hint = "Grande vésicule remplie d'eau présente chez les végétaux et les champignons."
 grid_position = Vector2i(4, 4)
 
-[sub_resource type="Resource" id="Resource_e0dnb"]
+[sub_resource type="Resource" id="Resource_bb96i"]
 script = ExtResource("1_pxo6l")
 word = "MINERALE"
 hint = "Type de sève contenant de l'eau et des éléments minéraux prélevés dans le sol."
 grid_position = Vector2i(1, 0)
 
-[sub_resource type="Resource" id="Resource_lcosg"]
+[sub_resource type="Resource" id="Resource_htwm5"]
 script = ExtResource("1_pxo6l")
 word = "DIFFUSION"
 hint = "Mode de transport par lequel les molécules se déplacent d'une région à une autre."
 grid_position = Vector2i(0, 2)
 
-[sub_resource type="Resource" id="Resource_q8rv2"]
+[sub_resource type="Resource" id="Resource_ozlcp"]
 script = ExtResource("1_pxo6l")
 word = "BRUTE"
 hint = "Type de sève qui transporte l'eau et les sels minéraux des racines vers les feuilles."
 grid_position = Vector2i(10, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_hf45d"]
+[sub_resource type="Resource" id="Resource_p06bg"]
 script = ExtResource("1_pxo6l")
 word = "RESEAU"
 hint = "Ensemble de chaines alimentaires dans un environnement."
 grid_position = Vector2i(5, 0)
 is_horizontal = false
 
+[sub_resource type="Resource" id="Resource_3hx4i"]
+script = ExtResource("1_pxo6l")
+word = "FLUX"
+hint = "Transfert de matière et/ou d'énergie d'un chainon à l'autre."
+grid_position = Vector2i(2, 2)
+is_horizontal = false
+
 [resource]
 script = ExtResource("2_sdrbs")
-clues = Array[ExtResource("1_pxo6l")]([SubResource("Resource_kcsbb"), SubResource("Resource_e0dnb"), SubResource("Resource_lcosg"), SubResource("Resource_q8rv2"), SubResource("Resource_hf45d")])
+clues = Array[ExtResource("1_pxo6l")]([SubResource("Resource_fx4e4"), SubResource("Resource_bb96i"), SubResource("Resource_htwm5"), SubResource("Resource_ozlcp"), SubResource("Resource_p06bg"), SubResource("Resource_3hx4i")])
 school_year = "S3"
 title = "La nutrition des plantes"

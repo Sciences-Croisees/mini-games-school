@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_r0suy"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_1k2oe"]
+
+[sub_resource type="Resource" id="Resource_7w242"]
+script = ExtResource("1_r0suy")
+word = "POUMONS"
+hint = "Organes respiratoires des mammifères."
+
+[sub_resource type="Resource" id="Resource_5jv1l"]
+script = ExtResource("1_r0suy")
+word = "SANG"
+hint = "Liquide transportant l'oxygène et les nutriments."
+grid_position = Vector2i(6, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ud82t"]
+script = ExtResource("1_r0suy")
+word = "MUE"
+hint = "Processus de changement de peau ou de carapace chez certains animaux."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_mn2vs"]
+script = ExtResource("1_r0suy")
+word = "OS"
+hint = "Tissu rigide composant le squelette interne des vertébrés."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_1k2oe")
+clues = Array[ExtResource("1_r0suy")]([SubResource("Resource_7w242"), SubResource("Resource_5jv1l"), SubResource("Resource_ud82t"), SubResource("Resource_mn2vs")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 6"

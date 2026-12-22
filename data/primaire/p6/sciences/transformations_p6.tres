@@ -3,74 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_s84bk"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_mooet"]
 
-[sub_resource type="Resource" id="Resource_25eh3"]
-script = ExtResource("1_s84bk")
-word = "COMBUSTION"
-hint = "Réaction produisant de la chaleur obtenue avec le mélange d'un combustible (gaz) et d'un comburant (dioxygène)."
-grid_position = Vector2i(8, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_lpsfq"]
-script = ExtResource("1_s84bk")
-word = "CHALEUR"
-hint = "Transfert d'énergie thermique d'une corps chaud à un corps froid."
-grid_position = Vector2i(0, 7)
-
-[sub_resource type="Resource" id="Resource_6qg5f"]
-script = ExtResource("1_s84bk")
-word = "MATIERE"
-hint = "Tout ce qui compose les corps qui nous entourent, tout ce qui a une masse et un volume."
-grid_position = Vector2i(1, 13)
-
-[sub_resource type="Resource" id="Resource_lh3aq"]
-script = ExtResource("1_s84bk")
-word = "COMBUSTIBLE"
-hint = "Se dit d'une matière susceptible de brûler, comme le charbon ou l'essence."
-grid_position = Vector2i(5, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_hp515"]
-script = ExtResource("1_s84bk")
-word = "COMBURANT"
-hint = "Substance chimique qui permet la combustion d'un combustible, comme l'oxygène."
-grid_position = Vector2i(11, 8)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ugsgu"]
+[sub_resource type="Resource" id="Resource_k4oen"]
 script = ExtResource("1_s84bk")
 word = "TRANSFORMATION"
 hint = "Opération par laquelle il y a du changement."
-grid_position = Vector2i(5, 9)
+grid_position = Vector2i(9, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_djjhj"]
+[sub_resource type="Resource" id="Resource_krfjr"]
 script = ExtResource("1_s84bk")
-word = "FORCE"
-hint = "Toute cause capable de modifier l'état de mouvement d'un corps ou de la déformer."
-grid_position = Vector2i(2, 3)
+word = "COMBUSTIBLE"
+hint = "Se dit d'une matière susceptible de brûler, comme le charbon ou l'essence."
+grid_position = Vector2i(2, 11)
 
-[sub_resource type="Resource" id="Resource_75gxd"]
+[sub_resource type="Resource" id="Resource_m8iit"]
+script = ExtResource("1_s84bk")
+word = "COMBUSTION"
+hint = "Réaction produisant de la chaleur obtenue avec le mélange d'un combustible (gaz) et d'un comburant (dioxygène)."
+grid_position = Vector2i(0, 3)
+
+[sub_resource type="Resource" id="Resource_vzupf"]
+script = ExtResource("1_s84bk")
+word = "COMBURANT"
+hint = "Substance chimique qui permet la combustion d'un combustible, comme l'oxygène."
+grid_position = Vector2i(2, 13)
+
+[sub_resource type="Resource" id="Resource_chw9p"]
 script = ExtResource("1_s84bk")
 word = "PHYSIQUE"
 hint = "Se dit d'une transformation au cours de laquelle la matière n'est pas modifiée, comme l'eau en glace."
-grid_position = Vector2i(16, 5)
+grid_position = Vector2i(5, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_23e0t"]
+[sub_resource type="Resource" id="Resource_npus1"]
 script = ExtResource("1_s84bk")
-word = "CHIMIQUE"
-hint = "Se dit d'une transformation au cours de laquelle la matière est modifiée, comme l'eau en vin."
-grid_position = Vector2i(13, 6)
+word = "CHALEUR"
+hint = "Transfert d'énergie thermique d'une corps chaud à un corps froid."
+grid_position = Vector2i(0, 5)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_5arby"]
+[sub_resource type="Resource" id="Resource_12dtu"]
+script = ExtResource("1_s84bk")
+word = "MATIERE"
+hint = "Tout ce qui compose les corps qui nous entourent, tout ce qui a une masse et un volume."
+grid_position = Vector2i(2, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_81gk1"]
 script = ExtResource("1_s84bk")
 word = "ENERGIE"
 hint = "Capacité à modifier un état, comme la température, l'état physique ou encore le mouvement."
-grid_position = Vector2i(18, 8)
-is_horizontal = false
+grid_position = Vector2i(0, 9)
 
 [resource]
 script = ExtResource("2_mooet")
-clues = Array[ExtResource("1_s84bk")]([SubResource("Resource_25eh3"), SubResource("Resource_lpsfq"), SubResource("Resource_6qg5f"), SubResource("Resource_lh3aq"), SubResource("Resource_hp515"), SubResource("Resource_ugsgu"), SubResource("Resource_djjhj"), SubResource("Resource_75gxd"), SubResource("Resource_23e0t"), SubResource("Resource_5arby")])
+clues = Array[ExtResource("1_s84bk")]([SubResource("Resource_k4oen"), SubResource("Resource_krfjr"), SubResource("Resource_m8iit"), SubResource("Resource_vzupf"), SubResource("Resource_chw9p"), SubResource("Resource_npus1"), SubResource("Resource_12dtu"), SubResource("Resource_81gk1")])
 school_year = "P6"
 title = "Les transformations de la matière"

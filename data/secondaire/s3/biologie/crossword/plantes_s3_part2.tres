@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_f1gaw"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_t2q5p"]
+
+[sub_resource type="Resource" id="Resource_jrfik"]
+script = ExtResource("1_f1gaw")
+word = "MICROSCOPE"
+hint = "Instrument d'optique qui permet de voir des objets invisibles à l'œil nu par agrandissement grâce à un système de lentilles."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_q53yw"]
+script = ExtResource("1_f1gaw")
+word = "SCHEMA"
+hint = "Figure donnant une représentation simplifiée et fonctionnelle."
+grid_position = Vector2i(5, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_kxjv2"]
+script = ExtResource("1_f1gaw")
+word = "OSMOSE"
+hint = "Passage de molécules de solvants à travers une membrane semi-perméable, depuis le milieu le moins concentré en solutés vers celui le plus concentré."
+grid_position = Vector2i(0, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_yha37"]
+script = ExtResource("1_f1gaw")
+word = "BRUTE"
+hint = "Type de sève qui transporte l'eau et les sels minéraux des racines vers les feuilles."
+grid_position = Vector2i(9, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_t2q5p")
+clues = Array[ExtResource("1_f1gaw")]([SubResource("Resource_jrfik"), SubResource("Resource_q53yw"), SubResource("Resource_kxjv2"), SubResource("Resource_yha37")])
+school_year = "S3"
+title = "La nutrition des plantes"

@@ -3,87 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_skdjg"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_22k66"]
 
-[sub_resource type="Resource" id="Resource_cf3gw"]
-script = ExtResource("1_skdjg")
-word = "ENERGIE"
-hint = "Capacité à modifier un état ou à produire un travail entraînant un mouvement."
-grid_position = Vector2i(0, 7)
-
-[sub_resource type="Resource" id="Resource_uq8nm"]
-script = ExtResource("1_skdjg")
-word = "CENTRALE"
-hint = "Site industriel destiné à la production d'électricité."
-grid_position = Vector2i(2, 6)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_bc42w"]
-script = ExtResource("1_skdjg")
-word = "VENT"
-hint = "Source d'énergie naturelle et renouvelable provenant du mouvement de l'air."
-grid_position = Vector2i(13, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_fsy3y"]
+[sub_resource type="Resource" id="Resource_ps50y"]
 script = ExtResource("1_skdjg")
 word = "TRANSFORMATION"
 hint = "Opération par laquelle il y a du changement physique ou chimique."
-grid_position = Vector2i(13, 6)
+grid_position = Vector2i(0, 7)
 
-[sub_resource type="Resource" id="Resource_7goop"]
+[sub_resource type="Resource" id="Resource_28et9"]
 script = ExtResource("1_skdjg")
-word = "CHIMIQUE"
-hint = "Forme d'énergie provenant des produits formés par les réactifs."
-grid_position = Vector2i(7, 8)
+word = "VENT"
+hint = "Source d'énergie naturelle et renouvelable provenant du mouvement de l'air."
+grid_position = Vector2i(6, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_32ja1"]
+[sub_resource type="Resource" id="Resource_ywvs2"]
 script = ExtResource("1_skdjg")
 word = "NUCLEAIRE"
 hint = "Forme d’énergie libérée par le noyau, le cœur des atomes, composé de protons et de neutrons."
-grid_position = Vector2i(5, 4)
-
-[sub_resource type="Resource" id="Resource_ugr7a"]
-script = ExtResource("1_skdjg")
-word = "GEOTHERMIE"
-hint = "Source d'énergie provenant du sol, chaleur provenant de la terre."
-grid_position = Vector2i(4, 7)
+grid_position = Vector2i(2, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_j0nsv"]
+[sub_resource type="Resource" id="Resource_w5dus"]
 script = ExtResource("1_skdjg")
 word = "URANIUM"
 hint = "Elément chimique de numéro atomique 92, de symbole U."
-grid_position = Vector2i(10, 2)
+grid_position = Vector2i(8, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_5uhqm"]
-script = ExtResource("1_skdjg")
-word = "BIOMASSE"
-hint = "Energie qui correspond à la masse biologique de la matière."
-grid_position = Vector2i(5, 0)
-
-[sub_resource type="Resource" id="Resource_3ns5y"]
-script = ExtResource("1_skdjg")
-word = "FORCE"
-hint = "Action qui se réalise suite à l'interaction entre deux objets, produit de la masse et de l'accélération."
-grid_position = Vector2i(0, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_a3ijx"]
+[sub_resource type="Resource" id="Resource_krvbd"]
 script = ExtResource("1_skdjg")
 word = "SOUFRE"
 hint = "Elément chimique dont le symbole est S."
-grid_position = Vector2i(6, 2)
+grid_position = Vector2i(12, 6)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_od30o"]
+[sub_resource type="Resource" id="Resource_1aqi2"]
 script = ExtResource("1_skdjg")
-word = "METAL"
-hint = "Cas du fer, du cuivre, de l'aluminium ou encore de l'or."
-grid_position = Vector2i(8, 0)
-is_horizontal = false
+word = "ENERGIE"
+hint = "Capacité à modifier un état ou à produire un travail entraînant un mouvement."
+grid_position = Vector2i(2, 10)
+
+[sub_resource type="Resource" id="Resource_q3wl6"]
+script = ExtResource("1_skdjg")
+word = "CENTRALE"
+hint = "Site industriel destiné à la production d'électricité."
+grid_position = Vector2i(4, 2)
+
+[sub_resource type="Resource" id="Resource_oe6t1"]
+script = ExtResource("1_skdjg")
+word = "CHIMIQUE"
+hint = "Forme d'énergie provenant des produits formés par les réactifs."
+grid_position = Vector2i(4, 5)
 
 [resource]
 script = ExtResource("2_22k66")
-clues = Array[ExtResource("1_skdjg")]([SubResource("Resource_cf3gw"), SubResource("Resource_uq8nm"), SubResource("Resource_bc42w"), SubResource("Resource_fsy3y"), SubResource("Resource_7goop"), SubResource("Resource_32ja1"), SubResource("Resource_ugr7a"), SubResource("Resource_j0nsv"), SubResource("Resource_5uhqm"), SubResource("Resource_3ns5y"), SubResource("Resource_a3ijx"), SubResource("Resource_od30o")])
+clues = Array[ExtResource("1_skdjg")]([SubResource("Resource_ps50y"), SubResource("Resource_28et9"), SubResource("Resource_ywvs2"), SubResource("Resource_w5dus"), SubResource("Resource_krvbd"), SubResource("Resource_1aqi2"), SubResource("Resource_q3wl6"), SubResource("Resource_oe6t1")])
 school_year = "S1"
 title = "Ressources et énergie"

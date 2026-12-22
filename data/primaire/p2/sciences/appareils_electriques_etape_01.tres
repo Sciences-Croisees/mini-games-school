@@ -3,34 +3,34 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_kx4cf"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_qjpfv"]
 
-[sub_resource type="Resource" id="Resource_q1cgg"]
+[sub_resource type="Resource" id="Resource_z8wp8"]
 script = ExtResource("1_kx4cf")
 word = "CABLES"
 hint = "Fils électriques qui permet au courant de passer."
-grid_position = Vector2i(0, 4)
+grid_position = Vector2i(3, 4)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_olf2o"]
+[sub_resource type="Resource" id="Resource_vd60e"]
 script = ExtResource("1_kx4cf")
 word = "IMAGES"
 hint = "Éléments visuels qui permettent de réaliser une vidéo lorsqu'on en accélère la lecture"
-grid_position = Vector2i(0, 11)
+grid_position = Vector2i(10, 4)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_tsrrw"]
+[sub_resource type="Resource" id="Resource_czwfg"]
 script = ExtResource("1_kx4cf")
 word = "PROTECTION"
 hint = "Mesure de sécurité concernant l'électricité réalisée dans les maisons."
-grid_position = Vector2i(4, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_xrxpl"]
+[sub_resource type="Resource" id="Resource_xg89b"]
 script = ExtResource("1_kx4cf")
 word = "ELECTROCUTION"
 hint = "Action de causer une secousse mortelle par le passage d'un courant électrique."
-grid_position = Vector2i(0, 1)
-is_horizontal = false
+grid_position = Vector2i(0, 4)
 
 [resource]
 script = ExtResource("2_qjpfv")
-clues = Array[ExtResource("1_kx4cf")]([SubResource("Resource_q1cgg"), SubResource("Resource_olf2o"), SubResource("Resource_tsrrw"), SubResource("Resource_xrxpl")])
+clues = Array[ExtResource("1_kx4cf")]([SubResource("Resource_z8wp8"), SubResource("Resource_vd60e"), SubResource("Resource_czwfg"), SubResource("Resource_xg89b")])
 school_year = "P2"
 title = "Les appareils électriques"

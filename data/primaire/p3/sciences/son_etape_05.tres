@@ -1,55 +1,55 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://cppxtmr327d4q"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_r8sex"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_2x8lt"]
 
-[sub_resource type="Resource" id="Resource_8oc08"]
-script = ExtResource("1_word")
+[sub_resource type="Resource" id="Resource_s0ci2"]
+script = ExtResource("1_r8sex")
 word = "ABSORPTION"
 hint = "Action de capter des longueurs d'ondes spécifiques du Soleil."
-grid_position = Vector2i(2, 1)
+grid_position = Vector2i(2, 9)
 
-[sub_resource type="Resource" id="Resource_w64hy"]
-script = ExtResource("1_word")
+[sub_resource type="Resource" id="Resource_06egh"]
+script = ExtResource("1_r8sex")
 word = "PROPAGATION"
 hint = "Fait de s'étendre, d'être diffusé, comme une onde qui se....dans l'eau."
-grid_position = Vector2i(1, 4)
+grid_position = Vector2i(10, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_fk2cm"]
-script = ExtResource("1_word")
+[sub_resource type="Resource" id="Resource_3sxnr"]
+script = ExtResource("1_r8sex")
 word = "NASAL"
 hint = "Qui est relatif au nez ou lui appartient."
-grid_position = Vector2i(5, 3)
+grid_position = Vector2i(2, 6)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_pog4i"]
-script = ExtResource("1_word")
+[sub_resource type="Resource" id="Resource_62qok"]
+script = ExtResource("1_r8sex")
 word = "LOUPE"
 hint = "Instrument de base en optique permettant d'agrandir l'image d'un objet."
-grid_position = Vector2i(3, 3)
-is_horizontal = false
+grid_position = Vector2i(2, 1)
 
-[sub_resource type="Resource" id="Resource_c8cjp"]
-script = ExtResource("1_word")
+[sub_resource type="Resource" id="Resource_akg4s"]
+script = ExtResource("1_r8sex")
 word = "MIROIR"
 hint = "Instrument qui sert à réfléchir la lumière et dans lequel on se regarde."
-grid_position = Vector2i(9, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 3)
 
-[sub_resource type="Resource" id="Resource_u5ykb"]
-script = ExtResource("1_word")
+[sub_resource type="Resource" id="Resource_lyj1p"]
+script = ExtResource("1_r8sex")
 word = "LUMIERE"
 hint = "Spectre contenant plusieurs types de rayonnements lumineux pouvant éclairer un milieu."
-grid_position = Vector2i(5, 7)
+grid_position = Vector2i(4, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_ahcbd"]
-script = ExtResource("1_word")
+[sub_resource type="Resource" id="Resource_4czw6"]
+script = ExtResource("1_r8sex")
 word = "ONDE"
 hint = "Déformation ou vibration qui se propage dans un milieu donné."
-grid_position = Vector2i(0, 7)
+grid_position = Vector2i(1, 6)
 
 [resource]
-script = ExtResource("2_cw")
-clues = Array[ExtResource("1_word")]([SubResource("Resource_8oc08"), SubResource("Resource_w64hy"), SubResource("Resource_fk2cm"), SubResource("Resource_pog4i"), SubResource("Resource_c8cjp"), SubResource("Resource_u5ykb"), SubResource("Resource_ahcbd")])
+script = ExtResource("2_2x8lt")
+clues = Array[ExtResource("1_r8sex")]([SubResource("Resource_s0ci2"), SubResource("Resource_06egh"), SubResource("Resource_3sxnr"), SubResource("Resource_62qok"), SubResource("Resource_akg4s"), SubResource("Resource_lyj1p"), SubResource("Resource_4czw6")])
 school_year = "P3"
 title = "Les sens, le son et la lumière"

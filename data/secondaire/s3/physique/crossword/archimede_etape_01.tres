@@ -3,34 +3,41 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_2omql"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_v2ync"]
 
-[sub_resource type="Resource" id="Resource_afk3g"]
+[sub_resource type="Resource" id="Resource_cfwcx"]
 script = ExtResource("1_2omql")
 word = "FORCE"
 hint = "Produit mathématique de la masse et de l'accélération selon la seconde loi de Newton."
 grid_position = Vector2i(0, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_xifrv"]
+[sub_resource type="Resource" id="Resource_g1bub"]
 script = ExtResource("1_2omql")
 word = "POUSSEE"
 hint = "Force verticale qui s'oppose au corps qui descend vers le fond, proposée par Archimède."
 grid_position = Vector2i(2, 3)
 
-[sub_resource type="Resource" id="Resource_831xp"]
+[sub_resource type="Resource" id="Resource_35oex"]
 script = ExtResource("1_2omql")
 word = "MASSE"
 hint = "Quantité de matière d'une substance dont l'unité est le gramme."
 grid_position = Vector2i(5, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_6ilsd"]
+[sub_resource type="Resource" id="Resource_384zj"]
 script = ExtResource("1_2omql")
 word = "FLOTTAISON"
 hint = "Action de rester en surface sur un liquide sans couler."
 grid_position = Vector2i(0, 1)
 
+[sub_resource type="Resource" id="Resource_jfo50"]
+script = ExtResource("1_2omql")
+word = "PRINCIPE"
+hint = "Loi physique apparente, qu'aucune expérience n'a invalidée jusqu'à ce jour."
+grid_position = Vector2i(2, 3)
+is_horizontal = false
+
 [resource]
 script = ExtResource("2_v2ync")
-clues = Array[ExtResource("1_2omql")]([SubResource("Resource_afk3g"), SubResource("Resource_xifrv"), SubResource("Resource_831xp"), SubResource("Resource_6ilsd")])
+clues = Array[ExtResource("1_2omql")]([SubResource("Resource_cfwcx"), SubResource("Resource_g1bub"), SubResource("Resource_35oex"), SubResource("Resource_384zj"), SubResource("Resource_jfo50")])
 school_year = "S3"
 title = "La poussée d'Archimède"

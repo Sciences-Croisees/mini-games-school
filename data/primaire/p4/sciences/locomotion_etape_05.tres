@@ -3,45 +3,48 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_x05mo"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_0dnpu"]
 
-[sub_resource type="Resource" id="Resource_8etli"]
+[sub_resource type="Resource" id="Resource_x28au"]
 script = ExtResource("1_x05mo")
 word = "OS"
 hint = "Organe, tissu que l'on retrouve dans le squelette."
-grid_position = Vector2i(2, 5)
+grid_position = Vector2i(3, 7)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_g8rcx"]
+[sub_resource type="Resource" id="Resource_6d70t"]
 script = ExtResource("1_x05mo")
 word = "LOCOMOTION"
 hint = "Action de se mouvoir, de se déplacer d'un lieu vers un autre."
-grid_position = Vector2i(2, 2)
-is_horizontal = false
+grid_position = Vector2i(2, 7)
 
-[sub_resource type="Resource" id="Resource_r48it"]
+[sub_resource type="Resource" id="Resource_ughfv"]
 script = ExtResource("1_x05mo")
 word = "FORCE"
 hint = "Action qui se réalise suite à l'interaction entre deux objets."
-grid_position = Vector2i(1, 3)
+grid_position = Vector2i(5, 6)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_7gyw8"]
+[sub_resource type="Resource" id="Resource_b8rvi"]
 script = ExtResource("1_x05mo")
 word = "AXIAL"
 hint = "Par opposition au squelette dit appendiculaire."
-grid_position = Vector2i(0, 9)
+grid_position = Vector2i(9, 5)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_vt1jc"]
+[sub_resource type="Resource" id="Resource_dmb9n"]
 script = ExtResource("1_x05mo")
 word = "EXTENSION"
 hint = "Mouvement d'un membre du corps qui s'étire, qui s'allonge."
-grid_position = Vector2i(5, 0)
+grid_position = Vector2i(7, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_6wmq6"]
+[sub_resource type="Resource" id="Resource_ev58k"]
 script = ExtResource("1_x05mo")
 word = "MUSCLE"
 hint = "Ensemble de fibres musculaires."
+grid_position = Vector2i(0, 10)
 
 [resource]
 script = ExtResource("2_0dnpu")
-clues = Array[ExtResource("1_x05mo")]([SubResource("Resource_8etli"), SubResource("Resource_g8rcx"), SubResource("Resource_r48it"), SubResource("Resource_7gyw8"), SubResource("Resource_vt1jc"), SubResource("Resource_6wmq6")])
+clues = Array[ExtResource("1_x05mo")]([SubResource("Resource_x28au"), SubResource("Resource_6d70t"), SubResource("Resource_ughfv"), SubResource("Resource_b8rvi"), SubResource("Resource_dmb9n"), SubResource("Resource_ev58k")])
 school_year = "P4"
 title = "La locomotion"

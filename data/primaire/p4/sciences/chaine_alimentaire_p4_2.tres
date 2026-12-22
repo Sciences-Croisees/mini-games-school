@@ -3,79 +3,59 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_kxpl4"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_gaihq"]
 
-[sub_resource type="Resource" id="Resource_i5vb8"]
-script = ExtResource("1_kxpl4")
-word = "ZOOPHAGE"
-hint = "Être vivant qui se nourrit d'animaux et de dérivés."
-grid_position = Vector2i(13, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_g56dg"]
-script = ExtResource("1_kxpl4")
-word = "ADAPTATION"
-hint = "Changements biologiques et/ou physiques d'une espèce par rapport à son environnement."
-grid_position = Vector2i(5, 6)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_48s27"]
-script = ExtResource("1_kxpl4")
-word = "RESEAU"
-hint = "Ensemble de chaines alimentaires."
-grid_position = Vector2i(10, 14)
-
-[sub_resource type="Resource" id="Resource_rvk42"]
-script = ExtResource("1_kxpl4")
-word = "REGIME"
-hint = "Terme utilisé pour définir le mode d'alimentation d'un animal."
-grid_position = Vector2i(7, 11)
-
-[sub_resource type="Resource" id="Resource_tdjld"]
-script = ExtResource("1_kxpl4")
-word = "OMNIVORE"
-hint = "Être vivant qui se nourrit de viandes et d'herbes."
-grid_position = Vector2i(15, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ybrnh"]
-script = ExtResource("1_kxpl4")
-word = "PRODUCTEUR"
-hint = "Organisme qui est à la base de la chaine alimentaire."
-grid_position = Vector2i(7, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_2h0bh"]
+[sub_resource type="Resource" id="Resource_bjqny"]
 script = ExtResource("1_kxpl4")
 word = "DECOMPOSEUR"
 hint = "Organisme qui transforme la matière organique."
-grid_position = Vector2i(5, 7)
+grid_position = Vector2i(12, 1)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_1ytwo"]
+[sub_resource type="Resource" id="Resource_2sout"]
+script = ExtResource("1_kxpl4")
+word = "PRODUCTEUR"
+hint = "Organisme qui est à la base de la chaine alimentaire."
+grid_position = Vector2i(8, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_l2zcp"]
 script = ExtResource("1_kxpl4")
 word = "PISCIVORE"
 hint = "Être vivant qui se nourrit de poissons."
-grid_position = Vector2i(10, 7)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_s5nvs"]
+[sub_resource type="Resource" id="Resource_c3xxb"]
 script = ExtResource("1_kxpl4")
-word = "ESPECE"
-hint = "Terme utilisé en biologie pour caractériser un être vivant."
-grid_position = Vector2i(5, 2)
+word = "ADAPTATION"
+hint = "Changements biologiques et/ou physiques d'une espèce par rapport à son environnement."
+grid_position = Vector2i(4, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_dwwos"]
+[sub_resource type="Resource" id="Resource_6pwpi"]
+script = ExtResource("1_kxpl4")
+word = "OMNIVORE"
+hint = "Être vivant qui se nourrit de viandes et d'herbes."
+grid_position = Vector2i(2, 11)
+
+[sub_resource type="Resource" id="Resource_9gv4n"]
+script = ExtResource("1_kxpl4")
+word = "REGIME"
+hint = "Terme utilisé pour définir le mode d'alimentation d'un animal."
+grid_position = Vector2i(7, 9)
+
+[sub_resource type="Resource" id="Resource_jo1s0"]
 script = ExtResource("1_kxpl4")
 word = "MAILLON"
 hint = "Partie, étage dans la chaine alimentaire."
-grid_position = Vector2i(0, 14)
+grid_position = Vector2i(3, 4)
 
-[sub_resource type="Resource" id="Resource_e0ef4"]
+[sub_resource type="Resource" id="Resource_7mper"]
 script = ExtResource("1_kxpl4")
-word = "EAU"
-hint = "Peut être en surface ou souterraine dans son cycle."
-grid_position = Vector2i(15, 8)
+word = "RESEAU"
+hint = "Ensemble de chaines alimentaires."
+grid_position = Vector2i(0, 7)
 
 [resource]
 script = ExtResource("2_gaihq")
-clues = Array[ExtResource("1_kxpl4")]([SubResource("Resource_i5vb8"), SubResource("Resource_g56dg"), SubResource("Resource_48s27"), SubResource("Resource_rvk42"), SubResource("Resource_tdjld"), SubResource("Resource_ybrnh"), SubResource("Resource_2h0bh"), SubResource("Resource_1ytwo"), SubResource("Resource_s5nvs"), SubResource("Resource_dwwos"), SubResource("Resource_e0ef4")])
+clues = Array[ExtResource("1_kxpl4")]([SubResource("Resource_bjqny"), SubResource("Resource_2sout"), SubResource("Resource_l2zcp"), SubResource("Resource_c3xxb"), SubResource("Resource_6pwpi"), SubResource("Resource_9gv4n"), SubResource("Resource_jo1s0"), SubResource("Resource_7mper")])
 school_year = "P4"
 title = "La chaîne alimentaire"

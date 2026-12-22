@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_8jgwt"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_32rer"]
+
+[sub_resource type="Resource" id="Resource_ax20k"]
+script = ExtResource("1_8jgwt")
+word = "FLUOR"
+hint = "Elément chimique dont la symbole est F."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_a5flx"]
+script = ExtResource("1_8jgwt")
+word = "OR"
+hint = "Elément chimique dont la symbole est Au."
+grid_position = Vector2i(3, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_4qbxn"]
+script = ExtResource("1_8jgwt")
+word = "CR"
+hint = "Symbole chimique du chrome."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_32rer")
+clues = Array[ExtResource("1_8jgwt")]([SubResource("Resource_ax20k"), SubResource("Resource_a5flx"), SubResource("Resource_4qbxn")])
+school_year = "S2"
+title = "La concentration massique"

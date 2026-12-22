@@ -3,34 +3,35 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_hg7wu"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_36pvt"]
 
-[sub_resource type="Resource" id="Resource_m1mcp"]
+[sub_resource type="Resource" id="Resource_2ugwf"]
 script = ExtResource("1_hg7wu")
 word = "DEPLACER"
 hint = "Action d'amener un objet d'un point à un autre."
+grid_position = Vector2i(1, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_g1t71"]
+[sub_resource type="Resource" id="Resource_6834z"]
 script = ExtResource("1_hg7wu")
 word = "PORTER"
 hint = "Maintenir, soutenir un objet ou une personne."
-grid_position = Vector2i(0, 2)
+grid_position = Vector2i(3, 1)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_r0sjs"]
+[sub_resource type="Resource" id="Resource_2xdn0"]
 script = ExtResource("1_hg7wu")
 word = "ESSAI"
 hint = "Réaliser un test avant de passer à la version finale."
-grid_position = Vector2i(4, 2)
+grid_position = Vector2i(6, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_sw7lq"]
+[sub_resource type="Resource" id="Resource_e09ah"]
 script = ExtResource("1_hg7wu")
 word = "REPOUSSER"
 hint = "Action d'éloigner un objet, de mettre de la distance."
-grid_position = Vector2i(2, 2)
-is_horizontal = false
+grid_position = Vector2i(0, 2)
 
 [resource]
 script = ExtResource("2_36pvt")
-clues = Array[ExtResource("1_hg7wu")]([SubResource("Resource_m1mcp"), SubResource("Resource_g1t71"), SubResource("Resource_r0sjs"), SubResource("Resource_sw7lq")])
+clues = Array[ExtResource("1_hg7wu")]([SubResource("Resource_2ugwf"), SubResource("Resource_6834z"), SubResource("Resource_2xdn0"), SubResource("Resource_e09ah")])
 school_year = "P1"
 title = "Les objets et les forces"

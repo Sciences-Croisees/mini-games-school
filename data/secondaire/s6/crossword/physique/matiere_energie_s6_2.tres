@@ -3,80 +3,58 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_cgn3r"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_ug8d5"]
 
-[sub_resource type="Resource" id="Resource_a3wf3"]
-script = ExtResource("1_cgn3r")
-word = "MASSIQUE"
-hint = "Quantité de chaleur nécessaire pour élever la température d'une substance de 1°C par kilogramme."
-grid_position = Vector2i(14, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_cqbr1"]
-script = ExtResource("1_cgn3r")
-word = "CONSERVATION"
-hint = "Principe selon lequel la somme des énergies entrantes (absorbées) est égale à la somme des énergies sortantes (produites)."
-grid_position = Vector2i(6, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_1hr3c"]
-script = ExtResource("1_cgn3r")
-word = "PHOTON"
-hint = "Particule qui porte une « énergie lumineuse » élémentaire, sans charge."
-grid_position = Vector2i(0, 4)
-
-[sub_resource type="Resource" id="Resource_eg83f"]
-script = ExtResource("1_cgn3r")
-word = "LATENTE"
-hint = "Quantité de chaleur nécessaire pour provoquer un changement d'état d'une substance à température constante."
-grid_position = Vector2i(3, 1)
-
-[sub_resource type="Resource" id="Resource_5gnpj"]
-script = ExtResource("1_cgn3r")
-word = "RENDEMENT"
-hint = "Rapport (%) entre l'énergie sortante et l’énergie entrante."
-grid_position = Vector2i(17, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_6a7ll"]
-script = ExtResource("1_cgn3r")
-word = "ABSORPTION"
-hint = "Spectre du rayonnement incident absorbé par le matériau."
-grid_position = Vector2i(4, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_vwsyh"]
-script = ExtResource("1_cgn3r")
-word = "EMISSION"
-hint = "Se dit d'une libération d'énergie sous la forme d'ondes par un corps."
-grid_position = Vector2i(0, 15)
-
-[sub_resource type="Resource" id="Resource_vl2ag"]
-script = ExtResource("1_cgn3r")
-word = "RAYONNEMENT"
-hint = "Processus d'émission ou de transmission d'énergie sous forme de particules ou d'ondes électromagnétiques."
-grid_position = Vector2i(8, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_2vfe8"]
+[sub_resource type="Resource" id="Resource_inkon"]
 script = ExtResource("1_cgn3r")
 word = "PHOTOVOLTAIQUE"
 hint = "Effet qui permet la production d'électricité à partir du rayonnement solaire."
-grid_position = Vector2i(4, 6)
+grid_position = Vector2i(8, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_i4nm0"]
+[sub_resource type="Resource" id="Resource_3sn9e"]
+script = ExtResource("1_cgn3r")
+word = "ABSORPTION"
+hint = "Spectre du rayonnement incident absorbé par le matériau."
+grid_position = Vector2i(0, 6)
+
+[sub_resource type="Resource" id="Resource_rt0w2"]
+script = ExtResource("1_cgn3r")
+word = "CONSERVATION"
+hint = "Principe selon lequel la somme des énergies entrantes (absorbées) est égale à la somme des énergies sortantes (produites)."
+grid_position = Vector2i(11, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_6ihv5"]
+script = ExtResource("1_cgn3r")
+word = "RAYONNEMENT"
+hint = "Processus d'émission ou de transmission d'énergie sous forme de particules ou d'ondes électromagnétiques."
+grid_position = Vector2i(13, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_6yxid"]
 script = ExtResource("1_cgn3r")
 word = "CONVECTION"
 hint = "Transfert de chaleur par déplacement de matière, comme dans les liquides ou les gaz."
-grid_position = Vector2i(10, 5)
-is_horizontal = false
+grid_position = Vector2i(0, 2)
 
-[sub_resource type="Resource" id="Resource_lwn1f"]
+[sub_resource type="Resource" id="Resource_7xna6"]
 script = ExtResource("1_cgn3r")
 word = "CONDUCTION"
 hint = "Transfert de chaleur par contact direct entre les molécules, sans déplacement de matière."
-grid_position = Vector2i(12, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_e22do"]
+script = ExtResource("1_cgn3r")
+word = "MASSIQUE"
+hint = "Quantité de chaleur nécessaire pour élever la température d'une substance de 1°C par kilogramme."
+grid_position = Vector2i(1, 13)
+
+[sub_resource type="Resource" id="Resource_evfym"]
+script = ExtResource("1_cgn3r")
+word = "EMISSION"
+hint = "Se dit d'une libération d'énergie sous la forme d'ondes par un corps."
+grid_position = Vector2i(6, 10)
 
 [resource]
 script = ExtResource("2_ug8d5")
+clues = Array[ExtResource("1_cgn3r")]([SubResource("Resource_inkon"), SubResource("Resource_3sn9e"), SubResource("Resource_rt0w2"), SubResource("Resource_6ihv5"), SubResource("Resource_6yxid"), SubResource("Resource_7xna6"), SubResource("Resource_e22do"), SubResource("Resource_evfym")])
 title = "La matière et l'énergie"
-clues = Array[ExtResource("1_cgn3r")]([SubResource("Resource_a3wf3"), SubResource("Resource_cqbr1"), SubResource("Resource_1hr3c"), SubResource("Resource_eg83f"), SubResource("Resource_5gnpj"), SubResource("Resource_6a7ll"), SubResource("Resource_vwsyh"), SubResource("Resource_vl2ag"), SubResource("Resource_2vfe8"), SubResource("Resource_i4nm0"), SubResource("Resource_lwn1f")])

@@ -3,34 +3,41 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_il3x8"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_2sngh"]
 
-[sub_resource type="Resource" id="Resource_c5vh2"]
+[sub_resource type="Resource" id="Resource_zbc9e"]
 script = ExtResource("1_il3x8")
 word = "VISION"
 hint = "Fonction qui consiste à voir."
 grid_position = Vector2i(1, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_7wcv0"]
+[sub_resource type="Resource" id="Resource_9vtae"]
 script = ExtResource("1_il3x8")
 word = "TOUCHER"
 hint = "Sens dont l'organe utilisé est la peau."
 grid_position = Vector2i(0, 7)
 
-[sub_resource type="Resource" id="Resource_ny3ky"]
+[sub_resource type="Resource" id="Resource_e6bdi"]
 script = ExtResource("1_il3x8")
 word = "EMETTEUR"
 hint = "Appareil qui produit les informations."
 grid_position = Vector2i(6, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_lh8y4"]
+[sub_resource type="Resource" id="Resource_wmgv5"]
 script = ExtResource("1_il3x8")
 word = "ODORAT"
 hint = "Sens dont l'organe utilisé est le nez."
 grid_position = Vector2i(1, 4)
 
+[sub_resource type="Resource" id="Resource_p89q7"]
+script = ExtResource("1_il3x8")
+word = "NERF"
+hint = "Tube de transport des informations dans le corps."
+grid_position = Vector2i(4, 2)
+is_horizontal = false
+
 [resource]
 script = ExtResource("2_2sngh")
-clues = Array[ExtResource("1_il3x8")]([SubResource("Resource_c5vh2"), SubResource("Resource_7wcv0"), SubResource("Resource_ny3ky"), SubResource("Resource_lh8y4")])
+clues = Array[ExtResource("1_il3x8")]([SubResource("Resource_zbc9e"), SubResource("Resource_9vtae"), SubResource("Resource_e6bdi"), SubResource("Resource_wmgv5"), SubResource("Resource_p89q7")])
 school_year = "P3"
 title = "Les sens, le son et la lumière"

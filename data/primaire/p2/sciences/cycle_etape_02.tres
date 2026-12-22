@@ -3,40 +3,39 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_unmwd"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_batsa"]
 
-[sub_resource type="Resource" id="Resource_pjdo5"]
+[sub_resource type="Resource" id="Resource_strbm"]
 script = ExtResource("1_unmwd")
 word = "CYCLE"
 hint = "Passage d'une étape de la vie à une autre selon un mode circulaire."
-grid_position = Vector2i(2, 9)
+grid_position = Vector2i(9, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_yt40c"]
+[sub_resource type="Resource" id="Resource_tqian"]
 script = ExtResource("1_unmwd")
 word = "ALIMENT"
 hint = "Nourriture permettant la croissance d'un vivant."
-grid_position = Vector2i(2, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 2)
 
-[sub_resource type="Resource" id="Resource_fvpma"]
+[sub_resource type="Resource" id="Resource_dygiu"]
 script = ExtResource("1_unmwd")
 word = "OVIPARE"
 hint = "Animal qui pond des œufs."
-grid_position = Vector2i(0, 2)
+grid_position = Vector2i(2, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_8s0ve"]
+[sub_resource type="Resource" id="Resource_smkxg"]
 script = ExtResource("1_unmwd")
 word = "VIEILLISSEMENT"
 hint = "Etape de la vie d'un animal après sa croissance, lorsqu'il prend de l'âge."
-grid_position = Vector2i(6, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 6)
 
-[sub_resource type="Resource" id="Resource_r4awj"]
+[sub_resource type="Resource" id="Resource_dm0e7"]
 script = ExtResource("1_unmwd")
 word = "CROISSANCE"
 hint = "Etape de la vie d'une espèce où elle grandit et change."
-is_horizontal = false
 
 [resource]
 script = ExtResource("2_batsa")
-clues = Array[ExtResource("1_unmwd")]([SubResource("Resource_pjdo5"), SubResource("Resource_yt40c"), SubResource("Resource_fvpma"), SubResource("Resource_8s0ve"), SubResource("Resource_r4awj")])
+clues = Array[ExtResource("1_unmwd")]([SubResource("Resource_strbm"), SubResource("Resource_tqian"), SubResource("Resource_dygiu"), SubResource("Resource_smkxg"), SubResource("Resource_dm0e7")])
 school_year = "P2"
 title = "Le cycle de vie"

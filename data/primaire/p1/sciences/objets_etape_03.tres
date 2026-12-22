@@ -3,32 +3,32 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_fgkrb"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_stf7r"]
 
-[sub_resource type="Resource" id="Resource_sgprv"]
+[sub_resource type="Resource" id="Resource_4uu8n"]
 script = ExtResource("1_fgkrb")
 word = "RUER"
 hint = "Se précipiter avec violence sur quelqu'un, sur quelque chose."
-grid_position = Vector2i(0, 6)
+grid_position = Vector2i(6, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_0pnlt"]
+[sub_resource type="Resource" id="Resource_8sxfs"]
 script = ExtResource("1_fgkrb")
 word = "APPUYER"
 hint = "Réaliser une pression sur un objet, un bouton d'une manette par exemple."
-is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_hubc4"]
+[sub_resource type="Resource" id="Resource_d0mjb"]
 script = ExtResource("1_fgkrb")
 word = "AIMANT"
 hint = "Objet métallique qui permet d'en attirer ou d'en repousser d'autres."
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_bynyu"]
+[sub_resource type="Resource" id="Resource_v2fkt"]
 script = ExtResource("1_fgkrb")
 word = "FORCE"
 hint = "Caractérise une interaction entre des objets."
 grid_position = Vector2i(2, 2)
-is_horizontal = false
 
 [resource]
 script = ExtResource("2_stf7r")
-clues = Array[ExtResource("1_fgkrb")]([SubResource("Resource_sgprv"), SubResource("Resource_0pnlt"), SubResource("Resource_hubc4"), SubResource("Resource_bynyu")])
+clues = Array[ExtResource("1_fgkrb")]([SubResource("Resource_4uu8n"), SubResource("Resource_8sxfs"), SubResource("Resource_d0mjb"), SubResource("Resource_v2fkt")])
 school_year = "P1"
 title = "Les objets et les forces"
