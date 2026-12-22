@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="CrosswordData" format=3 uid="uid://cppxtmr327d4q"]
 
-[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_word"]
-[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cw"]
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_r8sex"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_2x8lt"]
 
 [sub_resource type="Resource" id="Resource_s0ci2"]
 script = ExtResource("1_r8sex")
@@ -39,13 +39,14 @@ grid_position = Vector2i(0, 3)
 script = ExtResource("1_r8sex")
 word = "LUMIERE"
 hint = "Spectre contenant plusieurs types de rayonnements lumineux pouvant éclairer un milieu."
-grid_position = Vector2i(5, 7)
+grid_position = Vector2i(4, 0)
+is_horizontal = false
 
 [sub_resource type="Resource" id="Resource_4czw6"]
 script = ExtResource("1_r8sex")
 word = "ONDE"
 hint = "Déformation ou vibration qui se propage dans un milieu donné."
-grid_position = Vector2i(0, 7)
+grid_position = Vector2i(1, 6)
 
 [resource]
 script = ExtResource("2_2x8lt")

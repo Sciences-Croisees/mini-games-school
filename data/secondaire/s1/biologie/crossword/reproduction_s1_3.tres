@@ -13,7 +13,7 @@ is_horizontal = false
 [sub_resource type="Resource" id="Resource_1gcvo"]
 script = ExtResource("1_e7k4v")
 word = "VACCINATION"
-hint = "Acte médical permettant de protéger contre un microbe."
+hint = "Acte médical permettant de se protéger contre un microbe."
 grid_position = Vector2i(0, 10)
 
 [sub_resource type="Resource" id="Resource_f0u6i"]

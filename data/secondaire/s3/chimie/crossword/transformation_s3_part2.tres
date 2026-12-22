@@ -19,7 +19,7 @@ is_horizontal = false
 [sub_resource type="Resource" id="Resource_a2v14"]
 script = ExtResource("1_up4py")
 word = "ACIDE"
-hint = "Se dit d'une substance chimique capable de donner des protons, comme l'acide phosphorique."
+hint = "Se dit d'une substance chimique capable de donner des protons, comme le phosphate d'hydrogène."
 grid_position = Vector2i(0, 3)
 
 [sub_resource type="Resource" id="Resource_vm5zu"]
