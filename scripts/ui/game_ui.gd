@@ -423,7 +423,6 @@ func _populate_higher_topic() -> void:
 	_refresh_subject_progress()
 
 
-
 func _has_school_year_choice() -> bool:
 	var study_level := _game_manager.game_data.study_levels[
 		_game_manager.game_state.current_study_level
@@ -554,7 +553,6 @@ func _build_level_grid() -> void:
 	if not _level_buttons.is_empty():
 		_level_buttons[_game_manager.game_state.current_level].set_current(true)
 	_refresh_level_completion_feedback()
-
 
 
 func _add_level_button(level_index: int) -> void:
