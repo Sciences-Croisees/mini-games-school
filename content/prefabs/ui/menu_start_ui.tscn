@@ -7,6 +7,7 @@
 [ext_resource type="Shader" uid="uid://bohtck3gprpqg" path="res://content/shaders/ui_play_button.gdshader" id="5_play_button_shader"]
 [ext_resource type="AudioStream" uid="uid://d1ui0l0byilnv" path="res://content/audios/sfx_background_music.mp3" id="6_05shb"]
 [ext_resource type="Script" path="res://scripts/ui/coin_counter.gd" id="coin_counter"]
+[ext_resource type="Texture2D" uid="uid://dc47hcvhhkufh" path="res://content/sprites/ui/ui_buttons.png" id="ui_buttons_tex"]
 [ext_resource type="Texture2D" path="res://content/sprites/ui/cards_button_wide.png" id="cards_button_tex"]
 [ext_resource type="Texture2D" path="res://content/sprites/ui/cards_button_wide_hover.png" id="cards_button_tex_hover"]
 [ext_resource type="Texture2D" path="res://content/sprites/ui/cards_button_wide_pressed.png" id="cards_button_tex_pressed"]
@@ -30,6 +31,38 @@ shader_parameter/shine_width = 0.1
 shader_parameter/shine_slope = 0.4
 shader_parameter/shine_interval = 3.0
 shader_parameter/shine_duration = 0.7
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_btn_normal"]
+texture = ExtResource("ui_buttons_tex")
+texture_margin_left = 55.0
+texture_margin_top = 28.0
+texture_margin_right = 51.0
+texture_margin_bottom = 30.0
+region_rect = Rect2(707, 365, 293, 296)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_btn_hover"]
+texture = ExtResource("ui_buttons_tex")
+texture_margin_left = 56.0
+texture_margin_top = 28.0
+texture_margin_right = 56.0
+texture_margin_bottom = 30.0
+region_rect = Rect2(361, 704, 301, 300)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_btn_pressed"]
+texture = ExtResource("ui_buttons_tex")
+texture_margin_left = 55.0
+texture_margin_top = 28.0
+texture_margin_right = 51.0
+texture_margin_bottom = 30.0
+region_rect = Rect2(24, 365, 293, 296)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_btn_focus"]
+texture = ExtResource("ui_buttons_tex")
+texture_margin_left = 55.0
+texture_margin_top = 28.0
+texture_margin_right = 51.0
+texture_margin_bottom = 30.0
+region_rect = Rect2(19, 702, 304, 304)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_feedback"]
 content_margin_left = 14.0
@@ -77,8 +110,8 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("3_menu_start")
 play_button = NodePath("VBoxContainer/PlayButton")
-coin_counter = NodePath("CoinCounter")
-cards_button = NodePath("CardsButton")
+coin_counter = NodePath("VBoxContainer/CoinCounter")
+cards_button = NodePath("VBoxContainer/CardsSlot/CardsButton")
 
 [node name="Background" type="TextureRect" parent="." unique_id=705124679]
 layout_mode = 1
@@ -97,11 +130,11 @@ anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -210.5
-offset_right = 210.5
+offset_left = -200.0
+offset_right = 200.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/separation = 90
+theme_override_constants/separation = 24
 alignment = 1
 
 [node name="TitleGroup" type="VBoxContainer" parent="VBoxContainer"]
@@ -129,47 +162,55 @@ theme_override_font_sizes/font_size = 19
 text = "Mots croisés • Quiz • Cryptogrammes"
 horizontal_alignment = 1
 
-[node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=1518565421]
-material = SubResource("ShaderMaterial_play_button")
+[node name="CoinCounter" type="HBoxContainer" parent="VBoxContainer"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 50
-text = "PLAY"
-
-[node name="CreditsButton" type="Button" parent="VBoxContainer" unique_id=1581750645]
-layout_mode = 2
-size_flags_vertical = 4
-theme_override_font_sizes/font_size = 50
-text = "CREDITS"
-
-[node name="CoinCounter" type="HBoxContainer" parent="."]
-layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -55.0
-offset_top = 396.0
-offset_right = 55.0
-offset_bottom = 436.0
-grow_horizontal = 2
 script = ExtResource("coin_counter")
 icon_size = 38
 label_font_size = 32
 
-[node name="CardsButton" type="Button" parent="."]
+[node name="MenuSpacer" type="Control" parent="VBoxContainer"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+
+[node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=1518565421]
+custom_minimum_size = Vector2(0, 112)
+theme_override_styles/normal = SubResource("StyleBoxTexture_btn_normal")
+theme_override_styles/hover = SubResource("StyleBoxTexture_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_btn_pressed")
+theme_override_styles/focus = SubResource("StyleBoxTexture_btn_focus")
+material = SubResource("ShaderMaterial_play_button")
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+text = "PLAY"
+
+[node name="CardsSlot" type="Control" parent="VBoxContainer"]
+custom_minimum_size = Vector2(0, 112)
+layout_mode = 2
+
+[node name="CardsButton" type="Button" parent="VBoxContainer/CardsSlot"]
 layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -170.0
-offset_top = 646.0
-offset_right = 170.0
-offset_bottom = 710.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
-theme_override_font_sizes/font_size = 29
+grow_vertical = 2
+theme_override_font_sizes/font_size = 34
 theme_override_styles/normal = SubResource("StyleBoxTexture_cards_normal")
 theme_override_styles/hover = SubResource("StyleBoxTexture_cards_hover")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_cards_pressed")
 text = "Cartes récompenses"
+
+
+[node name="CreditsButton" type="Button" parent="VBoxContainer" unique_id=1581750645]
+custom_minimum_size = Vector2(0, 112)
+theme_override_styles/normal = SubResource("StyleBoxTexture_btn_normal")
+theme_override_styles/hover = SubResource("StyleBoxTexture_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_btn_pressed")
+theme_override_styles/focus = SubResource("StyleBoxTexture_btn_focus")
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_font_sizes/font_size = 42
+text = "CREDITS"
 
 [node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=1748454735]
 stream = ExtResource("6_05shb")
@@ -211,4 +252,4 @@ text = "TON AVIS"
 [connection signal="pressed" from="VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/CreditsButton" to="." method="_on_credits_button_pressed"]
 [connection signal="pressed" from="FeedbackButton" to="." method="_on_feedback_button_pressed"]
-[connection signal="pressed" from="CardsButton" to="." method="_on_cards_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/CardsSlot/CardsButton" to="." method="_on_cards_button_pressed"]

@@ -6,6 +6,7 @@
 [ext_resource type="Script" path="res://scripts/ui/drag_scroll_container.gd" id="drag_scroll"]
 [ext_resource type="Script" uid="uid://cxaishhrjtil4" path="res://scripts/ui/coin_counter.gd" id="coin_counter"]
 [ext_resource type="Script" uid="uid://buwbu7wneu8tm" path="res://scripts/ui/card_art.gd" id="card_art"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/card_detail_bg.png" id="detail_bg"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_buy_normal"]
 bg_color = Color(0.20, 0.62, 0.24, 1)
@@ -87,7 +88,7 @@ corner_radius_top_right = 16
 corner_radius_bottom_right = 16
 corner_radius_bottom_left = 16
 
-[node name="CardsUI" type="Control" node_paths=PackedStringArray("collection_page", "detail_page", "grid_container", "count_label", "buy_button", "coin_counter", "detail_art_panel", "detail_art", "detail_name_label", "detail_rarity_label", "detail_description_label")]
+[node name="CardsUI" type="Control" node_paths=PackedStringArray("collection_page", "detail_page", "grid_container", "count_label", "buy_button", "coin_counter", "detail_art_panel", "detail_art", "detail_name_label", "detail_rarity_label", "detail_description_label", "shared_background", "detail_background")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -97,7 +98,7 @@ grow_vertical = 2
 script = ExtResource("1_cards")
 collection_page = NodePath("CollectionPage")
 detail_page = NodePath("DetailPage")
-grid_container = NodePath("CollectionPage/Layout/ScrollContainer/GridContainer")
+grid_container = NodePath("CollectionPage/Layout/ScrollContainer/CenterContainer/GridContainer")
 count_label = NodePath("CollectionPage/Layout/CountLabel")
 buy_button = NodePath("CollectionPage/Layout/BuyButton")
 coin_counter = NodePath("CollectionPage/Layout/CoinRow/CoinCounter")
@@ -106,6 +107,8 @@ detail_art = NodePath("DetailPage/Layout/ArtPanel/DetailArt")
 detail_name_label = NodePath("DetailPage/Layout/NameLabel")
 detail_rarity_label = NodePath("DetailPage/Layout/RarityLabel")
 detail_description_label = NodePath("DetailPage/Layout/DescPanel/DescriptionLabel")
+shared_background = NodePath("Background")
+detail_background = NodePath("DetailPage/DetailBackground")
 
 [node name="Background" type="TextureRect" parent="."]
 layout_mode = 1
@@ -178,12 +181,16 @@ size_flags_vertical = 3
 horizontal_scroll_mode = 0
 script = ExtResource("drag_scroll")
 
-[node name="GridContainer" type="GridContainer" parent="CollectionPage/Layout/ScrollContainer"]
+[node name="CenterContainer" type="CenterContainer" parent="CollectionPage/Layout/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="GridContainer" type="GridContainer" parent="CollectionPage/Layout/ScrollContainer/CenterContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/h_separation = 14
 theme_override_constants/v_separation = 14
-columns = 3
+columns = 4
 alignment = 1
 
 [node name="BuyButton" type="Button" parent="CollectionPage/Layout"]
@@ -210,6 +217,18 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
+[node name="DetailBackground" type="TextureRect" parent="DetailPage"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("detail_bg")
+expand_mode = 1
+stretch_mode = 6
+
 [node name="Layout" type="VBoxContainer" parent="DetailPage"]
 layout_mode = 1
 anchors_preset = 15
@@ -233,13 +252,13 @@ icon = ExtResource("3_back")
 icon_alignment = 1
 
 [node name="ArtPanel" type="PanelContainer" parent="DetailPage/Layout"]
-custom_minimum_size = Vector2(470, 330)
+custom_minimum_size = Vector2(492, 372)
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_styles/panel = SubResource("StyleBoxFlat_desc_panel")
 
 [node name="DetailArt" type="Control" parent="DetailPage/Layout/ArtPanel"]
-custom_minimum_size = Vector2(442, 302)
+custom_minimum_size = Vector2(466, 346)
 layout_mode = 2
 script = ExtResource("card_art")
 

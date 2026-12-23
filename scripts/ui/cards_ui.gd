@@ -3,8 +3,8 @@ extends Control
 
 signal back_pressed
 
-const TILE_MIN_SIZE := Vector2(160, 188)
-const ART_SIZE := Vector2(134, 112)
+const TILE_MIN_SIZE := Vector2(120, 154)
+const ART_SIZE := Vector2(98, 82)
 
 @export var collection_page: Control
 @export var detail_page: Control
@@ -17,6 +17,8 @@ const ART_SIZE := Vector2(134, 112)
 @export var detail_name_label: Label
 @export var detail_rarity_label: Label
 @export var detail_description_label: Label
+@export var shared_background: TextureRect
+@export var detail_background: TextureRect
 
 var _game_state: GameState
 var _catalog: CardCollectionData
@@ -58,6 +60,8 @@ func _kill_detail_tween() -> void:
 
 func _show_collection_page() -> void:
 	_kill_detail_tween()
+	shared_background.show()
+	detail_background.hide()
 	collection_page.show()
 	detail_page.hide()
 
@@ -112,8 +116,8 @@ func _make_tile(card: CardData, index: int) -> Button:
 	art.anchor_right = 0.5
 	art.offset_left = -ART_SIZE.x / 2.0
 	art.offset_right = ART_SIZE.x / 2.0
-	art.offset_top = 12.0
-	art.offset_bottom = 12.0 + ART_SIZE.y
+	art.offset_top = 6.0
+	art.offset_bottom = 6.0 + ART_SIZE.y
 	art.grow_horizontal = Control.GROW_DIRECTION_BOTH
 	tile.add_child(art)
 	var name_label := Label.new()
@@ -122,13 +126,13 @@ func _make_tile(card: CardData, index: int) -> Button:
 	name_label.anchor_bottom = 1.0
 	name_label.offset_left = 6.0
 	name_label.offset_right = -6.0
-	name_label.offset_top = -48.0
-	name_label.offset_bottom = -8.0
+	name_label.offset_top = -60.0
+	name_label.offset_bottom = -6.0
 	name_label.grow_vertical = Control.GROW_DIRECTION_BEGIN
 	name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	name_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	name_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	name_label.add_theme_font_size_override("font_size", 19)
+	name_label.add_theme_font_size_override("font_size", 16)
 	name_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	if owned:
 		name_label.text = card.display_name
@@ -182,8 +186,13 @@ func _show_detail(card: CardData) -> void:
 	detail_rarity_label.text = "Carte rare" if is_rare else "Carte commune"
 	var rarity_color := Color(0.92, 0.62, 0.08) if is_rare else Color(0.45, 0.55, 0.70)
 	detail_rarity_label.add_theme_color_override("font_color", rarity_color)
+	detail_rarity_label.add_theme_color_override("font_shadow_color", Color(0.0, 0.0, 0.0, 0.5))
+	detail_rarity_label.add_theme_constant_override("shadow_offset_x", 2)
+	detail_rarity_label.add_theme_constant_override("shadow_offset_y", 2)
 	detail_description_label.text = card.description
 	detail_art_panel.add_theme_stylebox_override("panel", _detail_panel_style(is_rare))
+	shared_background.hide()
+	detail_background.show()
 	collection_page.hide()
 	detail_page.show()
 	_animate_detail_art()
@@ -230,19 +239,21 @@ func _start_detail_float() -> void:
 
 func _detail_panel_style(is_rare: bool) -> StyleBoxFlat:
 	var style := StyleBoxFlat.new()
-	style.set_corner_radius_all(20)
-	style.content_margin_left = 14.0
-	style.content_margin_top = 14.0
-	style.content_margin_right = 14.0
-	style.content_margin_bottom = 14.0
+	style.set_corner_radius_all(24)
+	style.content_margin_left = 12.0
+	style.content_margin_top = 12.0
+	style.content_margin_right = 12.0
+	style.content_margin_bottom = 12.0
+	style.bg_color = Color(0.04, 0.08, 0.20, 0.28)
+	style.shadow_color = Color(0.0, 0.0, 0.0, 0.45)
+	style.shadow_size = 14
+	style.shadow_offset = Vector2(0.0, 6.0)
 	if is_rare:
-		style.bg_color = Color(0.14, 0.11, 0.03, 0.97)
-		style.border_color = Color(0.92, 0.62, 0.08)
-		style.set_border_width_all(4)
+		style.border_color = Color(1.0, 0.78, 0.22)
+		style.set_border_width_all(5)
 	else:
-		style.bg_color = Color(0.06, 0.14, 0.30, 0.97)
-		style.border_color = Color(0.36, 0.67, 1.0, 0.9)
-		style.set_border_width_all(2)
+		style.border_color = Color(0.55, 0.82, 1.0, 0.95)
+		style.set_border_width_all(3)
 	return style
 
 
