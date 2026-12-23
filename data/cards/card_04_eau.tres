@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://ka2qnyfyl4e8z"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_n7xry"]
+
+[resource]
+script = ExtResource("1_n7xry")
+card_id = "eau"
+display_name = "La molécule d'eau"
+description = "Une molécule d'eau réunit deux atomes d'hydrogène et un atome d'oxygène (H2O). C'est le solvant dans lequel se déroule la quasi-totalité des réactions de la vie sur Terre."
+art_kind = 3

@@ -25,6 +25,7 @@ var _subject_save_keys: Dictionary = {}
 var _partial_progress: Dictionary = {}
 var gold_coins: int = 0
 var _rewarded_mini_games: Dictionary = {}
+var _owned_cards: Dictionary = {}
 
 var current_level: int:
 	get:
@@ -175,7 +176,11 @@ func reward_mini_game_completed(level_index: int, mini_game_index: int) -> bool:
 
 
 func save_coins_data() -> Dictionary:
-	return { "amount": gold_coins, "rewarded": _rewarded_mini_games.keys() }
+	return {
+		"amount": gold_coins,
+		"rewarded": _rewarded_mini_games.keys(),
+		"cards": _owned_cards.keys(),
+	}
 
 
 func load_coins_data(data: Variant) -> void:
@@ -184,7 +189,25 @@ func load_coins_data(data: Variant) -> void:
 	gold_coins = maxi(0, int(data.get("amount", 0)))
 	for key in data.get("rewarded", []):
 		_rewarded_mini_games[str(key)] = true
+	for card_id in data.get("cards", []):
+		_owned_cards[str(card_id)] = true
 	coins_changed.emit()
+
+
+func has_card(card_id: String) -> bool:
+	return _owned_cards.has(card_id)
+
+
+func owned_card_count() -> int:
+	return _owned_cards.size()
+
+
+func grant_card(card_id: String) -> bool:
+	if _owned_cards.has(card_id):
+		return false
+	_owned_cards[card_id] = true
+	progress_changed.emit()
+	return true
 
 
 func _reward_key(level_index: int, mini_game_index: int) -> String:

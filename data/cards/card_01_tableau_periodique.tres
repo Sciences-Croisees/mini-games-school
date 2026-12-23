@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://o22xrv8c29ysh"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "tableau_periodique"
+display_name = "Le tableau périodique"
+description = "Le tableau périodique classe les 118 éléments chimiques par numéro atomique croissant. Les éléments d'une même colonne partagent des propriétés voisines, ce qui permet de prédire leur comportement dans les réactions."
+rarity = "rare"

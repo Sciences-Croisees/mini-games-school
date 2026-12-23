@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://ar5w74kiufsrt"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_8qgvt"]
+
+[resource]
+script = ExtResource("1_8qgvt")
+card_id = "coeur"
+display_name = "Le cœur humain"
+description = "Le cœur est un muscle creux qui pompe le sang dans tout le corps, environ 100 000 fois par jour. Il fonctionne comme une double pompe : vers les poumons, puis vers les organes."
+art_kind = 7

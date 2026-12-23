@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://9utmglh9ca4qr"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_21wfw"]
+
+[resource]
+script = ExtResource("1_21wfw")
+card_id = "photosynthese"
+display_name = "La photosynthèse"
+description = "Grâce à la chlorophylle de leurs feuilles, les plantes captent la lumière du Soleil. Elles transforment le dioxyde de carbone et l'eau en sucres, en libérant de l'oxygène."
+art_kind = 4

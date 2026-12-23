@@ -1,0 +1,78 @@
+[gd_resource type="Resource" script_class="CardCollectionData" format=3 uid="uid://5xrd04qevdr7b"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_tsn8o"]
+[ext_resource type="Script" path="res://scripts/cards/card_collection_data.gd" id="2_j48ip"]
+
+[sub_resource type="Resource" id="Resource_8ovce"]
+script = ExtResource("1_tsn8o")
+card_id = "tableau_periodique"
+display_name = "Le tableau périodique"
+description = "Le tableau périodique classe les 118 éléments chimiques par numéro atomique croissant. Les éléments d'une même colonne partagent des propriétés voisines, ce qui permet de prédire leur comportement dans les réactions."
+rarity = "rare"
+
+[sub_resource type="Resource" id="Resource_jmh7d"]
+script = ExtResource("1_tsn8o")
+card_id = "adn"
+display_name = "La double hélice de l'ADN"
+description = "L'ADN est formé de deux brins enroulés l'un autour de l'autre, reliés par des paires de bases : A avec T, C avec G. C'est ce code à quatre lettres qui transmet l'information génétique."
+art_kind = 1
+
+[sub_resource type="Resource" id="Resource_yduhu"]
+script = ExtResource("1_tsn8o")
+card_id = "atome"
+display_name = "L'atome"
+description = "Un atome est constitué d'un noyau (protons et neutrons) autour duquel gravitent des électrons. Le nombre de protons définit l'élément chimique ; les électrons externes déterminent ses réactions."
+art_kind = 2
+
+[sub_resource type="Resource" id="Resource_gh3q1"]
+script = ExtResource("1_tsn8o")
+card_id = "eau"
+display_name = "La molécule d'eau"
+description = "Une molécule d'eau réunit deux atomes d'hydrogène et un atome d'oxygène (H2O). C'est le solvant dans lequel se déroule la quasi-totalité des réactions de la vie sur Terre."
+art_kind = 3
+
+[sub_resource type="Resource" id="Resource_jyvos"]
+script = ExtResource("1_tsn8o")
+card_id = "photosynthese"
+display_name = "La photosynthèse"
+description = "Grâce à la chlorophylle de leurs feuilles, les plantes captent la lumière du Soleil. Elles transforment le dioxyde de carbone et l'eau en sucres, en libérant de l'oxygène."
+art_kind = 4
+
+[sub_resource type="Resource" id="Resource_qefhn"]
+script = ExtResource("1_tsn8o")
+card_id = "systeme_solaire"
+display_name = "Le système solaire"
+description = "Huit planètes gravitent autour du Soleil, retenues par sa gravité, de Mercure à Neptune. Notre Terre est la troisième en partant du Soleil."
+art_kind = 5
+
+[sub_resource type="Resource" id="Resource_wy503"]
+script = ExtResource("1_tsn8o")
+card_id = "aimant"
+display_name = "L'aimant"
+description = "Un aimant attire les métaux comme le fer et possède deux pôles, nord et sud, qui s'attirent ou se repoussent. Le champ magnétique terrestre protège aussi notre planète des particules solaires."
+art_kind = 6
+
+[sub_resource type="Resource" id="Resource_0s3cj"]
+script = ExtResource("1_tsn8o")
+card_id = "coeur"
+display_name = "Le cœur humain"
+description = "Le cœur est un muscle creux qui pompe le sang dans tout le corps, environ 100 000 fois par jour. Il fonctionne comme une double pompe : vers les poumons, puis vers les organes."
+art_kind = 7
+
+[sub_resource type="Resource" id="Resource_0ryuo"]
+script = ExtResource("1_tsn8o")
+card_id = "forces"
+display_name = "Les forces"
+description = "Une force est une action qui peut mettre un objet en mouvement, le déformer ou modifier sa trajectoire. On la représente par un vecteur qui indique sa direction, son sens et son intensité."
+art_kind = 8
+
+[sub_resource type="Resource" id="Resource_yth7t"]
+script = ExtResource("1_tsn8o")
+card_id = "einstein"
+display_name = "E = mc²"
+description = "En 1905, Albert Einstein établit l'équivalence entre masse et énergie : E = mc², où c est la vitesse de la lumière. Une petite masse peut ainsi libérer une énorme quantité d'énergie."
+art_kind = 9
+
+[resource]
+script = ExtResource("2_j48ip")
+cards = Array[ExtResource("1_tsn8o")]([SubResource("Resource_8ovce"), SubResource("Resource_jmh7d"), SubResource("Resource_yduhu"), SubResource("Resource_gh3q1"), SubResource("Resource_jyvos"), SubResource("Resource_qefhn"), SubResource("Resource_wy503"), SubResource("Resource_0s3cj"), SubResource("Resource_0ryuo"), SubResource("Resource_yth7t")])
