@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ptm4g6xb47e5"
-path="res://.godot/imported/cards_button_wide_hover.png-03f0e564a8c56b6614c0e74eaebf100d.ctex"
+uid="uid://q0u53h12vdx3"
+path="res://.godot/imported/card_collection_bg.png-c5c7cc8e4d3546a043f8e58b4633350c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://content/sprites/ui/cards_button_wide_hover.png"
-dest_files=["res://.godot/imported/cards_button_wide_hover.png-03f0e564a8c56b6614c0e74eaebf100d.ctex"]
+source_file="res://content/sprites/ui/card_collection_bg.png"
+dest_files=["res://.godot/imported/card_collection_bg.png-c5c7cc8e4d3546a043f8e58b4633350c.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://tp1qdd2mybwv"
-path="res://.godot/imported/cards_button_wide_pressed.png-d2f480c842771a2d07ef3f2d2aa73a5e.ctex"
+uid="uid://cpm3uwomx3853"
+path="res://.godot/imported/button_green_pressed.png-ccbc8ed4ab410d219e20b3a68e0be606.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://content/sprites/ui/cards_button_wide_pressed.png"
-dest_files=["res://.godot/imported/cards_button_wide_pressed.png-d2f480c842771a2d07ef3f2d2aa73a5e.ctex"]
+source_file="res://content/sprites/ui/button_green_pressed.png"
+dest_files=["res://.godot/imported/button_green_pressed.png-ccbc8ed4ab410d219e20b3a68e0be606.ctex"]
 
 [params]
 

@@ -7,10 +7,10 @@
 [ext_resource type="Shader" uid="uid://bohtck3gprpqg" path="res://content/shaders/ui_play_button.gdshader" id="5_play_button_shader"]
 [ext_resource type="AudioStream" uid="uid://d1ui0l0byilnv" path="res://content/audios/sfx_background_music.mp3" id="6_05shb"]
 [ext_resource type="Script" path="res://scripts/ui/coin_counter.gd" id="coin_counter"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/button_green_normal.png" id="green_normal"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/button_green_hover.png" id="green_hover"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/button_green_pressed.png" id="green_pressed"]
 [ext_resource type="Texture2D" uid="uid://dc47hcvhhkufh" path="res://content/sprites/ui/ui_buttons.png" id="ui_buttons_tex"]
-[ext_resource type="Texture2D" path="res://content/sprites/ui/cards_button_wide.png" id="cards_button_tex"]
-[ext_resource type="Texture2D" path="res://content/sprites/ui/cards_button_wide_hover.png" id="cards_button_tex_hover"]
-[ext_resource type="Texture2D" path="res://content/sprites/ui/cards_button_wide_pressed.png" id="cards_button_tex_pressed"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_title"]
 shader = ExtResource("4_title_shader")
@@ -96,11 +96,23 @@ content_margin_right = 16.0
 content_margin_bottom = 5.0
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cards_normal"]
-texture = ExtResource("cards_button_tex")
+texture = ExtResource("green_normal")
+texture_margin_left = 55.0
+texture_margin_top = 28.0
+texture_margin_right = 51.0
+texture_margin_bottom = 30.0
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cards_hover"]
-texture = ExtResource("cards_button_tex_hover")
+texture = ExtResource("green_hover")
+texture_margin_left = 56.0
+texture_margin_top = 28.0
+texture_margin_right = 56.0
+texture_margin_bottom = 30.0
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cards_pressed"]
-texture = ExtResource("cards_button_tex_pressed")
+texture = ExtResource("green_pressed")
+texture_margin_left = 55.0
+texture_margin_top = 28.0
+texture_margin_right = 51.0
+texture_margin_bottom = 30.0
 [node name="MenuStartUI" type="Control" unique_id=1192116906 node_paths=PackedStringArray("play_button", "coin_counter", "cards_button")]
 layout_mode = 3
 anchors_preset = 15

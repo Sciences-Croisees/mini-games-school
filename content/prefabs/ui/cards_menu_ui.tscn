@@ -1,76 +1,45 @@
 [gd_scene format=3 uid="uid://6ou7rcvmi9ywz"]
 
 [ext_resource type="Script" uid="uid://xll0mpusex8q" path="res://scripts/ui/cards_ui.gd" id="1_cards"]
-[ext_resource type="Texture2D" uid="uid://c3upgh7dpfrhf" path="res://content/sprites/ui/ui_background.png" id="2_bg"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/card_collection_bg.png" id="2_bg"]
 [ext_resource type="Texture2D" uid="uid://bssxvehr8hskc" path="res://content/sprites/ui/ui_icon_return.png" id="3_back"]
 [ext_resource type="Script" path="res://scripts/ui/drag_scroll_container.gd" id="drag_scroll"]
 [ext_resource type="Script" uid="uid://cxaishhrjtil4" path="res://scripts/ui/coin_counter.gd" id="coin_counter"]
 [ext_resource type="Script" uid="uid://buwbu7wneu8tm" path="res://scripts/ui/card_art.gd" id="card_art"]
 [ext_resource type="Texture2D" path="res://content/sprites/ui/card_detail_bg.png" id="detail_bg"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/button_green_normal.png" id="green_normal"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/button_green_hover.png" id="green_hover"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/button_green_pressed.png" id="green_pressed"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/button_grey_disabled.png" id="grey_disabled"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/coin_token.png" id="coin_tex"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_buy_normal"]
-bg_color = Color(0.20, 0.62, 0.24, 1)
-content_margin_left = 18.0
-content_margin_top = 10.0
-content_margin_right = 18.0
-content_margin_bottom = 10.0
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 3
-border_color = Color(0.13, 0.42, 0.16, 1)
-corner_radius_top_left = 18
-corner_radius_top_right = 18
-corner_radius_bottom_right = 18
-corner_radius_bottom_left = 18
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_buy_normal"]
+texture = ExtResource("green_normal")
+texture_margin_left = 38.0
+texture_margin_top = 16.0
+texture_margin_right = 38.0
+texture_margin_bottom = 16.0
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_buy_hover"]
-bg_color = Color(0.28, 0.72, 0.32, 1)
-content_margin_left = 18.0
-content_margin_top = 10.0
-content_margin_right = 18.0
-content_margin_bottom = 10.0
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 3
-border_color = Color(0.13, 0.42, 0.16, 1)
-corner_radius_top_left = 18
-corner_radius_top_right = 18
-corner_radius_bottom_right = 18
-corner_radius_bottom_left = 18
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_buy_hover"]
+texture = ExtResource("green_hover")
+texture_margin_left = 38.0
+texture_margin_top = 16.0
+texture_margin_right = 38.0
+texture_margin_bottom = 16.0
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_buy_pressed"]
-bg_color = Color(0.15, 0.50, 0.20, 1)
-content_margin_left = 18.0
-content_margin_top = 10.0
-content_margin_right = 18.0
-content_margin_bottom = 10.0
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 3
-border_color = Color(0.10, 0.35, 0.13, 1)
-corner_radius_top_left = 18
-corner_radius_top_right = 18
-corner_radius_bottom_right = 18
-corner_radius_bottom_left = 18
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_buy_pressed"]
+texture = ExtResource("green_pressed")
+texture_margin_left = 38.0
+texture_margin_top = 16.0
+texture_margin_right = 38.0
+texture_margin_bottom = 16.0
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_buy_disabled"]
-bg_color = Color(0.35, 0.40, 0.42, 0.75)
-content_margin_left = 18.0
-content_margin_top = 10.0
-content_margin_right = 18.0
-content_margin_bottom = 10.0
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 3
-border_color = Color(0.30, 0.34, 0.36, 0.8)
-corner_radius_top_left = 18
-corner_radius_top_right = 18
-corner_radius_bottom_right = 18
-corner_radius_bottom_left = 18
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_buy_disabled"]
+texture = ExtResource("grey_disabled")
+texture_margin_left = 38.0
+texture_margin_top = 16.0
+texture_margin_right = 38.0
+texture_margin_bottom = 16.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_desc_panel"]
 bg_color = Color(0.96, 0.97, 0.99, 0.92)
@@ -154,6 +123,9 @@ icon_alignment = 1
 [node name="TitleLabel" type="Label" parent="CollectionPage/Layout"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.55)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
 text = "Collection de cartes"
 horizontal_alignment = 1
 
@@ -164,13 +136,15 @@ alignment = 1
 [node name="CoinCounter" type="HBoxContainer" parent="CollectionPage/Layout/CoinRow"]
 layout_mode = 2
 script = ExtResource("coin_counter")
+icon_size = 38
+label_font_size = 32
 
 [node name="CountLabel" type="Label" parent="CollectionPage/Layout"]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.4)
-theme_override_constants/shadow_offset_x = 2
-theme_override_constants/shadow_offset_y = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.55)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
 theme_override_font_sizes/font_size = 26
 text = "0 / 10 cartes"
 horizontal_alignment = 1
@@ -194,15 +168,18 @@ columns = 4
 alignment = 1
 
 [node name="BuyButton" type="Button" parent="CollectionPage/Layout"]
-custom_minimum_size = Vector2(340, 64)
+custom_minimum_size = Vector2(470, 84)
 layout_mode = 2
 size_flags_horizontal = 4
-theme_override_font_sizes/font_size = 28
-theme_override_styles/normal = SubResource("StyleBoxFlat_buy_normal")
-theme_override_styles/hover = SubResource("StyleBoxFlat_buy_hover")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_buy_pressed")
-theme_override_styles/disabled = SubResource("StyleBoxFlat_buy_disabled")
-text = "Acheter une carte · 3"
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 0.92)
+theme_override_font_sizes/font_size = 23
+icon = ExtResource("coin_tex")
+expand_icon = true
+theme_override_styles/normal = SubResource("StyleBoxTexture_buy_normal")
+theme_override_styles/hover = SubResource("StyleBoxTexture_buy_hover")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_buy_pressed")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_buy_disabled")
+text = "Acheter une carte · 3 pièces"
 
 [node name="BottomSpacer" type="Control" parent="CollectionPage/Layout"]
 custom_minimum_size = Vector2(0, 14)
@@ -265,9 +242,9 @@ script = ExtResource("card_art")
 [node name="NameLabel" type="Label" parent="DetailPage/Layout"]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.4)
-theme_override_constants/shadow_offset_x = 2
-theme_override_constants/shadow_offset_y = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.55)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
 theme_override_font_sizes/font_size = 40
 text = "Nom de la carte"
 horizontal_alignment = 1
@@ -286,6 +263,7 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_desc_panel")
 
 [node name="DescriptionLabel" type="Label" parent="DetailPage/Layout/DescPanel"]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.10, 0.16, 0.28, 1)
 theme_override_font_sizes/font_size = 24
 text = "Description de la carte."
 autowrap_mode = 3

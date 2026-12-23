@@ -3,6 +3,7 @@ extends Control
 
 signal back_pressed
 
+const COIN_TEXTURE: Texture2D = preload("res://content/sprites/ui/coin_token.png")
 const TILE_MIN_SIZE := Vector2(120, 154)
 const ART_SIZE := Vector2(98, 82)
 
@@ -136,10 +137,10 @@ func _make_tile(card: CardData, index: int) -> Button:
 	name_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	if owned:
 		name_label.text = card.display_name
-		name_label.add_theme_color_override("font_color", Color(0.10, 0.25, 0.50))
+		name_label.add_theme_color_override("font_color", Color(0.08, 0.20, 0.42))
 	else:
 		name_label.text = "???"
-		name_label.add_theme_color_override("font_color", Color(0.65, 0.70, 0.80))
+		name_label.add_theme_color_override("font_color", Color(0.78, 0.84, 0.92))
 	tile.add_child(name_label)
 	tile.pressed.connect(_on_tile_pressed.bind(card.card_id))
 	return tile
@@ -184,7 +185,7 @@ func _show_detail(card: CardData) -> void:
 	detail_art.rare = is_rare
 	detail_name_label.text = card.display_name
 	detail_rarity_label.text = "Carte rare" if is_rare else "Carte commune"
-	var rarity_color := Color(0.92, 0.62, 0.08) if is_rare else Color(0.45, 0.55, 0.70)
+	var rarity_color := Color(1.0, 0.78, 0.25) if is_rare else Color(0.62, 0.76, 0.92)
 	detail_rarity_label.add_theme_color_override("font_color", rarity_color)
 	detail_rarity_label.add_theme_color_override("font_shadow_color", Color(0.0, 0.0, 0.0, 0.5))
 	detail_rarity_label.add_theme_constant_override("shadow_offset_x", 2)
@@ -323,7 +324,8 @@ func _refresh_buy_state() -> void:
 	count_label.text = "%d / %d cartes" % [_game_state.owned_card_count(), _catalog.cards.size()]
 	var complete := _unowned_cards().is_empty()
 	buy_button.disabled = complete or not _game_state.has_coins(3)
-	buy_button.text = "Collection complète !" if complete else "Acheter une carte · 3"
+	buy_button.text = "Collection complète !" if complete else "Acheter une carte · 3 pièces"
+	buy_button.icon = null if complete else COIN_TEXTURE
 
 
 func _on_coins_changed() -> void:
