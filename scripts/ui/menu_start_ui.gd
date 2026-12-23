@@ -3,14 +3,24 @@ extends Control
 
 signal play_pressed
 signal credits_pressed
+signal cards_pressed
 
 @export var play_button: Button
 @export var coin_counter: CoinCounter
+@export var cards_button: Button
 
 
 func _ready() -> void:
 	play_button.resized.connect(_update_play_button_shader_size)
 	_update_play_button_shader_size()
+	cards_button.resized.connect(_update_cards_pivot)
+	_update_cards_pivot()
+	var pulse := create_tween().set_loops()
+	pulse.tween_property(cards_button, "scale", Vector2(1.045, 1.045), 0.9).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+	pulse.tween_property(cards_button, "scale", Vector2.ONE, 0.9).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+
+func _update_cards_pivot() -> void:
+	cards_button.pivot_offset = cards_button.size / 2.0
 
 
 func _update_play_button_shader_size() -> void:
@@ -24,6 +34,9 @@ func set_coins(amount: int) -> void:
 func _on_play_button_pressed() -> void:
 	play_pressed.emit()
 
+
+func _on_cards_button_pressed() -> void:
+	cards_pressed.emit()
 
 func _on_credits_button_pressed() -> void:
 	credits_pressed.emit()

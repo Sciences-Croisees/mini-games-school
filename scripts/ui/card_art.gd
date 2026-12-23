@@ -146,7 +146,7 @@ func _draw_leaf(center: Vector2, radius: float) -> void:
 		var point := base.lerp(tip, t)
 		var side := Vector2(radius * 0.34, radius * 0.34)
 		draw_line(point, point + side, vein_color, 2.5, true)
-		draw_line(point, point + Vector2(-side.y, side.x) * Vector2(-1.0, 1.0), vein_color, 2.5, true)
+		draw_line(point, point + Vector2(side.y, -side.x), vein_color, 2.5, true)
 	draw_circle(center + Vector2(-radius * 0.62, radius * 0.72), radius * 0.10, Color(0.55, 0.38, 0.20))
 
 
@@ -168,8 +168,9 @@ func _draw_magnet(center: Vector2, radius: float) -> void:
 	var arc_radius := radius * 0.58
 	draw_arc(arc_center, arc_radius, PI, TAU, 48, Color(0.92, 0.25, 0.25), radius * 0.36, true)
 	var tip_width := radius * 0.36
-	for side in [-1.0, 1.0]:
-		var tip_x := arc_center.x + side * arc_radius
+	for i in 2:
+		var side: float = -1.0 if i == 0 else 1.0
+		var tip_x: float = arc_center.x + side * arc_radius
 		var tip_rect := Rect2(tip_x - tip_width / 2.0, arc_center.y, tip_width, radius * 0.42)
 		draw_rect(tip_rect, Color(0.82, 0.86, 0.92), true)
 		draw_rect(Rect2(tip_rect.position, Vector2(tip_width, radius * 0.14)), Color(0.45, 0.50, 0.58), true)

@@ -59,7 +59,43 @@ content_margin_top = 5.0
 content_margin_right = 16.0
 content_margin_bottom = 5.0
 
-[node name="MenuStartUI" type="Control" unique_id=1192116906 node_paths=PackedStringArray("play_button", "coin_counter")]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cards_normal"]
+bg_color = Color(0.20, 0.62, 0.24, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.13, 0.42, 0.16, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cards_hover"]
+bg_color = Color(0.28, 0.72, 0.32, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.13, 0.42, 0.16, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cards_pressed"]
+bg_color = Color(0.15, 0.50, 0.20, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.10, 0.35, 0.13, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[node name="MenuStartUI" type="Control" unique_id=1192116906 node_paths=PackedStringArray("play_button", "coin_counter", "cards_button")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -69,6 +105,7 @@ grow_vertical = 2
 script = ExtResource("3_menu_start")
 play_button = NodePath("VBoxContainer/PlayButton")
 coin_counter = NodePath("CoinCounter")
+cards_button = NodePath("CardsButton")
 
 [node name="Background" type="TextureRect" parent="." unique_id=705124679]
 layout_mode = 1
@@ -145,6 +182,22 @@ script = ExtResource("coin_counter")
 icon_size = 38
 label_font_size = 32
 
+[node name="CardsButton" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -170.0
+offset_top = 636.0
+offset_right = 170.0
+offset_bottom = 700.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 34
+theme_override_styles/normal = SubResource("StyleBoxFlat_cards_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cards_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_cards_pressed")
+text = "Cartes récompenses"
+
 [node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=1748454735]
 stream = ExtResource("6_05shb")
 autoplay = true
@@ -185,3 +238,4 @@ text = "TON AVIS"
 [connection signal="pressed" from="VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/CreditsButton" to="." method="_on_credits_button_pressed"]
 [connection signal="pressed" from="FeedbackButton" to="." method="_on_feedback_button_pressed"]
+[connection signal="pressed" from="CardsButton" to="." method="_on_cards_button_pressed"]
