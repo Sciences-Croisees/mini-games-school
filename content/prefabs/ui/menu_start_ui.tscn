@@ -6,6 +6,7 @@
 [ext_resource type="Shader" uid="uid://bsitsh62plr28" path="res://content/shaders/ui_title.gdshader" id="4_title_shader"]
 [ext_resource type="Shader" uid="uid://bohtck3gprpqg" path="res://content/shaders/ui_play_button.gdshader" id="5_play_button_shader"]
 [ext_resource type="AudioStream" uid="uid://d1ui0l0byilnv" path="res://content/audios/sfx_background_music.mp3" id="6_05shb"]
+[ext_resource type="Script" path="res://scripts/ui/coin_counter.gd" id="coin_counter"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_title"]
 shader = ExtResource("4_title_shader")
@@ -58,7 +59,7 @@ content_margin_top = 5.0
 content_margin_right = 16.0
 content_margin_bottom = 5.0
 
-[node name="MenuStartUI" type="Control" unique_id=1192116906 node_paths=PackedStringArray("play_button")]
+[node name="MenuStartUI" type="Control" unique_id=1192116906 node_paths=PackedStringArray("play_button", "coin_counter")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -67,6 +68,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("3_menu_start")
 play_button = NodePath("VBoxContainer/PlayButton")
+coin_counter = NodePath("CoinCounter")
 
 [node name="Background" type="TextureRect" parent="." unique_id=705124679]
 layout_mode = 1
@@ -128,6 +130,20 @@ layout_mode = 2
 size_flags_vertical = 4
 theme_override_font_sizes/font_size = 50
 text = "CREDITS"
+
+[node name="CoinCounter" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -55.0
+offset_top = 396.0
+offset_right = 55.0
+offset_bottom = 436.0
+grow_horizontal = 2
+script = ExtResource("coin_counter")
+icon_size = 38
+label_font_size = 32
 
 [node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=1748454735]
 stream = ExtResource("6_05shb")

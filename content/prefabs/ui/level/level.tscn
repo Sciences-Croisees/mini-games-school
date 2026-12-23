@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://ddorefbf8udb3" path="res://content/sprites/ui/ui_icon_subject_biology.svg" id="10_bio"]
 [ext_resource type="Texture2D" uid="uid://ca8qfsb1dawov" path="res://content/sprites/ui/ui_icon_subject_generic.svg" id="11_gen"]
 [ext_resource type="Texture2D" uid="uid://gbmkx7mcqias" path="res://content/sprites/ui/ui_icon_chevron_down.svg" id="12_chev"]
+[ext_resource type="Script" path="res://scripts/ui/coin_counter.gd" id="coin_counter"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_context_pill"]
 content_margin_left = 16.0
@@ -45,7 +46,39 @@ corner_radius_top_right = 21
 corner_radius_bottom_right = 21
 corner_radius_bottom_left = 21
 
-[node name="Level" type="Control" unique_id=1301094388 node_paths=PackedStringArray("mini_game_label", "mini_game_container", "progress_bar", "validate_button", "back_button", "school_year_label", "subject_icon", "subject_button")]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_indice_normal"]
+content_margin_left = 8.0
+content_margin_top = 2.0
+content_margin_right = 8.0
+content_margin_bottom = 2.0
+bg_color = Color(0.08, 0.2, 0.42, 0.85)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.36, 0.67, 1, 0.9)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_indice_pressed"]
+content_margin_left = 8.0
+content_margin_top = 2.0
+content_margin_right = 8.0
+content_margin_bottom = 2.0
+bg_color = Color(0.08, 0.2, 0.42, 0.95)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.86, 0.4, 0.95)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[node name="Level" type="Control" unique_id=1301094388 node_paths=PackedStringArray("mini_game_label", "mini_game_container", "progress_bar", "validate_button", "back_button", "school_year_label", "subject_icon", "subject_button", "coin_counter", "indice_button")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -64,6 +97,8 @@ back_button = NodePath("Layout/TopBar/BackButtonSlot/BackButton")
 school_year_label = NodePath("Layout/TopBar/ContextPillSlot/ContextPill/PillRow/SchoolYearLabel")
 subject_icon = NodePath("Layout/TopBar/ContextPillSlot/ContextPill/PillRow/SubjectButton/SubjectRow/SubjectIcon")
 subject_button = NodePath("Layout/TopBar/ContextPillSlot/ContextPill/PillRow/SubjectButton")
+coin_counter = NodePath("CoinCluster/CoinCounter")
+indice_button = NodePath("CoinCluster/IndiceButton")
 chemistry_texture = ExtResource("8_chem")
 physics_texture = ExtResource("9_phys")
 biology_texture = ExtResource("10_bio")
@@ -216,6 +251,36 @@ show_percentage = false
 [node name="MiniGameContainer" type="Control" parent="Layout" unique_id=1891193126]
 layout_mode = 2
 size_flags_vertical = 3
+
+[node name="CoinCluster" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -85.0
+offset_top = 106.0
+offset_right = 85.0
+offset_bottom = 132.0
+grow_horizontal = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="CoinCounter" type="HBoxContainer" parent="CoinCluster"]
+layout_mode = 2
+script = ExtResource("coin_counter")
+
+[node name="IndiceButton" type="Button" parent="CoinCluster"]
+visible = false
+custom_minimum_size = Vector2(70, 26)
+layout_mode = 2
+size_flags_horizontal = 3
+toggle_mode = true
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("StyleBoxFlat_indice_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_indice_normal")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_indice_pressed")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_indice_normal")
+text = "indice"
 
 [node name="ValidateButton" type="Button" parent="." unique_id=1310090121]
 visible = false

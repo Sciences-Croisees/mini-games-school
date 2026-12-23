@@ -6,6 +6,7 @@ const SAVE_VERSION := 1
 const VERSION_KEY := "version"
 const SUBJECTS_KEY := "subjects"
 const PARTIAL_KEY := "partial"
+const COINS_KEY := "coins"
 
 
 func initialize(game_manager: GameManager) -> void:
@@ -13,6 +14,7 @@ func initialize(game_manager: GameManager) -> void:
 	var saved := _read_saved()
 	game_state.load_save_data(_subjects_of(saved))
 	game_state.load_partial_progress(saved.get(PARTIAL_KEY, {}))
+	game_state.load_coins_data(saved.get(COINS_KEY, {}))
 	game_state.progress_changed.connect(_write_save)
 
 
@@ -46,5 +48,6 @@ func _write_save() -> void:
 		VERSION_KEY: SAVE_VERSION,
 		SUBJECTS_KEY: game_state.save_data(),
 		PARTIAL_KEY: game_state.partial_progress_data(),
+		COINS_KEY: game_state.save_coins_data(),
 	}))
 	file.close()
