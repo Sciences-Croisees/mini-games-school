@@ -48,6 +48,7 @@ func initialize(game_manager: GameManager) -> void:
 	menu_start.set_coins(_game_manager.game_state.gold_coins)
 	_populate_study_levels()
 
+
 func _on_coins_changed() -> void:
 	menu_start.set_coins(_game_manager.game_state.gold_coins)
 

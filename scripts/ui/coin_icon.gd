@@ -76,7 +76,10 @@ func _draw_shine(center: Vector2, radius: float) -> void:
 		var distance := absf(local_x - band_x)
 		var alpha := clampf(1.0 - distance / (radius * 0.55), 0.0, 1.0) * 0.40 * fade
 		if alpha > 0.01 and half_height > 0.0:
-			draw_rect(Rect2(center.x + local_x, center.y - half_height, step, half_height * 2.0), Color(1.0, 1.0, 1.0, alpha))
+			draw_rect(
+				Rect2(center.x + local_x, center.y - half_height, step, half_height * 2.0),
+				Color(1.0, 1.0, 1.0, alpha),
+			)
 		x += step
 
 

@@ -31,7 +31,6 @@ var _current_mini_game_ui: Node
 var _buy_mode := false
 
 
-
 func initialize(_level_index: int, _level_data: LevelData, game_manager: GameManager) -> void:
 	level_index = _level_index
 	level_data = _level_data
@@ -181,7 +180,6 @@ func _on_mini_game_progress_changed(completed_count: int, total_count: int) -> v
 	_save_partial_progress()
 
 
-
 func _on_mini_game_completed() -> void:
 	_game_manager.game_state.reward_mini_game_completed(level_index, _mini_game_index)
 	if _mini_game_index + 1 < level_data.mini_games.size():
@@ -210,6 +208,7 @@ func _on_back_button_pressed() -> void:
 func _on_subject_button_pressed() -> void:
 	_game_manager.game_ui_manager.show_subjects_menu()
 	queue_free()
+
 
 func _on_coins_changed() -> void:
 	coin_counter.set_coins(_game_manager.game_state.gold_coins)

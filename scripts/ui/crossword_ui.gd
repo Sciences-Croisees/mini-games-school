@@ -551,18 +551,22 @@ func restore_partial_state(state: Dictionary) -> void:
 	_refresh_colors()
 	_finish_if_completed()
 
+
 func set_buy_mode_enabled(enabled: bool) -> void:
 	_buy_mode_enabled = enabled
+
 
 func is_cell_correctly_filled(pos: Vector2i) -> bool:
 	if not _letters.has(pos):
 		return false
 	return LetterNormalizer.matches(_letters[pos], _correct_letter_at(pos))
 
+
 func _correct_letter_at(pos: Vector2i) -> String:
 	for placement in _cell_placements.get(pos, []):
 		return placement.word_data.word[_index_in(placement, pos)]
 	return ""
+
 
 func reveal_letter(pos: Vector2i) -> void:
 	if _locked_cells.has(pos):

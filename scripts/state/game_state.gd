@@ -175,7 +175,7 @@ func reward_mini_game_completed(level_index: int, mini_game_index: int) -> bool:
 
 
 func save_coins_data() -> Dictionary:
-	return {"amount": gold_coins, "rewarded": _rewarded_mini_games.keys()}
+	return { "amount": gold_coins, "rewarded": _rewarded_mini_games.keys() }
 
 
 func load_coins_data(data: Variant) -> void:

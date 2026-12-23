@@ -273,6 +273,8 @@ func _sorted_slot_indices() -> Array:
 
 
 func get_partial_state() -> Dictionary:
+	if _puzzle == null:
+		return {}
 	var typed := []
 	for character_index in _slots:
 		var slot: CryptoSlot = _slots[character_index]
@@ -301,20 +303,27 @@ func restore_partial_state(state: Dictionary) -> void:
 	if not _slots.is_empty():
 		_select_slot(_sorted_slot_indices()[0])
 
+
 func _on_slot_clicked(character_index: int) -> void:
 	if _buy_mode_enabled and not _locked and not _locked_slots.has(character_index):
 		buy_letter_requested.emit(character_index)
 		return
 	_select_slot(character_index)
 
+
 func set_buy_mode_enabled(enabled: bool) -> void:
 	_buy_mode_enabled = enabled
+
 
 func is_slot_correctly_filled(character_index: int) -> bool:
 	if not _slots.has(character_index):
 		return false
 	var slot: CryptoSlot = _slots[character_index]
-	return slot.text != "" and LetterNormalizer.matches(slot.text, _puzzle.solution()[character_index])
+	return slot.text != "" and LetterNormalizer.matches(
+		slot.text,
+		_puzzle.solution()[character_index],
+	)
+
 
 func reveal_slot(character_index: int) -> void:
 	if _locked or _locked_slots.has(character_index) or not _slots.has(character_index):
