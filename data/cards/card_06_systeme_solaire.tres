@@ -5,6 +5,7 @@
 [resource]
 script = ExtResource("1_hncm2")
 card_id = "systeme_solaire"
+art_texture_path = "res://content/sprites/cards/systeme_solaire.png"
 display_name = "Le système solaire"
 description = "Huit planètes gravitent autour du Soleil, retenues par sa gravité, de Mercure à Neptune. Notre Terre est la troisième en partant du Soleil."
 art_kind = 5

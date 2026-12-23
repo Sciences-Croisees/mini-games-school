@@ -4,12 +4,14 @@ extends Control
 var art_kind: int = 0
 var owned := true
 var rare := false
-
+var texture: Texture2D
+var shine_offset := 0.0
 var _time := 0.0
 
 
 func _init() -> void:
 	mouse_filter = MOUSE_FILTER_IGNORE
+	clip_contents = true
 
 
 func _process(delta: float) -> void:
@@ -20,6 +22,15 @@ func _process(delta: float) -> void:
 func _draw() -> void:
 	var center := size / 2.0
 	var radius := minf(size.x, size.y) / 2.0 * 0.84
+	if texture != null:
+		if owned:
+			_draw_texture_fit(Color.WHITE)
+			_draw_shine()
+			if rare:
+				_draw_glint(center, radius)
+		else:
+			_draw_texture_fit(Color(0.20, 0.25, 0.34, 0.62))
+		return
 	if not owned:
 		_draw_unowned(center, radius)
 		return
@@ -48,6 +59,40 @@ func _draw() -> void:
 		_draw_glint(center, radius)
 
 
+func _draw_texture_fit(modulate: Color) -> void:
+	var texture_size := texture.get_size()
+	if texture_size.x <= 0.0 or texture_size.y <= 0.0 or size.x <= 0.0 or size.y <= 0.0:
+		return
+	var fit := minf(size.x / texture_size.x, size.y / texture_size.y) * 0.96
+	var draw_size := texture_size * fit
+	var rect := Rect2((size - draw_size) / 2.0, draw_size)
+	draw_texture_rect(texture, rect, false, modulate)
+
+
+func _draw_shine() -> void:
+	var cycle := fmod(_time * 0.42 + shine_offset, 3.1)
+	if cycle >= 0.65:
+		return
+	var t := cycle / 0.65
+	var sweep := sin(t * PI)
+	var band_width := size.x * 0.30
+	var band_x := lerpf(-band_width * 1.4, size.x + band_width * 0.4, t)
+	var slant := size.y * 0.22
+	var strips := 6
+	for i in strips:
+		var strip_offset := band_x + band_width * float(i) / float(strips)
+		var strip_width := band_width / float(strips)
+		draw_colored_polygon(
+			PackedVector2Array([
+				Vector2(strip_offset, -4.0),
+				Vector2(strip_offset + strip_width, -4.0),
+				Vector2(strip_offset + strip_width + slant, size.y + 4.0),
+				Vector2(strip_offset + slant, size.y + 4.0),
+			]),
+			Color(1.0, 1.0, 1.0, 0.15 * sweep * (1.0 - float(i) / float(strips) * 0.85))
+		)
+
+
 func _draw_unowned(center: Vector2, radius: float) -> void:
 	draw_circle(center, radius, Color(0.32, 0.36, 0.44))
 	draw_circle(center, radius * 0.78, Color(0.42, 0.47, 0.56))
@@ -55,7 +100,15 @@ func _draw_unowned(center: Vector2, radius: float) -> void:
 	var font_size := int(radius * 1.1)
 	var text := "?"
 	var text_width := font.get_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size).x
-	draw_string(font, center + Vector2(-text_width / 2.0, font_size * 0.36), text, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, Color.WHITE)
+	draw_string(
+		font,
+		center + Vector2(-text_width / 2.0, font_size * 0.36),
+		text,
+		HORIZONTAL_ALIGNMENT_LEFT,
+		-1,
+		font_size,
+		Color.WHITE,
+	)
 
 
 func _draw_periodic(center: Vector2, radius: float) -> void:
@@ -69,11 +122,19 @@ func _draw_periodic(center: Vector2, radius: float) -> void:
 	var rows := 3
 	var gap := radius * 0.10
 	var cell := (radius * 2.0 - gap * float(cols - 1)) / float(cols)
-	var origin := center - Vector2(radius, radius) + Vector2(0.0, (radius * 2.0 - (cell * rows + gap * (rows - 1))) / 2.0)
+	var origin := center - Vector2(
+		radius,
+		radius,
+	) + Vector2(0.0, (radius * 2.0 - (cell * rows + gap * (rows - 1))) / 2.0)
 	for row in rows:
 		for col in cols:
 			var index := row * cols + col
-			var rect := Rect2(origin.x + float(col) * (cell + gap), origin.y + float(row) * (cell + gap), cell, cell)
+			var rect := Rect2(
+				origin.x + float(col) * (cell + gap),
+				origin.y + float(row) * (cell + gap),
+				cell,
+				cell,
+			)
 			var color: Color = palette[index % palette.size()]
 			if index == 5:
 				color = Color(1.0, 0.78, 0.20)
@@ -110,7 +171,10 @@ func _draw_atom(center: Vector2, radius: float) -> void:
 		draw_arc(Vector2.ZERO, radius, 0.0, TAU, 64, orbit_colors[k], 3.0, true)
 		draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
 		var electron_angle := _time * 1.4 + float(k) * 2.1
-		var local_point := Vector2(cos(electron_angle) * radius, sin(electron_angle) * radius * 0.38)
+		var local_point := Vector2(
+			cos(electron_angle) * radius,
+			sin(electron_angle) * radius * 0.38,
+		)
 		draw_circle(center + local_point.rotated(rotation), radius * 0.13, Color(1.0, 0.82, 0.30))
 	draw_circle(center, radius * 0.24, Color(1.0, 0.78, 0.20))
 	draw_circle(center, radius * 0.16, Color(1.0, 0.88, 0.42))
@@ -129,7 +193,11 @@ func _draw_water(center: Vector2, radius: float) -> void:
 	draw_colored_polygon(drop, Color(0.25, 0.62, 0.95))
 	var drop_bottom := center + Vector2(0.0, radius * 0.38)
 	draw_circle(drop_bottom, radius * 0.58, Color(0.35, 0.72, 1.0))
-	draw_circle(center + Vector2(-radius * 0.24, radius * 0.05), radius * 0.16, Color(1.0, 1.0, 1.0, 0.55))
+	draw_circle(
+		center + Vector2(-radius * 0.24, radius * 0.05),
+		radius * 0.16,
+		Color(1.0, 1.0, 1.0, 0.55),
+	)
 
 
 func _draw_leaf(center: Vector2, radius: float) -> void:
@@ -147,7 +215,11 @@ func _draw_leaf(center: Vector2, radius: float) -> void:
 		var side := Vector2(radius * 0.34, radius * 0.34)
 		draw_line(point, point + side, vein_color, 2.5, true)
 		draw_line(point, point + Vector2(side.y, -side.x), vein_color, 2.5, true)
-	draw_circle(center + Vector2(-radius * 0.62, radius * 0.72), radius * 0.10, Color(0.55, 0.38, 0.20))
+	draw_circle(
+		center + Vector2(-radius * 0.62, radius * 0.72),
+		radius * 0.10,
+		Color(0.55, 0.38, 0.20),
+	)
 
 
 func _draw_planet(center: Vector2, radius: float) -> void:
@@ -156,10 +228,27 @@ func _draw_planet(center: Vector2, radius: float) -> void:
 	draw_arc(Vector2.ZERO, ring_radius, 0.0, TAU, 64, Color(1.0, 0.78, 0.30), radius * 0.20, true)
 	draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
 	draw_circle(center, radius * 0.72, Color(0.20, 0.72, 0.85))
-	draw_circle(center + Vector2(-radius * 0.22, -radius * 0.22), radius * 0.34, Color(0.45, 0.88, 0.95))
-	draw_circle(center + Vector2(radius * 0.28, radius * 0.25), radius * 0.13, Color(0.12, 0.55, 0.72))
+	draw_circle(
+		center + Vector2(-radius * 0.22, -radius * 0.22),
+		radius * 0.34,
+		Color(0.45, 0.88, 0.95),
+	)
+	draw_circle(
+		center + Vector2(radius * 0.28, radius * 0.25),
+		radius * 0.13,
+		Color(0.12, 0.55, 0.72),
+	)
 	draw_set_transform(center, -0.35, Vector2(1.0, 0.32))
-	draw_arc(Vector2.ZERO, ring_radius, 0.05, PI - 0.05, 32, Color(1.0, 0.88, 0.45), radius * 0.20, true)
+	draw_arc(
+		Vector2.ZERO,
+		ring_radius,
+		0.05,
+		PI - 0.05,
+		32,
+		Color(1.0, 0.88, 0.45),
+		radius * 0.20,
+		true,
+	)
 	draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
 
 
@@ -173,7 +262,11 @@ func _draw_magnet(center: Vector2, radius: float) -> void:
 		var tip_x: float = arc_center.x + side * arc_radius
 		var tip_rect := Rect2(tip_x - tip_width / 2.0, arc_center.y, tip_width, radius * 0.42)
 		draw_rect(tip_rect, Color(0.82, 0.86, 0.92), true)
-		draw_rect(Rect2(tip_rect.position, Vector2(tip_width, radius * 0.14)), Color(0.45, 0.50, 0.58), true)
+		draw_rect(
+			Rect2(tip_rect.position, Vector2(tip_width, radius * 0.14)),
+			Color(0.45, 0.50, 0.58),
+			true,
+		)
 
 
 func _draw_heart(center: Vector2, radius: float) -> void:
@@ -185,12 +278,31 @@ func _draw_heart(center: Vector2, radius: float) -> void:
 		var y := 13.0 * cos(t) - 5.0 * cos(2.0 * t) - 2.0 * cos(3.0 * t) - cos(4.0 * t)
 		points.append(center + Vector2(x, -y) * (radius / 17.0) + Vector2(0.0, radius * 0.08))
 	draw_colored_polygon(points, Color(0.94, 0.30, 0.38))
-	draw_circle(center + Vector2(-radius * 0.34, -radius * 0.30), radius * 0.16, Color(1.0, 1.0, 1.0, 0.45))
+	draw_circle(
+		center + Vector2(-radius * 0.34, -radius * 0.30),
+		radius * 0.16,
+		Color(1.0, 1.0, 1.0, 0.45),
+	)
 
 
 func _draw_forces(center: Vector2, radius: float) -> void:
-	draw_rect(Rect2(center - Vector2(radius * 0.26, radius * 0.26), Vector2(radius * 0.52, radius * 0.52)), Color(0.92, 0.94, 0.97), true)
-	draw_rect(Rect2(center - Vector2(radius * 0.26, radius * 0.26), Vector2(radius * 0.52, radius * 0.52)), Color(0.25, 0.35, 0.55), false, 3.0)
+	draw_rect(
+		Rect2(
+			center - Vector2(radius * 0.26, radius * 0.26),
+			Vector2(radius * 0.52, radius * 0.52),
+		),
+		Color(0.92, 0.94, 0.97),
+		true,
+	)
+	draw_rect(
+		Rect2(
+			center - Vector2(radius * 0.26, radius * 0.26),
+			Vector2(radius * 0.52, radius * 0.52),
+		),
+		Color(0.25, 0.35, 0.55),
+		false,
+		3.0,
+	)
 	var directions := [
 		[Vector2.RIGHT, Color(0.95, 0.35, 0.30)],
 		[Vector2.LEFT, Color(0.30, 0.65, 1.0)],
@@ -215,12 +327,34 @@ func _draw_formula(center: Vector2, radius: float) -> void:
 	var text := "E=mc²"
 	var text_width := font.get_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size).x
 	var baseline := center + Vector2(-text_width / 2.0, font_size * 0.35)
-	draw_string(font, baseline + Vector2(2.0, 3.0), text, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, Color(0.20, 0.16, 0.02))
-	draw_string(font, baseline, text, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, Color(1.0, 0.78, 0.20))
+	draw_string(
+		font,
+		baseline + Vector2(2.0, 3.0),
+		text,
+		HORIZONTAL_ALIGNMENT_LEFT,
+		-1,
+		font_size,
+		Color(0.20, 0.16, 0.02),
+	)
+	draw_string(
+		font,
+		baseline,
+		text,
+		HORIZONTAL_ALIGNMENT_LEFT,
+		-1,
+		font_size,
+		Color(1.0, 0.78, 0.20),
+	)
 	var swoosh := PackedVector2Array()
 	for i in 17:
 		var t := float(i) / 16.0
-		swoosh.append(center + Vector2(lerpf(-radius * 0.78, radius * 0.78, t), radius * 0.52 + sin(t * PI) * radius * 0.10))
+		swoosh.append(
+			center
+			+ Vector2(
+				lerpf(-radius * 0.78, radius * 0.78, t),
+				radius * 0.52 + sin(t * PI) * radius * 0.10,
+			)
+		)
 	draw_polyline(swoosh, Color(1.0, 0.85, 0.35), 4.0, true)
 
 

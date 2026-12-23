@@ -7,6 +7,9 @@
 [ext_resource type="Shader" uid="uid://bohtck3gprpqg" path="res://content/shaders/ui_play_button.gdshader" id="5_play_button_shader"]
 [ext_resource type="AudioStream" uid="uid://d1ui0l0byilnv" path="res://content/audios/sfx_background_music.mp3" id="6_05shb"]
 [ext_resource type="Script" path="res://scripts/ui/coin_counter.gd" id="coin_counter"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/cards_button_wide.png" id="cards_button_tex"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/cards_button_wide_hover.png" id="cards_button_tex_hover"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/cards_button_wide_pressed.png" id="cards_button_tex_pressed"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_title"]
 shader = ExtResource("4_title_shader")
@@ -59,42 +62,12 @@ content_margin_top = 5.0
 content_margin_right = 16.0
 content_margin_bottom = 5.0
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cards_normal"]
-bg_color = Color(0.20, 0.62, 0.24, 1)
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 3
-border_color = Color(0.13, 0.42, 0.16, 1)
-corner_radius_top_left = 20
-corner_radius_top_right = 20
-corner_radius_bottom_right = 20
-corner_radius_bottom_left = 20
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cards_hover"]
-bg_color = Color(0.28, 0.72, 0.32, 1)
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 3
-border_color = Color(0.13, 0.42, 0.16, 1)
-corner_radius_top_left = 20
-corner_radius_top_right = 20
-corner_radius_bottom_right = 20
-corner_radius_bottom_left = 20
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cards_pressed"]
-bg_color = Color(0.15, 0.50, 0.20, 1)
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 3
-border_color = Color(0.10, 0.35, 0.13, 1)
-corner_radius_top_left = 20
-corner_radius_top_right = 20
-corner_radius_bottom_right = 20
-corner_radius_bottom_left = 20
-
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cards_normal"]
+texture = ExtResource("cards_button_tex")
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cards_hover"]
+texture = ExtResource("cards_button_tex_hover")
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cards_pressed"]
+texture = ExtResource("cards_button_tex_pressed")
 [node name="MenuStartUI" type="Control" unique_id=1192116906 node_paths=PackedStringArray("play_button", "coin_counter", "cards_button")]
 layout_mode = 3
 anchors_preset = 15
@@ -188,14 +161,14 @@ anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
 offset_left = -170.0
-offset_top = 636.0
+offset_top = 646.0
 offset_right = 170.0
-offset_bottom = 700.0
+offset_bottom = 710.0
 grow_horizontal = 2
-theme_override_font_sizes/font_size = 34
-theme_override_styles/normal = SubResource("StyleBoxFlat_cards_normal")
-theme_override_styles/hover = SubResource("StyleBoxFlat_cards_hover")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_cards_pressed")
+theme_override_font_sizes/font_size = 29
+theme_override_styles/normal = SubResource("StyleBoxTexture_cards_normal")
+theme_override_styles/hover = SubResource("StyleBoxTexture_cards_hover")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_cards_pressed")
 text = "Cartes récompenses"
 
 [node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=1748454735]

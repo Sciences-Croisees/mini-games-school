@@ -5,6 +5,7 @@
 [resource]
 script = ExtResource("1_ktpyq")
 card_id = "forces"
+art_texture_path = "res://content/sprites/cards/forces.png"
 display_name = "Les forces"
 description = "Une force est une action qui peut mettre un objet en mouvement, le déformer ou modifier sa trajectoire. On la représente par un vecteur qui indique sa direction, son sens et son intensité."
 art_kind = 8

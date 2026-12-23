@@ -5,6 +5,7 @@
 [resource]
 script = ExtResource("1_yfcrx")
 card_id = "aimant"
+art_texture_path = "res://content/sprites/cards/aimant.png"
 display_name = "L'aimant"
 description = "Un aimant attire les métaux comme le fer et possède deux pôles, nord et sud, qui s'attirent ou se repoussent. Le champ magnétique terrestre protège aussi notre planète des particules solaires."
 art_kind = 6

@@ -6,6 +6,7 @@
 [sub_resource type="Resource" id="Resource_8ovce"]
 script = ExtResource("1_tsn8o")
 card_id = "tableau_periodique"
+art_texture_path = "res://content/sprites/cards/tableau_periodique.png"
 display_name = "Le tableau périodique"
 description = "Le tableau périodique classe les 118 éléments chimiques par numéro atomique croissant. Les éléments d'une même colonne partagent des propriétés voisines, ce qui permet de prédire leur comportement dans les réactions."
 rarity = "rare"
@@ -13,6 +14,7 @@ rarity = "rare"
 [sub_resource type="Resource" id="Resource_jmh7d"]
 script = ExtResource("1_tsn8o")
 card_id = "adn"
+art_texture_path = "res://content/sprites/cards/adn.png"
 display_name = "La double hélice de l'ADN"
 description = "L'ADN est formé de deux brins enroulés l'un autour de l'autre, reliés par des paires de bases : A avec T, C avec G. C'est ce code à quatre lettres qui transmet l'information génétique."
 art_kind = 1
@@ -20,6 +22,7 @@ art_kind = 1
 [sub_resource type="Resource" id="Resource_yduhu"]
 script = ExtResource("1_tsn8o")
 card_id = "atome"
+art_texture_path = "res://content/sprites/cards/atome.png"
 display_name = "L'atome"
 description = "Un atome est constitué d'un noyau (protons et neutrons) autour duquel gravitent des électrons. Le nombre de protons définit l'élément chimique ; les électrons externes déterminent ses réactions."
 art_kind = 2
@@ -27,6 +30,7 @@ art_kind = 2
 [sub_resource type="Resource" id="Resource_gh3q1"]
 script = ExtResource("1_tsn8o")
 card_id = "eau"
+art_texture_path = "res://content/sprites/cards/eau.png"
 display_name = "La molécule d'eau"
 description = "Une molécule d'eau réunit deux atomes d'hydrogène et un atome d'oxygène (H2O). C'est le solvant dans lequel se déroule la quasi-totalité des réactions de la vie sur Terre."
 art_kind = 3
@@ -34,6 +38,7 @@ art_kind = 3
 [sub_resource type="Resource" id="Resource_jyvos"]
 script = ExtResource("1_tsn8o")
 card_id = "photosynthese"
+art_texture_path = "res://content/sprites/cards/photosynthese.png"
 display_name = "La photosynthèse"
 description = "Grâce à la chlorophylle de leurs feuilles, les plantes captent la lumière du Soleil. Elles transforment le dioxyde de carbone et l'eau en sucres, en libérant de l'oxygène."
 art_kind = 4
@@ -41,6 +46,7 @@ art_kind = 4
 [sub_resource type="Resource" id="Resource_qefhn"]
 script = ExtResource("1_tsn8o")
 card_id = "systeme_solaire"
+art_texture_path = "res://content/sprites/cards/systeme_solaire.png"
 display_name = "Le système solaire"
 description = "Huit planètes gravitent autour du Soleil, retenues par sa gravité, de Mercure à Neptune. Notre Terre est la troisième en partant du Soleil."
 art_kind = 5
@@ -48,6 +54,7 @@ art_kind = 5
 [sub_resource type="Resource" id="Resource_wy503"]
 script = ExtResource("1_tsn8o")
 card_id = "aimant"
+art_texture_path = "res://content/sprites/cards/aimant.png"
 display_name = "L'aimant"
 description = "Un aimant attire les métaux comme le fer et possède deux pôles, nord et sud, qui s'attirent ou se repoussent. Le champ magnétique terrestre protège aussi notre planète des particules solaires."
 art_kind = 6
@@ -55,6 +62,7 @@ art_kind = 6
 [sub_resource type="Resource" id="Resource_0s3cj"]
 script = ExtResource("1_tsn8o")
 card_id = "coeur"
+art_texture_path = "res://content/sprites/cards/coeur.png"
 display_name = "Le cœur humain"
 description = "Le cœur est un muscle creux qui pompe le sang dans tout le corps, environ 100 000 fois par jour. Il fonctionne comme une double pompe : vers les poumons, puis vers les organes."
 art_kind = 7
@@ -62,6 +70,7 @@ art_kind = 7
 [sub_resource type="Resource" id="Resource_0ryuo"]
 script = ExtResource("1_tsn8o")
 card_id = "forces"
+art_texture_path = "res://content/sprites/cards/forces.png"
 display_name = "Les forces"
 description = "Une force est une action qui peut mettre un objet en mouvement, le déformer ou modifier sa trajectoire. On la représente par un vecteur qui indique sa direction, son sens et son intensité."
 art_kind = 8
@@ -69,6 +78,7 @@ art_kind = 8
 [sub_resource type="Resource" id="Resource_yth7t"]
 script = ExtResource("1_tsn8o")
 card_id = "einstein"
+art_texture_path = "res://content/sprites/cards/einstein.png"
 display_name = "E = mc²"
 description = "En 1905, Albert Einstein établit l'équivalence entre masse et énergie : E = mc², où c est la vitesse de la lumière. Une petite masse peut ainsi libérer une énorme quantité d'énergie."
 art_kind = 9

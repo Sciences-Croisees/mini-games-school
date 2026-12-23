@@ -5,6 +5,7 @@
 [resource]
 script = ExtResource("1_rlv6d")
 card_id = "atome"
+art_texture_path = "res://content/sprites/cards/atome.png"
 display_name = "L'atome"
 description = "Un atome est constitué d'un noyau (protons et neutrons) autour duquel gravitent des électrons. Le nombre de protons définit l'élément chimique ; les électrons externes déterminent ses réactions."
 art_kind = 2

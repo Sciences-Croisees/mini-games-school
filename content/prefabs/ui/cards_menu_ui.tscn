@@ -197,6 +197,10 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_buy_pressed")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_buy_disabled")
 text = "Acheter une carte · 3"
 
+[node name="BottomSpacer" type="Control" parent="CollectionPage/Layout"]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+
 [node name="DetailPage" type="Control" parent="."]
 visible = false
 layout_mode = 1
@@ -229,13 +233,13 @@ icon = ExtResource("3_back")
 icon_alignment = 1
 
 [node name="ArtPanel" type="PanelContainer" parent="DetailPage/Layout"]
-custom_minimum_size = Vector2(340, 310)
+custom_minimum_size = Vector2(470, 330)
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_styles/panel = SubResource("StyleBoxFlat_desc_panel")
 
 [node name="DetailArt" type="Control" parent="DetailPage/Layout/ArtPanel"]
-custom_minimum_size = Vector2(300, 270)
+custom_minimum_size = Vector2(442, 302)
 layout_mode = 2
 script = ExtResource("card_art")
 

@@ -3,8 +3,8 @@ extends Control
 
 signal back_pressed
 
-const TILE_MIN_SIZE := Vector2(150, 168)
-const ART_SIZE := Vector2(90, 90)
+const TILE_MIN_SIZE := Vector2(160, 188)
+const ART_SIZE := Vector2(134, 112)
 
 @export var collection_page: Control
 @export var detail_page: Control
@@ -18,7 +18,6 @@ const ART_SIZE := Vector2(90, 90)
 @export var detail_rarity_label: Label
 @export var detail_description_label: Label
 
-var _game_manager: GameManager
 var _game_state: GameState
 var _catalog: CardCollectionData
 var _cards_by_id: Dictionary = {}
@@ -26,7 +25,6 @@ var _tiles: Dictionary = {}
 
 
 func initialize(game_manager: GameManager) -> void:
-	_game_manager = game_manager
 	_game_state = game_manager.game_state
 	_catalog = load("res://data/cards_collection.tres") as CardCollectionData
 	_cards_by_id.clear()
@@ -40,40 +38,74 @@ func initialize(game_manager: GameManager) -> void:
 
 func refresh() -> void:
 	coin_counter.set_coins(_game_state.gold_coins)
-	_rebuild_tiles()
+	_rebuild_tiles(true)
 	_refresh_buy_state()
 	_show_collection_page()
 
 
+func _card_texture(card: CardData) -> Texture2D:
+	if card.art_texture_path == "" or not ResourceLoader.exists(card.art_texture_path):
+		return null
+	return load(card.art_texture_path) as Texture2D
+
+
+func _kill_detail_tween() -> void:
+	if detail_art.has_meta(&"float_tween"):
+		var tween: Tween = detail_art.get_meta(&"float_tween")
+		if tween != null and tween.is_valid():
+			tween.kill()
+
+
 func _show_collection_page() -> void:
+	_kill_detail_tween()
 	collection_page.show()
 	detail_page.hide()
 
 
-func _rebuild_tiles() -> void:
+func _rebuild_tiles(animate_in: bool) -> void:
 	for child in grid_container.get_children():
 		grid_container.remove_child(child)
 		child.queue_free()
 	_tiles.clear()
+	var index := 0
 	for card in _catalog.cards:
-		var tile := _make_tile(card)
+		var tile := _make_tile(card, index)
 		_tiles[card.card_id] = tile
 		grid_container.add_child(tile)
+		if animate_in:
+			call_deferred("_begin_tile_flip", tile, index)
+		index += 1
 
 
-func _make_tile(card: CardData) -> Button:
+func _begin_tile_flip(tile: Button, index: int) -> void:
+	if not is_instance_valid(tile) or tile.get_parent() == null:
+		return
+	tile.pivot_offset = tile.size / 2.0
+	tile.scale = Vector2(0.0, 1.0)
+	var tween := tile.create_tween()
+	tween.tween_interval(float(index) * 0.05)
+	tween.tween_property(
+		tile,
+		"scale:x",
+		1.0,
+		0.34,
+	).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+
+
+func _make_tile(card: CardData, index: int) -> Button:
 	var owned := _game_state.has_card(card.card_id)
 	var is_rare := card.rarity == CardData.RARITY_RARE
 	var tile := Button.new()
 	tile.custom_minimum_size = TILE_MIN_SIZE
 	tile.focus_mode = Control.FOCUS_NONE
-	var style := _tile_style(owned, is_rare)
-	tile.add_theme_stylebox_override("normal", style)
-	tile.add_theme_stylebox_override("hover", style)
-	tile.add_theme_stylebox_override("pressed", style)
-	tile.add_theme_stylebox_override("focus", style)
+	tile.add_theme_stylebox_override("normal", _tile_style(owned, is_rare, false))
+	tile.add_theme_stylebox_override("hover", _tile_style(owned, is_rare, true))
+	tile.add_theme_stylebox_override("pressed", _tile_style(owned, is_rare, false))
+	tile.add_theme_stylebox_override("focus", _tile_style(owned, is_rare, false))
 	var art := CardArt.new()
 	art.art_kind = card.art_kind
+	art.texture = _card_texture(card)
+	art.shine_offset = float(index) * 0.47
 	art.owned = owned
 	art.rare = is_rare
 	art.anchor_left = 0.5
@@ -109,21 +141,25 @@ func _make_tile(card: CardData) -> Button:
 	return tile
 
 
-func _tile_style(owned: bool, is_rare: bool) -> StyleBoxFlat:
+func _tile_style(owned: bool, is_rare: bool, hovered: bool) -> StyleBoxFlat:
 	var style := StyleBoxFlat.new()
 	style.set_corner_radius_all(14)
 	if not owned:
-		style.bg_color = Color(0.16, 0.22, 0.35, 0.88)
+		style.bg_color = Color(0.20, 0.27, 0.42, 0.92) if hovered else Color(0.16, 0.22, 0.35, 0.88)
 		style.border_color = Color(0.35, 0.45, 0.62, 0.80)
 		style.set_border_width_all(2)
 	elif is_rare:
-		style.bg_color = Color(1.0, 0.93, 0.72, 0.97)
+		style.bg_color = Color(1.0, 0.96, 0.82, 0.98) if hovered else Color(1.0, 0.93, 0.72, 0.97)
 		style.border_color = Color(0.92, 0.62, 0.08)
 		style.set_border_width_all(4)
 	else:
-		style.bg_color = Color(0.96, 0.97, 0.99, 0.94)
+		style.bg_color = Color.WHITE if hovered else Color(0.96, 0.97, 0.99, 0.94)
 		style.border_color = Color(0.72, 0.78, 0.88, 0.90)
 		style.set_border_width_all(2)
+	if hovered:
+		style.shadow_color = Color(0.0, 0.0, 0.0, 0.30)
+		style.shadow_size = 8
+		style.shadow_offset = Vector2(0.0, 3.0)
 	return style
 
 
@@ -138,6 +174,8 @@ func _on_tile_pressed(card_id: String) -> void:
 func _show_detail(card: CardData) -> void:
 	var is_rare := card.rarity == CardData.RARITY_RARE
 	detail_art.art_kind = card.art_kind
+	detail_art.texture = _card_texture(card)
+	detail_art.shine_offset = 0.0
 	detail_art.owned = true
 	detail_art.rare = is_rare
 	detail_name_label.text = card.display_name
@@ -148,6 +186,46 @@ func _show_detail(card: CardData) -> void:
 	detail_art_panel.add_theme_stylebox_override("panel", _detail_panel_style(is_rare))
 	collection_page.hide()
 	detail_page.show()
+	_animate_detail_art()
+
+
+func _animate_detail_art() -> void:
+	_kill_detail_tween()
+	var art_size := detail_art.size
+	if art_size == Vector2.ZERO:
+		art_size = detail_art.get_combined_minimum_size()
+	detail_art.pivot_offset = art_size / 2.0
+	detail_art.scale = Vector2(0.88, 0.88)
+	detail_art.rotation = -0.045
+	var tween := detail_art.create_tween()
+	detail_art.set_meta(&"float_tween", tween)
+	tween.tween_property(
+		detail_art,
+		"scale",
+		Vector2(1.03, 1.03),
+		0.20,
+	).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	tween.parallel().tween_property(detail_art, "rotation", 0.0, 0.20)
+	tween.tween_property(detail_art, "scale", Vector2.ONE, 0.14)
+	tween.tween_callback(_start_detail_float)
+
+
+func _start_detail_float() -> void:
+	_kill_detail_tween()
+	var tween := detail_art.create_tween().set_loops()
+	detail_art.set_meta(&"float_tween", tween)
+	tween.tween_property(
+		detail_art,
+		"scale",
+		Vector2(1.025, 1.025),
+		1.5,
+	).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+	tween.tween_property(
+		detail_art,
+		"scale",
+		Vector2.ONE,
+		1.5,
+	).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 
 
 func _detail_panel_style(is_rare: bool) -> StyleBoxFlat:
@@ -158,11 +236,11 @@ func _detail_panel_style(is_rare: bool) -> StyleBoxFlat:
 	style.content_margin_right = 14.0
 	style.content_margin_bottom = 14.0
 	if is_rare:
-		style.bg_color = Color(1.0, 0.94, 0.75, 0.97)
+		style.bg_color = Color(0.14, 0.11, 0.03, 0.97)
 		style.border_color = Color(0.92, 0.62, 0.08)
 		style.set_border_width_all(4)
 	else:
-		style.bg_color = Color(0.96, 0.97, 0.99, 0.94)
+		style.bg_color = Color(0.06, 0.14, 0.30, 0.97)
 		style.border_color = Color(0.36, 0.67, 1.0, 0.9)
 		style.set_border_width_all(2)
 	return style
@@ -177,14 +255,48 @@ func _on_buy_pressed() -> void:
 		return
 	var picked: CardData = pool[randi() % pool.size()]
 	_game_state.grant_card(picked.card_id)
-	_rebuild_tiles()
+	_rebuild_tiles(false)
 	_refresh_buy_state()
 	UIFeedback.play_win(self)
-	var center := buy_button.get_global_rect().get_center()
-	UIFeedback.spawn_confetti(self, center)
+	call_deferred("_animate_picked_reveal", picked)
+
+
+func _animate_picked_reveal(picked: CardData) -> void:
+	if not _tiles.has(picked.card_id):
+		return
+	var tile: Button = _tiles[picked.card_id]
+	if not is_instance_valid(tile):
+		return
+	tile.pivot_offset = tile.size / 2.0
+	var center := tile.get_global_rect().get_center() - get_global_rect().position
+	var tween := tile.create_tween()
+	tween.tween_property(
+		tile,
+		"scale:x",
+		0.0,
+		0.16,
+	).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN)
+	tween.tween_callback(func() -> void: UIFeedback.spawn_confetti(self, center))
+	tween.tween_property(
+		tile,
+		"scale:x",
+		1.0,
+		0.34,
+	).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	tween.parallel().tween_property(
+		tile,
+		"scale:y",
+		1.09,
+		0.17,
+	).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_OUT)
+	tween.parallel().tween_property(tile, "scale:y", 1.0, 0.20)
 	if picked.rarity == CardData.RARITY_RARE:
-		UIFeedback.spawn_confetti(self, center + Vector2(-70.0, 0.0))
-		UIFeedback.spawn_confetti(self, center + Vector2(70.0, 0.0))
+		tween.tween_callback(
+			func() -> void: UIFeedback.spawn_confetti(self, center + Vector2(-80.0, 0.0))
+		)
+		tween.tween_callback(
+			func() -> void: UIFeedback.spawn_confetti(self, center + Vector2(80.0, 0.0))
+		)
 
 
 func _unowned_cards() -> Array[CardData]:
