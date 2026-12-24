@@ -6,5 +6,5 @@
 script = ExtResource("1_41a2x")
 card_id = "plantes_poussent"
 display_name = "Les plantes poussent"
-description = "Une graine plantée dans la terre, arrosée et éclairée, pousse et devient une plante. D'abord une petite pousse, puis de grandes feuilles et une belle fleur."
+description = "Une graine plantée dans la terre, arrosée et éclairée, pousse et devient une plante. D'abord une petite pousse, puis de grandes feuilles et enfin une belle fleur."
 art_texture_path = "res://content/sprites/cards/plantes_poussent.png"

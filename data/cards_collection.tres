@@ -87,21 +87,21 @@ art_kind = 9
 script = ExtResource("1_tsn8o")
 card_id = "cinq_sens"
 display_name = "Les cinq sens"
-description = "Avec tes cinq sens, tu découvres le monde : tu vois les couleurs, tu entends les sons, tu sens les odeurs, tu goûtes les saveurs et tu touches les matières."
+description = "Avec tes cinq sens, tu découvres le monde : tes yeux voient les couleurs, tes oreilles entendent les sons, ton nez sent les odeurs, ta langue goûte les saveurs et ta peau touche les matières."
 art_texture_path = "res://content/sprites/cards/cinq_sens.png"
 
 [sub_resource type="Resource" id="Resource_w0xgsn"]
 script = ExtResource("1_tsn8o")
 card_id = "saisons"
 display_name = "Les saisons"
-description = "Au printemps, les fleurs éclosent. En été, il fait chaud et les arbres sont tout verts. En automne, les feuilles deviennent orange et tombent. En hiver, la neige recouvre tout."
+description = "En Belgique, l'année compte quatre saisons. Au printemps, il fait doux et les fleurs éclosent. En été, il fait chaud et les arbres sont tout verts. En automne, il fait plus frais et les feuilles deviennent orange avant de tomber. En hiver, il fait froid et la neige recouvre parfois tout."
 art_texture_path = "res://content/sprites/cards/saisons.png"
 
 [sub_resource type="Resource" id="Resource_vizrXi"]
 script = ExtResource("1_tsn8o")
 card_id = "animaux_jardin"
 display_name = "Les animaux du jardin"
-description = "Dans le jardin vivent plein de petites bêtes : la coccinelle, l'abeille, le papillon et l'escargot. Chacune a son rôle, comme polliniser les fleurs."
+description = "Dans le jardin, vivent plein de petites bêtes : la coccinelle, l'abeille, le papillon et l'escargot. Chacune a son rôle à jouer, comme les abeilles qui pollinisent les fleurs."
 art_texture_path = "res://content/sprites/cards/animaux_jardin.png"
 
 [sub_resource type="Resource" id="Resource_XGUODy"]
@@ -122,14 +122,14 @@ art_texture_path = "res://content/sprites/cards/etats_matiere.png"
 script = ExtResource("1_tsn8o")
 card_id = "plantes_poussent"
 display_name = "Les plantes poussent"
-description = "Une graine plantée dans la terre, arrosée et éclairée, pousse et devient une plante. D'abord une petite pousse, puis de grandes feuilles et une belle fleur."
+description = "Une graine plantée dans la terre, arrosée et éclairée, pousse et devient une plante. D'abord une petite pousse, puis de grandes feuilles et enfin une belle fleur."
 art_texture_path = "res://content/sprites/cards/plantes_poussent.png"
 
 [sub_resource type="Resource" id="Resource_7MWqLf"]
 script = ExtResource("1_tsn8o")
 card_id = "squelette"
 display_name = "Le squelette"
-description = "Ton squelette est fait de plus de 200 os ! Il soutient ton corps, protège tes organes comme le cerveau, et bouge grâce à tes muscles."
+description = "Ton squelette est fait de plus de 200 os ! Il soutient ton corps, protège tes organes comme le cerveau, et bouge grâce à tes muscles et tes articulations."
 art_texture_path = "res://content/sprites/cards/squelette.png"
 
 [sub_resource type="Resource" id="Resource_WyZNh0"]
@@ -158,7 +158,7 @@ art_texture_path = "res://content/sprites/cards/volcans.png"
 script = ExtResource("1_tsn8o")
 card_id = "classer_vivants"
 display_name = "Classer les êtres vivants"
-description = "Pour s'y retrouver, les scientifiques classent les êtres vivants en groupes : les mammifères allaitent leurs bébés, les oiseaux ont des plumes, les poissons vivent dans l'eau."
+description = "Pour s'y retrouver, les scientifiques classent les êtres vivants en groupes : les mammifères allaitent leurs bébés, les oiseaux ont des plumes, les poissons vivent dans l'eau, et ainsi de suite..."
 art_texture_path = "res://content/sprites/cards/classer_vivants.png"
 
 [sub_resource type="Resource" id="Resource_ywuSPW"]

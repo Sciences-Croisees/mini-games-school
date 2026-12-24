@@ -6,5 +6,5 @@
 script = ExtResource("1_41a2x")
 card_id = "classer_vivants"
 display_name = "Classer les êtres vivants"
-description = "Pour s'y retrouver, les scientifiques classent les êtres vivants en groupes : les mammifères allaitent leurs bébés, les oiseaux ont des plumes, les poissons vivent dans l'eau."
+description = "Pour s'y retrouver, les scientifiques classent les êtres vivants en groupes : les mammifères allaitent leurs bébés, les oiseaux ont des plumes, les poissons vivent dans l'eau, et ainsi de suite..."
 art_texture_path = "res://content/sprites/cards/classer_vivants.png"

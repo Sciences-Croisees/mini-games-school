@@ -6,5 +6,5 @@
 script = ExtResource("1_41a2x")
 card_id = "cinq_sens"
 display_name = "Les cinq sens"
-description = "Avec tes cinq sens, tu découvres le monde : tu vois les couleurs, tu entends les sons, tu sens les odeurs, tu goûtes les saveurs et tu touches les matières."
+description = "Avec tes cinq sens, tu découvres le monde : tes yeux voient les couleurs, tes oreilles entendent les sons, ton nez sent les odeurs, ta langue goûte les saveurs et ta peau touche les matières."
 art_texture_path = "res://content/sprites/cards/cinq_sens.png"
