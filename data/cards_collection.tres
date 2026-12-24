@@ -8,7 +8,7 @@ script = ExtResource("1_tsn8o")
 card_id = "tableau_periodique"
 art_texture_path = "res://content/sprites/cards/tableau_periodique.png"
 display_name = "Le tableau périodique"
-description = "Le tableau périodique classe les 118 éléments chimiques par numéro atomique croissant. Les éléments d'une même colonne partagent des propriétés voisines, ce qui permet de prédire leur comportement dans les réactions."
+description = "Le tableau périodique classe les 118 éléments chimiques en lignes et en colonnes. Les lignes sont les périodes : les éléments d'une même ligne ont le même nombre de couches électroniques. Les colonnes sont les familles : les éléments d'une même colonne partagent des propriétés voisines et réagissent de la même façon."
 rarity = "rare"
 
 [sub_resource type="Resource" id="Resource_jmh7d"]
@@ -32,7 +32,7 @@ script = ExtResource("1_tsn8o")
 card_id = "eau"
 art_texture_path = "res://content/sprites/cards/eau.png"
 display_name = "La molécule d'eau"
-description = "Une molécule d'eau réunit deux atomes d'hydrogène et un atome d'oxygène (H2O). C'est le solvant dans lequel se déroule la quasi-totalité des réactions de la vie sur Terre."
+description = "Une molécule d'eau réunit deux atomes d'hydrogène et un atome d'oxygène (H₂O). C'est le solvant dans lequel se déroule la quasi-totalité des réactions de la vie sur Terre."
 art_kind = 3
 
 [sub_resource type="Resource" id="Resource_jyvos"]
@@ -64,7 +64,7 @@ script = ExtResource("1_tsn8o")
 card_id = "coeur"
 art_texture_path = "res://content/sprites/cards/coeur.png"
 display_name = "Le cœur humain"
-description = "Le cœur est un muscle creux qui pompe le sang dans tout le corps, environ 100 000 fois par jour. Il fonctionne comme une double pompe : vers les poumons, puis vers les organes."
+description = "Le cœur est un muscle creux aux quatre cavités : deux oreillettes qui reçoivent le sang et deux ventricules qui le pompent. Le côté droit envoie le sang pauvre en oxygène vers les poumons, le côté gauche renvoie le sang riche en oxygène vers tout le corps. Il bat environ 100 000 fois par jour."
 art_kind = 7
 
 [sub_resource type="Resource" id="Resource_0ryuo"]
@@ -79,8 +79,8 @@ art_kind = 8
 script = ExtResource("1_tsn8o")
 card_id = "einstein"
 art_texture_path = "res://content/sprites/cards/einstein.png"
-display_name = "E = mc²"
-description = "En 1905, Albert Einstein établit l'équivalence entre masse et énergie : E = mc², où c est la vitesse de la lumière. Une petite masse peut ainsi libérer une énorme quantité d'énergie."
+display_name = "E₀ = mc²"
+description = "En 1905, Albert Einstein établit l'équivalence entre masse et énergie : E₀ = mc², où « c » désigne la célérité de la lumière. L'énergie au repos E₀ d'une petite masse peut ainsi se transformer en une énorme quantité d'énergie."
 art_kind = 9
 
 [resource]

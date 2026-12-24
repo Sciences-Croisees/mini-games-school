@@ -7,5 +7,5 @@ script = ExtResource("1_8qgvt")
 card_id = "coeur"
 art_texture_path = "res://content/sprites/cards/coeur.png"
 display_name = "Le cœur humain"
-description = "Le cœur est un muscle creux qui pompe le sang dans tout le corps, environ 100 000 fois par jour. Il fonctionne comme une double pompe : vers les poumons, puis vers les organes."
+description = "Le cœur est un muscle creux aux quatre cavités : deux oreillettes qui reçoivent le sang et deux ventricules qui le pompent. Le côté droit envoie le sang pauvre en oxygène vers les poumons, le côté gauche renvoie le sang riche en oxygène vers tout le corps. Il bat environ 100 000 fois par jour."
 art_kind = 7

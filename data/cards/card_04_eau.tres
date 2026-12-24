@@ -7,5 +7,5 @@ script = ExtResource("1_n7xry")
 card_id = "eau"
 art_texture_path = "res://content/sprites/cards/eau.png"
 display_name = "La molécule d'eau"
-description = "Une molécule d'eau réunit deux atomes d'hydrogène et un atome d'oxygène (H2O). C'est le solvant dans lequel se déroule la quasi-totalité des réactions de la vie sur Terre."
+description = "Une molécule d'eau réunit deux atomes d'hydrogène et un atome d'oxygène (H₂O). C'est le solvant dans lequel se déroule la quasi-totalité des réactions de la vie sur Terre."
 art_kind = 3

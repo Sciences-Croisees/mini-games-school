@@ -7,5 +7,5 @@ script = ExtResource("1_41a2x")
 card_id = "tableau_periodique"
 art_texture_path = "res://content/sprites/cards/tableau_periodique.png"
 display_name = "Le tableau périodique"
-description = "Le tableau périodique classe les 118 éléments chimiques par numéro atomique croissant. Les éléments d'une même colonne partagent des propriétés voisines, ce qui permet de prédire leur comportement dans les réactions."
+description = "Le tableau périodique classe les 118 éléments chimiques en lignes et en colonnes. Les lignes sont les périodes : les éléments d'une même ligne ont le même nombre de couches électroniques. Les colonnes sont les familles : les éléments d'une même colonne partagent des propriétés voisines et réagissent de la même façon."
 rarity = "rare"
