@@ -42,7 +42,7 @@ texture_margin_right = 38.0
 texture_margin_bottom = 16.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_desc_panel"]
-bg_color = Color(0.96, 0.97, 0.99, 0.92)
+bg_color = Color(0.09, 0.18, 0.36, 0.94)
 content_margin_left = 18.0
 content_margin_top = 14.0
 content_margin_right = 18.0
@@ -51,7 +51,7 @@ border_width_left = 2
 border_width_top = 2
 border_width_right = 2
 border_width_bottom = 2
-border_color = Color(0.72, 0.78, 0.88, 0.9)
+border_color = Color(0.45, 0.70, 0.95, 0.85)
 corner_radius_top_left = 16
 corner_radius_top_right = 16
 corner_radius_bottom_right = 16
@@ -172,14 +172,15 @@ custom_minimum_size = Vector2(470, 84)
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_colors/font_disabled_color = Color(1, 1, 1, 0.92)
-theme_override_font_sizes/font_size = 23
+theme_override_font_sizes/font_size = 28
 icon = ExtResource("coin_tex")
+icon_alignment = 2
 expand_icon = true
 theme_override_styles/normal = SubResource("StyleBoxTexture_buy_normal")
 theme_override_styles/hover = SubResource("StyleBoxTexture_buy_hover")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_buy_pressed")
 theme_override_styles/disabled = SubResource("StyleBoxTexture_buy_disabled")
-text = "Acheter une carte · 3 pièces"
+text = "Acheter une carte · 3"
 
 [node name="BottomSpacer" type="Control" parent="CollectionPage/Layout"]
 custom_minimum_size = Vector2(0, 14)
@@ -263,7 +264,7 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_desc_panel")
 
 [node name="DescriptionLabel" type="Label" parent="DetailPage/Layout/DescPanel"]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.10, 0.16, 0.28, 1)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/font_size = 24
 text = "Description de la carte."
 autowrap_mode = 3

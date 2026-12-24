@@ -324,7 +324,7 @@ func _refresh_buy_state() -> void:
 	count_label.text = "%d / %d cartes" % [_game_state.owned_card_count(), _catalog.cards.size()]
 	var complete := _unowned_cards().is_empty()
 	buy_button.disabled = complete or not _game_state.has_coins(3)
-	buy_button.text = "Collection complète !" if complete else "Acheter une carte · 3 pièces"
+	buy_button.text = "Collection complète !" if complete else "Acheter une carte · 3"
 	buy_button.icon = null if complete else COIN_TEXTURE
 
 

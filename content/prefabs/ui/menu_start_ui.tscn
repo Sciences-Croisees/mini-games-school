@@ -192,7 +192,7 @@ theme_override_styles/pressed = SubResource("StyleBoxTexture_btn_pressed")
 theme_override_styles/focus = SubResource("StyleBoxTexture_btn_focus")
 material = SubResource("ShaderMaterial_play_button")
 layout_mode = 2
-theme_override_font_sizes/font_size = 42
+theme_override_font_sizes/font_size = 30
 text = "PLAY"
 
 [node name="CardsSlot" type="Control" parent="VBoxContainer"]
@@ -206,11 +206,11 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_font_sizes/font_size = 34
+theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxTexture_cards_normal")
 theme_override_styles/hover = SubResource("StyleBoxTexture_cards_hover")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_cards_pressed")
-text = "Cartes récompenses"
+text = "CARTES RÉCOMPENSES"
 
 
 [node name="CreditsButton" type="Button" parent="VBoxContainer" unique_id=1581750645]
@@ -221,7 +221,7 @@ theme_override_styles/pressed = SubResource("StyleBoxTexture_btn_pressed")
 theme_override_styles/focus = SubResource("StyleBoxTexture_btn_focus")
 layout_mode = 2
 size_flags_vertical = 4
-theme_override_font_sizes/font_size = 42
+theme_override_font_sizes/font_size = 30
 text = "CREDITS"
 
 [node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=1748454735]
