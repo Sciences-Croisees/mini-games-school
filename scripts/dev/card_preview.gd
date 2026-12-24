@@ -54,18 +54,20 @@ func _make_tile(card: CardData) -> PanelContainer:
 	name_label.text = card.display_name
 	name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	name_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	name_label.add_theme_font_size_override("font_size", 14)
-	name_label.add_theme_color_override("font_color", Color(0.08, 0.20, 0.42))
+	name_label.add_theme_font_size_override("font_size", 13)
+	name_label.add_theme_constant_override("outline_size", 0)
+	name_label.add_theme_color_override("font_color", Color.WHITE)
 	vbox.add_child(name_label)
 	var rarity_label := Label.new()
 	rarity_label.text = "rare" if card.rarity == CardData.RARITY_RARE else "commune"
 	rarity_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	rarity_label.add_theme_font_size_override("font_size", 13)
+	rarity_label.add_theme_constant_override("outline_size", 0)
 	var rarity_color := Color(
-		0.80,
-		0.52,
-		0.05,
-	) if card.rarity == CardData.RARITY_RARE else Color(0.35, 0.45, 0.60)
+		1.0,
+		0.78,
+		0.25,
+	) if card.rarity == CardData.RARITY_RARE else Color(0.62, 0.76, 0.92)
 	rarity_label.add_theme_color_override("font_color", rarity_color)
 	vbox.add_child(rarity_label)
 	return panel
@@ -78,8 +80,8 @@ func _tile_style(is_rare: bool) -> StyleBoxFlat:
 	style.content_margin_top = 6.0
 	style.content_margin_right = 6.0
 	style.content_margin_bottom = 6.0
-	style.bg_color = Color(1.0, 0.93, 0.72) if is_rare else Color(0.96, 0.97, 0.99)
-	style.border_color = Color(0.92, 0.62, 0.08) if is_rare else Color(0.72, 0.78, 0.88)
+	style.bg_color = Color(0.30, 0.22, 0.07) if is_rare else Color(0.14, 0.24, 0.44)
+	style.border_color = Color(1.0, 0.78, 0.22) if is_rare else Color(0.48, 0.70, 0.96)
 	style.set_border_width_all(3 if is_rare else 2)
 	return style
 
@@ -112,15 +114,15 @@ func _show_detail(card: CardData) -> void:
 	if card.art_texture_path != "" and ResourceLoader.exists(card.art_texture_path):
 		thumb.texture = load(card.art_texture_path) as Texture2D
 	vbox.add_child(thumb)
-	var name_label := _make_label(card.display_name, 26, Color(0.08, 0.20, 0.42))
+	var name_label := _make_label(card.display_name, 26, Color.WHITE)
 	vbox.add_child(name_label)
 	var rarity_color := Color(
-		0.80,
-		0.52,
-		0.05,
-	) if card.rarity == CardData.RARITY_RARE else Color(0.35, 0.45, 0.60)
+		1.0,
+		0.78,
+		0.25,
+	) if card.rarity == CardData.RARITY_RARE else Color(0.62, 0.76, 0.92)
 	vbox.add_child(_make_label(card.rarity, 18, rarity_color))
-	var desc := _make_label(card.description, 17, Color(0.12, 0.20, 0.34))
+	var desc := _make_label(card.description, 17, Color(0.92, 0.95, 1.0))
 	desc.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	vbox.add_child(desc)
 	var close_button := Button.new()
@@ -134,6 +136,7 @@ func _make_label(text: String, font_size: int, color: Color) -> Label:
 	label.text = text
 	label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	label.add_theme_font_size_override("font_size", font_size)
+	label.add_theme_constant_override("outline_size", 0)
 	label.add_theme_color_override("font_color", color)
 	return label
 

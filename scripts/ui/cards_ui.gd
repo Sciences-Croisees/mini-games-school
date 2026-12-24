@@ -134,13 +134,17 @@ func _make_tile(card: CardData, index: int) -> Button:
 	name_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	name_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	name_label.add_theme_font_size_override("font_size", 16)
+	name_label.add_theme_constant_override("outline_size", 0)
+	name_label.add_theme_color_override("font_shadow_color", Color(0.0, 0.0, 0.0, 0.35))
+	name_label.add_theme_constant_override("shadow_offset_x", 2)
+	name_label.add_theme_constant_override("shadow_offset_y", 2)
 	name_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	if owned:
 		name_label.text = card.display_name
-		name_label.add_theme_color_override("font_color", Color(0.08, 0.20, 0.42))
+		name_label.add_theme_color_override("font_color", Color.WHITE)
 	else:
 		name_label.text = "???"
-		name_label.add_theme_color_override("font_color", Color(0.78, 0.84, 0.92))
+		name_label.add_theme_color_override("font_color", Color(0.72, 0.80, 0.92))
 	tile.add_child(name_label)
 	tile.pressed.connect(_on_tile_pressed.bind(card.card_id))
 	return tile
@@ -150,16 +154,16 @@ func _tile_style(owned: bool, is_rare: bool, hovered: bool) -> StyleBoxFlat:
 	var style := StyleBoxFlat.new()
 	style.set_corner_radius_all(14)
 	if not owned:
-		style.bg_color = Color(0.20, 0.27, 0.42, 0.92) if hovered else Color(0.16, 0.22, 0.35, 0.88)
-		style.border_color = Color(0.35, 0.45, 0.62, 0.80)
+		style.bg_color = Color(0.29, 0.37, 0.56, 0.95) if hovered else Color(0.24, 0.31, 0.48, 0.95)
+		style.border_color = Color(0.55, 0.66, 0.85, 0.90)
 		style.set_border_width_all(2)
 	elif is_rare:
-		style.bg_color = Color(1.0, 0.96, 0.82, 0.98) if hovered else Color(1.0, 0.93, 0.72, 0.97)
-		style.border_color = Color(0.92, 0.62, 0.08)
+		style.bg_color = Color(0.38, 0.28, 0.09, 0.97) if hovered else Color(0.30, 0.22, 0.07, 0.97)
+		style.border_color = Color(1.0, 0.78, 0.22)
 		style.set_border_width_all(4)
 	else:
-		style.bg_color = Color.WHITE if hovered else Color(0.96, 0.97, 0.99, 0.94)
-		style.border_color = Color(0.72, 0.78, 0.88, 0.90)
+		style.bg_color = Color(0.19, 0.31, 0.54, 0.97) if hovered else Color(0.14, 0.24, 0.44, 0.97)
+		style.border_color = Color(0.48, 0.70, 0.96, 0.95)
 		style.set_border_width_all(2)
 	if hovered:
 		style.shadow_color = Color(0.0, 0.0, 0.0, 0.30)

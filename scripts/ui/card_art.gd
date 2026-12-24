@@ -29,7 +29,7 @@ func _draw() -> void:
 			if rare:
 				_draw_glint(center, radius)
 		else:
-			_draw_texture_fit(Color(0.20, 0.25, 0.34, 0.62))
+			_draw_texture_fit(Color(0.10, 0.14, 0.24, 0.88))
 		return
 	if not owned:
 		_draw_unowned(center, radius)
