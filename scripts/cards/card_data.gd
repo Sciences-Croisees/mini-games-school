@@ -13,6 +13,7 @@ const ART_FORCES := 8
 const ART_FORMULA := 9
 const RARITY_COMMON := "commune"
 const RARITY_RARE := "rare"
+const RARITY_INSOLITE := "insolite"
 
 @export var card_id: String = ""
 @export var display_name: String = ""

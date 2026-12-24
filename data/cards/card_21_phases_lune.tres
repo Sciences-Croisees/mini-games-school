@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://qzuynh3s47669"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "phases_lune"
+display_name = "Les phases de la Lune"
+description = "La Lune change de forme dans le ciel : croissant, demi-lune, pleine lune... Ce n'est pas la Lune qui change, c'est la partie éclairée par le Soleil que l'on voit."
+art_texture_path = "res://content/sprites/cards/phases_lune.png"

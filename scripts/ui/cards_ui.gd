@@ -100,13 +100,14 @@ func _begin_tile_flip(tile: Button, index: int) -> void:
 func _make_tile(card: CardData, index: int) -> Button:
 	var owned := _game_state.has_card(card.card_id)
 	var is_rare := card.rarity == CardData.RARITY_RARE
+	var is_insolite := card.rarity == CardData.RARITY_INSOLITE
 	var tile := Button.new()
 	tile.custom_minimum_size = TILE_MIN_SIZE
 	tile.focus_mode = Control.FOCUS_NONE
-	tile.add_theme_stylebox_override("normal", _tile_style(owned, is_rare, false))
-	tile.add_theme_stylebox_override("hover", _tile_style(owned, is_rare, true))
-	tile.add_theme_stylebox_override("pressed", _tile_style(owned, is_rare, false))
-	tile.add_theme_stylebox_override("focus", _tile_style(owned, is_rare, false))
+	tile.add_theme_stylebox_override("normal", _tile_style(owned, is_rare, is_insolite, false))
+	tile.add_theme_stylebox_override("hover", _tile_style(owned, is_rare, is_insolite, true))
+	tile.add_theme_stylebox_override("pressed", _tile_style(owned, is_rare, is_insolite, false))
+	tile.add_theme_stylebox_override("focus", _tile_style(owned, is_rare, is_insolite, false))
 	var art := CardArt.new()
 	art.art_kind = card.art_kind
 	art.texture = _card_texture(card)
@@ -150,13 +151,17 @@ func _make_tile(card: CardData, index: int) -> Button:
 	return tile
 
 
-func _tile_style(owned: bool, is_rare: bool, hovered: bool) -> StyleBoxFlat:
+func _tile_style(owned: bool, is_rare: bool, is_insolite: bool, hovered: bool) -> StyleBoxFlat:
 	var style := StyleBoxFlat.new()
 	style.set_corner_radius_all(14)
 	if not owned:
 		style.bg_color = Color(0.29, 0.37, 0.56, 0.95) if hovered else Color(0.24, 0.31, 0.48, 0.95)
 		style.border_color = Color(0.55, 0.66, 0.85, 0.90)
 		style.set_border_width_all(2)
+	elif is_insolite:
+		style.bg_color = Color(0.36, 0.20, 0.58, 0.97) if hovered else Color(0.28, 0.15, 0.46, 0.97)
+		style.border_color = Color(0.78, 0.52, 1.0)
+		style.set_border_width_all(3)
 	elif is_rare:
 		style.bg_color = Color(0.38, 0.28, 0.09, 0.97) if hovered else Color(0.30, 0.22, 0.07, 0.97)
 		style.border_color = Color(1.0, 0.78, 0.22)
@@ -182,20 +187,28 @@ func _on_tile_pressed(card_id: String) -> void:
 
 func _show_detail(card: CardData) -> void:
 	var is_rare := card.rarity == CardData.RARITY_RARE
+	var is_insolite := card.rarity == CardData.RARITY_INSOLITE
 	detail_art.art_kind = card.art_kind
 	detail_art.texture = _card_texture(card)
 	detail_art.shine_offset = 0.0
 	detail_art.owned = true
 	detail_art.rare = is_rare
 	detail_name_label.text = card.display_name
-	detail_rarity_label.text = "Carte rare" if is_rare else "Carte commune"
-	var rarity_color := Color(1.0, 0.78, 0.25) if is_rare else Color(0.62, 0.76, 0.92)
+	var rarity_text := "Carte commune"
+	var rarity_color := Color(0.62, 0.76, 0.92)
+	if is_insolite:
+		rarity_text = "Carte insolite"
+		rarity_color = Color(0.82, 0.62, 1.0)
+	elif is_rare:
+		rarity_text = "Carte rare"
+		rarity_color = Color(1.0, 0.78, 0.25)
+	detail_rarity_label.text = rarity_text
 	detail_rarity_label.add_theme_color_override("font_color", rarity_color)
 	detail_rarity_label.add_theme_color_override("font_shadow_color", Color(0.0, 0.0, 0.0, 0.5))
 	detail_rarity_label.add_theme_constant_override("shadow_offset_x", 2)
 	detail_rarity_label.add_theme_constant_override("shadow_offset_y", 2)
 	detail_description_label.text = card.description
-	detail_art_panel.add_theme_stylebox_override("panel", _detail_panel_style(is_rare))
+	detail_art_panel.add_theme_stylebox_override("panel", _detail_panel_style(is_rare, is_insolite))
 	shared_background.hide()
 	detail_background.show()
 	collection_page.hide()
@@ -242,7 +255,7 @@ func _start_detail_float() -> void:
 	).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 
 
-func _detail_panel_style(is_rare: bool) -> StyleBoxFlat:
+func _detail_panel_style(is_rare: bool, is_insolite: bool) -> StyleBoxFlat:
 	var style := StyleBoxFlat.new()
 	style.set_corner_radius_all(24)
 	style.content_margin_left = 12.0
@@ -253,7 +266,10 @@ func _detail_panel_style(is_rare: bool) -> StyleBoxFlat:
 	style.shadow_color = Color(0.0, 0.0, 0.0, 0.45)
 	style.shadow_size = 14
 	style.shadow_offset = Vector2(0.0, 6.0)
-	if is_rare:
+	if is_insolite:
+		style.border_color = Color(0.78, 0.52, 1.0)
+		style.set_border_width_all(4)
+	elif is_rare:
 		style.border_color = Color(1.0, 0.78, 0.22)
 		style.set_border_width_all(5)
 	else:

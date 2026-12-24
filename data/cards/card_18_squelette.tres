@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://mmsuhel948ame"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "squelette"
+display_name = "Le squelette"
+description = "Ton squelette est fait de plus de 200 os ! Il soutient ton corps, protège tes organes comme le cerveau, et bouge grâce à tes muscles."
+art_texture_path = "res://content/sprites/cards/squelette.png"

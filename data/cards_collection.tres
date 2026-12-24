@@ -83,6 +83,91 @@ display_name = "E₀ = mc²"
 description = "En 1905, Albert Einstein établit l'équivalence entre masse et énergie : E₀ = mc², où « c » désigne la célérité de la lumière. L'énergie au repos E₀ d'une petite masse peut ainsi se transformer en une énorme quantité d'énergie."
 art_kind = 9
 
+[sub_resource type="Resource" id="Resource_mn8JDT"]
+script = ExtResource("1_tsn8o")
+card_id = "cinq_sens"
+display_name = "Les cinq sens"
+description = "Avec tes cinq sens, tu découvres le monde : tu vois les couleurs, tu entends les sons, tu sens les odeurs, tu goûtes les saveurs et tu touches les matières."
+art_texture_path = "res://content/sprites/cards/cinq_sens.png"
+
+[sub_resource type="Resource" id="Resource_w0xgsn"]
+script = ExtResource("1_tsn8o")
+card_id = "saisons"
+display_name = "Les saisons"
+description = "Au printemps, les fleurs éclosent. En été, il fait chaud et les arbres sont tout verts. En automne, les feuilles deviennent orange et tombent. En hiver, la neige recouvre tout."
+art_texture_path = "res://content/sprites/cards/saisons.png"
+
+[sub_resource type="Resource" id="Resource_vizrXi"]
+script = ExtResource("1_tsn8o")
+card_id = "animaux_jardin"
+display_name = "Les animaux du jardin"
+description = "Dans le jardin vivent plein de petites bêtes : la coccinelle, l'abeille, le papillon et l'escargot. Chacune a son rôle, comme polliniser les fleurs."
+art_texture_path = "res://content/sprites/cards/animaux_jardin.png"
+
+[sub_resource type="Resource" id="Resource_XGUODy"]
+script = ExtResource("1_tsn8o")
+card_id = "jour_nuit"
+display_name = "Le jour et la nuit"
+description = "La Terre tourne sur elle-même : quand ton côté est face au Soleil, c'est le jour. Quand il est de l'autre côté, c'est la nuit, la Lune et les étoiles brillent."
+art_texture_path = "res://content/sprites/cards/jour_nuit.png"
+
+[sub_resource type="Resource" id="Resource_KGjOuM"]
+script = ExtResource("1_tsn8o")
+card_id = "etats_matiere"
+display_name = "Solide, liquide, gaz"
+description = "L'eau peut être solide comme la glace, liquide comme dans ton verre, ou gazeuse comme la vapeur. C'est la même eau qui change de forme en chauffant ou en refroidissant."
+art_texture_path = "res://content/sprites/cards/etats_matiere.png"
+
+[sub_resource type="Resource" id="Resource_KjClwP"]
+script = ExtResource("1_tsn8o")
+card_id = "plantes_poussent"
+display_name = "Les plantes poussent"
+description = "Une graine plantée dans la terre, arrosée et éclairée, pousse et devient une plante. D'abord une petite pousse, puis de grandes feuilles et une belle fleur."
+art_texture_path = "res://content/sprites/cards/plantes_poussent.png"
+
+[sub_resource type="Resource" id="Resource_7MWqLf"]
+script = ExtResource("1_tsn8o")
+card_id = "squelette"
+display_name = "Le squelette"
+description = "Ton squelette est fait de plus de 200 os ! Il soutient ton corps, protège tes organes comme le cerveau, et bouge grâce à tes muscles."
+art_texture_path = "res://content/sprites/cards/squelette.png"
+
+[sub_resource type="Resource" id="Resource_WyZNh0"]
+script = ExtResource("1_tsn8o")
+card_id = "air_vent"
+display_name = "L'air et le vent"
+description = "L'air est invisible, mais on le sent quand il bouge : c'est le vent ! Le vent fait tourner les moulins à vent et emporte les bulles de savon."
+art_texture_path = "res://content/sprites/cards/air_vent.png"
+
+[sub_resource type="Resource" id="Resource_U89eqO"]
+script = ExtResource("1_tsn8o")
+card_id = "phases_lune"
+display_name = "Les phases de la Lune"
+description = "La Lune change de forme dans le ciel : croissant, demi-lune, pleine lune... Ce n'est pas la Lune qui change, c'est la partie éclairée par le Soleil que l'on voit."
+art_texture_path = "res://content/sprites/cards/phases_lune.png"
+
+[sub_resource type="Resource" id="Resource_r5j5kf"]
+script = ExtResource("1_tsn8o")
+card_id = "volcans"
+display_name = "Les volcans"
+description = "Un volcan est une montagne qui peut entrer en éruption : la roche fondue, la lave, jaillit du cratère. La lave refroidie devient de la nouvelle roche."
+rarity = "rare"
+art_texture_path = "res://content/sprites/cards/volcans.png"
+
+[sub_resource type="Resource" id="Resource_vPOXSk"]
+script = ExtResource("1_tsn8o")
+card_id = "classer_vivants"
+display_name = "Classer les êtres vivants"
+description = "Pour s'y retrouver, les scientifiques classent les êtres vivants en groupes : les mammifères allaitent leurs bébés, les oiseaux ont des plumes, les poissons vivent dans l'eau."
+art_texture_path = "res://content/sprites/cards/classer_vivants.png"
+
+[sub_resource type="Resource" id="Resource_ywuSPW"]
+script = ExtResource("1_tsn8o")
+card_id = "energies_vertes"
+display_name = "Les énergies renouvelables"
+description = "Le Soleil et le vent donnent une énergie propre et renouvelable : les panneaux solaires et les éoliennes transforment leur force en électricité, sans polluer."
+art_texture_path = "res://content/sprites/cards/energies_vertes.png"
+
 [resource]
 script = ExtResource("2_j48ip")
-cards = Array[ExtResource("1_tsn8o")]([SubResource("Resource_8ovce"), SubResource("Resource_jmh7d"), SubResource("Resource_yduhu"), SubResource("Resource_gh3q1"), SubResource("Resource_jyvos"), SubResource("Resource_qefhn"), SubResource("Resource_wy503"), SubResource("Resource_0s3cj"), SubResource("Resource_0ryuo"), SubResource("Resource_yth7t")])
+cards = Array[ExtResource("1_tsn8o")]([SubResource("Resource_8ovce"), SubResource("Resource_jmh7d"), SubResource("Resource_yduhu"), SubResource("Resource_gh3q1"), SubResource("Resource_jyvos"), SubResource("Resource_qefhn"), SubResource("Resource_wy503"), SubResource("Resource_0s3cj"), SubResource("Resource_0ryuo"), SubResource("Resource_yth7t"), SubResource("Resource_mn8JDT"), SubResource("Resource_w0xgsn"), SubResource("Resource_vizrXi"), SubResource("Resource_XGUODy"), SubResource("Resource_KGjOuM"), SubResource("Resource_KjClwP"), SubResource("Resource_7MWqLf"), SubResource("Resource_WyZNh0"), SubResource("Resource_U89eqO"), SubResource("Resource_r5j5kf"), SubResource("Resource_vPOXSk"), SubResource("Resource_ywuSPW")])

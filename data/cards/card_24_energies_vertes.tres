@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://0wfmg5pb0sbew"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "energies_vertes"
+display_name = "Les énergies renouvelables"
+description = "Le Soleil et le vent donnent une énergie propre et renouvelable : les panneaux solaires et les éoliennes transforment leur force en électricité, sans polluer."
+art_texture_path = "res://content/sprites/cards/energies_vertes.png"

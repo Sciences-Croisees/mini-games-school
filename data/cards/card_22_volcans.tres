@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://1374ukjfyn0fg"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "volcans"
+display_name = "Les volcans"
+description = "Un volcan est une montagne qui peut entrer en éruption : la roche fondue, la lave, jaillit du cratère. La lave refroidie devient de la nouvelle roche."
+rarity = "rare"
+art_texture_path = "res://content/sprites/cards/volcans.png"
