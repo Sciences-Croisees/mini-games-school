@@ -135,10 +135,13 @@ func _kind_of(mini_game: MiniGameData) -> String:
 func _save_partial_progress() -> void:
 	if _mini_game_ui == null or not _mini_game_ui.has_method("get_partial_state"):
 		return
+	var state: Dictionary = _mini_game_ui.get_partial_state()
+	if state.is_empty():
+		return
 	_game_manager.game_state.save_partial_progress(
 		level_index,
 		_mini_game_kind,
-		_mini_game_ui.get_partial_state(),
+		state,
 	)
 
 

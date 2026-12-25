@@ -265,6 +265,8 @@ func _sorted_slot_indices() -> Array:
 
 
 func get_partial_state() -> Dictionary:
+	if _puzzle == null:
+		return {}
 	var typed := []
 	for character_index in _slots:
 		var slot: CryptoSlot = _slots[character_index]
