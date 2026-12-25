@@ -341,19 +341,7 @@ func _unowned_cards() -> Array[CardData]:
 
 func _refresh_buy_state() -> void:
 	coin_counter.set_coins(_game_state.gold_coins)
-	var insolite_total := 0
-	var insolite_owned := 0
-	for card in _catalog.cards:
-		if card.rarity == CardData.RARITY_INSOLITE:
-			insolite_total += 1
-			if _game_state.has_card(card.card_id):
-				insolite_owned += 1
-	count_label.text = "%d / %d cartes · %d / %d insolites" % [
-		_game_state.owned_card_count(),
-		_catalog.cards.size(),
-		insolite_owned,
-		insolite_total,
-	]
+	count_label.text = "%d / %d cartes" % [_game_state.owned_card_count(), _catalog.cards.size()]
 	var complete := _unowned_cards().is_empty()
 	buy_button.disabled = complete or not _game_state.has_coins(3)
 	buy_button.text = "Collection complète !" if complete else "Acheter une carte · 3"
