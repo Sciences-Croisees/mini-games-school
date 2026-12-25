@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://fbb0vi3yuj9wf"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "mitochondrie"
+display_name = "La mitochondrie"
+description = "La mitochondrie est la centrale énergétique de la cellule. Grâce à la respiration cellulaire, elle transforme les nutriments et le dioxygène en énergie utilisable par la cellule, sous forme d'ATP."
+rarity = "rare"
+art_texture_path = "res://content/sprites/cards/mitochondrie.png"

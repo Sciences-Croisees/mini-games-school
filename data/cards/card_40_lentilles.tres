@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://3g043bzohlq3z"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "lentilles"
+display_name = "Les lentilles"
+description = "Une lentille convergente, comme une loupe, fait converger les rayons lumineux et grossit les objets. Nos yeux fonctionnent aussi avec une lentille naturelle : le cristallin."
+art_texture_path = "res://content/sprites/cards/lentilles.png"

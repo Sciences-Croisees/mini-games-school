@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://aipn7fh852ou4"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "son"
+display_name = "Le son"
+description = "Un son naît de la vibration d'un objet : la corde de la guitare ou la peau du tambour vibrent et mettent l'air en mouvement. Ces vibrations voyagent jusqu'à nos oreilles, où elles sont perçues comme des sons."
+art_texture_path = "res://content/sprites/cards/son.png"

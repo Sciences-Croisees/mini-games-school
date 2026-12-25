@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://7w0oy0n37wgly"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "evolution"
+display_name = "De la mare à la terre"
+description = "Au fil des générations, les espèces se transforment : des poissons anciens ont donné naissance à des amphibiens comme les grenouilles, capables de vivre sur terre et dans l'eau. C'est l'évolution, au rythme du temps géologique."
+art_texture_path = "res://content/sprites/cards/evolution.png"

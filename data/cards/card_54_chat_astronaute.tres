@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://9ht0bio621r9l"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "chat_astronaute"
+display_name = "Le chat astronaute"
+description = "Un chat en combinaison spatiale : il flotte en apesanteur, la tête dans les étoiles... et une boîte de thon en orbite, au cas où."
+rarity = "insolite"
+art_texture_path = "res://content/sprites/cards/chat_astronaute.png"

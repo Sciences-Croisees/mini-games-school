@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://putlnvyki5p8x"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "chimie_carbone"
+display_name = "La chimie du carbone"
+description = "La chimie du carbone étudie les composés formés par des chaînes d'atomes de carbone, comme les sucres ou les plastiques. Le carbone peut s'associer à l'hydrogène, à l'oxygène et à d'autres éléments pour construire des molécules très variées."
+art_texture_path = "res://content/sprites/cards/chimie_carbone.png"

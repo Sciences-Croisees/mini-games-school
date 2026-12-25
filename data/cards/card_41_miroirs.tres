@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://bvqy1x6df7uk2"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "miroirs"
+display_name = "Les miroirs"
+description = "Un miroir renvoie la lumière qu'il reçoit : les rayons lumineux rebondissent dessus et reviennent vers nos yeux, ce qui nous permet de voir notre reflet, image symétrique de nous-mêmes."
+art_texture_path = "res://content/sprites/cards/miroirs.png"

@@ -38,7 +38,7 @@ func _build() -> void:
 func _make_tile(card: CardData) -> PanelContainer:
 	var panel := PanelContainer.new()
 	panel.custom_minimum_size = Vector2(128, 164)
-	panel.add_theme_stylebox_override("panel", _tile_style(card.rarity == CardData.RARITY_RARE))
+	panel.add_theme_stylebox_override("panel", _tile_style(card.rarity))
 	var vbox := VBoxContainer.new()
 	vbox.add_theme_constant_override("separation", 4)
 	panel.add_child(vbox)
@@ -73,15 +73,21 @@ func _make_tile(card: CardData) -> PanelContainer:
 	return panel
 
 
-func _tile_style(is_rare: bool) -> StyleBoxFlat:
+func _tile_style(rarity: String) -> StyleBoxFlat:
+	var is_rare := rarity == CardData.RARITY_RARE
+	var is_insolite := rarity == CardData.RARITY_INSOLITE
 	var style := StyleBoxFlat.new()
 	style.set_corner_radius_all(10)
 	style.content_margin_left = 6.0
 	style.content_margin_top = 6.0
 	style.content_margin_right = 6.0
 	style.content_margin_bottom = 6.0
-	style.bg_color = Color(0.30, 0.22, 0.07) if is_rare else Color(0.14, 0.24, 0.44)
-	style.border_color = Color(1.0, 0.78, 0.22) if is_rare else Color(0.48, 0.70, 0.96)
+	style.bg_color = Color(0.28, 0.15, 0.46) if is_insolite else Color(
+		0.30, 0.22, 0.07
+	) if is_rare else Color(0.14, 0.24, 0.44)
+	style.border_color = Color(0.78, 0.52, 1.0) if is_insolite else Color(
+		1.0, 0.78, 0.22
+	) if is_rare else Color(0.48, 0.70, 0.96)
 	style.set_border_width_all(3 if is_rare else 2)
 	return style
 
@@ -102,7 +108,7 @@ func _show_detail(card: CardData) -> void:
 	_detail.offset_top = 24.0
 	_detail.offset_right = -24.0
 	_detail.offset_bottom = -24.0
-	_detail.add_theme_stylebox_override("panel", _tile_style(card.rarity == CardData.RARITY_RARE))
+	_detail.add_theme_stylebox_override("panel", _tile_style(card.rarity))
 	add_child(_detail)
 	var vbox := VBoxContainer.new()
 	vbox.add_theme_constant_override("separation", 8)

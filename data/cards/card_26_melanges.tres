@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://o7hvtiw5tqkje"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "melanges"
+display_name = "Filtrer les mélanges"
+description = "Un mélange réunit plusieurs substances sans les transformer. On peut le séparer par filtration, par évaporation ou par décantation, selon la taille et la nature de ses constituants."
+art_texture_path = "res://content/sprites/cards/melanges.png"

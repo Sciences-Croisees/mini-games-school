@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://ddtuve4i4qhp8"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "spectre"
+display_name = "Le spectre électromagnétique"
+description = "La lumière visible n'est qu'une petite partie du spectre électromagnétique, qui va des ondes radio aux rayons ultraviolets. Chaque longueur d'onde correspond à une couleur ou à un type de rayonnement différent."
+art_texture_path = "res://content/sprites/cards/spectre.png"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://fpmmrzw2m3al2"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "cycle_eau"
+display_name = "Le cycle de l'eau"
+description = "L'eau voyage en boucle : le Soleil chauffe les mers et les lacs, l'eau s'évapore et forme les nuages. Elle retombe en pluie sur les montagnes et les plaines, puis rejoint les rivières et la mer... et le voyage recommence."
+art_texture_path = "res://content/sprites/cards/cycle_eau.png"

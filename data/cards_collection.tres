@@ -168,6 +168,194 @@ display_name = "Les énergies renouvelables"
 description = "Le Soleil et le vent donnent une énergie propre et renouvelable : les panneaux solaires et les éoliennes transforment leur force en électricité, sans polluer."
 art_texture_path = "res://content/sprites/cards/energies_vertes.png"
 
+[sub_resource type="Resource" id="Resource_5bRgjY"]
+script = ExtResource("1_tsn8o")
+card_id = "bebes_animaux"
+display_name = "Les bébés animaux"
+description = "Les bébés de la ferme ont un nom chacun : le poussin sort de l'œuf, le porcelet naît dans la portée, l'agneau suit sa maman la brebis et le veau, celui de la vache, fait ses premiers pas."
+art_texture_path = "res://content/sprites/cards/bebes_animaux.png"
+
+[sub_resource type="Resource" id="Resource_zG0Mdl"]
+script = ExtResource("1_tsn8o")
+card_id = "cycle_eau"
+display_name = "Le cycle de l'eau"
+description = "L'eau voyage en boucle : le Soleil chauffe les mers et les lacs, l'eau s'évapore et forme les nuages. Elle retombe en pluie sur les montagnes et les plaines, puis rejoint les rivières et la mer... et le voyage recommence."
+art_texture_path = "res://content/sprites/cards/cycle_eau.png"
+
+[sub_resource type="Resource" id="Resource_n0Fy2E"]
+script = ExtResource("1_tsn8o")
+card_id = "cellule"
+display_name = "La cellule"
+description = "La cellule est la plus petite unité du vivant. Une membrane la sépare de l'extérieur, le noyau contient l'information génétique et les organites, comme les mitochondries, assurent son fonctionnement."
+art_texture_path = "res://content/sprites/cards/cellule.png"
+
+[sub_resource type="Resource" id="Resource_qCA2H3"]
+script = ExtResource("1_tsn8o")
+card_id = "melanges"
+display_name = "Filtrer les mélanges"
+description = "Un mélange réunit plusieurs substances sans les transformer. On peut le séparer par filtration, par évaporation ou par décantation, selon la taille et la nature de ses constituants."
+art_texture_path = "res://content/sprites/cards/melanges.png"
+
+[sub_resource type="Resource" id="Resource_dbsoxL"]
+script = ExtResource("1_tsn8o")
+card_id = "vitesse"
+display_name = "La vitesse"
+description = "La vitesse mesure la distance parcourue en un temps donné. Elle se calcule en divisant la distance par la durée : v = d ÷ t. Plus la durée est courte pour une même distance, plus la vitesse est grande."
+art_texture_path = "res://content/sprites/cards/vitesse.png"
+
+[sub_resource type="Resource" id="Resource_I45kW4"]
+script = ExtResource("1_tsn8o")
+card_id = "ecosysteme_mare"
+display_name = "L'écosystème d'une mare"
+description = "Une mare est un écosystème : les êtres vivants (grenouille, libellule, poisson) interagissent entre eux et avec leur milieu (l'eau, la lumière, les plantes) et échangent matière et énergie."
+art_texture_path = "res://content/sprites/cards/ecosysteme_mare.png"
+
+[sub_resource type="Resource" id="Resource_BCm3B0"]
+script = ExtResource("1_tsn8o")
+card_id = "acides_bases"
+display_name = "Acides et bases"
+description = "Les acides ont un pH inférieur à 7 et les bases un pH supérieur à 7 ; à pH 7, la solution est neutre. Le papier de tournesol permet de les distinguer : il rougit dans un acide et bleuit dans une base."
+art_texture_path = "res://content/sprites/cards/acides_bases.png"
+
+[sub_resource type="Resource" id="Resource_wach0r"]
+script = ExtResource("1_tsn8o")
+card_id = "lumiere_prisme"
+display_name = "La lumière et l'arc-en-ciel"
+description = "La lumière blanche du Soleil est composée de plusieurs couleurs. En traversant un prisme, chaque couleur est déviée différemment : c'est ce qui forme un arc-en-ciel."
+art_texture_path = "res://content/sprites/cards/lumiere_prisme.png"
+
+[sub_resource type="Resource" id="Resource_vGkWf1"]
+script = ExtResource("1_tsn8o")
+card_id = "evolution"
+display_name = "De la mare à la terre"
+description = "Au fil des générations, les espèces se transforment : des poissons anciens ont donné naissance à des amphibiens comme les grenouilles, capables de vivre sur terre et dans l'eau. C'est l'évolution, au rythme du temps géologique."
+art_texture_path = "res://content/sprites/cards/evolution.png"
+
+[sub_resource type="Resource" id="Resource_HhLkEV"]
+script = ExtResource("1_tsn8o")
+card_id = "metaux"
+display_name = "Les métaux"
+description = "Les métaux conduisent l'électricité et la chaleur, ils sont malléables et brillants. Certains, comme le fer, peuvent rouiller au contact de l'eau et de l'air ; l'or et le cuivre résistent mieux à la corrosion."
+art_texture_path = "res://content/sprites/cards/metaux.png"
+
+[sub_resource type="Resource" id="Resource_Y1JPy7"]
+script = ExtResource("1_tsn8o")
+card_id = "son"
+display_name = "Le son"
+description = "Un son naît de la vibration d'un objet : la corde de la guitare ou la peau du tambour vibrent et mettent l'air en mouvement. Ces vibrations voyagent jusqu'à nos oreilles, où elles sont perçues comme des sons."
+art_texture_path = "res://content/sprites/cards/son.png"
+
+[sub_resource type="Resource" id="Resource_e6PEzz"]
+script = ExtResource("1_tsn8o")
+card_id = "respiration"
+display_name = "La respiration"
+description = "La respiration fait entrer du dioxygène dans les poumons et en rejette du dioxyde de carbone. Le diaphragme, muscle sous les poumons, se contracte et se relâche pour faire entrer et sortir l'air."
+art_texture_path = "res://content/sprites/cards/respiration.png"
+
+[sub_resource type="Resource" id="Resource_VDZViU"]
+script = ExtResource("1_tsn8o")
+card_id = "digestion"
+display_name = "La digestion"
+description = "La digestion transforme les aliments en nutriments utilisables par le corps. Après la bouche et l'estomac, les intestins absorbent ces nutriments et les envoient dans le sang."
+art_texture_path = "res://content/sprites/cards/digestion.png"
+
+[sub_resource type="Resource" id="Resource_Irj1a2"]
+script = ExtResource("1_tsn8o")
+card_id = "reactions_chimiques"
+display_name = "Les réactions chimiques"
+description = "Lors d'une réaction chimique, des substances disparaissent et de nouvelles se forment : les atomes se réarrangent. Il y a souvent des signes visibles, comme des bulles, un changement de couleur ou un dégagement de chaleur."
+rarity = "rare"
+art_texture_path = "res://content/sprites/cards/reactions_chimiques.png"
+
+[sub_resource type="Resource" id="Resource_kXvUMU"]
+script = ExtResource("1_tsn8o")
+card_id = "circuits"
+display_name = "Les circuits électriques"
+description = "Un circuit électrique fermé permet au courant de circuler de la pile vers l'ampoule. Si on ouvre l'interrupteur, le circuit est coupé et l'ampoule s'éteint : le courant ne peut plus passer."
+art_texture_path = "res://content/sprites/cards/circuits.png"
+
+[sub_resource type="Resource" id="Resource_JUryqZ"]
+script = ExtResource("1_tsn8o")
+card_id = "microbes"
+display_name = "Les microbes"
+description = "Les microbes regroupent bactéries, virus et champignons microscopiques, invisibles à l'œil nu. La plupart sont inoffensifs, mais certains peuvent provoquer des maladies : c'est pourquoi on se lave les mains."
+art_texture_path = "res://content/sprites/cards/microbes.png"
+
+[sub_resource type="Resource" id="Resource_zXHjwF"]
+script = ExtResource("1_tsn8o")
+card_id = "solutions"
+display_name = "Les solutions"
+description = "Une solution est un mélange homogène, comme du sel dissous dans l'eau. Diluer une solution, c'est ajouter du solvant : elle devient moins concentrée, comme le montrent ces béchers de plus en plus clairs."
+art_texture_path = "res://content/sprites/cards/solutions.png"
+
+[sub_resource type="Resource" id="Resource_V9njTI"]
+script = ExtResource("1_tsn8o")
+card_id = "lentilles"
+display_name = "Les lentilles"
+description = "Une lentille convergente, comme une loupe, fait converger les rayons lumineux et grossit les objets. Nos yeux fonctionnent aussi avec une lentille naturelle : le cristallin."
+art_texture_path = "res://content/sprites/cards/lentilles.png"
+
+[sub_resource type="Resource" id="Resource_HNN0wu"]
+script = ExtResource("1_tsn8o")
+card_id = "miroirs"
+display_name = "Les miroirs"
+description = "Un miroir renvoie la lumière qu'il reçoit : les rayons lumineux rebondissent dessus et reviennent vers nos yeux, ce qui nous permet de voir notre reflet, image symétrique de nous-mêmes."
+art_texture_path = "res://content/sprites/cards/miroirs.png"
+
+[sub_resource type="Resource" id="Resource_iGd24P"]
+script = ExtResource("1_tsn8o")
+card_id = "mitochondrie"
+display_name = "La mitochondrie"
+description = "La mitochondrie est la centrale énergétique de la cellule. Grâce à la respiration cellulaire, elle transforme les nutriments et le dioxygène en énergie utilisable par la cellule, sous forme d'ATP."
+rarity = "rare"
+art_texture_path = "res://content/sprites/cards/mitochondrie.png"
+
+[sub_resource type="Resource" id="Resource_oTvOd7"]
+script = ExtResource("1_tsn8o")
+card_id = "chimie_carbone"
+display_name = "La chimie du carbone"
+description = "La chimie du carbone étudie les composés formés par des chaînes d'atomes de carbone, comme les sucres ou les plastiques. Le carbone peut s'associer à l'hydrogène, à l'oxygène et à d'autres éléments pour construire des molécules très variées."
+art_texture_path = "res://content/sprites/cards/chimie_carbone.png"
+
+[sub_resource type="Resource" id="Resource_5snqOm"]
+script = ExtResource("1_tsn8o")
+card_id = "spectre"
+display_name = "Le spectre électromagnétique"
+description = "La lumière visible n'est qu'une petite partie du spectre électromagnétique, qui va des ondes radio aux rayons ultraviolets. Chaque longueur d'onde correspond à une couleur ou à un type de rayonnement différent."
+art_texture_path = "res://content/sprites/cards/spectre.png"
+
+[sub_resource type="Resource" id="Resource_mTRbu0"]
+script = ExtResource("1_tsn8o")
+card_id = "carotte_parlante"
+display_name = "La carotte qui parle"
+description = "La carotte qui parle raconte des salades... et elle a raison : croquante et pleine de vitamines, elle est la star du potager !"
+rarity = "insolite"
+art_texture_path = "res://content/sprites/cards/carotte_parlante.png"
+
+[sub_resource type="Resource" id="Resource_0oq7Yw"]
+script = ExtResource("1_tsn8o")
+card_id = "chat_astronaute"
+display_name = "Le chat astronaute"
+description = "Un chat en combinaison spatiale : il flotte en apesanteur, la tête dans les étoiles... et une boîte de thon en orbite, au cas où."
+rarity = "insolite"
+art_texture_path = "res://content/sprites/cards/chat_astronaute.png"
+
+[sub_resource type="Resource" id="Resource_9BerJw"]
+script = ExtResource("1_tsn8o")
+card_id = "monstre_savant"
+display_name = "Le petit monstre savant"
+description = "Trois yeux, un sarrau de laboratoire et une potion qui bulle : le petit monstre savant mélange, observe et découvre, sans jamais faire exploser le labo. Enfin, presque jamais."
+rarity = "insolite"
+art_texture_path = "res://content/sprites/cards/monstre_savant.png"
+
+[sub_resource type="Resource" id="Resource_9Oipi6"]
+script = ExtResource("1_tsn8o")
+card_id = "savant_fou"
+display_name = "Le savant fou"
+description = "Cheveux électriques, yeux écarquillés et potion pétillante : le savant fou teste des idées farfelues... et parfois, de vraies découvertes naissent de ses expériences délirantes."
+rarity = "insolite"
+art_texture_path = "res://content/sprites/cards/savant_fou.png"
+
 [resource]
 script = ExtResource("2_j48ip")
-cards = Array[ExtResource("1_tsn8o")]([SubResource("Resource_8ovce"), SubResource("Resource_jmh7d"), SubResource("Resource_yduhu"), SubResource("Resource_gh3q1"), SubResource("Resource_jyvos"), SubResource("Resource_qefhn"), SubResource("Resource_wy503"), SubResource("Resource_0s3cj"), SubResource("Resource_0ryuo"), SubResource("Resource_yth7t"), SubResource("Resource_mn8JDT"), SubResource("Resource_w0xgsn"), SubResource("Resource_vizrXi"), SubResource("Resource_XGUODy"), SubResource("Resource_KGjOuM"), SubResource("Resource_KjClwP"), SubResource("Resource_7MWqLf"), SubResource("Resource_WyZNh0"), SubResource("Resource_U89eqO"), SubResource("Resource_r5j5kf"), SubResource("Resource_vPOXSk"), SubResource("Resource_ywuSPW")])
+cards = Array[ExtResource("1_tsn8o")]([SubResource("Resource_8ovce"), SubResource("Resource_jmh7d"), SubResource("Resource_yduhu"), SubResource("Resource_gh3q1"), SubResource("Resource_jyvos"), SubResource("Resource_qefhn"), SubResource("Resource_wy503"), SubResource("Resource_0s3cj"), SubResource("Resource_0ryuo"), SubResource("Resource_yth7t"), SubResource("Resource_mn8JDT"), SubResource("Resource_w0xgsn"), SubResource("Resource_vizrXi"), SubResource("Resource_5bRgjY"), SubResource("Resource_XGUODy"), SubResource("Resource_KGjOuM"), SubResource("Resource_KjClwP"), SubResource("Resource_7MWqLf"), SubResource("Resource_WyZNh0"), SubResource("Resource_zG0Mdl"), SubResource("Resource_U89eqO"), SubResource("Resource_r5j5kf"), SubResource("Resource_vPOXSk"), SubResource("Resource_ywuSPW"), SubResource("Resource_n0Fy2E"), SubResource("Resource_qCA2H3"), SubResource("Resource_dbsoxL"), SubResource("Resource_I45kW4"), SubResource("Resource_BCm3B0"), SubResource("Resource_wach0r"), SubResource("Resource_vGkWf1"), SubResource("Resource_HhLkEV"), SubResource("Resource_Y1JPy7"), SubResource("Resource_e6PEzz"), SubResource("Resource_VDZViU"), SubResource("Resource_Irj1a2"), SubResource("Resource_kXvUMU"), SubResource("Resource_JUryqZ"), SubResource("Resource_zXHjwF"), SubResource("Resource_V9njTI"), SubResource("Resource_HNN0wu"), SubResource("Resource_iGd24P"), SubResource("Resource_oTvOd7"), SubResource("Resource_5snqOm"), SubResource("Resource_mTRbu0"), SubResource("Resource_0oq7Yw"), SubResource("Resource_9BerJw"), SubResource("Resource_9Oipi6")])

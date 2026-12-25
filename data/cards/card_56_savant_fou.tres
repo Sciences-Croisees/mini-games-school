@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://puhfk1gjjbpt4"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "savant_fou"
+display_name = "Le savant fou"
+description = "Cheveux électriques, yeux écarquillés et potion pétillante : le savant fou teste des idées farfelues... et parfois, de vraies découvertes naissent de ses expériences délirantes."
+rarity = "insolite"
+art_texture_path = "res://content/sprites/cards/savant_fou.png"

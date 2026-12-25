@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://dvvvuzm8bp3yu"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "lumiere_prisme"
+display_name = "La lumière et l'arc-en-ciel"
+description = "La lumière blanche du Soleil est composée de plusieurs couleurs. En traversant un prisme, chaque couleur est déviée différemment : c'est ce qui forme un arc-en-ciel."
+art_texture_path = "res://content/sprites/cards/lumiere_prisme.png"
