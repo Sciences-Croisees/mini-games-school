@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://7lb1qhk7ytt5g"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "securite_lab"
+display_name = "Expérimenter en sécurité"
+description = "Avant toute expérience, on prépare son matériel, on porte des lunettes de protection si besoin et on connaît les règles de sécurité. Expérimenter, c'est découvrir... en se protégeant."
+art_texture_path = "res://content/sprites/cards/securite_lab.png"

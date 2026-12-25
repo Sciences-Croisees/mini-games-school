@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://fpmmrzw2m3al2"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "synapse"
+display_name = "La synapse"
+description = "La synapse est la jonction entre deux neurones. Quand le signal arrive au bout de l'axone, des messagers chimiques appelés neurotransmetteurs traversent la petite fente synaptique et excitent le neurone suivant."
+art_texture_path = "res://content/sprites/cards/synapse.png"

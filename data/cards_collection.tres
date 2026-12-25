@@ -356,6 +356,71 @@ description = "Cheveux électriques, yeux écarquillés et potion pétillante : 
 rarity = "insolite"
 art_texture_path = "res://content/sprites/cards/savant_fou.png"
 
+[sub_resource type="Resource" id="Resource_iws3mf"]
+script = ExtResource("1_tsn8o")
+card_id = "neurone"
+display_name = "Le neurone"
+description = "Le neurone est la cellule spécialisée du système nerveux. Ses dendrites reçoivent des messages des autres neurones, et son axone, long prolongement, les transmet plus loin, sous forme de signaux électriques."
+rarity = "rare"
+art_texture_path = "res://content/sprites/cards/neurone.png"
+
+[sub_resource type="Resource" id="Resource_fVUUcz"]
+script = ExtResource("1_tsn8o")
+card_id = "synapse"
+display_name = "La synapse"
+description = "La synapse est la jonction entre deux neurones. Quand le signal arrive au bout de l'axone, des messagers chimiques appelés neurotransmetteurs traversent la petite fente synaptique et excitent le neurone suivant."
+art_texture_path = "res://content/sprites/cards/synapse.png"
+
+[sub_resource type="Resource" id="Resource_x3RVCa"]
+script = ExtResource("1_tsn8o")
+card_id = "cerveau_memoire"
+display_name = "Le cerveau et la mémoire"
+description = "Le cerveau est le centre de commande du système nerveux. La mémoire se construit quand les connexions entre neurones se renforcent : plus un souvenir est revu ou utilisé, plus la connexion devient durable."
+art_texture_path = "res://content/sprites/cards/cerveau_memoire.png"
+
+[sub_resource type="Resource" id="Resource_I9z3ai"]
+script = ExtResource("1_tsn8o")
+card_id = "sommeil_reves"
+display_name = "Le sommeil et les rêves"
+description = "Pendant le sommeil, le cerveau se repose mais reste actif : il trie les souvenirs de la journée et rêve. Dormir suffisamment aide à apprendre et à rester en bonne santé."
+art_texture_path = "res://content/sprites/cards/sommeil_reves.png"
+
+[sub_resource type="Resource" id="Resource_pnHfSW"]
+script = ExtResource("1_tsn8o")
+card_id = "demarche_scientifique"
+display_name = "La démarche scientifique"
+description = "La démarche scientifique suit des étapes : observer, se poser une question, imaginer une hypothèse, expérimenter pour la tester, puis observer les résultats et conclure."
+art_texture_path = "res://content/sprites/cards/demarche_scientifique.png"
+
+[sub_resource type="Resource" id="Resource_04h8MI"]
+script = ExtResource("1_tsn8o")
+card_id = "securite_lab"
+display_name = "Expérimenter en sécurité"
+description = "Avant toute expérience, on prépare son matériel, on porte des lunettes de protection si besoin et on connaît les règles de sécurité. Expérimenter, c'est découvrir... en se protégeant."
+art_texture_path = "res://content/sprites/cards/securite_lab.png"
+
+[sub_resource type="Resource" id="Resource_ZF1X6C"]
+script = ExtResource("1_tsn8o")
+card_id = "classe_experiences"
+display_name = "La classe expérimente"
+description = "En classe, une expérience se partage : on explique ce qu'on a fait, on montre les résultats et on écoute les idées des autres. Discuter et comparer, c'est aussi faire de la science."
+art_texture_path = "res://content/sprites/cards/classe_experiences.png"
+
+[sub_resource type="Resource" id="Resource_45o97U"]
+script = ExtResource("1_tsn8o")
+card_id = "poser_questions"
+display_name = "Poser des questions"
+description = "Se poser des questions est le point de départ de toute découverte. Observer un être vivant ou un phénomène et se demander « pourquoi ? », c'est commencer à faire de la science."
+art_texture_path = "res://content/sprites/cards/poser_questions.png"
+
+[sub_resource type="Resource" id="Resource_MuEruY"]
+script = ExtResource("1_tsn8o")
+card_id = "licorne_costaude"
+display_name = "La licorne costaude"
+description = "Mi-cheval, mi-magicienne, la licorne costaude soulève des haltères avec sa corne sans jamais se piquer. La force, c'est aussi une question d'équilibre... et de corne bien musclée !"
+rarity = "insolite"
+art_texture_path = "res://content/sprites/cards/licorne_costaude.png"
+
 [resource]
 script = ExtResource("2_j48ip")
-cards = Array[ExtResource("1_tsn8o")]([SubResource("Resource_8ovce"), SubResource("Resource_jmh7d"), SubResource("Resource_yduhu"), SubResource("Resource_gh3q1"), SubResource("Resource_jyvos"), SubResource("Resource_qefhn"), SubResource("Resource_wy503"), SubResource("Resource_0s3cj"), SubResource("Resource_0ryuo"), SubResource("Resource_yth7t"), SubResource("Resource_mn8JDT"), SubResource("Resource_w0xgsn"), SubResource("Resource_vizrXi"), SubResource("Resource_5bRgjY"), SubResource("Resource_XGUODy"), SubResource("Resource_KGjOuM"), SubResource("Resource_KjClwP"), SubResource("Resource_7MWqLf"), SubResource("Resource_WyZNh0"), SubResource("Resource_zG0Mdl"), SubResource("Resource_U89eqO"), SubResource("Resource_r5j5kf"), SubResource("Resource_vPOXSk"), SubResource("Resource_ywuSPW"), SubResource("Resource_n0Fy2E"), SubResource("Resource_qCA2H3"), SubResource("Resource_dbsoxL"), SubResource("Resource_I45kW4"), SubResource("Resource_BCm3B0"), SubResource("Resource_wach0r"), SubResource("Resource_vGkWf1"), SubResource("Resource_HhLkEV"), SubResource("Resource_Y1JPy7"), SubResource("Resource_e6PEzz"), SubResource("Resource_VDZViU"), SubResource("Resource_Irj1a2"), SubResource("Resource_kXvUMU"), SubResource("Resource_JUryqZ"), SubResource("Resource_zXHjwF"), SubResource("Resource_V9njTI"), SubResource("Resource_HNN0wu"), SubResource("Resource_iGd24P"), SubResource("Resource_oTvOd7"), SubResource("Resource_5snqOm"), SubResource("Resource_mTRbu0"), SubResource("Resource_0oq7Yw"), SubResource("Resource_9BerJw"), SubResource("Resource_9Oipi6")])
+cards = Array[ExtResource("1_tsn8o")]([SubResource("Resource_8ovce"), SubResource("Resource_jmh7d"), SubResource("Resource_yduhu"), SubResource("Resource_gh3q1"), SubResource("Resource_jyvos"), SubResource("Resource_qefhn"), SubResource("Resource_wy503"), SubResource("Resource_0s3cj"), SubResource("Resource_0ryuo"), SubResource("Resource_yth7t"), SubResource("Resource_mn8JDT"), SubResource("Resource_w0xgsn"), SubResource("Resource_vizrXi"), SubResource("Resource_XGUODy"), SubResource("Resource_KGjOuM"), SubResource("Resource_KjClwP"), SubResource("Resource_7MWqLf"), SubResource("Resource_WyZNh0"), SubResource("Resource_U89eqO"), SubResource("Resource_r5j5kf"), SubResource("Resource_vPOXSk"), SubResource("Resource_ywuSPW"), SubResource("Resource_5bRgjY"), SubResource("Resource_zG0Mdl"), SubResource("Resource_n0Fy2E"), SubResource("Resource_qCA2H3"), SubResource("Resource_dbsoxL"), SubResource("Resource_I45kW4"), SubResource("Resource_BCm3B0"), SubResource("Resource_wach0r"), SubResource("Resource_vGkWf1"), SubResource("Resource_HhLkEV"), SubResource("Resource_Y1JPy7"), SubResource("Resource_e6PEzz"), SubResource("Resource_VDZViU"), SubResource("Resource_Irj1a2"), SubResource("Resource_kXvUMU"), SubResource("Resource_JUryqZ"), SubResource("Resource_zXHjwF"), SubResource("Resource_V9njTI"), SubResource("Resource_HNN0wu"), SubResource("Resource_iGd24P"), SubResource("Resource_oTvOd7"), SubResource("Resource_5snqOm"), SubResource("Resource_iws3mf"), SubResource("Resource_fVUUcz"), SubResource("Resource_x3RVCa"), SubResource("Resource_I9z3ai"), SubResource("Resource_pnHfSW"), SubResource("Resource_04h8MI"), SubResource("Resource_ZF1X6C"), SubResource("Resource_45o97U"), SubResource("Resource_mTRbu0"), SubResource("Resource_0oq7Yw"), SubResource("Resource_9BerJw"), SubResource("Resource_9Oipi6"), SubResource("Resource_MuEruY")])

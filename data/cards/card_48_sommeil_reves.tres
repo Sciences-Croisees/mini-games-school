@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://o7hvtiw5tqkje"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "sommeil_reves"
+display_name = "Le sommeil et les rêves"
+description = "Pendant le sommeil, le cerveau se repose mais reste actif : il trie les souvenirs de la journée et rêve. Dormir suffisamment aide à apprendre et à rester en bonne santé."
+art_texture_path = "res://content/sprites/cards/sommeil_reves.png"

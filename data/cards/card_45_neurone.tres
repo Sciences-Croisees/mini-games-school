@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://zfqktkfwqa020"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "neurone"
+display_name = "Le neurone"
+description = "Le neurone est la cellule spécialisée du système nerveux. Ses dendrites reçoivent des messages des autres neurones, et son axone, long prolongement, les transmet plus loin, sous forme de signaux électriques."
+rarity = "rare"
+art_texture_path = "res://content/sprites/cards/neurone.png"
