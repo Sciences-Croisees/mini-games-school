@@ -200,7 +200,7 @@ art_texture_path = "res://content/sprites/cards/melanges.png"
 script = ExtResource("1_tsn8o")
 card_id = "vitesse"
 display_name = "La vitesse"
-description = "La vitesse mesure la distance parcourue en un temps donné. Elle se calcule en divisant la distance par la durée : v = d ÷ t. Plus la durée est courte pour une même distance, plus la vitesse est grande."
+description = "La vitesse mesure la distance parcourue en un temps donné. Elle se calcule en divisant la distance par la durée : v = d/t. Plus la durée est courte pour une même distance, plus la vitesse est grande."
 art_texture_path = "res://content/sprites/cards/vitesse.png"
 
 [sub_resource type="Resource" id="Resource_I45kW4"]
@@ -221,14 +221,14 @@ art_texture_path = "res://content/sprites/cards/acides_bases.png"
 script = ExtResource("1_tsn8o")
 card_id = "lumiere_prisme"
 display_name = "La lumière et l'arc-en-ciel"
-description = "La lumière blanche du Soleil est composée de plusieurs couleurs. En traversant un prisme, chaque couleur est déviée différemment : c'est ce qui forme un arc-en-ciel."
+description = "La lumière blanche du Soleil est composée de plusieurs couleurs. Grâce au prisme de Newton, on peut les séparer et voir le spectre de la lumière blanche. D'ailleurs, l'arc-en-ciel se forme quand le Soleil brille pendant qu'il pleut : les gouttes de pluie décomposent alors la lumière comme de minuscules prismes."
 art_texture_path = "res://content/sprites/cards/lumiere_prisme.png"
 
 [sub_resource type="Resource" id="Resource_vGkWf1"]
 script = ExtResource("1_tsn8o")
 card_id = "evolution"
 display_name = "De la mare à la terre"
-description = "Au fil des générations, les espèces se transforment : des poissons anciens ont donné naissance à des amphibiens comme les grenouilles, capables de vivre sur terre et dans l'eau. C'est l'évolution, au rythme du temps géologique."
+description = "L'évolution n'avance pas en ligne droite : comme sur un arbre phylogénétique, les espèces se diversifient en plusieurs branches. Les amphibiens et les poissons actuels descendent d'ancêtres communs lointains, puis chaque branche a suivi son propre chemin au fil des générations."
 art_texture_path = "res://content/sprites/cards/evolution.png"
 
 [sub_resource type="Resource" id="Resource_HhLkEV"]

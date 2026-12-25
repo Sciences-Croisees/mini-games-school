@@ -6,5 +6,5 @@
 script = ExtResource("1_41a2x")
 card_id = "vitesse"
 display_name = "La vitesse"
-description = "La vitesse mesure la distance parcourue en un temps donné. Elle se calcule en divisant la distance par la durée : v = d ÷ t. Plus la durée est courte pour une même distance, plus la vitesse est grande."
+description = "La vitesse mesure la distance parcourue en un temps donné. Elle se calcule en divisant la distance par la durée : v = d/t. Plus la durée est courte pour une même distance, plus la vitesse est grande."
 art_texture_path = "res://content/sprites/cards/vitesse.png"
