@@ -17,6 +17,8 @@ const PROGRESS_TWEEN_DURATION := 0.3
 @export var physics_texture: Texture2D
 @export var biology_texture: Texture2D
 @export var generic_subject_texture: Texture2D
+@export var sciences_texture: Texture2D
+@export var neurosciences_texture: Texture2D
 
 var level_index: int
 var level_data: LevelData
@@ -57,12 +59,18 @@ func _update_context_pill() -> void:
 
 func _subject_icon_for(subject: SubjectData) -> Texture2D:
 	var normalized_name := LetterNormalizer.base_text(subject.name).to_lower()
+	if normalized_name.contains("neuro"):
+		return neurosciences_texture
+	if normalized_name.contains("didact"):
+		return generic_subject_texture
 	if normalized_name.contains("chim"):
 		return chemistry_texture
 	if normalized_name.contains("phys"):
 		return physics_texture
 	if normalized_name.contains("bio"):
 		return biology_texture
+	if normalized_name.contains("sciences"):
+		return sciences_texture
 	return generic_subject_texture
 
 
