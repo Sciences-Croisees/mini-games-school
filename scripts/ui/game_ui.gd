@@ -30,12 +30,14 @@ const COMPLETION_TITLE_FONT_SIZE := 72
 const COMPLETION_MESSAGE_MIN_WIDTH := 380
 const COMPLETION_MESSAGE_FONT_SIZE := 30
 const COMPLETION_YEAR_MESSAGE := "Tu as terminé tous les niveaux de cette année !"
-const COMPLETION_SUBJECT_MESSAGE := "Tu as terminé tous les niveaux de cette matière pour cette année !"
+const COMPLETION_SUBJECT_MESSAGE := (
+	"Tu as terminé tous les niveaux de cette matière " + "pour cette année !"
+)
 const COMPLETION_CONTINUE_TEXT := "Continuer"
 const COMPLETION_BUTTON_MIN_SIZE := Vector2(260, 64)
 const COMPLETION_BUTTON_FONT_SIZE := 32
-const COMPLETION_TITLE_POP_SCALE := 1.25
-const COMPLETION_TITLE_POP_COLOR := Color(1.5, 1.9, 1.5)
+const TITLE_POP_SCALE := 1.25
+const TITLE_POP_COLOR := Color(1.5, 1.9, 1.5)
 const CONFETTI_FRACTIONS: Array[float] = [0.25, 0.5, 0.75]
 const CONFETTI_HEIGHT_FRACTION := 0.35
 const HIGHER_PROGRESS_VIEWPORT_MARGIN := 40.0
@@ -370,9 +372,7 @@ func show_subject_completion_popup(year_complete: bool) -> void:
 		_completion_message_label.text = COMPLETION_SUBJECT_MESSAGE
 	_completion_popup.visible = true
 	UIFeedback.appear(_completion_panel, 0.0)
-	UIFeedback.pop(
-		_completion_title_label, 0.0, COMPLETION_TITLE_POP_SCALE, COMPLETION_TITLE_POP_COLOR, Color.WHITE
-	)
+	UIFeedback.pop(_completion_title_label, 0.0, TITLE_POP_SCALE, TITLE_POP_COLOR, Color.WHITE)
 	UIFeedback.play_win(self)
 	for fraction in CONFETTI_FRACTIONS:
 		UIFeedback.spawn_confetti(
