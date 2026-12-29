@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_u2faf"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_e0dcx"]
+
+[sub_resource type="Resource" id="Resource_1opex"]
+script = ExtResource("1_u2faf")
+word = "ARTERE"
+hint = "Vaisseau sanguin à forte pression, dont les parois sont épaisses."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_p0k1q"]
+script = ExtResource("1_u2faf")
+word = "VEINE"
+hint = "Vaisseau sanguin à faible pression, dont les parois sont fines."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_e0dcx")
+clues = Array[ExtResource("1_u2faf")]([SubResource("Resource_1opex"), SubResource("Resource_p0k1q")])
+school_year = "P6"
+title = "Les systèmes du corps humain"

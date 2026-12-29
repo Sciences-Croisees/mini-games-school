@@ -3,79 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_nggkg"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_ojtid"]
 
-[sub_resource type="Resource" id="Resource_1p70b"]
-script = ExtResource("1_nggkg")
-word = "MITE"
-hint = "Petit papillon blanchâtre de la famille des teignes, dont les larves rongent les étoffes et les fourrures."
-grid_position = Vector2i(15, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_xj6vx"]
-script = ExtResource("1_nggkg")
-word = "TIQUE"
-hint = "Arachnide acarien parasite des animaux se nourrissant de sang."
-grid_position = Vector2i(7, 9)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_6nr21"]
-script = ExtResource("1_nggkg")
-word = "POISSONS"
-hint = "Groupe d'animaux qui vivent uniquement dans l'eau et possèdent des nageoires."
-grid_position = Vector2i(8, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_o268m"]
-script = ExtResource("1_nggkg")
-word = "VERTEBRE"
-hint = "Animal qui possède un crâne et une colonne vertébrale."
-grid_position = Vector2i(11, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_b6fn3"]
-script = ExtResource("1_nggkg")
-word = "SCORPION"
-hint = "Arachnide qui possède des pinces et un aiguillon venimeux."
-grid_position = Vector2i(2, 5)
-
-[sub_resource type="Resource" id="Resource_q028w"]
-script = ExtResource("1_nggkg")
-word = "MEDUSE"
-hint = "Animal présent depuis 600 millions d'années et qui est principalement composé d'eau."
-grid_position = Vector2i(10, 6)
-
-[sub_resource type="Resource" id="Resource_2k1r1"]
-script = ExtResource("1_nggkg")
-word = "OISEAUX"
-hint = "Groupe d'animaux ovipares, pourvus de plumes et d'ailes dont la majorité sont capable de chanter et de voler."
-grid_position = Vector2i(2, 12)
-
-[sub_resource type="Resource" id="Resource_olvb3"]
+[sub_resource type="Resource" id="Resource_pgwmt"]
 script = ExtResource("1_nggkg")
 word = "MOLLUSQUES"
 hint = "Animaux dont le corps est mou, mais qui possède une coquille visible ou cachée."
-grid_position = Vector2i(3, 3)
+grid_position = Vector2i(2, 11)
 
-[sub_resource type="Resource" id="Resource_2l5kk"]
-script = ExtResource("1_nggkg")
-word = "REQUIN"
-hint = "Poisson cartilagineux dont certains sont de grands prédateurs marins."
-grid_position = Vector2i(0, 7)
-
-[sub_resource type="Resource" id="Resource_1a3dv"]
+[sub_resource type="Resource" id="Resource_42y17"]
 script = ExtResource("1_nggkg")
 word = "CROCODILES"
 hint = "Groupe d'animaux qui sont d'excellents prédateurs, ils ont un museau allongé et possèdent jusqu'à 80 dents."
-grid_position = Vector2i(4, 1)
+grid_position = Vector2i(3, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_ns6ra"]
+[sub_resource type="Resource" id="Resource_pk0jx"]
+script = ExtResource("1_nggkg")
+word = "POISSONS"
+hint = "Groupe d'animaux qui vivent uniquement dans l'eau et possèdent des nageoires."
+grid_position = Vector2i(0, 9)
+
+[sub_resource type="Resource" id="Resource_nrnk0"]
+script = ExtResource("1_nggkg")
+word = "VERTEBRE"
+hint = "Animal qui possède un crâne et une colonne vertébrale."
+grid_position = Vector2i(10, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_n5gyr"]
+script = ExtResource("1_nggkg")
+word = "SCORPION"
+hint = "Arachnide qui possède des pinces et un aiguillon venimeux."
+grid_position = Vector2i(1, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_q7mmu"]
 script = ExtResource("1_nggkg")
 word = "CREVETTE"
 hint = "Petit crustacé décapode marin, ou d'eau douce, dont certaines espèces sont comestibles."
-grid_position = Vector2i(2, 9)
+grid_position = Vector2i(2, 1)
+
+[sub_resource type="Resource" id="Resource_yzqgq"]
+script = ExtResource("1_nggkg")
+word = "MEDUSE"
+hint = "Animal présent depuis 600 millions d'années et qui est principalement composé d'eau."
+grid_position = Vector2i(5, 5)
+
+[sub_resource type="Resource" id="Resource_m2u8f"]
+script = ExtResource("1_nggkg")
+word = "REQUIN"
+hint = "Poisson cartilagineux dont certains sont de grands prédateurs marins."
+grid_position = Vector2i(6, 4)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_ojtid")
-clues = Array[ExtResource("1_nggkg")]([SubResource("Resource_1p70b"), SubResource("Resource_xj6vx"), SubResource("Resource_6nr21"), SubResource("Resource_o268m"), SubResource("Resource_b6fn3"), SubResource("Resource_q028w"), SubResource("Resource_2k1r1"), SubResource("Resource_olvb3"), SubResource("Resource_2l5kk"), SubResource("Resource_1a3dv"), SubResource("Resource_ns6ra")])
+clues = Array[ExtResource("1_nggkg")]([SubResource("Resource_pgwmt"), SubResource("Resource_42y17"), SubResource("Resource_pk0jx"), SubResource("Resource_nrnk0"), SubResource("Resource_n5gyr"), SubResource("Resource_q7mmu"), SubResource("Resource_yzqgq"), SubResource("Resource_m2u8f")])
 school_year = "P6"
 title = "Le classement des animaux"

@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_fsc03"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_y1eij"]
+
+[sub_resource type="Resource" id="Resource_vldis"]
+script = ExtResource("1_fsc03")
+word = "SCLEROSE"
+hint = "Maladie auto-immune où des macrophages détruisent la gaine de myéline."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_41tgj"]
+script = ExtResource("1_fsc03")
+word = "SPECTRE"
+hint = "Terme actuel qui caractérise les différentes formes d'autisme."
+grid_position = Vector2i(7, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_wkpn6"]
+script = ExtResource("1_fsc03")
+word = "AUTISME"
+hint = "Trouble qui se caractérise par de la stéréotypie, des difficultés de communication et de sociabilité."
+grid_position = Vector2i(3, 2)
+
+[sub_resource type="Resource" id="Resource_h9wg8"]
+script = ExtResource("1_fsc03")
+word = "CHARCOT"
+hint = "Forme de sclérose paralysante suite à une dégénérescence des motoneurones."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_z7ss6"]
+script = ExtResource("1_fsc03")
+word = "TURNER"
+hint = "Monosomie affectant uniquement les filles et provoquant souvent une infertilité."
+grid_position = Vector2i(2, 7)
+
+[sub_resource type="Resource" id="Resource_e9x7l"]
+script = ExtResource("1_fsc03")
+word = "PRADER"
+hint = "Maladie très rare provoquant de l'hyperphagie et de l'hypotonie chez le bébé."
+grid_position = Vector2i(4, 6)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_xjs9p"]
+script = ExtResource("1_fsc03")
+word = "LEWY"
+hint = "Forme de démence comprenant des hallucinations visuelles et une cognition fluctuante."
+grid_position = Vector2i(3, 10)
+
+[resource]
+script = ExtResource("2_y1eij")
+clues = Array[ExtResource("1_fsc03")]([SubResource("Resource_vldis"), SubResource("Resource_41tgj"), SubResource("Resource_wkpn6"), SubResource("Resource_h9wg8"), SubResource("Resource_z7ss6"), SubResource("Resource_e9x7l"), SubResource("Resource_xjs9p")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 13"

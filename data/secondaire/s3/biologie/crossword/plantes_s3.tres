@@ -3,88 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_f1gaw"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_t2q5p"]
 
-[sub_resource type="Resource" id="Resource_n5abv"]
-script = ExtResource("1_f1gaw")
-word = "HYPOTONIQUE"
-hint = "Se dit d'une solution faiblement concentrée en solutés."
-grid_position = Vector2i(9, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_yq630"]
-script = ExtResource("1_f1gaw")
-word = "METHYLENE"
-hint = "Indicateur coloré bleu qui dérive d'un alcool."
-grid_position = Vector2i(13, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_xl3qd"]
-script = ExtResource("1_f1gaw")
-word = "MICROSCOPE"
-hint = "Instrument d'optique qui permet de voir des objets invisibles à l'œil nu par agrandissement grâce à un système de lentilles."
-grid_position = Vector2i(11, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_w7lng"]
+[sub_resource type="Resource" id="Resource_ccfoz"]
 script = ExtResource("1_f1gaw")
 word = "PHOTOSYNTHESE"
 hint = "Processus de conversion de l'énergie lumineuse en molécules organiques, principalement le glucose (glucide)."
-grid_position = Vector2i(7, 5)
 
-[sub_resource type="Resource" id="Resource_odp28"]
-script = ExtResource("1_f1gaw")
-word = "VACUOLE"
-hint = "Grande vésicule remplie d'eau présente chez les végétaux et les champignons."
-grid_position = Vector2i(1, 14)
-
-[sub_resource type="Resource" id="Resource_hdkkx"]
-script = ExtResource("1_f1gaw")
-word = "MINERALE"
-hint = "Type de sève contenant de l'eau et des éléments minéraux prélevés dans le sol."
-grid_position = Vector2i(0, 6)
-
-[sub_resource type="Resource" id="Resource_frb5n"]
-script = ExtResource("1_f1gaw")
-word = "DIFFUSION"
-hint = "Mode de transport par lequel les molécules se déplacent d'une région à une autre."
-grid_position = Vector2i(18, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_vr3os"]
-script = ExtResource("1_f1gaw")
-word = "BRUTE"
-hint = "Type de sève qui transporte l'eau et les sels minéraux des racines vers les feuilles."
-grid_position = Vector2i(4, 12)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_gd118"]
-script = ExtResource("1_f1gaw")
-word = "RESEAU"
-hint = "Ensemble de chaines alimentaires dans un environnement."
-grid_position = Vector2i(3, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_53vnf"]
-script = ExtResource("1_f1gaw")
-word = "SCHEMA"
-hint = "Figure donnant une représentation simplifiée et fonctionnelle."
-grid_position = Vector2i(16, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_dxmdd"]
+[sub_resource type="Resource" id="Resource_n1dym"]
 script = ExtResource("1_f1gaw")
 word = "HYPERTONIQUE"
 hint = "Se dit d'une solution fortement concentrée en solutés."
+grid_position = Vector2i(9, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_gqpvr"]
+script = ExtResource("1_f1gaw")
+word = "DIFFUSION"
+hint = "Mode de transport par lequel les molécules se déplacent d'une région à une autre."
+grid_position = Vector2i(1, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_d0cue"]
+script = ExtResource("1_f1gaw")
+word = "MINERALE"
+hint = "Type de sève contenant de l'eau et des éléments minéraux prélevés dans le sol."
+grid_position = Vector2i(0, 9)
+
+[sub_resource type="Resource" id="Resource_c99uh"]
+script = ExtResource("1_f1gaw")
+word = "VACUOLE"
+hint = "Grande vésicule remplie d'eau présente chez les végétaux et les champignons."
+grid_position = Vector2i(3, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_kezs2"]
+script = ExtResource("1_f1gaw")
+word = "HYPOTONIQUE"
+hint = "Se dit d'une solution faiblement concentrée en solutés."
+grid_position = Vector2i(11, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_wqs0x"]
+script = ExtResource("1_f1gaw")
+word = "METHYLENE"
+hint = "Indicateur coloré bleu qui dérive d'un alcool."
 grid_position = Vector2i(7, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_pligx"]
+[sub_resource type="Resource" id="Resource_92mr2"]
 script = ExtResource("1_f1gaw")
-word = "OSMOSE"
-hint = "Passage de molécules de solvants à travers une membrane semi-perméable, depuis le milieu le moins concentré en solutés vers celui le plus concentré."
-grid_position = Vector2i(18, 7)
+word = "RESEAU"
+hint = "Ensemble de chaines alimentaires dans un environnement."
+grid_position = Vector2i(6, 11)
 
 [resource]
 script = ExtResource("2_t2q5p")
-clues = Array[ExtResource("1_f1gaw")]([SubResource("Resource_n5abv"), SubResource("Resource_yq630"), SubResource("Resource_xl3qd"), SubResource("Resource_w7lng"), SubResource("Resource_odp28"), SubResource("Resource_hdkkx"), SubResource("Resource_frb5n"), SubResource("Resource_vr3os"), SubResource("Resource_gd118"), SubResource("Resource_53vnf"), SubResource("Resource_dxmdd"), SubResource("Resource_pligx")])
+clues = Array[ExtResource("1_f1gaw")]([SubResource("Resource_ccfoz"), SubResource("Resource_n1dym"), SubResource("Resource_gqpvr"), SubResource("Resource_d0cue"), SubResource("Resource_c99uh"), SubResource("Resource_kezs2"), SubResource("Resource_wqs0x"), SubResource("Resource_92mr2")])
 school_year = "S3"
 title = "La nutrition des plantes"

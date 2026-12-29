@@ -3,69 +3,59 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_v0jva"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_px0jf"]
 
-[sub_resource type="Resource" id="Resource_1twpm"]
-script = ExtResource("1_v0jva")
-word = "PIEZOELECTRIQUE"
-hint = "Propriété que possèdent certains matériaux de se polariser électriquement et de se déformer sous l’action d’une contrainte mécanique."
-grid_position = Vector2i(0, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_8pncx"]
-script = ExtResource("1_v0jva")
-word = "ELECTRONVOLT"
-hint = "Energie acquise par un électron placé dans une DDP de 1V."
-grid_position = Vector2i(2, 6)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_430yr"]
-script = ExtResource("1_v0jva")
-word = "COULOMB"
-hint = "Loi de proportionnalité des charges dans le vide."
-grid_position = Vector2i(15, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_nvj35"]
-script = ExtResource("1_v0jva")
-word = "PROTON"
-hint = "Correspond à la charge positive située dans le noyau de l'atome."
-grid_position = Vector2i(10, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_5tdm5"]
-script = ExtResource("1_v0jva")
-word = "CONDUCTEUR"
-hint = "Matériau qui laisse passer les charges électriques."
-grid_position = Vector2i(4, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_cctks"]
-script = ExtResource("1_v0jva")
-word = "ISOLANT"
-hint = "Matériau qui ne laisse pas passer les charges électriques."
-grid_position = Vector2i(8, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_dkmc1"]
-script = ExtResource("1_v0jva")
-word = "NEUTRE"
-hint = "Se dit d'un corps qui possède autant de charges positives que de négatives."
-grid_position = Vector2i(12, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_rkq5i"]
+[sub_resource type="Resource" id="Resource_joppp"]
 script = ExtResource("1_v0jva")
 word = "ELECTROMAGNETISME"
 hint = "Partie de la physique qui étudie les interactions entre courants électriques et champs magnétiques."
-grid_position = Vector2i(0, 6)
+grid_position = Vector2i(0, 3)
 
-[sub_resource type="Resource" id="Resource_exgif"]
+[sub_resource type="Resource" id="Resource_yciof"]
+script = ExtResource("1_v0jva")
+word = "PIEZOELECTRIQUE"
+hint = "Propriété que possèdent certains matériaux de se polariser électriquement et de se déformer sous l’action d’une contrainte mécanique."
+grid_position = Vector2i(2, 7)
+
+[sub_resource type="Resource" id="Resource_68wdz"]
+script = ExtResource("1_v0jva")
+word = "ELECTRONVOLT"
+hint = "Energie acquise par un électron placé dans une DDP de 1V."
+grid_position = Vector2i(1, 11)
+
+[sub_resource type="Resource" id="Resource_aprso"]
+script = ExtResource("1_v0jva")
+word = "CONDUCTEUR"
+hint = "Matériau qui laisse passer les charges électriques."
+grid_position = Vector2i(3, 1)
+
+[sub_resource type="Resource" id="Resource_ubesm"]
 script = ExtResource("1_v0jva")
 word = "ELECTRON"
 hint = "Correspond à la charge négative située autour du noyau de l'atome."
-grid_position = Vector2i(6, 0)
+grid_position = Vector2i(7, 5)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_mksoo"]
+script = ExtResource("1_v0jva")
+word = "ISOLANT"
+hint = "Matériau qui ne laisse pas passer les charges électriques."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_mbeyi"]
+script = ExtResource("1_v0jva")
+word = "PROTON"
+hint = "Correspond à la charge positive située dans le noyau de l'atome."
+grid_position = Vector2i(12, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_krhp8"]
+script = ExtResource("1_v0jva")
+word = "NEUTRE"
+hint = "Se dit d'un corps qui possède autant de charges positives que de négatives."
+grid_position = Vector2i(16, 2)
 is_horizontal = false
 
 [resource]
 script = ExtResource("2_px0jf")
+clues = Array[ExtResource("1_v0jva")]([SubResource("Resource_joppp"), SubResource("Resource_yciof"), SubResource("Resource_68wdz"), SubResource("Resource_aprso"), SubResource("Resource_ubesm"), SubResource("Resource_mksoo"), SubResource("Resource_mbeyi"), SubResource("Resource_krhp8")])
 title = "L'électromagnétisme"
-clues = Array[ExtResource("1_v0jva")]([SubResource("Resource_1twpm"), SubResource("Resource_8pncx"), SubResource("Resource_430yr"), SubResource("Resource_nvj35"), SubResource("Resource_5tdm5"), SubResource("Resource_cctks"), SubResource("Resource_dkmc1"), SubResource("Resource_rkq5i"), SubResource("Resource_exgif")])

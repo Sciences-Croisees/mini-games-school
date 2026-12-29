@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_2btl2"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_g4rn1"]
+
+[sub_resource type="Resource" id="Resource_xhera"]
+script = ExtResource("1_2btl2")
+word = "HAPLOIDE"
+hint = "Caractérise une cellule dont le noyau ne comprend qu'un seul exemplaire de chaque chromosome (n=23)."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_26heg"]
+script = ExtResource("1_2btl2")
+word = "MENDEL"
+hint = "Père fondateur de la génétique."
+grid_position = Vector2i(7, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_rs55q"]
+script = ExtResource("1_2btl2")
+word = "PURE"
+hint = "Lignée dont les caractères étudiés sont bien fixés et ne se modifient pas au cours des générations successives."
+grid_position = Vector2i(2, 1)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_g4rn1")
+clues = Array[ExtResource("1_2btl2")]([SubResource("Resource_xhera"), SubResource("Resource_26heg"), SubResource("Resource_rs55q")])
+school_year = "S4"
+title = "La cellule"

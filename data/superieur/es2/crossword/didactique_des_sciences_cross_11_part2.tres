@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_sqaum"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_gcaon"]
+
+[sub_resource type="Resource" id="Resource_972oh"]
+script = ExtResource("1_sqaum")
+word = "MYCELIUM"
+hint = "Réseau souterrain dense constitué de filaments chez les champignons."
+grid_position = Vector2i(0, 5)
+
+[sub_resource type="Resource" id="Resource_lsiql"]
+script = ExtResource("1_sqaum")
+word = "ANNEAU"
+hint = "Collerette résiduelle entourant le pied de certains champignons."
+grid_position = Vector2i(6, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_nmk6m"]
+script = ExtResource("1_sqaum")
+word = "HYPHE"
+hint = "Filament microscopique constituant la structure des champignons."
+grid_position = Vector2i(3, 1)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_gcaon")
+clues = Array[ExtResource("1_sqaum")]([SubResource("Resource_972oh"), SubResource("Resource_lsiql"), SubResource("Resource_nmk6m")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 11"

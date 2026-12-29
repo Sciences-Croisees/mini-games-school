@@ -3,60 +3,59 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_pu4dr"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_gueed"]
 
-[sub_resource type="Resource" id="Resource_yjsjc"]
+[sub_resource type="Resource" id="Resource_5cb09"]
 script = ExtResource("1_pu4dr")
 word = "THYMINE"
 hint = "Base azotée caractérisée par la lettre T."
-grid_position = Vector2i(0, 9)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_isnvc"]
+[sub_resource type="Resource" id="Resource_o1mib"]
 script = ExtResource("1_pu4dr")
 word = "RECESSIF"
 hint = "Se dit du caractère qui s'exprime uniquement s'il est présent sur les deux allèles."
-grid_position = Vector2i(11, 3)
+grid_position = Vector2i(11, 4)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_pa2is"]
+[sub_resource type="Resource" id="Resource_l2x4x"]
 script = ExtResource("1_pu4dr")
 word = "HOMOZYGOTE"
 hint = "Individu qui possède deux allèles identiques pour un gène donné."
-grid_position = Vector2i(2, 4)
+grid_position = Vector2i(0, 1)
 
-[sub_resource type="Resource" id="Resource_8qt4g"]
+[sub_resource type="Resource" id="Resource_9koaz"]
 script = ExtResource("1_pu4dr")
 word = "GENETIQUE"
 hint = "Science qui s'intéresse aux séquences génétiques."
-grid_position = Vector2i(8, 4)
+grid_position = Vector2i(9, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_6q4bi"]
+[sub_resource type="Resource" id="Resource_c81bl"]
 script = ExtResource("1_pu4dr")
 word = "AMIDON"
 hint = "Réserve glucidique des végétaux."
 grid_position = Vector2i(2, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_loey8"]
+[sub_resource type="Resource" id="Resource_dzhg2"]
 script = ExtResource("1_pu4dr")
 word = "GONOSOME"
 hint = "Chromosome sexuel."
-grid_position = Vector2i(3, 3)
-is_horizontal = false
+grid_position = Vector2i(2, 8)
 
-[sub_resource type="Resource" id="Resource_oddyc"]
+[sub_resource type="Resource" id="Resource_m5lxn"]
 script = ExtResource("1_pu4dr")
 word = "HEREDITE"
 hint = "Science qui s'intéresse à la transmission des gènes des parents vers les descendants."
-grid_position = Vector2i(7, 12)
+grid_position = Vector2i(4, 5)
 
-[sub_resource type="Resource" id="Resource_84dxs"]
+[sub_resource type="Resource" id="Resource_y0khc"]
 script = ExtResource("1_pu4dr")
 word = "DIPLOIDE"
 hint = "Caractérise une cellule dont le noyau comprend deux exemplaires de chaque chromosome (2n=46)."
-grid_position = Vector2i(5, 0)
-is_horizontal = false
+grid_position = Vector2i(2, 3)
 
 [resource]
 script = ExtResource("2_gueed")
-clues = Array[ExtResource("1_pu4dr")]([SubResource("Resource_yjsjc"), SubResource("Resource_isnvc"), SubResource("Resource_pa2is"), SubResource("Resource_8qt4g"), SubResource("Resource_6q4bi"), SubResource("Resource_loey8"), SubResource("Resource_oddyc"), SubResource("Resource_84dxs")])
+clues = Array[ExtResource("1_pu4dr")]([SubResource("Resource_5cb09"), SubResource("Resource_o1mib"), SubResource("Resource_l2x4x"), SubResource("Resource_9koaz"), SubResource("Resource_c81bl"), SubResource("Resource_dzhg2"), SubResource("Resource_m5lxn"), SubResource("Resource_y0khc")])
 school_year = "S4"
 title = "La cellule"

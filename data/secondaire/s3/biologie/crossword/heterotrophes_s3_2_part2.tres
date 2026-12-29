@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_oydh1"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_t8tuj"]
+
+[sub_resource type="Resource" id="Resource_lmc3v"]
+script = ExtResource("1_oydh1")
+word = "PROTIDE"
+hint = "Séquence d'acides aminés ayant différents rôles, autre terme que la protéine."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_kpkfa"]
+script = ExtResource("1_oydh1")
+word = "BILE"
+hint = "Sorte de savon fabriquée par le foie, qui facilite l'absorption des graisses et vitamines."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_24shq"]
+script = ExtResource("1_oydh1")
+word = "BOL"
+hint = "Masse alimentaire mastiquée qui traverse l'œsophage et passe dans l'estomac."
+grid_position = Vector2i(2, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_t8tuj")
+clues = Array[ExtResource("1_oydh1")]([SubResource("Resource_lmc3v"), SubResource("Resource_kpkfa"), SubResource("Resource_24shq")])
+school_year = "S3"
+title = "La nutrition humaine"

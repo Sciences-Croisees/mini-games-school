@@ -3,49 +3,47 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_fiveo"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_8xk5d"]
 
-[sub_resource type="Resource" id="Resource_k4ekr"]
+[sub_resource type="Resource" id="Resource_q2ool"]
 script = ExtResource("1_fiveo")
 word = "FLAGELLE"
 hint = "Prolongement sous forme d'un filament mobile présent chez certaines cellules."
-grid_position = Vector2i(9, 3)
+grid_position = Vector2i(1, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_dytmn"]
+[sub_resource type="Resource" id="Resource_np7o1"]
 script = ExtResource("1_fiveo")
 word = "MICROSCOPE"
 hint = "Outil permettant d'agrandir l'image d'un objet."
-grid_position = Vector2i(7, 3)
+grid_position = Vector2i(7, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_takag"]
+[sub_resource type="Resource" id="Resource_6sb65"]
 script = ExtResource("1_fiveo")
 word = "TRIGLYCERIDES"
 hint = "Graisses qui constituent des réserves d’énergie dans le monde animal."
-grid_position = Vector2i(5, 4)
+grid_position = Vector2i(0, 11)
 
-[sub_resource type="Resource" id="Resource_qkd1w"]
+[sub_resource type="Resource" id="Resource_b5w4w"]
 script = ExtResource("1_fiveo")
 word = "VIRUS"
 hint = "Agent infectieux nécessitant un hôte."
-grid_position = Vector2i(13, 2)
-is_horizontal = false
+grid_position = Vector2i(2, 1)
 
-[sub_resource type="Resource" id="Resource_3bcrb"]
+[sub_resource type="Resource" id="Resource_zm4yq"]
 script = ExtResource("1_fiveo")
 word = "MICROMETRE"
 hint = "Echelle de taille de la bactérie."
-grid_position = Vector2i(11, 2)
+grid_position = Vector2i(3, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_pqqsf"]
+[sub_resource type="Resource" id="Resource_dm9mo"]
 script = ExtResource("1_fiveo")
 word = "ELECTRONIQUE"
 hint = "Technique de microscopie basée sur l'utilisation d'un faisceau d'électrons."
-grid_position = Vector2i(5, 0)
-is_horizontal = false
+grid_position = Vector2i(1, 6)
 
 [resource]
 script = ExtResource("2_8xk5d")
-clues = Array[ExtResource("1_fiveo")]([SubResource("Resource_k4ekr"), SubResource("Resource_dytmn"), SubResource("Resource_takag"), SubResource("Resource_qkd1w"), SubResource("Resource_3bcrb"), SubResource("Resource_pqqsf")])
+clues = Array[ExtResource("1_fiveo")]([SubResource("Resource_q2ool"), SubResource("Resource_np7o1"), SubResource("Resource_6sb65"), SubResource("Resource_b5w4w"), SubResource("Resource_zm4yq"), SubResource("Resource_dm9mo")])
 school_year = "S4"
 title = "La cellule"

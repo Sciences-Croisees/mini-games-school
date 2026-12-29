@@ -3,86 +3,61 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_51mvo"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_tkvuj"]
 
-[sub_resource type="Resource" id="Resource_g7xfq"]
-script = ExtResource("1_51mvo")
-word = "SURFACE"
-hint = "Partie extérieure d'un solide, celle qui le limite."
-grid_position = Vector2i(17, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_l33yw"]
-script = ExtResource("1_51mvo")
-word = "CLIMAT"
-hint = "Conditions météorologiques moyennes (température, précipitations, vent…) dans un endroit donné."
-grid_position = Vector2i(5, 3)
-
-[sub_resource type="Resource" id="Resource_xoup2"]
-script = ExtResource("1_51mvo")
-word = "AIR"
-hint = "Mélange de gaz contenant principalement du diazote."
-grid_position = Vector2i(10, 14)
-
-[sub_resource type="Resource" id="Resource_k3w5d"]
+[sub_resource type="Resource" id="Resource_w6p0z"]
 script = ExtResource("1_51mvo")
 word = "METEOROLOGIE"
 hint = "Science qui a pour objet l'étude des phénomènes atmosphériques tels que les nuages, les précipitations ou le vent."
-grid_position = Vector2i(6, 10)
+grid_position = Vector2i(1, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_lppp3"]
-script = ExtResource("1_51mvo")
-word = "AIRE"
-hint = "Mesure de la surface, de l'intérieur de cette surface."
-grid_position = Vector2i(7, 0)
-
-[sub_resource type="Resource" id="Resource_hjxge"]
+[sub_resource type="Resource" id="Resource_20onk"]
 script = ExtResource("1_51mvo")
 word = "ANTICYCLONE"
 hint = "Zone de haute pression atmosphérique souvent associée à un temps sec, sans nuage et donc ensoleillé."
-grid_position = Vector2i(7, 0)
+grid_position = Vector2i(9, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_r8yow"]
+[sub_resource type="Resource" id="Resource_00yua"]
 script = ExtResource("1_51mvo")
 word = "ATMOSPHERE"
 hint = "Ensemble de couches gazeuses qui enveloppent la Terre."
-grid_position = Vector2i(9, 3)
+grid_position = Vector2i(12, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_n8mgh"]
-script = ExtResource("1_51mvo")
-word = "BAROMETRE"
-hint = "Outil de mesure de la pression."
-grid_position = Vector2i(14, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_r77dd"]
+[sub_resource type="Resource" id="Resource_bvdgm"]
 script = ExtResource("1_51mvo")
 word = "DEPRESSION"
 hint = "Zone de basse pression atmosphérique souvent associée à un mauvais temps."
-grid_position = Vector2i(11, 7)
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_9rsyg"]
+script = ExtResource("1_51mvo")
+word = "CLIMAT"
+hint = "Conditions météorologiques moyennes (température, précipitations, vent…) dans un endroit donné."
+grid_position = Vector2i(7, 3)
+
+[sub_resource type="Resource" id="Resource_a7274"]
+script = ExtResource("1_51mvo")
+word = "BAROMETRE"
+hint = "Outil de mesure de la pression."
+grid_position = Vector2i(6, 4)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_6vhrf"]
+[sub_resource type="Resource" id="Resource_1f9pp"]
 script = ExtResource("1_51mvo")
 word = "PRESSION"
 hint = "Force qui s'exerce sur une surface donnée dont l'unité est le bar ou le pascal."
-grid_position = Vector2i(0, 1)
-
-[sub_resource type="Resource" id="Resource_o5w10"]
-script = ExtResource("1_51mvo")
-word = "INTENSITE"
-hint = "Caractéristique de la force autre que le sens, la direction ou le point d'application."
-grid_position = Vector2i(16, 10)
+grid_position = Vector2i(4, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_qays7"]
+[sub_resource type="Resource" id="Resource_yr8vj"]
 script = ExtResource("1_51mvo")
-word = "FORCE"
-hint = "Action mécanique exercée sur un objet entrainant son déplacement."
-grid_position = Vector2i(5, 12)
+word = "SURFACE"
+hint = "Partie extérieure d'un solide, celle qui le limite."
+grid_position = Vector2i(4, 6)
 
 [resource]
 script = ExtResource("2_tkvuj")
-clues = Array[ExtResource("1_51mvo")]([SubResource("Resource_g7xfq"), SubResource("Resource_l33yw"), SubResource("Resource_xoup2"), SubResource("Resource_k3w5d"), SubResource("Resource_lppp3"), SubResource("Resource_hjxge"), SubResource("Resource_r8yow"), SubResource("Resource_n8mgh"), SubResource("Resource_r77dd"), SubResource("Resource_6vhrf"), SubResource("Resource_o5w10"), SubResource("Resource_qays7")])
+clues = Array[ExtResource("1_51mvo")]([SubResource("Resource_w6p0z"), SubResource("Resource_20onk"), SubResource("Resource_00yua"), SubResource("Resource_bvdgm"), SubResource("Resource_9rsyg"), SubResource("Resource_a7274"), SubResource("Resource_1f9pp"), SubResource("Resource_yr8vj")])
 school_year = "S2"
 title = "Forces et pression"

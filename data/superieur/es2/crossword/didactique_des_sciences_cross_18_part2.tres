@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_x3xbx"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_miocn"]
+
+[sub_resource type="Resource" id="Resource_c9l99"]
+script = ExtResource("1_x3xbx")
+word = "PANCREAS"
+hint = "Glande mixte produisant des hormones régulatrices de la glycémie."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_aci2p"]
+script = ExtResource("1_x3xbx")
+word = "SYNAPSE"
+hint = "Zone de contact entre deux neurones."
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_agnr2"]
+script = ExtResource("1_x3xbx")
+word = "FOIE"
+hint = "Glande volumineuse produisant la bile, stockant le glycogène et détoxifiant le sang."
+grid_position = Vector2i(3, 2)
+
+[sub_resource type="Resource" id="Resource_1v8ez"]
+script = ExtResource("1_x3xbx")
+word = "BILE"
+hint = "Liquide sécrété par le foie favorisant la digestion des graisses."
+grid_position = Vector2i(5, 1)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_miocn")
+clues = Array[ExtResource("1_x3xbx")]([SubResource("Resource_c9l99"), SubResource("Resource_aci2p"), SubResource("Resource_agnr2"), SubResource("Resource_1v8ez")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 18"

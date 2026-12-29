@@ -3,41 +3,41 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_a7tb2"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_dvo4n"]
 
-[sub_resource type="Resource" id="Resource_k5sux"]
+[sub_resource type="Resource" id="Resource_emqlz"]
 script = ExtResource("1_a7tb2")
 word = "CONDUCTEUR"
 hint = "Se dit d'un matériau qui transfert la chaleur, comme l'aluminium."
-grid_position = Vector2i(6, 2)
-is_horizontal = false
+grid_position = Vector2i(0, 3)
 
-[sub_resource type="Resource" id="Resource_fn7w0"]
+[sub_resource type="Resource" id="Resource_9pe36"]
 script = ExtResource("1_a7tb2")
 word = "EOLIENNE"
 hint = "Technologie exploitant l'énergie cinétique du vent."
-grid_position = Vector2i(4, 4)
-is_horizontal = false
+grid_position = Vector2i(2, 10)
 
-[sub_resource type="Resource" id="Resource_j5tqj"]
+[sub_resource type="Resource" id="Resource_ho0ql"]
 script = ExtResource("1_a7tb2")
 word = "HYDRAULIQUE"
 hint = "Technologie exploitant l'énergie de l'eau en mouvement, utilisée notamment dans les barrages."
-grid_position = Vector2i(1, 0)
+grid_position = Vector2i(9, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_ng88y"]
+[sub_resource type="Resource" id="Resource_rxpge"]
 script = ExtResource("1_a7tb2")
 word = "VENT"
 hint = "Terme météorologique qui désigne le mouvement de l'air."
-grid_position = Vector2i(3, 8)
+grid_position = Vector2i(7, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_o8neo"]
+[sub_resource type="Resource" id="Resource_lgcrz"]
 script = ExtResource("1_a7tb2")
 word = "BASSE"
 hint = "On parle de haute pression et de..."
-grid_position = Vector2i(0, 4)
+grid_position = Vector2i(2, 6)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_dvo4n")
-clues = Array[ExtResource("1_a7tb2")]([SubResource("Resource_k5sux"), SubResource("Resource_fn7w0"), SubResource("Resource_j5tqj"), SubResource("Resource_ng88y"), SubResource("Resource_o8neo")])
+clues = Array[ExtResource("1_a7tb2")]([SubResource("Resource_emqlz"), SubResource("Resource_9pe36"), SubResource("Resource_ho0ql"), SubResource("Resource_rxpge"), SubResource("Resource_lgcrz")])
 school_year = "P6"
 title = "Les ressources et l'énergie"

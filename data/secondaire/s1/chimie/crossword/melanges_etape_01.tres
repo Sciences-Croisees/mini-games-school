@@ -3,34 +3,53 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_myn0b"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_l7so1"]
 
-[sub_resource type="Resource" id="Resource_cprb6"]
+[sub_resource type="Resource" id="Resource_y5947"]
 script = ExtResource("1_myn0b")
 word = "FE"
 hint = "Symbole chimique du fer."
-grid_position = Vector2i(0, 5)
+grid_position = Vector2i(1, 5)
 
-[sub_resource type="Resource" id="Resource_0e44e"]
+[sub_resource type="Resource" id="Resource_yyo7s"]
 script = ExtResource("1_myn0b")
 word = "MOLECULE"
 hint = "Ensemble d'atomes, structure de base de la matière comme l'eau."
-grid_position = Vector2i(1, 2)
-is_horizontal = false
+grid_position = Vector2i(0, 2)
 
-[sub_resource type="Resource" id="Resource_ki4dw"]
+[sub_resource type="Resource" id="Resource_993md"]
 script = ExtResource("1_myn0b")
 word = "SOLUTION"
 hint = "Résultat obtenu lorsqu'un solvant décompose un soluté."
-grid_position = Vector2i(3, 0)
+grid_position = Vector2i(6, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_kc12f"]
+[sub_resource type="Resource" id="Resource_e231p"]
 script = ExtResource("1_myn0b")
 word = "SOLUTE"
 hint = "Se dit de la substance qui est dissoute par un solvant."
-grid_position = Vector2i(0, 3)
+grid_position = Vector2i(2, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_6rvdz"]
+script = ExtResource("1_myn0b")
+word = "MN"
+hint = "Symbole chimique du manganèse."
+grid_position = Vector2i(0, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bt98j"]
+script = ExtResource("1_myn0b")
+word = "NI"
+hint = "Symbole chimique du nickel."
+grid_position = Vector2i(5, 5)
+
+[sub_resource type="Resource" id="Resource_xns30"]
+script = ExtResource("1_myn0b")
+word = "SOL"
+hint = "Structure formée de roches minérales et organiques."
+grid_position = Vector2i(2, 0)
 
 [resource]
 script = ExtResource("2_l7so1")
-clues = Array[ExtResource("1_myn0b")]([SubResource("Resource_cprb6"), SubResource("Resource_0e44e"), SubResource("Resource_ki4dw"), SubResource("Resource_kc12f")])
+clues = Array[ExtResource("1_myn0b")]([SubResource("Resource_y5947"), SubResource("Resource_yyo7s"), SubResource("Resource_993md"), SubResource("Resource_e231p"), SubResource("Resource_6rvdz"), SubResource("Resource_bt98j"), SubResource("Resource_xns30")])
 school_year = "S1"
 title = "Les mélanges"

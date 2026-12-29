@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_05xi7"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_lq7yx"]
+
+[sub_resource type="Resource" id="Resource_1yngk"]
+script = ExtResource("1_05xi7")
+word = "RUBINSTEIN"
+hint = "Anomalie génétique caractérisée par des parties du corps déformées et un retard mental."
+grid_position = Vector2i(5, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_kw4vv"]
+script = ExtResource("1_05xi7")
+word = "MYOPATHIE"
+hint = "Maladie musculaire provoquée par la mutation du chromosome X."
+grid_position = Vector2i(9, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ha7t3"]
+script = ExtResource("1_05xi7")
+word = "AGRYPNIE"
+hint = "Perte prolongée du sommeil."
+grid_position = Vector2i(0, 6)
+
+[sub_resource type="Resource" id="Resource_07oaf"]
+script = ExtResource("1_05xi7")
+word = "TRISOMIE"
+hint = "Anomalie chromosomique provoquant une dysmorphie et des malformations cardiaques."
+grid_position = Vector2i(3, 10)
+
+[sub_resource type="Resource" id="Resource_o6tnp"]
+script = ExtResource("1_05xi7")
+word = "BRUGADA"
+hint = "Syndrome provoquant des anomalies cardiaques et des paralysies du sommeil."
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_k35k2"]
+script = ExtResource("1_05xi7")
+word = "LENT"
+hint = "Stade du sommeil où le sujet récupère progressivement."
+grid_position = Vector2i(2, 8)
+
+[sub_resource type="Resource" id="Resource_7heyk"]
+script = ExtResource("1_05xi7")
+word = "XXY"
+hint = "Etat chromosomique d'un patient souffrant du syndrome de Klinefelter."
+grid_position = Vector2i(3, 4)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_lq7yx")
+clues = Array[ExtResource("1_05xi7")]([SubResource("Resource_1yngk"), SubResource("Resource_kw4vv"), SubResource("Resource_ha7t3"), SubResource("Resource_07oaf"), SubResource("Resource_o6tnp"), SubResource("Resource_k35k2"), SubResource("Resource_7heyk")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 12"

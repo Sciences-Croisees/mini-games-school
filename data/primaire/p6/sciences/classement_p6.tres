@@ -3,79 +3,61 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_j8clt"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_11hp1"]
 
-[sub_resource type="Resource" id="Resource_iflqi"]
-script = ExtResource("1_j8clt")
-word = "TORTUE"
-hint = "Animal qui possède une carapace solide et un bec, il se déplace lentement."
-grid_position = Vector2i(12, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ksera"]
-script = ExtResource("1_j8clt")
-word = "CLOPORTE"
-hint = "Crustacé terrestre que l'on retrouve sous les cailloux à l'obscurité et à l'humidité."
-grid_position = Vector2i(10, 6)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_8nqdu"]
-script = ExtResource("1_j8clt")
-word = "VIPERE"
-hint = "Faisant partie des squamates, ce serpent peut être venimeux."
-grid_position = Vector2i(7, 13)
-
-[sub_resource type="Resource" id="Resource_h4cja"]
-script = ExtResource("1_j8clt")
-word = "VER"
-hint = "Animal décomposeur de nos jardins faisant partie des annélides."
-grid_position = Vector2i(6, 9)
-
-[sub_resource type="Resource" id="Resource_wpebl"]
+[sub_resource type="Resource" id="Resource_7jyfb"]
 script = ExtResource("1_j8clt")
 word = "GRENOUILLE"
 hint = "Amphibien qui pond dans l'eau, se métamorphose et vit sur terre à l'âge adulte."
-grid_position = Vector2i(3, 7)
+grid_position = Vector2i(0, 6)
 
-[sub_resource type="Resource" id="Resource_f2vwc"]
+[sub_resource type="Resource" id="Resource_v91w6"]
 script = ExtResource("1_j8clt")
-word = "POUX"
-hint = "Insectes parasites hématophages de l'homme qui vivent dans les cheveux, les poils ou les vêtements."
-grid_position = Vector2i(10, 9)
+word = "CLOPORTE"
+hint = "Crustacé terrestre que l'on retrouve sous les cailloux à l'obscurité et à l'humidité."
+grid_position = Vector2i(11, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_2hkeq"]
+[sub_resource type="Resource" id="Resource_zwkdu"]
 script = ExtResource("1_j8clt")
 word = "MAMMIFERES"
 hint = "Groupe d'animaux qui possèdent des mamelles et des poils."
-grid_position = Vector2i(4, 0)
+grid_position = Vector2i(9, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_fgtut"]
-script = ExtResource("1_j8clt")
-word = "RENARD"
-hint = "Mammifère qui vit dans nos campagnes et qui chasse, entre autres, les poules."
-grid_position = Vector2i(10, 11)
-
-[sub_resource type="Resource" id="Resource_7rf3u"]
+[sub_resource type="Resource" id="Resource_7c28l"]
 script = ExtResource("1_j8clt")
 word = "MYRIAPODES"
 hint = "Groupe d'animaux dans lequel on y retrouve le mille pattes et le chilopode."
-grid_position = Vector2i(7, 1)
-is_horizontal = false
+grid_position = Vector2i(0, 9)
 
-[sub_resource type="Resource" id="Resource_xgt5v"]
+[sub_resource type="Resource" id="Resource_arcdq"]
 script = ExtResource("1_j8clt")
-word = "PUCE"
-hint = "Insecte sauteur, de couleur brune, parasite de l'être humain et de quelques animaux."
-grid_position = Vector2i(9, 13)
+word = "VIPERE"
+hint = "Faisant partie des squamates, ce serpent peut être venimeux."
+grid_position = Vector2i(2, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_k8qg4"]
+[sub_resource type="Resource" id="Resource_mzu03"]
+script = ExtResource("1_j8clt")
+word = "TORTUE"
+hint = "Animal qui possède une carapace solide et un bec, il se déplace lentement."
+grid_position = Vector2i(5, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_jufmx"]
 script = ExtResource("1_j8clt")
 word = "CORAIL"
 hint = "Animal qui vit fixé dans le sable de l'eau de mer et qui filtre pour manger."
-grid_position = Vector2i(0, 4)
+grid_position = Vector2i(6, 1)
+
+[sub_resource type="Resource" id="Resource_xo2et"]
+script = ExtResource("1_j8clt")
+word = "POUX"
+hint = "Insectes parasites hématophages de l'homme qui vivent dans les cheveux, les poils ou les vêtements."
+grid_position = Vector2i(6, 8)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_11hp1")
-clues = Array[ExtResource("1_j8clt")]([SubResource("Resource_iflqi"), SubResource("Resource_ksera"), SubResource("Resource_8nqdu"), SubResource("Resource_h4cja"), SubResource("Resource_wpebl"), SubResource("Resource_f2vwc"), SubResource("Resource_2hkeq"), SubResource("Resource_fgtut"), SubResource("Resource_7rf3u"), SubResource("Resource_xgt5v"), SubResource("Resource_k8qg4")])
+clues = Array[ExtResource("1_j8clt")]([SubResource("Resource_7jyfb"), SubResource("Resource_v91w6"), SubResource("Resource_zwkdu"), SubResource("Resource_7c28l"), SubResource("Resource_arcdq"), SubResource("Resource_mzu03"), SubResource("Resource_jufmx"), SubResource("Resource_xo2et")])
 school_year = "P6"
 title = "Le classement des animaux"

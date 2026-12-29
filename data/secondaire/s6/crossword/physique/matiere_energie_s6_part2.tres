@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_xogj3"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_uc2lo"]
+
+[sub_resource type="Resource" id="Resource_lq1ms"]
+script = ExtResource("1_xogj3")
+word = "PERIODE"
+hint = "Groupe d'éléments de la ligne horizontale du tableau périodique, ils ont le même nombre de couches électroniques."
+grid_position = Vector2i(0, 3)
+
+[sub_resource type="Resource" id="Resource_qokoj"]
+script = ExtResource("1_xogj3")
+word = "FUSION"
+hint = "Réaction nucléaire au cours de laquelle deux noyaux légers fusionnent en un noyau plus lourd avec libération d’énergie."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_tifwe"]
+script = ExtResource("1_xogj3")
+word = "VENN"
+hint = "Diagramme permettant de représenter des ensembles d'objets qui ont des caractéristiques communes."
+grid_position = Vector2i(6, 2)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_uc2lo")
+clues = Array[ExtResource("1_xogj3")]([SubResource("Resource_lq1ms"), SubResource("Resource_qokoj"), SubResource("Resource_tifwe")])
+title = "La matière et l'énergie"

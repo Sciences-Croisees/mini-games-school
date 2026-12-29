@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_5gjqv"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_0w2n6"]
+
+[sub_resource type="Resource" id="Resource_prpvd"]
+script = ExtResource("1_5gjqv")
+word = "LUMIERE"
+hint = "Spectre contenant plusieurs types de rayonnements lumineux pouvant éclairer un milieu."
+grid_position = Vector2i(3, 3)
+
+[sub_resource type="Resource" id="Resource_dn841"]
+script = ExtResource("1_5gjqv")
+word = "NASAL"
+hint = "Qui est relatif au nez ou lui appartient."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_kp29o"]
+script = ExtResource("1_5gjqv")
+word = "LOUPE"
+hint = "Instrument de base en optique permettant d'agrandir l'image d'un objet."
+grid_position = Vector2i(4, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_emgtv"]
+script = ExtResource("1_5gjqv")
+word = "ONDE"
+hint = "Déformation ou vibration qui se propage dans un milieu donné."
+grid_position = Vector2i(9, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bhgep"]
+script = ExtResource("1_5gjqv")
+word = "SON"
+hint = "Onde acoustique qui se propage dans l'air."
+grid_position = Vector2i(7, 1)
+
+[resource]
+script = ExtResource("2_0w2n6")
+clues = Array[ExtResource("1_5gjqv")]([SubResource("Resource_prpvd"), SubResource("Resource_dn841"), SubResource("Resource_kp29o"), SubResource("Resource_emgtv"), SubResource("Resource_bhgep")])
+school_year = "P3"
+title = "Les sens, le son et la lumière"

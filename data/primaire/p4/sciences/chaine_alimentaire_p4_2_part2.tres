@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_kxpl4"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_gaihq"]
+
+[sub_resource type="Resource" id="Resource_8knkg"]
+script = ExtResource("1_kxpl4")
+word = "ZOOPHAGE"
+hint = "Être vivant qui se nourrit d'animaux et de dérivés."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_f97g4"]
+script = ExtResource("1_kxpl4")
+word = "ESPECE"
+hint = "Terme utilisé en biologie pour caractériser un être vivant."
+grid_position = Vector2i(7, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_te93a"]
+script = ExtResource("1_kxpl4")
+word = "EAU"
+hint = "Peut être en surface ou souterraine dans son cycle."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_gaihq")
+clues = Array[ExtResource("1_kxpl4")]([SubResource("Resource_8knkg"), SubResource("Resource_f97g4"), SubResource("Resource_te93a")])
+school_year = "P4"
+title = "La chaîne alimentaire"

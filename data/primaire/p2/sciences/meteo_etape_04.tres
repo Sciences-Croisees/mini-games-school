@@ -3,47 +3,47 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_orqvu"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_87sc1"]
 
-[sub_resource type="Resource" id="Resource_pqlq7"]
+[sub_resource type="Resource" id="Resource_9opcz"]
 script = ExtResource("1_orqvu")
 word = "GEL"
 hint = "Froid intense."
-grid_position = Vector2i(7, 0)
-is_horizontal = false
+grid_position = Vector2i(7, 5)
 
-[sub_resource type="Resource" id="Resource_epsf3"]
+[sub_resource type="Resource" id="Resource_spmg4"]
 script = ExtResource("1_orqvu")
 word = "CYCLONE"
 hint = "Tempête violente caractérisée par des vents tourbillonnants, équivalent de l'ouragan."
-grid_position = Vector2i(4, 8)
+grid_position = Vector2i(5, 4)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_4t2nb"]
+[sub_resource type="Resource" id="Resource_v2j22"]
 script = ExtResource("1_orqvu")
 word = "THERMOMETRE"
 hint = "Instrument de mesure de la température."
-grid_position = Vector2i(0, 5)
+grid_position = Vector2i(0, 8)
 
-[sub_resource type="Resource" id="Resource_f64je"]
+[sub_resource type="Resource" id="Resource_zn1ow"]
 script = ExtResource("1_orqvu")
 word = "FUSION"
 hint = "Changement d'état de la matière lorsqu'on chauffe de la glace."
-grid_position = Vector2i(5, 1)
-is_horizontal = false
+grid_position = Vector2i(5, 2)
 
-[sub_resource type="Resource" id="Resource_oues2"]
+[sub_resource type="Resource" id="Resource_uwl45"]
 script = ExtResource("1_orqvu")
 word = "GIROUETTE"
 hint = "Instrument de mesure de direction du vent."
-grid_position = Vector2i(10, 0)
+grid_position = Vector2i(2, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_0qb6c"]
+[sub_resource type="Resource" id="Resource_l0vgp"]
 script = ExtResource("1_orqvu")
 word = "BROUILLARD"
 hint = "Phénomène naturel produit par de fines gouttelettes d'eau en suspension dans l'air qui limitent la visibilité."
-grid_position = Vector2i(2, 2)
+grid_position = Vector2i(9, 0)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_87sc1")
-clues = Array[ExtResource("1_orqvu")]([SubResource("Resource_pqlq7"), SubResource("Resource_epsf3"), SubResource("Resource_4t2nb"), SubResource("Resource_f64je"), SubResource("Resource_oues2"), SubResource("Resource_0qb6c")])
+clues = Array[ExtResource("1_orqvu")]([SubResource("Resource_9opcz"), SubResource("Resource_spmg4"), SubResource("Resource_v2j22"), SubResource("Resource_zn1ow"), SubResource("Resource_uwl45"), SubResource("Resource_l0vgp")])
 school_year = "P2"
 title = "La météo"

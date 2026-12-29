@@ -3,94 +3,58 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_otluc"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_e47dr"]
 
-[sub_resource type="Resource" id="Resource_k0t5m"]
-script = ExtResource("1_otluc")
-word = "PANCREAS"
-hint = "Organe permettant de réguler le taux de sucre dans le sang."
-grid_position = Vector2i(9, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_uae5g"]
-script = ExtResource("1_otluc")
-word = "ESTOMAC"
-hint = "Organe contenant du suc gastrique et qui stocke les aliments."
-grid_position = Vector2i(17, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_iqc7f"]
+[sub_resource type="Resource" id="Resource_zx4gh"]
 script = ExtResource("1_otluc")
 word = "TRANSFORMATION"
 hint = "Opération par laquelle il y a du changement."
-grid_position = Vector2i(5, 7)
-
-[sub_resource type="Resource" id="Resource_k8i85"]
-script = ExtResource("1_otluc")
-word = "GOUT"
-hint = "Sens dont l'organe utilisé est la langue."
-grid_position = Vector2i(9, 12)
-
-[sub_resource type="Resource" id="Resource_w3sd2"]
-script = ExtResource("1_otluc")
-word = "FOIE"
-hint = "Glande annexe au système digestif qui sécrète la bile et stocke le sucre."
-grid_position = Vector2i(10, 7)
+grid_position = Vector2i(1, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_leavu"]
-script = ExtResource("1_otluc")
-word = "INTESTIN"
-hint = "Organe du système digestif qui permet l'absorption des nutriments dans le sang."
-grid_position = Vector2i(15, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_c076f"]
-script = ExtResource("1_otluc")
-word = "BILE"
-hint = "Substance produite par le foie et libérée par la vésicule biliaire."
-grid_position = Vector2i(2, 5)
-
-[sub_resource type="Resource" id="Resource_sihyn"]
+[sub_resource type="Resource" id="Resource_2mxst"]
 script = ExtResource("1_otluc")
 word = "DIGESTION"
 hint = "Processus de transformation des aliments en nutriments."
-grid_position = Vector2i(5, 2)
-is_horizontal = false
+grid_position = Vector2i(0, 11)
 
-[sub_resource type="Resource" id="Resource_y50nn"]
-script = ExtResource("1_otluc")
-word = "OESOPHAGE"
-hint = "Tube séparant la bouche de l'estomac dans lequel la bouillie alimentaire circule."
-grid_position = Vector2i(7, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_5lvtm"]
+[sub_resource type="Resource" id="Resource_xrn23"]
 script = ExtResource("1_otluc")
 word = "NUTRIMENT"
 hint = "Substance, élément que l'on retrouve dans un aliment."
-grid_position = Vector2i(12, 4)
-is_horizontal = false
+grid_position = Vector2i(1, 13)
 
-[sub_resource type="Resource" id="Resource_od7ca"]
+[sub_resource type="Resource" id="Resource_hutd8"]
+script = ExtResource("1_otluc")
+word = "ESTOMAC"
+hint = "Organe contenant du suc gastrique et qui stocke les aliments."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_gkv9k"]
 script = ExtResource("1_otluc")
 word = "ALIMENT"
 hint = "Synonyme de nourriture."
-grid_position = Vector2i(0, 10)
+grid_position = Vector2i(1, 9)
 
-[sub_resource type="Resource" id="Resource_1awy7"]
+[sub_resource type="Resource" id="Resource_95i2l"]
 script = ExtResource("1_otluc")
-word = "SANG"
-hint = "Liquide biologique vital qui circule continuellement dans les vaisseaux sanguins."
-grid_position = Vector2i(0, 9)
+word = "OESOPHAGE"
+hint = "Tube séparant la bouche de l'estomac dans lequel la bouillie alimentaire circule."
+grid_position = Vector2i(1, 6)
+
+[sub_resource type="Resource" id="Resource_rqd7t"]
+script = ExtResource("1_otluc")
+word = "PANCREAS"
+hint = "Organe permettant de réguler le taux de sucre dans le sang."
+grid_position = Vector2i(9, 1)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_pqgo0"]
+[sub_resource type="Resource" id="Resource_362q1"]
 script = ExtResource("1_otluc")
 word = "RECTUM"
 hint = "Portion terminale du gros intestin, qui aboutit à l'anus."
-grid_position = Vector2i(16, 4)
+grid_position = Vector2i(1, 1)
 
 [resource]
 script = ExtResource("2_e47dr")
-clues = Array[ExtResource("1_otluc")]([SubResource("Resource_k0t5m"), SubResource("Resource_uae5g"), SubResource("Resource_iqc7f"), SubResource("Resource_k8i85"), SubResource("Resource_w3sd2"), SubResource("Resource_leavu"), SubResource("Resource_c076f"), SubResource("Resource_sihyn"), SubResource("Resource_y50nn"), SubResource("Resource_5lvtm"), SubResource("Resource_od7ca"), SubResource("Resource_1awy7"), SubResource("Resource_pqgo0")])
+clues = Array[ExtResource("1_otluc")]([SubResource("Resource_zx4gh"), SubResource("Resource_2mxst"), SubResource("Resource_xrn23"), SubResource("Resource_hutd8"), SubResource("Resource_gkv9k"), SubResource("Resource_95i2l"), SubResource("Resource_rqd7t"), SubResource("Resource_362q1")])
 school_year = "P4"
 title = "La nutrition"

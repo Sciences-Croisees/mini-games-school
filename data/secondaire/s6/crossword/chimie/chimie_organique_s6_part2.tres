@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_55dfm"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_jah5n"]
+
+[sub_resource type="Resource" id="Resource_btjf8"]
+script = ExtResource("1_55dfm")
+word = "MONOMERE"
+hint = "Molécule de petite taille et de faible masse moléculaire."
+grid_position = Vector2i(0, 1)
+
+[sub_resource type="Resource" id="Resource_2eevf"]
+script = ExtResource("1_55dfm")
+word = "TRANS"
+hint = "Se dit d'un isomère dont les deux substituants sont placés de part et d’autre de la double liaison."
+grid_position = Vector2i(6, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ipq9v"]
+script = ExtResource("1_55dfm")
+word = "CIS"
+hint = "Se dit d'un isomère dont les deux substituants sont placés du même côté de la double liaison."
+grid_position = Vector2i(4, 4)
+
+[resource]
+script = ExtResource("2_jah5n")
+clues = Array[ExtResource("1_55dfm")]([SubResource("Resource_btjf8"), SubResource("Resource_2eevf"), SubResource("Resource_ipq9v")])
+title = "La chimie organique"

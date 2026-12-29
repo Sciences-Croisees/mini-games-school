@@ -3,41 +3,40 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_hkau3"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_bahcs"]
 
-[sub_resource type="Resource" id="Resource_ml006"]
+[sub_resource type="Resource" id="Resource_g8khg"]
 script = ExtResource("1_hkau3")
 word = "POMMIER"
 hint = "Arbre dont le fruit est la pomme."
-grid_position = Vector2i(5, 2)
-is_horizontal = false
+grid_position = Vector2i(6, 5)
 
-[sub_resource type="Resource" id="Resource_747yc"]
+[sub_resource type="Resource" id="Resource_2q1vp"]
 script = ExtResource("1_hkau3")
 word = "GRAINE"
 hint = "Partie de la plante qui, après avoir germé, assure sa reproduction."
-grid_position = Vector2i(0, 7)
+grid_position = Vector2i(11, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_c8oqg"]
+[sub_resource type="Resource" id="Resource_rdrz3"]
 script = ExtResource("1_hkau3")
 word = "RACINE"
 hint = "Partie invisible de la plante, qui s'enfonce dans le sol et lui permet de tenir."
-grid_position = Vector2i(1, 7)
-is_horizontal = false
+grid_position = Vector2i(1, 1)
 
-[sub_resource type="Resource" id="Resource_nj4xg"]
+[sub_resource type="Resource" id="Resource_1j1dz"]
 script = ExtResource("1_hkau3")
 word = "PISTIL"
 hint = "Partie femelle de la fleur contenant l'ovaire."
-grid_position = Vector2i(0, 10)
+grid_position = Vector2i(4, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_idbkg"]
+[sub_resource type="Resource" id="Resource_vnrcd"]
 script = ExtResource("1_hkau3")
 word = "FRUCTIFICATION"
 hint = "Phénomène de transformation par fécondation des fleurs en fruits."
-grid_position = Vector2i(3, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 3)
 
 [resource]
 script = ExtResource("2_bahcs")
-clues = Array[ExtResource("1_hkau3")]([SubResource("Resource_ml006"), SubResource("Resource_747yc"), SubResource("Resource_c8oqg"), SubResource("Resource_nj4xg"), SubResource("Resource_idbkg")])
+clues = Array[ExtResource("1_hkau3")]([SubResource("Resource_g8khg"), SubResource("Resource_2q1vp"), SubResource("Resource_rdrz3"), SubResource("Resource_1j1dz"), SubResource("Resource_vnrcd")])
 school_year = "P5"
 title = "La reproduction des plantes"

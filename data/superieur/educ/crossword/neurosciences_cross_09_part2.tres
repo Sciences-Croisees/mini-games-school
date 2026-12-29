@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_lb8fh"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_gg06p"]
+
+[sub_resource type="Resource" id="Resource_pidfd"]
+script = ExtResource("1_lb8fh")
+word = "PSYCHOPATHE"
+hint = "Patient qui manipule et ment aux gens, il ne ressent parfois aucune émotion."
+grid_position = Vector2i(9, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_jrrd7"]
+script = ExtResource("1_lb8fh")
+word = "DOPAMINE"
+hint = "Neurotransmetteur impliqué dans le bien être et la motricité."
+grid_position = Vector2i(0, 3)
+
+[sub_resource type="Resource" id="Resource_oez8r"]
+script = ExtResource("1_lb8fh")
+word = "AMBIGUE"
+hint = "Forme d'illusion où le cerveau traite l'image qui a le plus de sens selon sa perception."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_mk1zd"]
+script = ExtResource("1_lb8fh")
+word = "REIN"
+hint = "Organe fabriquant l'urine."
+grid_position = Vector2i(7, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_hk8ac"]
+script = ExtResource("1_lb8fh")
+word = "GABA"
+hint = "Neurotransmetteur inhibiteur concentré dans l'amygdale."
+grid_position = Vector2i(6, 8)
+
+[sub_resource type="Resource" id="Resource_416qh"]
+script = ExtResource("1_lb8fh")
+word = "ATV"
+hint = "Structure contenant le noyau accumbens, le septum et les hippocampes."
+grid_position = Vector2i(3, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_zlsfx"]
+script = ExtResource("1_lb8fh")
+word = "IMC"
+hint = "Acronyme d'infirmité motrice cérébrale."
+grid_position = Vector2i(7, 4)
+
+[resource]
+script = ExtResource("2_gg06p")
+clues = Array[ExtResource("1_lb8fh")]([SubResource("Resource_pidfd"), SubResource("Resource_jrrd7"), SubResource("Resource_oez8r"), SubResource("Resource_mk1zd"), SubResource("Resource_hk8ac"), SubResource("Resource_416qh"), SubResource("Resource_zlsfx")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 9"

@@ -3,54 +3,54 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_vgyrq"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_l333y"]
 
-[sub_resource type="Resource" id="Resource_4850g"]
+[sub_resource type="Resource" id="Resource_h5nmr"]
 script = ExtResource("1_vgyrq")
 word = "ORDONNER"
 hint = "Organiser des espèces selon un ordre croissant ou décroissant."
-grid_position = Vector2i(4, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 6)
 
-[sub_resource type="Resource" id="Resource_i5hgd"]
+[sub_resource type="Resource" id="Resource_4rflw"]
 script = ExtResource("1_vgyrq")
 word = "TIQUE"
 hint = "Arachnide acarien parasite des animaux se nourrissant de sang."
-grid_position = Vector2i(5, 8)
+grid_position = Vector2i(6, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_hb28r"]
+[sub_resource type="Resource" id="Resource_jdf7s"]
 script = ExtResource("1_vgyrq")
 word = "INVESTIGATION"
 hint = "Démarche scientifique qui regroupe plusieurs stratégies opérationnelles visant à résoudre des problématiques."
-grid_position = Vector2i(2, 1)
-is_horizontal = false
+grid_position = Vector2i(0, 3)
 
-[sub_resource type="Resource" id="Resource_3opvh"]
+[sub_resource type="Resource" id="Resource_33kbq"]
 script = ExtResource("1_vgyrq")
 word = "TRIER"
 hint = "Regrouper des espèces selon un critère binaire (a ou n'a pas)."
-grid_position = Vector2i(0, 1)
+grid_position = Vector2i(3, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_qru53"]
+[sub_resource type="Resource" id="Resource_6k3lm"]
 script = ExtResource("1_vgyrq")
 word = "ATTRIBUT"
 hint = "Caractère de ce qui appartient à une espèce."
-grid_position = Vector2i(0, 3)
-is_horizontal = false
+grid_position = Vector2i(2, 0)
 
-[sub_resource type="Resource" id="Resource_3kyms"]
+[sub_resource type="Resource" id="Resource_jsgsg"]
 script = ExtResource("1_vgyrq")
 word = "RAT"
 hint = "Petit mammifère rongeur social que l'on retrouve en ville et en campagne."
-grid_position = Vector2i(0, 6)
+grid_position = Vector2i(8, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_ajwi5"]
+[sub_resource type="Resource" id="Resource_mbih4"]
 script = ExtResource("1_vgyrq")
 word = "MOULE"
 hint = "Bivalve que l'on retrouve dans la mer et que l'on mange avec des frites."
-grid_position = Vector2i(1, 12)
+grid_position = Vector2i(11, 2)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_l333y")
-clues = Array[ExtResource("1_vgyrq")]([SubResource("Resource_4850g"), SubResource("Resource_i5hgd"), SubResource("Resource_hb28r"), SubResource("Resource_3opvh"), SubResource("Resource_qru53"), SubResource("Resource_3kyms"), SubResource("Resource_ajwi5")])
+clues = Array[ExtResource("1_vgyrq")]([SubResource("Resource_h5nmr"), SubResource("Resource_4rflw"), SubResource("Resource_jdf7s"), SubResource("Resource_33kbq"), SubResource("Resource_6k3lm"), SubResource("Resource_jsgsg"), SubResource("Resource_mbih4")])
 school_year = "P6"
 title = "Le classement des animaux"

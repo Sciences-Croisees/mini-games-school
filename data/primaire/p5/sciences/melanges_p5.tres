@@ -3,67 +3,59 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_csftb"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_tut46"]
 
-[sub_resource type="Resource" id="Resource_klx6e"]
-script = ExtResource("1_csftb")
-word = "CHIMIE"
-hint = "Science qui étudie la matière et ses transformations."
-grid_position = Vector2i(3, 0)
-
-[sub_resource type="Resource" id="Resource_bp5gk"]
-script = ExtResource("1_csftb")
-word = "MOLECULE"
-hint = "Ensemble d'atomes associés, chimiquement connectés."
-grid_position = Vector2i(6, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_e3ub0"]
-script = ExtResource("1_csftb")
-word = "MASSE"
-hint = "Quantité de matière d'une substance dont l'unité est le gramme."
-grid_position = Vector2i(0, 3)
-
-[sub_resource type="Resource" id="Resource_0mmdu"]
-script = ExtResource("1_csftb")
-word = "ATOME"
-hint = "Elément constitutif de la matière, des molécules en particulier."
-grid_position = Vector2i(12, 6)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_27dsm"]
-script = ExtResource("1_csftb")
-word = "HETEROGENE"
-hint = "Mélange dont il est possible de distinguer les constituants à l'œil nu, comme l'eau et l'huile."
-grid_position = Vector2i(4, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_4adww"]
-script = ExtResource("1_csftb")
-word = "CARBONE"
-hint = "Elément chimique se trouvant au cœur des molécules du vivant."
-grid_position = Vector2i(8, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_20x6l"]
-script = ExtResource("1_csftb")
-word = "DIAZOTE"
-hint = "Gaz se trouvant dans l'air, molécule diatomique composée de deux atomes d'azote."
-grid_position = Vector2i(10, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_prwj2"]
+[sub_resource type="Resource" id="Resource_yet7v"]
 script = ExtResource("1_csftb")
 word = "INTERACTION"
 hint = "Relation entre deux objets lorsqu'une force s'exerce."
-grid_position = Vector2i(3, 8)
+grid_position = Vector2i(1, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_ksxnf"]
+[sub_resource type="Resource" id="Resource_vsw7g"]
+script = ExtResource("1_csftb")
+word = "HETEROGENE"
+hint = "Mélange dont il est possible de distinguer les constituants à l'œil nu, comme l'eau et l'huile."
+grid_position = Vector2i(9, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_5whbm"]
+script = ExtResource("1_csftb")
+word = "MOLECULE"
+hint = "Ensemble d'atomes associés, chimiquement connectés."
+grid_position = Vector2i(7, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_xp9ae"]
+script = ExtResource("1_csftb")
+word = "CARBONE"
+hint = "Elément chimique se trouvant au cœur des molécules du vivant."
+grid_position = Vector2i(1, 6)
+
+[sub_resource type="Resource" id="Resource_rm5co"]
+script = ExtResource("1_csftb")
+word = "DIAZOTE"
+hint = "Gaz se trouvant dans l'air, molécule diatomique composée de deux atomes d'azote."
+grid_position = Vector2i(3, 4)
+
+[sub_resource type="Resource" id="Resource_fjjpi"]
+script = ExtResource("1_csftb")
+word = "MASSE"
+hint = "Quantité de matière d'une substance dont l'unité est le gramme."
+grid_position = Vector2i(3, 10)
+
+[sub_resource type="Resource" id="Resource_3h243"]
+script = ExtResource("1_csftb")
+word = "ATOME"
+hint = "Elément constitutif de la matière, des molécules en particulier."
+grid_position = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_wuywz"]
 script = ExtResource("1_csftb")
 word = "PURE"
 hint = "Caractérise une eau nettoyée, filtrée, otée d'impuretés."
-grid_position = Vector2i(3, 12)
+grid_position = Vector2i(6, 8)
 
 [resource]
 script = ExtResource("2_tut46")
-clues = Array[ExtResource("1_csftb")]([SubResource("Resource_klx6e"), SubResource("Resource_bp5gk"), SubResource("Resource_e3ub0"), SubResource("Resource_0mmdu"), SubResource("Resource_27dsm"), SubResource("Resource_4adww"), SubResource("Resource_20x6l"), SubResource("Resource_prwj2"), SubResource("Resource_ksxnf")])
+clues = Array[ExtResource("1_csftb")]([SubResource("Resource_yet7v"), SubResource("Resource_vsw7g"), SubResource("Resource_5whbm"), SubResource("Resource_xp9ae"), SubResource("Resource_rm5co"), SubResource("Resource_fjjpi"), SubResource("Resource_3h243"), SubResource("Resource_wuywz")])
 school_year = "P5"
 title = "Les mélanges"

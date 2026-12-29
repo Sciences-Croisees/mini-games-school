@@ -3,48 +3,48 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_vinpy"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_sjdpr"]
 
-[sub_resource type="Resource" id="Resource_kqo0o"]
+[sub_resource type="Resource" id="Resource_pyvum"]
 script = ExtResource("1_vinpy")
 word = "OCEAN"
 hint = "Très grande étendue d'eau de mer qui entoure les différents continents de la Terre."
-grid_position = Vector2i(6, 7)
+grid_position = Vector2i(9, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_f4n5w"]
+[sub_resource type="Resource" id="Resource_1nmjr"]
 script = ExtResource("1_vinpy")
 word = "EST"
 hint = "Endroit où le Soleil se lève."
-grid_position = Vector2i(3, 0)
+grid_position = Vector2i(0, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_kohu0"]
+[sub_resource type="Resource" id="Resource_mqv5k"]
 script = ExtResource("1_vinpy")
 word = "BULLETIN"
 hint = "Rapport de la météo observée en un temps et un endroit donné, se dit d'un rapport de score."
-grid_position = Vector2i(0, 4)
-is_horizontal = false
+grid_position = Vector2i(3, 6)
 
-[sub_resource type="Resource" id="Resource_oftw4"]
+[sub_resource type="Resource" id="Resource_92elj"]
 script = ExtResource("1_vinpy")
 word = "SOLIDIFICATION"
 hint = "Changement d'état de la matière lorsqu'on gèle de l'eau."
-grid_position = Vector2i(4, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 3)
 
-[sub_resource type="Resource" id="Resource_aalxv"]
+[sub_resource type="Resource" id="Resource_k5zah"]
 script = ExtResource("1_vinpy")
 word = "TORNADE"
 hint = "Tourbillon de vents qui suit un couloir et peut se déplacer à 300km/h."
-grid_position = Vector2i(0, 9)
+grid_position = Vector2i(13, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_lyy8y"]
+[sub_resource type="Resource" id="Resource_cgz78"]
 script = ExtResource("1_vinpy")
 word = "MATIERE"
 hint = "Se dit de tout ce qui occupe un espace et possède une masse."
-grid_position = Vector2i(2, 4)
+grid_position = Vector2i(7, 0)
 is_horizontal = false
 
 [resource]
 script = ExtResource("2_sjdpr")
-clues = Array[ExtResource("1_vinpy")]([SubResource("Resource_kqo0o"), SubResource("Resource_f4n5w"), SubResource("Resource_kohu0"), SubResource("Resource_oftw4"), SubResource("Resource_aalxv"), SubResource("Resource_lyy8y")])
+clues = Array[ExtResource("1_vinpy")]([SubResource("Resource_pyvum"), SubResource("Resource_1nmjr"), SubResource("Resource_mqv5k"), SubResource("Resource_92elj"), SubResource("Resource_k5zah"), SubResource("Resource_cgz78")])
 school_year = "P2"
 title = "La météo"

@@ -1,0 +1,47 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_74q5f"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_6ocpg"]
+
+[sub_resource type="Resource" id="Resource_rylyi"]
+script = ExtResource("1_74q5f")
+word = "EUCARYOTES"
+hint = "Organismes dont les cellules possèdent un noyau, apparus il y a 2,1 milliards d'années."
+grid_position = Vector2i(7, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_hwk3q"]
+script = ExtResource("1_74q5f")
+word = "HOMINIDES"
+hint = "Famille incluant l'espèce humaine, apparue il y a environ 7 millions d'années."
+
+[sub_resource type="Resource" id="Resource_cvq40"]
+script = ExtResource("1_74q5f")
+word = "PANGEE"
+hint = "Supercontinent qui regroupait les terres émergées à l'époque des reptiles."
+grid_position = Vector2i(2, 8)
+
+[sub_resource type="Resource" id="Resource_oxmww"]
+script = ExtResource("1_74q5f")
+word = "TRIAS"
+hint = "Période de l'ère secondaire située entre 251 et 200 millions d'années."
+grid_position = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_cae2w"]
+script = ExtResource("1_74q5f")
+word = "LARVE"
+hint = "Forme juvénile de certains animaux différente de l'adulte."
+grid_position = Vector2i(3, 7)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_4c7b7"]
+script = ExtResource("1_74q5f")
+word = "HAPLOIDE"
+hint = "Cellule possédant un seul jeu de chromosomes."
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_6ocpg")
+clues = Array[ExtResource("1_74q5f")]([SubResource("Resource_rylyi"), SubResource("Resource_hwk3q"), SubResource("Resource_cvq40"), SubResource("Resource_oxmww"), SubResource("Resource_cae2w"), SubResource("Resource_4c7b7")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 1"

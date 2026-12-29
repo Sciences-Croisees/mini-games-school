@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_skdjg"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_22k66"]
+
+[sub_resource type="Resource" id="Resource_16xhp"]
+script = ExtResource("1_skdjg")
+word = "GEOTHERMIE"
+hint = "Source d'énergie provenant du sol, chaleur provenant de la terre."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_nwn0s"]
+script = ExtResource("1_skdjg")
+word = "BIOMASSE"
+hint = "Energie qui correspond à la masse biologique de la matière."
+grid_position = Vector2i(1, 6)
+
+[sub_resource type="Resource" id="Resource_6k2lx"]
+script = ExtResource("1_skdjg")
+word = "FORCE"
+hint = "Action qui se réalise suite à l'interaction entre deux objets, produit de la masse et de l'accélération."
+grid_position = Vector2i(1, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_50419"]
+script = ExtResource("1_skdjg")
+word = "METAL"
+hint = "Cas du fer, du cuivre, de l'aluminium ou encore de l'or."
+grid_position = Vector2i(5, 3)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_22k66")
+clues = Array[ExtResource("1_skdjg")]([SubResource("Resource_16xhp"), SubResource("Resource_nwn0s"), SubResource("Resource_6k2lx"), SubResource("Resource_50419")])
+school_year = "S1"
+title = "Ressources et énergie"

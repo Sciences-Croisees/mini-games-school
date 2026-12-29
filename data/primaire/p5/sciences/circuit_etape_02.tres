@@ -3,47 +3,54 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_fciph"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_gevcp"]
 
-[sub_resource type="Resource" id="Resource_d8fuk"]
+[sub_resource type="Resource" id="Resource_xqiiw"]
 script = ExtResource("1_fciph")
 word = "PILE"
 hint = "Correspond au générateur dans un circuit électrique simple."
-grid_position = Vector2i(0, 7)
+grid_position = Vector2i(9, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_p36p0"]
+[sub_resource type="Resource" id="Resource_o5hiz"]
 script = ExtResource("1_fciph")
 word = "SERIE"
 hint = "Circuit dont le courant emprunte un seul chemin."
-grid_position = Vector2i(4, 10)
+grid_position = Vector2i(11, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_r88t4"]
+[sub_resource type="Resource" id="Resource_tdl2t"]
 script = ExtResource("1_fciph")
 word = "RECEPTEUR"
 hint = "Appareil qui reçoit des signaux électriques."
-grid_position = Vector2i(3, 1)
-is_horizontal = false
+grid_position = Vector2i(0, 4)
 
-[sub_resource type="Resource" id="Resource_agq83"]
+[sub_resource type="Resource" id="Resource_daatv"]
 script = ExtResource("1_fciph")
 word = "CONDUCTIVITE"
 hint = "Valeur qui caractérise le passage du courant ou de la chaleur dans un matériau."
-grid_position = Vector2i(1, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 1)
 
-[sub_resource type="Resource" id="Resource_8v35r"]
+[sub_resource type="Resource" id="Resource_u2j3r"]
 script = ExtResource("1_fciph")
 word = "BORNE"
 hint = "Correspond à l'extrémité positive ou négative d'un générateur, d'une pile."
-grid_position = Vector2i(0, 14)
+grid_position = Vector2i(1, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_1gdqc"]
+[sub_resource type="Resource" id="Resource_hpi23"]
 script = ExtResource("1_fciph")
 word = "FERME"
 hint = "Circuit dont le courant passe et le récepteur (lampe) fonctionne (s'allume)."
-grid_position = Vector2i(0, 11)
+grid_position = Vector2i(6, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_29sne"]
+script = ExtResource("1_fciph")
+word = "CABLES"
+hint = "Fils électriques qui permettent à l'électricité de circuler."
+grid_position = Vector2i(2, 7)
 
 [resource]
 script = ExtResource("2_gevcp")
-clues = Array[ExtResource("1_fciph")]([SubResource("Resource_d8fuk"), SubResource("Resource_p36p0"), SubResource("Resource_r88t4"), SubResource("Resource_agq83"), SubResource("Resource_8v35r"), SubResource("Resource_1gdqc")])
+clues = Array[ExtResource("1_fciph")]([SubResource("Resource_xqiiw"), SubResource("Resource_o5hiz"), SubResource("Resource_tdl2t"), SubResource("Resource_daatv"), SubResource("Resource_u2j3r"), SubResource("Resource_hpi23"), SubResource("Resource_29sne")])
 school_year = "P5"
 title = "Les circuits électriques"
