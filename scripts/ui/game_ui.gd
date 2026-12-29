@@ -12,6 +12,33 @@ const SUBJECT_PROGRESS_HEIGHT := 22
 const PROGRESS_FILL_COLOR := Color(0.35, 0.65, 1.0)
 const PROGRESS_COMPLETE_COLOR := Color(0.3, 0.8, 0.4)
 const PROGRESS_BACKGROUND_COLOR := Color(0.08, 0.12, 0.22, 0.65)
+const BADGE_OFFSET_LEFT := -44.0
+const BADGE_OFFSET_TOP := 8.0
+const BADGE_OFFSET_RIGHT := -8.0
+const BADGE_OFFSET_BOTTOM := 44.0
+const COMPLETION_DIM_COLOR := Color(0, 0, 0, 0.45)
+const COMPLETION_PANEL_COLOR := Color(0.1, 0.14, 0.22, 0.95)
+const COMPLETION_PANEL_BORDER_COLOR := Color(1, 1, 1, 0.6)
+const COMPLETION_PANEL_BORDER_WIDTH := 2
+const COMPLETION_PANEL_CORNER_RADIUS := 24
+const COMPLETION_PANEL_MARGIN_X := 36.0
+const COMPLETION_PANEL_MARGIN_Y := 24.0
+const COMPLETION_PANEL_MIN_WIDTH := 430
+const COMPLETION_CONTENT_SEPARATION := 16
+const COMPLETION_TITLE_TEXT := "BRAVO !"
+const COMPLETION_TITLE_FONT_SIZE := 72
+const COMPLETION_MESSAGE_MIN_WIDTH := 380
+const COMPLETION_MESSAGE_FONT_SIZE := 30
+const COMPLETION_YEAR_MESSAGE := "Tu as terminé tous les niveaux de cette année !"
+const COMPLETION_SUBJECT_MESSAGE := "Tu as terminé tous les niveaux de cette matière pour cette année !"
+const COMPLETION_CONTINUE_TEXT := "Continuer"
+const COMPLETION_BUTTON_MIN_SIZE := Vector2(260, 64)
+const COMPLETION_BUTTON_FONT_SIZE := 32
+const COMPLETION_TITLE_POP_SCALE := 1.25
+const COMPLETION_TITLE_POP_COLOR := Color(1.5, 1.9, 1.5)
+const CONFETTI_FRACTIONS: Array[float] = [0.25, 0.5, 0.75]
+const CONFETTI_HEIGHT_FRACTION := 0.35
+const HIGHER_PROGRESS_VIEWPORT_MARGIN := 40.0
 const COMING_SOON_TEXT := "Bientôt disponible"
 const COMING_SOON_FONT_SIZE := 24
 const COMING_SOON_COLOR := Color(1.0, 1.0, 1.0, 0.7)
@@ -222,10 +249,10 @@ func _apply_progress_complete_style(bar: ProgressBar, is_complete: bool) -> void
 func _add_check_badge(button: Button) -> CheckBadge:
 	var badge := CheckBadge.new()
 	badge.set_anchors_preset(Control.PRESET_TOP_RIGHT)
-	badge.offset_left = -44.0
-	badge.offset_top = 8.0
-	badge.offset_right = -8.0
-	badge.offset_bottom = 44.0
+	badge.offset_left = BADGE_OFFSET_LEFT
+	badge.offset_top = BADGE_OFFSET_TOP
+	badge.offset_right = BADGE_OFFSET_RIGHT
+	badge.offset_bottom = BADGE_OFFSET_BOTTOM
 	badge.visible = false
 	button.add_child(badge)
 	return badge
@@ -285,7 +312,7 @@ func _ensure_completion_popup() -> void:
 		return
 	_completion_popup = ColorRect.new()
 	_completion_popup.set_anchors_preset(Control.PRESET_FULL_RECT)
-	_completion_popup.color = Color(0, 0, 0, 0.45)
+	_completion_popup.color = COMPLETION_DIM_COLOR
 	_completion_popup.visible = false
 	var center := CenterContainer.new()
 	center.set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -293,36 +320,39 @@ func _ensure_completion_popup() -> void:
 	_completion_popup.add_child(center)
 	_completion_panel = PanelContainer.new()
 	var panel_style := StyleBoxFlat.new()
-	panel_style.bg_color = Color(0.1, 0.14, 0.22, 0.95)
-	panel_style.border_color = Color(1, 1, 1, 0.6)
-	panel_style.set_border_width_all(2)
-	panel_style.set_corner_radius_all(24)
-	panel_style.content_margin_left = 36.0
-	panel_style.content_margin_right = 36.0
-	panel_style.content_margin_top = 24.0
-	panel_style.content_margin_bottom = 24.0
+	panel_style.bg_color = COMPLETION_PANEL_COLOR
+	panel_style.border_color = COMPLETION_PANEL_BORDER_COLOR
+	panel_style.set_border_width_all(COMPLETION_PANEL_BORDER_WIDTH)
+	panel_style.set_corner_radius_all(COMPLETION_PANEL_CORNER_RADIUS)
+	panel_style.content_margin_left = COMPLETION_PANEL_MARGIN_X
+	panel_style.content_margin_right = COMPLETION_PANEL_MARGIN_X
+	panel_style.content_margin_top = COMPLETION_PANEL_MARGIN_Y
+	panel_style.content_margin_bottom = COMPLETION_PANEL_MARGIN_Y
 	_completion_panel.add_theme_stylebox_override("panel", panel_style)
-	_completion_panel.custom_minimum_size = Vector2(430, 0)
+	_completion_panel.custom_minimum_size = Vector2(COMPLETION_PANEL_MIN_WIDTH, 0)
 	center.add_child(_completion_panel)
 	var vbox := VBoxContainer.new()
-	vbox.add_theme_constant_override("separation", 16)
+	vbox.add_theme_constant_override("separation", COMPLETION_CONTENT_SEPARATION)
 	_completion_panel.add_child(vbox)
 	_completion_title_label = Label.new()
-	_completion_title_label.text = "BRAVO !"
+	_completion_title_label.text = COMPLETION_TITLE_TEXT
 	_completion_title_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_completion_title_label.add_theme_font_size_override("font_size", 72)
+	_completion_title_label.add_theme_font_size_override("font_size", COMPLETION_TITLE_FONT_SIZE)
 	vbox.add_child(_completion_title_label)
 	_completion_message_label = Label.new()
 	_completion_message_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_completion_message_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	_completion_message_label.custom_minimum_size = Vector2(380, 0)
-	_completion_message_label.add_theme_font_size_override("font_size", 30)
+	_completion_message_label.custom_minimum_size = Vector2(COMPLETION_MESSAGE_MIN_WIDTH, 0)
+	_completion_message_label.add_theme_font_size_override(
+		"font_size",
+		COMPLETION_MESSAGE_FONT_SIZE,
+	)
 	vbox.add_child(_completion_message_label)
 	var continue_button := Button.new()
-	continue_button.text = "Continuer"
-	continue_button.custom_minimum_size = Vector2(260, 64)
+	continue_button.text = COMPLETION_CONTINUE_TEXT
+	continue_button.custom_minimum_size = COMPLETION_BUTTON_MIN_SIZE
 	continue_button.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
-	continue_button.add_theme_font_size_override("font_size", 32)
+	continue_button.add_theme_font_size_override("font_size", COMPLETION_BUTTON_FONT_SIZE)
 	continue_button.pressed.connect(_on_completion_continue_pressed)
 	vbox.add_child(continue_button)
 	add_child(_completion_popup)
@@ -335,17 +365,20 @@ func _on_completion_continue_pressed() -> void:
 func show_subject_completion_popup(year_complete: bool) -> void:
 	_ensure_completion_popup()
 	if year_complete:
-		_completion_message_label.text = "Tu as terminé tous les niveaux de cette année !"
+		_completion_message_label.text = COMPLETION_YEAR_MESSAGE
 	else:
-		_completion_message_label.text = (
-			"Tu as terminé tous les niveaux de cette matière pour cette année !"
-		)
+		_completion_message_label.text = COMPLETION_SUBJECT_MESSAGE
 	_completion_popup.visible = true
 	UIFeedback.appear(_completion_panel, 0.0)
-	UIFeedback.pop(_completion_title_label, 0.0, 1.25, Color(1.5, 1.9, 1.5), Color.WHITE)
+	UIFeedback.pop(
+		_completion_title_label, 0.0, COMPLETION_TITLE_POP_SCALE, COMPLETION_TITLE_POP_COLOR, Color.WHITE
+	)
 	UIFeedback.play_win(self)
-	for fraction in [0.25, 0.5, 0.75]:
-		UIFeedback.spawn_confetti(self, Vector2(size.x * fraction, size.y * 0.35))
+	for fraction in CONFETTI_FRACTIONS:
+		UIFeedback.spawn_confetti(
+			self,
+			Vector2(size.x * fraction, size.y * CONFETTI_HEIGHT_FRACTION),
+		)
 
 
 func _on_play_button_pressed() -> void:
@@ -418,7 +451,9 @@ func _populate_higher_topic() -> void:
 		_on_subject_selected.bind(subject_index),
 		HIGHER_BUTTON_FONT_SIZE,
 	)
-	var bar_width := minf(HIGHER_BUTTON_MIN_SIZE.x, get_viewport_rect().size.x - 40.0)
+	var bar_width := minf(
+		HIGHER_BUTTON_MIN_SIZE.x, get_viewport_rect().size.x - HIGHER_PROGRESS_VIEWPORT_MARGIN
+	)
 	_higher_topic_progress_bar = _make_progress_bar(bar_width, SUBJECT_PROGRESS_HEIGHT)
 	entry.add_child(_higher_topic_progress_bar)
 	_higher_topic_badge = _add_check_badge(entry.get_child(0) as Button)

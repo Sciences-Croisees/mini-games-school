@@ -3,6 +3,11 @@ extends Button
 
 signal selected(level_index: int)
 
+const BADGE_OFFSET_LEFT := -42.0
+const BADGE_OFFSET_TOP := -42.0
+const BADGE_OFFSET_RIGHT := -6.0
+const BADGE_OFFSET_BOTTOM := -6.0
+
 var level_index: int
 var _completed_badge: CheckBadge
 
@@ -15,10 +20,10 @@ func initialize(level_index_value: int, is_unlocked: bool) -> void:
 	ButtonPressAnimation.attach(self)
 	_completed_badge = CheckBadge.new()
 	_completed_badge.set_anchors_preset(Control.PRESET_BOTTOM_RIGHT)
-	_completed_badge.offset_left = -42.0
-	_completed_badge.offset_top = -42.0
-	_completed_badge.offset_right = -6.0
-	_completed_badge.offset_bottom = -6.0
+	_completed_badge.offset_left = BADGE_OFFSET_LEFT
+	_completed_badge.offset_top = BADGE_OFFSET_TOP
+	_completed_badge.offset_right = BADGE_OFFSET_RIGHT
+	_completed_badge.offset_bottom = BADGE_OFFSET_BOTTOM
 	_completed_badge.visible = false
 	add_child(_completed_badge)
 
