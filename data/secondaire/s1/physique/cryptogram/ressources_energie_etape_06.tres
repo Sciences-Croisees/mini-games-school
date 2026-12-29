@@ -25,7 +25,7 @@ text = "La fusion est le passage de l'état solide à l'état liquide."
 
 [resource]
 script = ExtResource("2_bl8xi")
-hidden_letter_ratio = 0.15
+hidden_letter_ratio = 0.14
 phrases = Array[ExtResource("1_jvojt")]([SubResource("Resource_n5ym0"), SubResource("Resource_0pt1j"), SubResource("Resource_1yswf"), SubResource("Resource_7g07d"), SubResource("Resource_g44oi")])
 school_year = "S1"
 title = "Ressources et énergie"

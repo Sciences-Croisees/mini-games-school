@@ -17,7 +17,7 @@ text = "La formule chimique indique la composition en atomes d'une molécule."
 
 [resource]
 script = ExtResource("2_epowu")
-hidden_letter_ratio = 0.13
+hidden_letter_ratio = 0.1
 phrases = Array[ExtResource("1_sko81")]([SubResource("Resource_41rgf"), SubResource("Resource_8fmi4"), SubResource("Resource_jaund")])
 school_year = "S2"
 title = "Atomes et molécules"
