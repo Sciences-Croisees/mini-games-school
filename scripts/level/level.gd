@@ -23,7 +23,6 @@ var level_index: int
 var level_data: LevelData
 var _game_manager: GameManager
 var _mini_game_index := 0
-var _mini_game_ui: Control
 
 
 func initialize(_level_index: int, _level_data: LevelData, game_manager: GameManager) -> void:
@@ -89,7 +88,6 @@ func _show_current_mini_game() -> void:
 	mini_game_ui.completed.connect(_on_mini_game_completed)
 	mini_game_ui.progress_changed.connect(_on_mini_game_progress_changed)
 	progress_bar.show()
-	_mini_game_ui = mini_game_ui
 	mini_game_ui.initialize(mini_game)
 	if DebugHelper.instance != null:
 		DebugHelper.instance.bind(mini_game_ui, self)
