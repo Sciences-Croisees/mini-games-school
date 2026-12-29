@@ -21,7 +21,7 @@ text = "La vitesse instantanée décrit l'état du mouvement à un instant préc
 
 [resource]
 script = ExtResource("2_devm5")
-hidden_letter_ratio = 0.05
+hidden_letter_ratio = 0.11
 phrases = Array[ExtResource("1_5jpiy")]([SubResource("Resource_6rbqc"), SubResource("Resource_xf1at"), SubResource("Resource_ihte3"), SubResource("Resource_ej3bp")])
 school_year = "S4"
 title = "Travail et énergie"

@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_0ndt1"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_l8bvp"]
+
+[sub_resource type="Resource" id="Resource_13k0f"]
+script = ExtResource("1_0ndt1")
+word = "PROCEDURALE"
+hint = "Mémoire concernant les savoirs faire, comme l'apprentissage du vélo."
+grid_position = Vector2i(7, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_10s3l"]
+script = ExtResource("1_0ndt1")
+word = "RESILIENCE"
+hint = "Capacité à se reconstruire après un choc émotionnel."
+grid_position = Vector2i(4, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_e6vek"]
+script = ExtResource("1_0ndt1")
+word = "CLASSIQUE"
+hint = "Forme de conditionnement qui implique un stimulus neutre et une réponse conditionnelle."
+grid_position = Vector2i(9, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_tntsq"]
+script = ExtResource("1_0ndt1")
+word = "WERNICKE"
+hint = "Forme d'aphasie où le sujet utilise beaucoup de mots mais formulent des phrases insensées."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_a5sue"]
+script = ExtResource("1_0ndt1")
+word = "BROCA"
+hint = "Forme d'aphasie où le sujet parle en se répétant."
+grid_position = Vector2i(6, 1)
+
+[sub_resource type="Resource" id="Resource_1uknc"]
+script = ExtResource("1_0ndt1")
+word = "EMPAN"
+hint = "Nombre d'éléments que l'on peut restituer après mémorisation."
+grid_position = Vector2i(0, 8)
+
+[sub_resource type="Resource" id="Resource_syffj"]
+script = ExtResource("1_0ndt1")
+word = "OUBLI"
+hint = "Processus naturel de la mémoire permettant de laisser la place à de nouveaux souvenirs."
+grid_position = Vector2i(0, 6)
+
+[resource]
+script = ExtResource("2_l8bvp")
+clues = Array[ExtResource("1_0ndt1")]([SubResource("Resource_13k0f"), SubResource("Resource_10s3l"), SubResource("Resource_e6vek"), SubResource("Resource_tntsq"), SubResource("Resource_a5sue"), SubResource("Resource_1uknc"), SubResource("Resource_syffj")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 10"

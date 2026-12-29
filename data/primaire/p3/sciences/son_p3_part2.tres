@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_sk10u"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_2w11a"]
+
+[sub_resource type="Resource" id="Resource_lt373"]
+script = ExtResource("1_sk10u")
+word = "CASQUE"
+hint = "Objet que l'on porte sur les oreilles pour protéger contre les sons forts."
+grid_position = Vector2i(0, 3)
+
+[sub_resource type="Resource" id="Resource_oyams"]
+script = ExtResource("1_sk10u")
+word = "SENS"
+hint = "Instruments de la perception du corps permettant d'éprouver des impressions."
+grid_position = Vector2i(2, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_7mokc"]
+script = ExtResource("1_sk10u")
+word = "OUIE"
+hint = "Sens dont l'organe utilisé est l'oreille."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_ugx6u"]
+script = ExtResource("1_sk10u")
+word = "GOUT"
+hint = "Sens dont l'organe utilisé est la langue."
+grid_position = Vector2i(4, 0)
+
+[sub_resource type="Resource" id="Resource_ggutp"]
+script = ExtResource("1_sk10u")
+word = "VUE"
+hint = "Sens dont l'organe utilisé est l'œil."
+grid_position = Vector2i(0, 1)
+
+[resource]
+script = ExtResource("2_2w11a")
+clues = Array[ExtResource("1_sk10u")]([SubResource("Resource_lt373"), SubResource("Resource_oyams"), SubResource("Resource_7mokc"), SubResource("Resource_ugx6u"), SubResource("Resource_ggutp")])
+school_year = "P3"
+title = "Les sens, le son et la lumière"

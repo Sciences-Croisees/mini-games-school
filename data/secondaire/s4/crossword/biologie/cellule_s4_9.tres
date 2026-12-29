@@ -3,61 +3,61 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_duibl"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_2rxht"]
 
-[sub_resource type="Resource" id="Resource_vljbo"]
+[sub_resource type="Resource" id="Resource_dug4b"]
 script = ExtResource("1_duibl")
 word = "DIHYBRIDISME"
 hint = "L'étude de la transmission de deux caractères."
-grid_position = Vector2i(1, 6)
-
-[sub_resource type="Resource" id="Resource_0iwrt"]
-script = ExtResource("1_duibl")
-word = "DOMINANT"
-hint = "Se dit du caractère qui s'exprime, même s'il n'est présent que sur un seul allèle."
-grid_position = Vector2i(9, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_j6ld3"]
-script = ExtResource("1_duibl")
-word = "AUTOSOME"
-hint = "Chromosome non sexuel ou somatique."
 grid_position = Vector2i(11, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_gkt8b"]
+[sub_resource type="Resource" id="Resource_zt9mh"]
+script = ExtResource("1_duibl")
+word = "DOMINANT"
+hint = "Se dit du caractère qui s'exprime, même s'il n'est présent que sur un seul allèle."
+grid_position = Vector2i(8, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_k3sza"]
+script = ExtResource("1_duibl")
+word = "AUTOSOME"
+hint = "Chromosome non sexuel ou somatique."
+grid_position = Vector2i(2, 13)
+
+[sub_resource type="Resource" id="Resource_7ftnw"]
 script = ExtResource("1_duibl")
 word = "ALLELE"
 hint = "Variant qu'un gène peut présenter."
-grid_position = Vector2i(0, 17)
+grid_position = Vector2i(1, 6)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_t4pfc"]
+[sub_resource type="Resource" id="Resource_syc48"]
 script = ExtResource("1_duibl")
 word = "SOMATIQUE"
 hint = "Qualifie toutes les cellules du corps sauf les cellules germinales ou gamètes."
-grid_position = Vector2i(7, 1)
+grid_position = Vector2i(3, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_ibcpo"]
+[sub_resource type="Resource" id="Resource_hfoe3"]
 script = ExtResource("1_duibl")
 word = "HETEROZYGOTE"
 hint = "Individu qui possède deux allèles différents pour un gène donné."
-grid_position = Vector2i(3, 6)
-is_horizontal = false
+grid_position = Vector2i(0, 11)
 
-[sub_resource type="Resource" id="Resource_lrpga"]
+[sub_resource type="Resource" id="Resource_41rrv"]
 script = ExtResource("1_duibl")
 word = "PORE"
 hint = "Trou au niveau de l'enveloppe nucléaire."
-grid_position = Vector2i(2, 15)
+grid_position = Vector2i(9, 10)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_v2am5"]
+[sub_resource type="Resource" id="Resource_tl8zc"]
 script = ExtResource("1_duibl")
 word = "FECONDATION"
 hint = "Fusion entre le spermatozoide et l'ovocyte pour former un ovule."
-grid_position = Vector2i(1, 1)
-is_horizontal = false
+grid_position = Vector2i(3, 1)
 
 [resource]
 script = ExtResource("2_2rxht")
-clues = Array[ExtResource("1_duibl")]([SubResource("Resource_vljbo"), SubResource("Resource_0iwrt"), SubResource("Resource_j6ld3"), SubResource("Resource_gkt8b"), SubResource("Resource_t4pfc"), SubResource("Resource_ibcpo"), SubResource("Resource_lrpga"), SubResource("Resource_v2am5")])
+clues = Array[ExtResource("1_duibl")]([SubResource("Resource_dug4b"), SubResource("Resource_zt9mh"), SubResource("Resource_k3sza"), SubResource("Resource_7ftnw"), SubResource("Resource_syc48"), SubResource("Resource_hfoe3"), SubResource("Resource_41rrv"), SubResource("Resource_tl8zc")])
 school_year = "S4"
 title = "La cellule"

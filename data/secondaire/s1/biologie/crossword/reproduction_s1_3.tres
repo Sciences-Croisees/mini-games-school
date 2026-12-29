@@ -3,73 +3,59 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_e7k4v"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_yker4"]
 
-[sub_resource type="Resource" id="Resource_mxcxx"]
-script = ExtResource("1_e7k4v")
-word = "MENSTRUEL"
-hint = "Période de cycles d'une femme dite régulière."
-grid_position = Vector2i(8, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_hu0kj"]
-script = ExtResource("1_e7k4v")
-word = "FOETUS"
-hint = "Etre humain à partir du troisième mois de développement."
-grid_position = Vector2i(11, 8)
-
-[sub_resource type="Resource" id="Resource_w6fki"]
-script = ExtResource("1_e7k4v")
-word = "GROSSESSE"
-hint = "Aussi appelée gestation, période durant laquelle la femme est enceinte."
-grid_position = Vector2i(13, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_eaq7l"]
-script = ExtResource("1_e7k4v")
-word = "GENRE"
-hint = "Définit l'identité dans laquelle la personne se sent : homme, femme ou non binaire."
-grid_position = Vector2i(4, 13)
-
-[sub_resource type="Resource" id="Resource_kjoc2"]
-script = ExtResource("1_e7k4v")
-word = "EMBRYON"
-hint = "Premier stade du développement d'un œuf ou zygote."
-grid_position = Vector2i(0, 8)
-
-[sub_resource type="Resource" id="Resource_bue7c"]
-script = ExtResource("1_e7k4v")
-word = "PUBERTE"
-hint = "Période de transformations physiologiques du corps de l'adolescent."
-grid_position = Vector2i(11, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_hc075"]
+[sub_resource type="Resource" id="Resource_gwwsn"]
 script = ExtResource("1_e7k4v")
 word = "FECONDATION"
 hint = "Union entre un spermatozoïde et un ovocyte."
-grid_position = Vector2i(4, 5)
+grid_position = Vector2i(5, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_5kvp4"]
+[sub_resource type="Resource" id="Resource_1gcvo"]
 script = ExtResource("1_e7k4v")
 word = "VACCINATION"
 hint = "Acte médical permettant de se protéger contre un microbe."
-grid_position = Vector2i(6, 3)
-is_horizontal = false
+grid_position = Vector2i(0, 10)
 
-[sub_resource type="Resource" id="Resource_xq8iw"]
+[sub_resource type="Resource" id="Resource_f0u6i"]
 script = ExtResource("1_e7k4v")
-word = "FSH"
-hint = "Hormone folliculaire."
-grid_position = Vector2i(11, 8)
+word = "GROSSESSE"
+hint = "Aussi appelée gestation, période durant laquelle la femme est enceinte."
+grid_position = Vector2i(9, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_wqhk0"]
+[sub_resource type="Resource" id="Resource_f4c4r"]
+script = ExtResource("1_e7k4v")
+word = "FOETUS"
+hint = "Etre humain à partir du troisième mois de développement."
+grid_position = Vector2i(4, 3)
+
+[sub_resource type="Resource" id="Resource_t6hp9"]
+script = ExtResource("1_e7k4v")
+word = "MENSTRUEL"
+hint = "Période de cycles d'une femme dite régulière."
+grid_position = Vector2i(4, 1)
+
+[sub_resource type="Resource" id="Resource_3ufzx"]
+script = ExtResource("1_e7k4v")
+word = "PUBERTE"
+hint = "Période de transformations physiologiques du corps de l'adolescent."
+grid_position = Vector2i(0, 7)
+
+[sub_resource type="Resource" id="Resource_1pjpm"]
+script = ExtResource("1_e7k4v")
+word = "GENRE"
+hint = "Définit l'identité dans laquelle la personne se sent : homme, femme ou non binaire."
+grid_position = Vector2i(12, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_bwbyh"]
 script = ExtResource("1_e7k4v")
 word = "SEXE"
 hint = "Terme caractérisant la différence biologique entre les mâles et les femelles."
-grid_position = Vector2i(13, 10)
+grid_position = Vector2i(9, 7)
 
 [resource]
 script = ExtResource("2_yker4")
-clues = Array[ExtResource("1_e7k4v")]([SubResource("Resource_mxcxx"), SubResource("Resource_hu0kj"), SubResource("Resource_w6fki"), SubResource("Resource_eaq7l"), SubResource("Resource_kjoc2"), SubResource("Resource_bue7c"), SubResource("Resource_hc075"), SubResource("Resource_5kvp4"), SubResource("Resource_xq8iw"), SubResource("Resource_wqhk0")])
+clues = Array[ExtResource("1_e7k4v")]([SubResource("Resource_gwwsn"), SubResource("Resource_1gcvo"), SubResource("Resource_f0u6i"), SubResource("Resource_f4c4r"), SubResource("Resource_t6hp9"), SubResource("Resource_3ufzx"), SubResource("Resource_1pjpm"), SubResource("Resource_bwbyh")])
 school_year = "S1"
 title = "La reproduction humaine"

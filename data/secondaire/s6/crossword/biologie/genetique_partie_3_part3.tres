@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_db8e2"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_bond4"]
+
+[sub_resource type="Resource" id="Resource_etdgc"]
+script = ExtResource("1_db8e2")
+word = "XX"
+hint = "Définit le sexe féminin au niveau génétique."
+
+[sub_resource type="Resource" id="Resource_qzhkq"]
+script = ExtResource("1_db8e2")
+word = "XENOGREFFE"
+hint = "Transplantation d'un greffon venant d'un animal vers un humain."
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_bond4")
+clues = Array[ExtResource("1_db8e2")]([SubResource("Resource_etdgc"), SubResource("Resource_qzhkq")])
+title = "La génétique et l'évolution"

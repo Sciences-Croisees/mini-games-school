@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_8v0sy"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_pu4g6"]
+
+[sub_resource type="Resource" id="Resource_xqrrf"]
+script = ExtResource("1_8v0sy")
+word = "EPISSAGE"
+hint = "Processus de sélection de neurones à l'enfance."
+grid_position = Vector2i(1, 2)
+
+[sub_resource type="Resource" id="Resource_nz744"]
+script = ExtResource("1_8v0sy")
+word = "LIMBIQUE"
+hint = "Nom du système impliqué dans les états émotionnels et la mémoire."
+
+[sub_resource type="Resource" id="Resource_gn38x"]
+script = ExtResource("1_8v0sy")
+word = "AMYGDALE"
+hint = "Structure cérébrale qui s'actionne lors d'un stress."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_bp01o"]
+script = ExtResource("1_8v0sy")
+word = "DROGUE"
+hint = "Se dit d'une substance psychoactive qui module l'humeur."
+grid_position = Vector2i(4, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_l9cci"]
+script = ExtResource("1_8v0sy")
+word = "EKMAN"
+hint = "Théorie qui concerne les 6 émotions primaires."
+grid_position = Vector2i(1, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_wna20"]
+script = ExtResource("1_8v0sy")
+word = "PEUR"
+hint = "Joie, colère, surprise, dégoût, tristesse et..."
+grid_position = Vector2i(3, 9)
+
+[sub_resource type="Resource" id="Resource_89k53"]
+script = ExtResource("1_8v0sy")
+word = "EEG"
+hint = "Acronyme d'électroencéphalographie."
+grid_position = Vector2i(7, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_pu4g6")
+clues = Array[ExtResource("1_8v0sy")]([SubResource("Resource_xqrrf"), SubResource("Resource_nz744"), SubResource("Resource_gn38x"), SubResource("Resource_bp01o"), SubResource("Resource_l9cci"), SubResource("Resource_wna20"), SubResource("Resource_89k53")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 4"

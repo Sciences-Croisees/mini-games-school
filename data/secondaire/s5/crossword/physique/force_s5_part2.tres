@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_ixm0b"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_gcl32"]
+
+[sub_resource type="Resource" id="Resource_mrfit"]
+script = ExtResource("1_ixm0b")
+word = "GRAVITE"
+hint = "Phénomène de réaction physique qui cause l'attraction mutuelle entre deux corps."
+grid_position = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_tkdrq"]
+script = ExtResource("1_ixm0b")
+word = "POIDS"
+hint = "Force liée à la masse et à la gravité."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_gcl32")
+clues = Array[ExtResource("1_ixm0b")]([SubResource("Resource_mrfit"), SubResource("Resource_tkdrq")])
+title = "Les forces et les mouvements"

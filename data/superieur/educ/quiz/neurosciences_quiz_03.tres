@@ -28,7 +28,7 @@ correct_choice_index = 1
 [sub_resource type="Resource" id="question_5"]
 script = ExtResource("1_cyo31")
 question = "Quelle neurotoxine de serpent bloque les récepteurs à acétylcholine ?"
-choices = Array[String](["La tétrodotoxine.", "L'abungarotoxine.", "L'isofluorane.", "La kétamine."])
+choices = Array[String](["La tétrodotoxine.", "L'alpha-bungarotoxine.", "L'isofluorane.", "La kétamine."])
 correct_choice_index = 1
 
 [sub_resource type="Resource" id="question_6"]

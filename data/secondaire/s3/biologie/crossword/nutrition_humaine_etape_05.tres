@@ -3,53 +3,54 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_pp6ng"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_ykb2p"]
 
-[sub_resource type="Resource" id="Resource_hulrf"]
+[sub_resource type="Resource" id="Resource_hv7v7"]
 script = ExtResource("1_pp6ng")
 word = "COLON"
 hint = "Lieu où se déroule la fabrication de la matière fécale."
-grid_position = Vector2i(1, 11)
+grid_position = Vector2i(4, 3)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_epjd6"]
+[sub_resource type="Resource" id="Resource_qhx9v"]
 script = ExtResource("1_pp6ng")
 word = "PROTEASE"
 hint = "Enzyme qui décompose les protéines en acides aminés."
-grid_position = Vector2i(1, 6)
+grid_position = Vector2i(12, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_nrenf"]
+[sub_resource type="Resource" id="Resource_p8nyt"]
 script = ExtResource("1_pp6ng")
 word = "GRELE"
 hint = "Lieu de l'intestin où se déroule le mécanisme d'absorption."
-grid_position = Vector2i(1, 8)
+grid_position = Vector2i(8, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_aa8op"]
+[sub_resource type="Resource" id="Resource_gc01e"]
 script = ExtResource("1_pp6ng")
 word = "MACROMOLECULE"
 hint = "Grande molécule qui possède une masse moléculaire élevée."
-grid_position = Vector2i(3, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 6)
 
-[sub_resource type="Resource" id="Resource_gfdal"]
+[sub_resource type="Resource" id="Resource_r3715"]
 script = ExtResource("1_pp6ng")
 word = "HYDROLYSE"
 hint = "Processus chimique qui consiste à casser une molécule en utilisant de l'eau."
-grid_position = Vector2i(0, 3)
+grid_position = Vector2i(0, 4)
 
-[sub_resource type="Resource" id="Resource_dflcf"]
+[sub_resource type="Resource" id="Resource_w8oe3"]
 script = ExtResource("1_pp6ng")
 word = "SUBSTRAT"
 hint = "Molécule transformée au cours d'une catalyse enzymatique."
-grid_position = Vector2i(7, 3)
-is_horizontal = false
+grid_position = Vector2i(3, 1)
 
-[sub_resource type="Resource" id="Resource_l4d6n"]
+[sub_resource type="Resource" id="Resource_puzko"]
 script = ExtResource("1_pp6ng")
 word = "AMYLASE"
 hint = "Enzyme qui accélère le début de la digestion de l'amidon."
-grid_position = Vector2i(5, 0)
+grid_position = Vector2i(1, 2)
 is_horizontal = false
 
 [resource]
 script = ExtResource("2_ykb2p")
-clues = Array[ExtResource("1_pp6ng")]([SubResource("Resource_hulrf"), SubResource("Resource_epjd6"), SubResource("Resource_nrenf"), SubResource("Resource_aa8op"), SubResource("Resource_gfdal"), SubResource("Resource_dflcf"), SubResource("Resource_l4d6n")])
+clues = Array[ExtResource("1_pp6ng")]([SubResource("Resource_hv7v7"), SubResource("Resource_qhx9v"), SubResource("Resource_p8nyt"), SubResource("Resource_gc01e"), SubResource("Resource_r3715"), SubResource("Resource_w8oe3"), SubResource("Resource_puzko")])
 school_year = "S3"
 title = "La nutrition humaine"

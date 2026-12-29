@@ -3,33 +3,40 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_fqbqf"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_2lmuh"]
 
-[sub_resource type="Resource" id="Resource_3xxgk"]
+[sub_resource type="Resource" id="Resource_38kx8"]
 script = ExtResource("1_fqbqf")
 word = "BRUME"
 hint = "Brouillard léger en suspension dans l'air."
 grid_position = Vector2i(0, 7)
 
-[sub_resource type="Resource" id="Resource_8egoe"]
+[sub_resource type="Resource" id="Resource_s3moh"]
 script = ExtResource("1_fqbqf")
 word = "INSTRUMENT"
 hint = "Outil général qui permet de réaliser des mesures."
 grid_position = Vector2i(0, 5)
 
-[sub_resource type="Resource" id="Resource_ejlwj"]
+[sub_resource type="Resource" id="Resource_ppw64"]
 script = ExtResource("1_fqbqf")
 word = "CALENDRIER"
 hint = "Système de repérage des dates en fonction du temps."
 grid_position = Vector2i(0, 2)
 
-[sub_resource type="Resource" id="Resource_3a7g7"]
+[sub_resource type="Resource" id="Resource_2un55"]
 script = ExtResource("1_fqbqf")
 word = "TONNERRE"
 hint = "Bruit qui se produit peu de temps après l'éclair."
 grid_position = Vector2i(4, 0)
 is_horizontal = false
 
+[sub_resource type="Resource" id="Resource_bigwr"]
+script = ExtResource("1_fqbqf")
+word = "GEL"
+hint = "Froid intense."
+grid_position = Vector2i(7, 4)
+is_horizontal = false
+
 [resource]
 script = ExtResource("2_2lmuh")
-clues = Array[ExtResource("1_fqbqf")]([SubResource("Resource_3xxgk"), SubResource("Resource_8egoe"), SubResource("Resource_ejlwj"), SubResource("Resource_3a7g7")])
+clues = Array[ExtResource("1_fqbqf")]([SubResource("Resource_38kx8"), SubResource("Resource_s3moh"), SubResource("Resource_ppw64"), SubResource("Resource_2un55"), SubResource("Resource_bigwr")])
 school_year = "P2"
 title = "La météo"

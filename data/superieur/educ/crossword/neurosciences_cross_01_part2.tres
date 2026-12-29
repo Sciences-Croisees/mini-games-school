@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_45dup"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_58je4"]
+
+[sub_resource type="Resource" id="Resource_ruc7c"]
+script = ExtResource("1_45dup")
+word = "CERVEAU"
+hint = "Terme commun qui correspond à l'encéphale."
+grid_position = Vector2i(1, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_x688i"]
+script = ExtResource("1_45dup")
+word = "CORTEX"
+hint = "Groupe de neurones qui effectuent la même fonction."
+grid_position = Vector2i(1, 3)
+
+[sub_resource type="Resource" id="Resource_rzm8p"]
+script = ExtResource("1_45dup")
+word = "TUMEUR"
+hint = "Groupe de cellules anormales qui forment une masse."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_byda2"]
+script = ExtResource("1_45dup")
+word = "MOTEUR"
+hint = "Cortex qui est impliqué dans la motricité."
+grid_position = Vector2i(1, 1)
+
+[sub_resource type="Resource" id="Resource_nh2ny"]
+script = ExtResource("1_45dup")
+word = "GALL"
+hint = "Fondateur de la phrénologie."
+grid_position = Vector2i(0, 8)
+
+[sub_resource type="Resource" id="Resource_f45fh"]
+script = ExtResource("1_45dup")
+word = "RX"
+hint = "Type de rayons utilisés lors d'un scanner."
+grid_position = Vector2i(5, 5)
+
+[sub_resource type="Resource" id="Resource_ssljq"]
+script = ExtResource("1_45dup")
+word = "HE"
+hint = "Symbole chimique de l'hélium, gaz utilisé dans l'IRM."
+grid_position = Vector2i(0, 4)
+
+[resource]
+script = ExtResource("2_58je4")
+clues = Array[ExtResource("1_45dup")]([SubResource("Resource_ruc7c"), SubResource("Resource_x688i"), SubResource("Resource_rzm8p"), SubResource("Resource_byda2"), SubResource("Resource_nh2ny"), SubResource("Resource_f45fh"), SubResource("Resource_ssljq")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 1"

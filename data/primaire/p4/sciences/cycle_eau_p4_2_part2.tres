@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_35qcb"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_o00ry"]
+
+[sub_resource type="Resource" id="Resource_i2h2m"]
+script = ExtResource("1_35qcb")
+word = "SUBLIMATION"
+hint = "Passage de l'état solide à l'état gazeux de la matière."
+
+[sub_resource type="Resource" id="Resource_3zap6"]
+script = ExtResource("1_35qcb")
+word = "MER"
+hint = "L'eau des fleuves s'y jette."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_o00ry")
+clues = Array[ExtResource("1_35qcb")]([SubResource("Resource_i2h2m"), SubResource("Resource_3zap6")])
+school_year = "P4"
+title = "Le cycle de l'eau"

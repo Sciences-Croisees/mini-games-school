@@ -3,38 +3,45 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_rncoy"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_57c8e"]
 
-[sub_resource type="Resource" id="Resource_oghi6"]
+[sub_resource type="Resource" id="Resource_ar1b0"]
 script = ExtResource("1_rncoy")
 word = "TARSE"
 hint = "Ensemble d'os qui se situent dans le pied, au niveau de la cheville."
 grid_position = Vector2i(0, 4)
 
-[sub_resource type="Resource" id="Resource_2f77g"]
+[sub_resource type="Resource" id="Resource_eyxh0"]
 script = ExtResource("1_rncoy")
 word = "CUBITUS"
 hint = "Os qui se situe dans l'avant-bras, du côté du coude."
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_qsej4"]
+[sub_resource type="Resource" id="Resource_xofi3"]
 script = ExtResource("1_rncoy")
 word = "CHEVILLE"
 hint = "Articulation qui relie les os du pied avec ceux de la jambe."
 
-[sub_resource type="Resource" id="Resource_uu3hv"]
+[sub_resource type="Resource" id="Resource_3z2ry"]
 script = ExtResource("1_rncoy")
 word = "SCAPULAIRE"
 hint = "Nom de la ceinture osseuse qui se situe dans le haut du corps."
 grid_position = Vector2i(0, 6)
 
-[sub_resource type="Resource" id="Resource_ddy7y"]
+[sub_resource type="Resource" id="Resource_q0qaa"]
 script = ExtResource("1_rncoy")
 word = "AGE"
 hint = "Une des causes engendrant une variation du nombre d'os."
 grid_position = Vector2i(9, 4)
 is_horizontal = false
 
+[sub_resource type="Resource" id="Resource_bnfqe"]
+script = ExtResource("1_rncoy")
+word = "VIS"
+hint = "Implant permettant de fixer un os, de le stabiliser."
+grid_position = Vector2i(3, 2)
+is_horizontal = false
+
 [resource]
 script = ExtResource("2_57c8e")
-clues = Array[ExtResource("1_rncoy")]([SubResource("Resource_oghi6"), SubResource("Resource_2f77g"), SubResource("Resource_qsej4"), SubResource("Resource_uu3hv"), SubResource("Resource_ddy7y")])
+clues = Array[ExtResource("1_rncoy")]([SubResource("Resource_ar1b0"), SubResource("Resource_eyxh0"), SubResource("Resource_xofi3"), SubResource("Resource_3z2ry"), SubResource("Resource_q0qaa"), SubResource("Resource_bnfqe")])
 school_year = "P4"
 title = "La locomotion"

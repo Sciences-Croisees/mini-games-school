@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_o4ma0"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_00kjl"]
+
+[sub_resource type="Resource" id="Resource_3c8hv"]
+script = ExtResource("1_o4ma0")
+word = "UTERUS"
+hint = "Partie de l'appareil reproducteur féminin dans lequel le bébé se développe."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_v14dx"]
+script = ExtResource("1_o4ma0")
+word = "VULVE"
+hint = "Ensemble des organes génitaux externes de la femme (clitoris, lèvres et vagin)."
+grid_position = Vector2i(2, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_i6kqi"]
+script = ExtResource("1_o4ma0")
+word = "MUCUS"
+hint = "Sécrétions visqueuses et translucides, comme la glaire cervicale/vaginale."
+grid_position = Vector2i(4, 1)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_00kjl")
+clues = Array[ExtResource("1_o4ma0")]([SubResource("Resource_3c8hv"), SubResource("Resource_v14dx"), SubResource("Resource_i6kqi")])
+school_year = "S1"
+title = "La reproduction humaine"

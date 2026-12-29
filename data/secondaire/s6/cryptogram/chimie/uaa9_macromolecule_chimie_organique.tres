@@ -21,7 +21,7 @@ text = "Les protéines associent des acides aminés."
 
 [sub_resource type="Resource" id="Resource_0f7qh"]
 script = ExtResource("1_q5e4o")
-text = "L'ADN et l'ARN sont des nucléotides."
+text = "L'ADN et l'ARN sont des polymères de nucléotides."
 
 [sub_resource type="Resource" id="Resource_wcgfn"]
 script = ExtResource("1_q5e4o")
@@ -30,5 +30,5 @@ text = "Les plastiques proviennent de la pétrochimie."
 [resource]
 script = ExtResource("2_o36gp")
 title = "La chimie organique"
-hidden_letter_ratio = 0.05
+hidden_letter_ratio = 0.17
 phrases = Array[ExtResource("1_q5e4o")]([SubResource("Resource_al7tn"), SubResource("Resource_1p6jy"), SubResource("Resource_144nj"), SubResource("Resource_gkhbs"), SubResource("Resource_0f7qh"), SubResource("Resource_wcgfn")])

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_2qwpw"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_s8y1i"]
+
+[sub_resource type="Resource" id="Resource_nozfx"]
+script = ExtResource("1_2qwpw")
+word = "MIMETISME"
+hint = "Capacité d'un être vivant à imiter un autre vivant pour survivre."
+grid_position = Vector2i(0, 3)
+
+[sub_resource type="Resource" id="Resource_xtelh"]
+script = ExtResource("1_2qwpw")
+word = "PROIE"
+hint = "Animal qui est traqué par le prédateur."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_cw67h"]
+script = ExtResource("1_2qwpw")
+word = "RACE"
+hint = "Population animale résultant, par sélection, de la subdivision d'une même espèce."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_s8y1i")
+clues = Array[ExtResource("1_2qwpw")]([SubResource("Resource_nozfx"), SubResource("Resource_xtelh"), SubResource("Resource_cw67h")])
+school_year = "P4"
+title = "La chaîne alimentaire"

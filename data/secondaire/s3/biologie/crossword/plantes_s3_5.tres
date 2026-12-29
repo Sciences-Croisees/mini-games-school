@@ -3,79 +3,61 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_odk2b"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_cboed"]
 
-[sub_resource type="Resource" id="Resource_8mom2"]
-script = ExtResource("1_odk2b")
-word = "CARBONE"
-hint = "Elément chimique présent dans les êtres vivants, les océans, l’air et l’écorce terrestre."
-grid_position = Vector2i(0, 11)
-
-[sub_resource type="Resource" id="Resource_drmgp"]
-script = ExtResource("1_odk2b")
-word = "HYDROSPHERE"
-hint = "Zones de la planète occupées par de l’eau ou de la glace, avec la lithosphère et l'atmosphère."
-grid_position = Vector2i(6, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_11ffm"]
-script = ExtResource("1_odk2b")
-word = "DECOMPOSEUR"
-hint = "Organisme de la chaine alimentaire qui transforme la matière minérale en matière organique."
-grid_position = Vector2i(8, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_u837g"]
-script = ExtResource("1_odk2b")
-word = "CLIMAX"
-hint = "Etat d'équilibre vers lequel un écosystème tend à évoluer."
-grid_position = Vector2i(10, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_us46r"]
-script = ExtResource("1_odk2b")
-word = "CYCLE"
-hint = "Suite de phénomènes se renouvelant sans arrêt."
-grid_position = Vector2i(2, 13)
-
-[sub_resource type="Resource" id="Resource_8jhuk"]
-script = ExtResource("1_odk2b")
-word = "RECYCLAGE"
-hint = "Procédé de traitement des déchets permettant de réintroduire de nouveaux produits dans le cycle de consommation."
-grid_position = Vector2i(16, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_3oj5n"]
-script = ExtResource("1_odk2b")
-word = "PRODUCTEUR"
-hint = "Organismes qui sont à la base de la chaine alimentaire."
-grid_position = Vector2i(13, 1)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_da7ei"]
-script = ExtResource("1_odk2b")
-word = "FAUNE"
-hint = "Ensemble des espèces animales vivant dans un espace géographique."
-grid_position = Vector2i(4, 1)
-
-[sub_resource type="Resource" id="Resource_4u8o1"]
+[sub_resource type="Resource" id="Resource_drh17"]
 script = ExtResource("1_odk2b")
 word = "CONSOMMATEUR"
 hint = "Se dit de l'organisme qui se nourrit des producteurs."
-grid_position = Vector2i(5, 7)
+grid_position = Vector2i(1, 1)
 
-[sub_resource type="Resource" id="Resource_jhuuq"]
+[sub_resource type="Resource" id="Resource_fx6ka"]
 script = ExtResource("1_odk2b")
-word = "FLORE"
-hint = "Ensemble des espèces végétales vivant dans un espace géographique."
-grid_position = Vector2i(10, 2)
+word = "HYDROSPHERE"
+hint = "Zones de la planète occupées par de l’eau ou de la glace, avec la lithosphère et l'atmosphère."
+grid_position = Vector2i(0, 8)
 
-[sub_resource type="Resource" id="Resource_esqk6"]
+[sub_resource type="Resource" id="Resource_rgcuz"]
 script = ExtResource("1_odk2b")
-word = "UICN"
-hint = "Union Internationale pour la Conservation de la Nature et de ses ressources."
-grid_position = Vector2i(13, 5)
+word = "PRODUCTEUR"
+hint = "Organismes qui sont à la base de la chaine alimentaire."
+grid_position = Vector2i(12, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_yu6nh"]
+script = ExtResource("1_odk2b")
+word = "DECOMPOSEUR"
+hint = "Organisme de la chaine alimentaire qui transforme la matière minérale en matière organique."
+grid_position = Vector2i(0, 10)
+
+[sub_resource type="Resource" id="Resource_i3770"]
+script = ExtResource("1_odk2b")
+word = "RECYCLAGE"
+hint = "Procédé de traitement des déchets permettant de réintroduire de nouveaux produits dans le cycle de consommation."
+grid_position = Vector2i(10, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_50zvz"]
+script = ExtResource("1_odk2b")
+word = "CARBONE"
+hint = "Elément chimique présent dans les êtres vivants, les océans, l’air et l’écorce terrestre."
+grid_position = Vector2i(3, 6)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_1sgm9"]
+script = ExtResource("1_odk2b")
+word = "CYCLE"
+hint = "Suite de phénomènes se renouvelant sans arrêt."
+grid_position = Vector2i(1, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_k3lqq"]
+script = ExtResource("1_odk2b")
+word = "FAUNE"
+hint = "Ensemble des espèces animales vivant dans un espace géographique."
+grid_position = Vector2i(8, 0)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_cboed")
-clues = Array[ExtResource("1_odk2b")]([SubResource("Resource_8mom2"), SubResource("Resource_drmgp"), SubResource("Resource_11ffm"), SubResource("Resource_u837g"), SubResource("Resource_us46r"), SubResource("Resource_8jhuk"), SubResource("Resource_3oj5n"), SubResource("Resource_da7ei"), SubResource("Resource_4u8o1"), SubResource("Resource_jhuuq"), SubResource("Resource_esqk6")])
+clues = Array[ExtResource("1_odk2b")]([SubResource("Resource_drh17"), SubResource("Resource_fx6ka"), SubResource("Resource_rgcuz"), SubResource("Resource_yu6nh"), SubResource("Resource_i3770"), SubResource("Resource_50zvz"), SubResource("Resource_1sgm9"), SubResource("Resource_k3lqq")])
 school_year = "S3"
 title = "La nutrition des plantes"

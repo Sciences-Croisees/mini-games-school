@@ -3,93 +3,58 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_gmj5i"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_g5bds"]
 
-[sub_resource type="Resource" id="Resource_njsc0"]
-script = ExtResource("1_gmj5i")
-word = "CABLES"
-hint = "Fils électriques qui permet au courant de passer."
-grid_position = Vector2i(3, 18)
-
-[sub_resource type="Resource" id="Resource_qsvs7"]
-script = ExtResource("1_gmj5i")
-word = "IMAGES"
-hint = "Éléments visuels qui permettent de réaliser une vidéo lorsqu'on en accélère la lecture"
-grid_position = Vector2i(7, 16)
-
-[sub_resource type="Resource" id="Resource_sf743"]
-script = ExtResource("1_gmj5i")
-word = "PROTECTION"
-hint = "Mesure de sécurité concernant l'électricité réalisée dans les maisons."
-grid_position = Vector2i(9, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_iaobp"]
+[sub_resource type="Resource" id="Resource_tj80c"]
 script = ExtResource("1_gmj5i")
 word = "ELECTROCUTION"
 hint = "Action de causer une secousse mortelle par le passage d'un courant électrique."
-grid_position = Vector2i(5, 8)
+grid_position = Vector2i(0, 1)
 
-[sub_resource type="Resource" id="Resource_rd51c"]
-script = ExtResource("1_gmj5i")
-word = "LAMPE"
-hint = "Récepteur qui produit de la lumière."
-grid_position = Vector2i(7, 1)
-
-[sub_resource type="Resource" id="Resource_lx6sk"]
-script = ExtResource("1_gmj5i")
-word = "SIMPLE"
-hint = "Circuit électrique qui contient une lampe, une pile et des câbles."
-grid_position = Vector2i(0, 14)
-
-[sub_resource type="Resource" id="Resource_huv0q"]
-script = ExtResource("1_gmj5i")
-word = "ELECTRICITE"
-hint = "Ensemble des phénomènes physiques associés au mouvement de charges électriques."
-grid_position = Vector2i(7, 8)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_51h8a"]
+[sub_resource type="Resource" id="Resource_ve86z"]
 script = ExtResource("1_gmj5i")
 word = "INTERRUPTEUR"
 hint = "Dispositif électrique qui permet d'allumer ou d'éteindre la lumière."
-grid_position = Vector2i(5, 5)
-is_horizontal = false
+grid_position = Vector2i(0, 7)
 
-[sub_resource type="Resource" id="Resource_hhgbf"]
+[sub_resource type="Resource" id="Resource_lql6y"]
 script = ExtResource("1_gmj5i")
-word = "MECANIQUE"
-hint = "Energie liée à un mouvement, un déplacement de la matière."
-grid_position = Vector2i(13, 1)
-is_horizontal = false
+word = "ELECTRICITE"
+hint = "Ensemble des phénomènes physiques associés au mouvement de charges électriques."
+grid_position = Vector2i(0, 3)
 
-[sub_resource type="Resource" id="Resource_l4wvv"]
-script = ExtResource("1_gmj5i")
-word = "THERMIQUE"
-hint = "Qualifie une énergie pouvant engendrer une variation de température."
-grid_position = Vector2i(15, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_hjscl"]
-script = ExtResource("1_gmj5i")
-word = "LUMINEUSE"
-hint = "Energie liée à la lumière."
-grid_position = Vector2i(17, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_w8yyf"]
+[sub_resource type="Resource" id="Resource_os4pr"]
 script = ExtResource("1_gmj5i")
 word = "TELEVISION"
 hint = "Appareil lumineux que l'on regarde et qui utilise de l'électricité."
-grid_position = Vector2i(11, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_5hggf"]
+[sub_resource type="Resource" id="Resource_vp1vv"]
 script = ExtResource("1_gmj5i")
-word = "PILE"
-hint = "Appareil possédant une borne positive et une borne négative, transformant de l'énergie chimique en énergie électrique."
-grid_position = Vector2i(4, 5)
+word = "PROTECTION"
+hint = "Mesure de sécurité concernant l'électricité réalisée dans les maisons."
+grid_position = Vector2i(4, 9)
+
+[sub_resource type="Resource" id="Resource_ra8nb"]
+script = ExtResource("1_gmj5i")
+word = "MECANIQUE"
+hint = "Energie liée à un mouvement, un déplacement de la matière."
+grid_position = Vector2i(4, 11)
+
+[sub_resource type="Resource" id="Resource_qfisj"]
+script = ExtResource("1_gmj5i")
+word = "THERMIQUE"
+hint = "Qualifie une énergie pouvant engendrer une variation de température."
+grid_position = Vector2i(11, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_p0avs"]
+script = ExtResource("1_gmj5i")
+word = "CABLES"
+hint = "Fils électriques qui permet au courant de passer."
+grid_position = Vector2i(3, 3)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_g5bds")
-clues = Array[ExtResource("1_gmj5i")]([SubResource("Resource_njsc0"), SubResource("Resource_qsvs7"), SubResource("Resource_sf743"), SubResource("Resource_iaobp"), SubResource("Resource_rd51c"), SubResource("Resource_lx6sk"), SubResource("Resource_huv0q"), SubResource("Resource_51h8a"), SubResource("Resource_hhgbf"), SubResource("Resource_l4wvv"), SubResource("Resource_hjscl"), SubResource("Resource_w8yyf"), SubResource("Resource_5hggf")])
+clues = Array[ExtResource("1_gmj5i")]([SubResource("Resource_tj80c"), SubResource("Resource_ve86z"), SubResource("Resource_lql6y"), SubResource("Resource_os4pr"), SubResource("Resource_vp1vv"), SubResource("Resource_ra8nb"), SubResource("Resource_qfisj"), SubResource("Resource_p0avs")])
 school_year = "P2"
 title = "Les appareils électriques"

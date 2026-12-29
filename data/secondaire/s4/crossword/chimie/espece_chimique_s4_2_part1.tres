@@ -3,42 +3,39 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_fc0jv"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_yq8x0"]
 
-[sub_resource type="Resource" id="Resource_tmodb"]
+[sub_resource type="Resource" id="Resource_ygebu"]
 script = ExtResource("1_fc0jv")
 word = "ELECTROLYTE"
 hint = "Substance chimique capable de transporter ou de conduire une charge électrique."
-grid_position = Vector2i(2, 1)
-is_horizontal = false
+grid_position = Vector2i(0, 2)
 
-[sub_resource type="Resource" id="Resource_xgw6b"]
+[sub_resource type="Resource" id="Resource_x9g5a"]
 script = ExtResource("1_fc0jv")
 word = "ELECTROLYSE"
 hint = "Procédé par lequel on effectue la décomposition de l'eau en dihydrogène et dioxygène."
-grid_position = Vector2i(0, 2)
+grid_position = Vector2i(10, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_yv57g"]
+[sub_resource type="Resource" id="Resource_0pwdx"]
 script = ExtResource("1_fc0jv")
 word = "SOLUBILITE"
 hint = "Quantité maximale de soluté qu'on peut dissoudre dans un solvant."
-grid_position = Vector2i(5, 1)
-is_horizontal = false
+grid_position = Vector2i(1, 10)
 
-[sub_resource type="Resource" id="Resource_644p5"]
+[sub_resource type="Resource" id="Resource_fpaea"]
 script = ExtResource("1_fc0jv")
 word = "IONIQUE"
 hint = "Se dit d'une réaction entre les ions acteurs, type de liaison chimique forte."
-grid_position = Vector2i(7, 0)
-is_horizontal = false
+grid_position = Vector2i(4, 0)
 
-[sub_resource type="Resource" id="Resource_0d8le"]
+[sub_resource type="Resource" id="Resource_b02ew"]
 script = ExtResource("1_fc0jv")
 word = "TERNAIRE"
 hint = "Corps composé de trois éléments chimiques, comme le NaOH."
-grid_position = Vector2i(0, 6)
+grid_position = Vector2i(4, 5)
 
 [resource]
 script = ExtResource("2_yq8x0")
-clues = Array[ExtResource("1_fc0jv")]([SubResource("Resource_tmodb"), SubResource("Resource_xgw6b"), SubResource("Resource_yv57g"), SubResource("Resource_644p5"), SubResource("Resource_0d8le")])
+clues = Array[ExtResource("1_fc0jv")]([SubResource("Resource_ygebu"), SubResource("Resource_x9g5a"), SubResource("Resource_0pwdx"), SubResource("Resource_fpaea"), SubResource("Resource_b02ew")])
 school_year = "S4"
 title = "Les espèces chimiques"

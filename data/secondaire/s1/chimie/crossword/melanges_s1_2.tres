@@ -3,78 +3,59 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_g3r57"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_w33k5"]
 
-[sub_resource type="Resource" id="Resource_15whs"]
-script = ExtResource("1_g3r57")
-word = "METAL"
-hint = "Elément qui réagit chimiquement en perdant ses électrons externes pour former des ions positifs."
-grid_position = Vector2i(0, 11)
-
-[sub_resource type="Resource" id="Resource_rgrqs"]
-script = ExtResource("1_g3r57")
-word = "SOL"
-hint = "Structure formée de roches minérales et organiques."
-grid_position = Vector2i(1, 2)
-
-[sub_resource type="Resource" id="Resource_ctlui"]
-script = ExtResource("1_g3r57")
-word = "MODELE"
-hint = "Représentation simplifiée, et souvent idéale, de la réalité d'un phénomène, comme le système solaire."
-grid_position = Vector2i(9, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_4afm3"]
-script = ExtResource("1_g3r57")
-word = "LI"
-hint = "Symbole chimique du lithium."
-grid_position = Vector2i(9, 8)
-
-[sub_resource type="Resource" id="Resource_vlv81"]
-script = ExtResource("1_g3r57")
-word = "MN"
-hint = "Symbole chimique du manganèse."
-grid_position = Vector2i(6, 2)
-
-[sub_resource type="Resource" id="Resource_63yyd"]
+[sub_resource type="Resource" id="Resource_ubwe1"]
 script = ExtResource("1_g3r57")
 word = "DECANTATION"
 hint = "Technique de séparation basée sur la gravité pour que les substances plus lourdes coulent."
-grid_position = Vector2i(0, 5)
+grid_position = Vector2i(5, 1)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_py60h"]
+[sub_resource type="Resource" id="Resource_oxa39"]
 script = ExtResource("1_g3r57")
 word = "HETEROGENE"
 hint = "Mélange où l'on peut distinguer les constituants à l’œil nu après agitation."
-grid_position = Vector2i(1, 4)
-is_horizontal = false
+grid_position = Vector2i(0, 10)
 
-[sub_resource type="Resource" id="Resource_c222h"]
+[sub_resource type="Resource" id="Resource_9c9dm"]
 script = ExtResource("1_g3r57")
 word = "FILTRATION"
 hint = "Opération consistant à passer un liquide à travers une membrane pour le débarrasser de ses particules solides."
-grid_position = Vector2i(3, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 4)
 
-[sub_resource type="Resource" id="Resource_0wrmv"]
-script = ExtResource("1_g3r57")
-word = "SEL"
-hint = "Composé chimique constitué de cations et d'anions formant un ensemble électriquement neutre."
-grid_position = Vector2i(0, 13)
-
-[sub_resource type="Resource" id="Resource_q0irp"]
-script = ExtResource("1_g3r57")
-word = "NI"
-hint = "Symbole chimique du nickel."
-grid_position = Vector2i(3, 9)
-
-[sub_resource type="Resource" id="Resource_6pom8"]
+[sub_resource type="Resource" id="Resource_etg28"]
 script = ExtResource("1_g3r57")
 word = "MELANGE"
 hint = "Elément constitué de plusieurs espèces chimiques."
-grid_position = Vector2i(6, 2)
+grid_position = Vector2i(2, 7)
+
+[sub_resource type="Resource" id="Resource_0wxjz"]
+script = ExtResource("1_g3r57")
+word = "MODELE"
+hint = "Représentation simplifiée, et souvent idéale, de la réalité d'un phénomène, comme le système solaire."
+grid_position = Vector2i(2, 0)
 is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_h899e"]
+script = ExtResource("1_g3r57")
+word = "METAL"
+hint = "Elément qui réagit chimiquement en perdant ses électrons externes pour former des ions positifs."
+grid_position = Vector2i(4, 2)
+
+[sub_resource type="Resource" id="Resource_2l40f"]
+script = ExtResource("1_g3r57")
+word = "SEL"
+hint = "Composé chimique constitué de cations et d'anions formant un ensemble électriquement neutre."
+grid_position = Vector2i(8, 6)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_b7pnf"]
+script = ExtResource("1_g3r57")
+word = "LI"
+hint = "Symbole chimique du lithium."
+grid_position = Vector2i(8, 8)
 
 [resource]
 script = ExtResource("2_w33k5")
-clues = Array[ExtResource("1_g3r57")]([SubResource("Resource_15whs"), SubResource("Resource_rgrqs"), SubResource("Resource_ctlui"), SubResource("Resource_4afm3"), SubResource("Resource_vlv81"), SubResource("Resource_63yyd"), SubResource("Resource_py60h"), SubResource("Resource_c222h"), SubResource("Resource_0wrmv"), SubResource("Resource_q0irp"), SubResource("Resource_6pom8")])
+clues = Array[ExtResource("1_g3r57")]([SubResource("Resource_ubwe1"), SubResource("Resource_oxa39"), SubResource("Resource_9c9dm"), SubResource("Resource_etg28"), SubResource("Resource_0wxjz"), SubResource("Resource_h899e"), SubResource("Resource_2l40f"), SubResource("Resource_b7pnf")])
 school_year = "S1"
 title = "Les mélanges"

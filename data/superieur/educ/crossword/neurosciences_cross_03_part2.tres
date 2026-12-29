@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_ag8tx"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_au23b"]
+
+[sub_resource type="Resource" id="Resource_xje29"]
+script = ExtResource("1_ag8tx")
+word = "HIPPOCAMPE"
+hint = "Structure du cerveau qui intervient dans la mémoire spatiale."
+grid_position = Vector2i(1, 1)
+
+[sub_resource type="Resource" id="Resource_no4wm"]
+script = ExtResource("1_ag8tx")
+word = "BLANCHE"
+hint = "Substance composée de graisses."
+grid_position = Vector2i(2, 6)
+
+[sub_resource type="Resource" id="Resource_naldv"]
+script = ExtResource("1_ag8tx")
+word = "CALLEUX"
+hint = "Corps qui sépare les deux hémisphères."
+grid_position = Vector2i(3, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_d0z0k"]
+script = ExtResource("1_ag8tx")
+word = "AMNESIE"
+hint = "Perte de mémoire."
+grid_position = Vector2i(8, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_k8jme"]
+script = ExtResource("1_ag8tx")
+word = "GYRUS"
+hint = "Terme scientifique qui correspond aux plis du cerveau."
+grid_position = Vector2i(0, 9)
+
+[sub_resource type="Resource" id="Resource_gr1fu"]
+script = ExtResource("1_ag8tx")
+word = "GRISE"
+hint = "Substance composée de neurones."
+grid_position = Vector2i(5, 4)
+
+[sub_resource type="Resource" id="Resource_2oopo"]
+script = ExtResource("1_ag8tx")
+word = "WYNN"
+hint = "Test qui permet de vérifier l'intuition des mathématiques chez les enfants."
+grid_position = Vector2i(1, 8)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_au23b")
+clues = Array[ExtResource("1_ag8tx")]([SubResource("Resource_xje29"), SubResource("Resource_no4wm"), SubResource("Resource_naldv"), SubResource("Resource_d0z0k"), SubResource("Resource_k8jme"), SubResource("Resource_gr1fu"), SubResource("Resource_2oopo")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 3"

@@ -21,7 +21,7 @@ text = "Chaque citoyen peut agir au quotidien pour préserver la planète."
 
 [resource]
 script = ExtResource("2_mmrty")
-hidden_letter_ratio = 0.17
+hidden_letter_ratio = 0.15
 phrases = Array[ExtResource("1_nts4d")]([SubResource("Resource_uav47"), SubResource("Resource_ns16j"), SubResource("Resource_rqij0"), SubResource("Resource_ys66n")])
 school_year = "S2"
 title = "L'humain et l'environnement"
