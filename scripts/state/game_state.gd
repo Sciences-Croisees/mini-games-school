@@ -167,7 +167,6 @@ func is_study_level_complete(study_level_index: int) -> bool:
 	return found
 
 
-
 func level_count(study_level_index: int) -> int:
 	var total := 0
 	for key: Vector3i in _level_counts:

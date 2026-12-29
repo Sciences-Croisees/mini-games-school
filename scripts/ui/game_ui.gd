@@ -348,7 +348,6 @@ func show_subject_completion_popup(year_complete: bool) -> void:
 		UIFeedback.spawn_confetti(self, Vector2(size.x * fraction, size.y * 0.35))
 
 
-
 func _on_play_button_pressed() -> void:
 	_show_study_levels_menu()
 
