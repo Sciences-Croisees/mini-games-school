@@ -13,6 +13,12 @@ const SAVE_PARTIAL_KEY := "partial"
 const SAVE_KIND_KEY := "kind"
 const SAVE_STATE_KEY := "state"
 const HIGHER_PROGRESS_REVISION := "higher-order-v2"
+const REWARD_COINS_PER_MINI_GAME := 1
+const HINT_COST := 2
+const CARD_COST := 3
+const SAVE_COINS_AMOUNT_KEY := "amount"
+const SAVE_REWARDED_KEY := "rewarded"
+const SAVE_CARDS_KEY := "cards"
 
 var current_study_level: int
 var current_school_year: int
@@ -171,25 +177,25 @@ func reward_mini_game_completed(level_index: int, mini_game_index: int) -> bool:
 	if _rewarded_mini_games.has(key):
 		return false
 	_rewarded_mini_games[key] = true
-	add_coins(1)
+	add_coins(REWARD_COINS_PER_MINI_GAME)
 	return true
 
 
 func save_coins_data() -> Dictionary:
 	return {
-		"amount": gold_coins,
-		"rewarded": _rewarded_mini_games.keys(),
-		"cards": _owned_cards.keys(),
+		SAVE_COINS_AMOUNT_KEY: gold_coins,
+		SAVE_REWARDED_KEY: _rewarded_mini_games.keys(),
+		SAVE_CARDS_KEY: _owned_cards.keys(),
 	}
 
 
 func load_coins_data(data: Variant) -> void:
 	if not data is Dictionary:
 		return
-	gold_coins = maxi(0, int(data.get("amount", 0)))
-	for key in data.get("rewarded", []):
+	gold_coins = maxi(0, int(data.get(SAVE_COINS_AMOUNT_KEY, 0)))
+	for key in data.get(SAVE_REWARDED_KEY, []):
 		_rewarded_mini_games[str(key)] = true
-	for card_id in data.get("cards", []):
+	for card_id in data.get(SAVE_CARDS_KEY, []):
 		_owned_cards[str(card_id)] = true
 	coins_changed.emit()
 
