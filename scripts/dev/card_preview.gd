@@ -86,9 +86,9 @@ func _make_tile(card: CardData) -> PanelContainer:
 	rarity_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	rarity_label.add_theme_font_size_override("font_size", PREVIEW_LABEL_FONT_SIZE)
 	rarity_label.add_theme_constant_override("outline_size", 0)
-	var rarity_color := (
-		CardData.RARITY_RARE_COLOR if card.rarity == CardData.RARITY_RARE else CardData.RARITY_COMMON_COLOR
-	)
+	var rarity_color := CardData.RARITY_COMMON_COLOR
+	if card.rarity == CardData.RARITY_RARE:
+		rarity_color = CardData.RARITY_RARE_COLOR
 	rarity_label.add_theme_color_override("font_color", rarity_color)
 	vbox.add_child(rarity_label)
 	return panel
@@ -117,7 +117,9 @@ func _tile_style(rarity: String) -> StyleBoxFlat:
 		if is_rare
 		else PREVIEW_TILE_COMMON_BORDER_COLOR
 	)
-	style.set_border_width_all(PREVIEW_TILE_BORDER_WIDTH_RARE if is_rare else PREVIEW_TILE_BORDER_WIDTH)
+	style.set_border_width_all(
+		PREVIEW_TILE_BORDER_WIDTH_RARE if is_rare else PREVIEW_TILE_BORDER_WIDTH
+	)
 	return style
 
 
@@ -151,9 +153,9 @@ func _show_detail(card: CardData) -> void:
 	vbox.add_child(thumb)
 	var name_label := _make_label(card.display_name, PREVIEW_DETAIL_NAME_FONT_SIZE, Color.WHITE)
 	vbox.add_child(name_label)
-	var rarity_color := (
-		CardData.RARITY_RARE_COLOR if card.rarity == CardData.RARITY_RARE else CardData.RARITY_COMMON_COLOR
-	)
+	var rarity_color := CardData.RARITY_COMMON_COLOR
+	if card.rarity == CardData.RARITY_RARE:
+		rarity_color = CardData.RARITY_RARE_COLOR
 	vbox.add_child(_make_label(card.rarity, PREVIEW_DETAIL_RARITY_FONT_SIZE, rarity_color))
 	var desc := _make_label(
 		card.description,

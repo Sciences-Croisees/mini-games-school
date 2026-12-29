@@ -218,7 +218,9 @@ func _on_coins_changed() -> void:
 
 
 func _refresh_indice_button() -> void:
-	indice_button.disabled = not _buy_mode and not _game_manager.game_state.has_coins(GameState.HINT_COST)
+	indice_button.disabled = (
+		not _buy_mode and not _game_manager.game_state.has_coins(GameState.HINT_COST)
+	)
 	if _buy_mode:
 		indice_button.modulate = INDICE_BUTTON_ENABLED_COLOR
 	elif _game_manager.game_state.has_coins(GameState.HINT_COST):
