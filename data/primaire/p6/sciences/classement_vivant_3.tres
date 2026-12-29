@@ -35,7 +35,7 @@ correct_choice_index = 1
 [sub_resource type="Resource" id="q_6_a48u4c"]
 script = ExtResource("quiz_q_6_q6fcl")
 question = "Les animaux qui n'ont pas de squelette interne sont ?"
-choices = Array[String](["Les vertébrés.", "Les arthropodes.", "Les mammifères.", "Les oiseaux."])
+choices = Array[String](["Les vertébrés.", "Les invertébrés.", "Les mammifères.", "Les oiseaux."])
 correct_choice_index = 1
 
 [sub_resource type="Resource" id="q_6_nunr5g"]

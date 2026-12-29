@@ -82,7 +82,7 @@ correct_choice_index = 1
 script = ExtResource("1_d51b1")
 question = "À quoi correspond le phénomène d’oxydation ?"
 choices = Array[String](["L’oxydation correspond à un gain d’électrons.", "L’oxydation correspond à une perte d’électrons.", "L’oxydation correspond à une perte de protons.", "L’oxydation correspond à un gain de protons."])
-correct_choice_index = 2
+correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_dm7e4"]
 script = ExtResource("1_d51b1")

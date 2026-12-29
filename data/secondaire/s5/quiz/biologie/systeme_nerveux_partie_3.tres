@@ -47,7 +47,7 @@ correct_choice_index = 1
 [sub_resource type="Resource" id="Resource_p0rnj"]
 script = ExtResource("1_ac0ta")
 question = "Qu'est-ce que le patient locked-in peut faire?"
-choices = Array[String](["Rien de tout ça.", "Courir.", "Nager.", "Sauter."])
+choices = Array[String](["Cligner des yeux pour communiquer.", "Courir.", "Nager.", "Sauter."])
 
 [sub_resource type="Resource" id="Resource_562dh"]
 script = ExtResource("1_ac0ta")

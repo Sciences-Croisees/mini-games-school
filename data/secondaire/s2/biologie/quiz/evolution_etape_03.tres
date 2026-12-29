@@ -5,7 +5,7 @@
 
 [sub_resource type="Resource" id="Resource_jborm"]
 script = ExtResource("1_5m5nl")
-question = "Combien de groupes séparent les dinosaures ?"
+question = "En combien de grands groupes divise-t-on les dinosaures ?"
 choices = Array[String](["2.", "12.", "1000.", "2000."])
 
 [sub_resource type="Resource" id="Resource_jpk4b"]
