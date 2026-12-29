@@ -173,8 +173,9 @@ func _on_study_level_selected(study_level_index: int) -> void:
 	menu_study_levels.hide()
 	_is_higher_navigation = study_level_index == 2
 	if _is_higher_navigation:
-		_populate_higher_categories()
-		menu_school_years.show()
+		_game_manager.game_state.select_school_year(0)
+		_populate_higher_subjects()
+		menu_subjects.show()
 		return
 	if _has_school_year_choice():
 		_populate_school_years(study_level_index)
@@ -207,6 +208,23 @@ func _on_higher_category_selected(category_index: int) -> void:
 	menu_school_years.hide()
 	_populate_higher_topic()
 	menu_subjects.show()
+
+
+func _populate_higher_subjects() -> void:
+	for child in menu_subjects.buttons_container.get_children():
+		child.queue_free()
+	var higher_subjects := _game_manager.game_data.school_year_of(2, 0).subjects
+	menu_subjects.title_label.text = _game_manager.game_data.study_levels[2].name
+	for subject_index in higher_subjects.size():
+		var subject := higher_subjects[subject_index]
+		var entry := _create_choice_entry(
+			subject.name,
+			HIGHER_BUTTON_MIN_SIZE,
+			subject.has_levels(),
+			_on_subject_selected.bind(subject_index),
+			HIGHER_BUTTON_FONT_SIZE,
+		)
+		menu_subjects.buttons_container.add_child(entry)
 
 
 func _populate_higher_topic() -> void:
@@ -248,7 +266,8 @@ func _on_school_year_selected(school_year_index: int) -> void:
 func _on_menu_subjects_back() -> void:
 	menu_subjects.hide()
 	if _is_higher_navigation:
-		menu_school_years.show()
+		_is_higher_navigation = false
+		_show_study_levels_menu()
 		return
 	if _has_school_year_choice():
 		menu_school_years.show()
