@@ -5,8 +5,6 @@ signal play_pressed
 signal credits_pressed
 signal cards_pressed
 
-const CARD_FLOAT_OFFSET := 5.0
-const CARD_FLOAT_DURATION := 1.15
 const CARD_PULSE_INTERVAL := 2.4
 const CARD_PULSE_PEAK_SCALE := 1.07
 const CARD_PULSE_PEAK_ROTATION := -2.0
@@ -28,38 +26,7 @@ func _ready() -> void:
 	_update_play_button_shader_size()
 	cards_button.resized.connect(_update_cards_pivot)
 	_update_cards_pivot()
-	_start_cards_float()
 	_start_cards_pulse()
-
-
-func _start_cards_float() -> void:
-	var base_y := cards_button.offset_top
-	var base_bottom := cards_button.offset_bottom
-	var bob := create_tween().set_loops()
-	bob.tween_property(
-		cards_button,
-		"offset_top",
-		base_y - CARD_FLOAT_OFFSET,
-		CARD_FLOAT_DURATION,
-	).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
-	bob.parallel().tween_property(
-		cards_button,
-		"offset_bottom",
-		base_bottom - CARD_FLOAT_OFFSET,
-		CARD_FLOAT_DURATION,
-	).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
-	bob.tween_property(
-		cards_button,
-		"offset_top",
-		base_y + CARD_FLOAT_OFFSET,
-		CARD_FLOAT_DURATION,
-	).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
-	bob.parallel().tween_property(
-		cards_button,
-		"offset_bottom",
-		base_bottom + CARD_FLOAT_OFFSET,
-		CARD_FLOAT_DURATION,
-	).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 
 
 func _start_cards_pulse() -> void:

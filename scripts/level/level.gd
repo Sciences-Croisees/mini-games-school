@@ -2,8 +2,6 @@ class_name Level
 extends Control
 
 const PROGRESS_TWEEN_DURATION := 0.3
-const INDICE_BUTTON_ENABLED_COLOR := Color(1.5, 1.25, 0.45)
-const INDICE_BUTTON_DISABLED_COLOR := Color(0.55, 0.55, 0.55)
 
 @export var mini_game_label: Label
 @export var mini_game_container: Control
@@ -22,6 +20,7 @@ const INDICE_BUTTON_DISABLED_COLOR := Color(0.55, 0.55, 0.55)
 @export var generic_subject_texture: Texture2D
 @export var coin_counter: CoinCounter
 @export var indice_button: Button
+@export var rewards_theme: Theme
 
 var level_index: int
 var level_data: LevelData
@@ -219,18 +218,18 @@ func _on_coins_changed() -> void:
 
 func _refresh_indice_button() -> void:
 	indice_button.disabled = (
-		not _buy_mode and not _game_manager.game_state.has_coins(GameState.HINT_COST)
+		not _buy_mode and not _game_manager.game_state.has_coins(_game_manager.game_data.hint_cost)
 	)
 	if _buy_mode:
-		indice_button.modulate = INDICE_BUTTON_ENABLED_COLOR
-	elif _game_manager.game_state.has_coins(GameState.HINT_COST):
+		indice_button.modulate = rewards_theme.get_color("indice_button_enabled", "Level")
+	elif _game_manager.game_state.has_coins(_game_manager.game_data.hint_cost):
 		indice_button.modulate = Color.WHITE
 	else:
-		indice_button.modulate = INDICE_BUTTON_DISABLED_COLOR
+		indice_button.modulate = rewards_theme.get_color("indice_button_disabled", "Level")
 
 
 func _on_indice_toggled(pressed: bool) -> void:
-	if pressed and not _game_manager.game_state.has_coins(GameState.HINT_COST):
+	if pressed and not _game_manager.game_state.has_coins(_game_manager.game_data.hint_cost):
 		indice_button.set_pressed_no_signal(false)
 		coin_counter.shake()
 		return
@@ -246,7 +245,7 @@ func _on_buy_letter_requested_crypto(character_index: int) -> void:
 	if bool(_current_mini_game_ui.call("is_slot_correctly_filled", character_index)):
 		coin_counter.shake()
 		return
-	if not _game_manager.game_state.try_spend_coins(GameState.HINT_COST):
+	if not _game_manager.game_state.try_spend_coins(_game_manager.game_data.hint_cost):
 		coin_counter.shake()
 		return
 	_current_mini_game_ui.call("reveal_slot", character_index)
@@ -259,7 +258,7 @@ func _on_buy_letter_requested_crossword(pos: Vector2i) -> void:
 	if bool(_current_mini_game_ui.call("is_cell_correctly_filled", pos)):
 		coin_counter.shake()
 		return
-	if not _game_manager.game_state.try_spend_coins(GameState.HINT_COST):
+	if not _game_manager.game_state.try_spend_coins(_game_manager.game_data.hint_cost):
 		coin_counter.shake()
 		return
 	_current_mini_game_ui.call("reveal_letter", pos)

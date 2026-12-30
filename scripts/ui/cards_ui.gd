@@ -3,43 +3,18 @@ extends Control
 
 signal back_pressed
 
-const COIN_TEXTURE: Texture2D = preload("res://content/sprites/ui/coin_token.png")
 const TILE_MIN_SIZE := Vector2(120, 154)
 const ART_SIZE := Vector2(98, 82)
-const CATALOG_PATH := "res://data/cards_collection.tres"
 const TILE_FLIP_STAGGER := 0.05
 const TILE_FLIP_DURATION := 0.34
 const SHINE_OFFSET_STEP := 0.47
 const ART_OFFSET_TOP := 6.0
 const NAME_LABEL_OFFSET_X := 6.0
 const NAME_LABEL_BOTTOM_OFFSET := -60.0
-const NAME_LABEL_FONT_SIZE := 16
-const LABEL_SHADOW_COLOR := Color(0.0, 0.0, 0.0, 0.35)
-const LABEL_SHADOW_OFFSET := 2
 const UNKNOWN_CARD_TEXT := "???"
-const UNOWNED_NAME_COLOR := Color(0.72, 0.80, 0.92)
-const TILE_CORNER_RADIUS := 14
-const TILE_SHADOW_COLOR := Color(0.0, 0.0, 0.0, 0.30)
-const TILE_SHADOW_SIZE := 8
-const TILE_SHADOW_OFFSET_Y := 3.0
-const TILE_UNOWNED_BG_COLOR := Color(0.24, 0.31, 0.48, 0.95)
-const TILE_UNOWNED_BG_HOVER_COLOR := Color(0.29, 0.37, 0.56, 0.95)
-const TILE_UNOWNED_BORDER_COLOR := Color(0.55, 0.66, 0.85, 0.90)
-const TILE_UNOWNED_BORDER_WIDTH := 2
-const TILE_COMMON_BG_COLOR := Color(0.14, 0.24, 0.44, 0.97)
-const TILE_COMMON_BG_HOVER_COLOR := Color(0.19, 0.31, 0.54, 0.97)
-const TILE_COMMON_BORDER_COLOR := Color(0.48, 0.70, 0.96, 0.95)
-const TILE_COMMON_BORDER_WIDTH := 2
-const TILE_RARE_BG_COLOR := Color(0.30, 0.22, 0.07, 0.97)
-const TILE_RARE_BG_HOVER_COLOR := Color(0.38, 0.28, 0.09, 0.97)
-const TILE_BORDER_WIDTH_RARE := 4
-const TILE_INSOLITE_BG_COLOR := Color(0.28, 0.15, 0.46, 0.97)
-const TILE_INSOLITE_BG_HOVER_COLOR := Color(0.36, 0.20, 0.58, 0.97)
-const TILE_BORDER_WIDTH_INSOLITE := 3
 const RARITY_COMMON_TEXT := "Carte commune"
 const RARITY_RARE_TEXT := "Carte rare"
 const RARITY_INSOLITE_TEXT := "Carte insolite"
-const DETAIL_SHADOW_COLOR := Color(0.0, 0.0, 0.0, 0.5)
 const DETAIL_ART_START_SCALE := 0.88
 const DETAIL_ART_TILT := -0.045
 const DETAIL_ART_POP_SCALE := 1.03
@@ -47,16 +22,6 @@ const DETAIL_ART_POP_DURATION := 0.20
 const DETAIL_ART_SETTLE_DURATION := 0.14
 const DETAIL_FLOAT_SCALE := 1.025
 const DETAIL_FLOAT_DURATION := 1.5
-const DETAIL_PANEL_CORNER_RADIUS := 24
-const DETAIL_PANEL_MARGIN := 12.0
-const DETAIL_PANEL_BG_COLOR := Color(0.04, 0.08, 0.20, 0.28)
-const DETAIL_PANEL_SHADOW_COLOR := Color(0.0, 0.0, 0.0, 0.45)
-const DETAIL_PANEL_SHADOW_SIZE := 14
-const DETAIL_PANEL_SHADOW_OFFSET_Y := 6.0
-const DETAIL_PANEL_COMMON_BORDER_COLOR := Color(0.55, 0.82, 1.0, 0.95)
-const DETAIL_PANEL_BORDER_WIDTH_COMMON := 3
-const DETAIL_PANEL_BORDER_WIDTH_RARE := 5
-const DETAIL_PANEL_BORDER_WIDTH_INSOLITE := 4
 const REVEAL_SHRINK_DURATION := 0.16
 const REVEAL_GROW_DURATION := 0.34
 const REVEAL_STRETCH_SCALE := 1.09
@@ -68,6 +33,8 @@ const COUNT_FORMAT := "%d / %d cartes"
 const BUY_BUTTON_COMPLETE_TEXT := "Collection complète !"
 const BUY_BUTTON_BUY_FORMAT := "Acheter une carte · %d"
 
+@export var cards_theme: Theme
+@export var catalog: CardCollectionData
 @export var collection_page: Control
 @export var detail_page: Control
 @export var grid_container: GridContainer
@@ -83,6 +50,7 @@ const BUY_BUTTON_BUY_FORMAT := "Acheter une carte · %d"
 @export var detail_background: TextureRect
 
 var _game_state: GameState
+var _game_data: GameData
 var _catalog: CardCollectionData
 var _cards_by_id: Dictionary = {}
 var _tiles: Dictionary = {}
@@ -90,7 +58,8 @@ var _tiles: Dictionary = {}
 
 func initialize(game_manager: GameManager) -> void:
 	_game_state = game_manager.game_state
-	_catalog = load(CATALOG_PATH) as CardCollectionData
+	_game_data = game_manager.game_data
+	_catalog = catalog
 	_cards_by_id.clear()
 	for card in _catalog.cards:
 		_cards_by_id[card.card_id] = card
@@ -165,10 +134,14 @@ func _make_tile(card: CardData, index: int) -> Button:
 	var tile := Button.new()
 	tile.custom_minimum_size = TILE_MIN_SIZE
 	tile.focus_mode = Control.FOCUS_NONE
-	tile.add_theme_stylebox_override("normal", _tile_style(owned, is_rare, is_insolite, false))
-	tile.add_theme_stylebox_override("hover", _tile_style(owned, is_rare, is_insolite, true))
-	tile.add_theme_stylebox_override("pressed", _tile_style(owned, is_rare, is_insolite, false))
-	tile.add_theme_stylebox_override("focus", _tile_style(owned, is_rare, is_insolite, false))
+	var style_name := _tile_style_name(owned, is_rare, is_insolite, false)
+	var hover_style_name := _tile_style_name(owned, is_rare, is_insolite, true)
+	tile.add_theme_stylebox_override("normal", cards_theme.get_stylebox(style_name, "CardsUI"))
+	tile.add_theme_stylebox_override(
+		"hover", cards_theme.get_stylebox(hover_style_name, "CardsUI")
+	)
+	tile.add_theme_stylebox_override("pressed", cards_theme.get_stylebox(style_name, "CardsUI"))
+	tile.add_theme_stylebox_override("focus", cards_theme.get_stylebox(style_name, "CardsUI"))
 	var art := CardArt.new()
 	art.art_kind = card.art_kind
 	art.texture = _card_texture(card)
@@ -195,47 +168,44 @@ func _make_tile(card: CardData, index: int) -> Button:
 	name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	name_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	name_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	name_label.add_theme_font_size_override("font_size", NAME_LABEL_FONT_SIZE)
+	name_label.add_theme_font_size_override(
+		"font_size", cards_theme.get_font_size("name_label", "CardsUI")
+	)
 	name_label.add_theme_constant_override("outline_size", 0)
-	name_label.add_theme_color_override("font_shadow_color", LABEL_SHADOW_COLOR)
-	name_label.add_theme_constant_override("shadow_offset_x", LABEL_SHADOW_OFFSET)
-	name_label.add_theme_constant_override("shadow_offset_y", LABEL_SHADOW_OFFSET)
+	name_label.add_theme_color_override(
+		"font_shadow_color", cards_theme.get_color("label_shadow", "CardsUI")
+	)
+	name_label.add_theme_constant_override(
+		"shadow_offset_x", cards_theme.get_constant("name_shadow_offset", "CardsUI")
+	)
+	name_label.add_theme_constant_override(
+		"shadow_offset_y", cards_theme.get_constant("name_shadow_offset", "CardsUI")
+	)
 	name_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	if owned:
 		name_label.text = card.display_name
-		name_label.add_theme_color_override("font_color", Color.WHITE)
+		name_label.add_theme_color_override(
+			"font_color", cards_theme.get_color("name_owned", "CardsUI")
+		)
 	else:
 		name_label.text = UNKNOWN_CARD_TEXT
-		name_label.add_theme_color_override("font_color", UNOWNED_NAME_COLOR)
+		name_label.add_theme_color_override(
+			"font_color", cards_theme.get_color("name_unowned", "CardsUI")
+		)
 	tile.add_child(name_label)
 	tile.pressed.connect(_on_tile_pressed.bind(card.card_id))
 	return tile
 
 
-func _tile_style(owned: bool, is_rare: bool, is_insolite: bool, hovered: bool) -> StyleBoxFlat:
-	var style := StyleBoxFlat.new()
-	style.set_corner_radius_all(TILE_CORNER_RADIUS)
+func _tile_style_name(owned: bool, is_rare: bool, is_insolite: bool, hovered: bool) -> String:
+	var suffix := "_hover" if hovered else ""
 	if not owned:
-		style.bg_color = TILE_UNOWNED_BG_HOVER_COLOR if hovered else TILE_UNOWNED_BG_COLOR
-		style.border_color = TILE_UNOWNED_BORDER_COLOR
-		style.set_border_width_all(TILE_UNOWNED_BORDER_WIDTH)
-	elif is_insolite:
-		style.bg_color = TILE_INSOLITE_BG_HOVER_COLOR if hovered else TILE_INSOLITE_BG_COLOR
-		style.border_color = CardData.TILE_INSOLITE_BORDER_COLOR
-		style.set_border_width_all(TILE_BORDER_WIDTH_INSOLITE)
-	elif is_rare:
-		style.bg_color = TILE_RARE_BG_HOVER_COLOR if hovered else TILE_RARE_BG_COLOR
-		style.border_color = CardData.TILE_RARE_BORDER_COLOR
-		style.set_border_width_all(TILE_BORDER_WIDTH_RARE)
-	else:
-		style.bg_color = TILE_COMMON_BG_HOVER_COLOR if hovered else TILE_COMMON_BG_COLOR
-		style.border_color = TILE_COMMON_BORDER_COLOR
-		style.set_border_width_all(TILE_COMMON_BORDER_WIDTH)
-	if hovered:
-		style.shadow_color = TILE_SHADOW_COLOR
-		style.shadow_size = TILE_SHADOW_SIZE
-		style.shadow_offset = Vector2(0.0, TILE_SHADOW_OFFSET_Y)
-	return style
+		return "tile_unowned" + suffix
+	if is_insolite:
+		return "tile_insolite" + suffix
+	if is_rare:
+		return "tile_rare" + suffix
+	return "tile_common" + suffix
 
 
 func _on_tile_pressed(card_id: String) -> void:
@@ -256,20 +226,33 @@ func _show_detail(card: CardData) -> void:
 	detail_art.rare = is_rare
 	detail_name_label.text = card.display_name
 	var rarity_text := RARITY_COMMON_TEXT
-	var rarity_color := CardData.RARITY_COMMON_COLOR
+	var rarity_color := cards_theme.get_color("rarity_common", "CardsUI")
 	if is_insolite:
 		rarity_text = RARITY_INSOLITE_TEXT
-		rarity_color = CardData.RARITY_INSOLITE_COLOR
+		rarity_color = cards_theme.get_color("rarity_insolite", "CardsUI")
 	elif is_rare:
 		rarity_text = RARITY_RARE_TEXT
-		rarity_color = CardData.RARITY_RARE_COLOR
+		rarity_color = cards_theme.get_color("rarity_rare", "CardsUI")
 	detail_rarity_label.text = rarity_text
 	detail_rarity_label.add_theme_color_override("font_color", rarity_color)
-	detail_rarity_label.add_theme_color_override("font_shadow_color", DETAIL_SHADOW_COLOR)
-	detail_rarity_label.add_theme_constant_override("shadow_offset_x", LABEL_SHADOW_OFFSET)
-	detail_rarity_label.add_theme_constant_override("shadow_offset_y", LABEL_SHADOW_OFFSET)
+	detail_rarity_label.add_theme_color_override(
+		"font_shadow_color", cards_theme.get_color("detail_shadow", "CardsUI")
+	)
+	detail_rarity_label.add_theme_constant_override(
+		"shadow_offset_x", cards_theme.get_constant("name_shadow_offset", "CardsUI")
+	)
+	detail_rarity_label.add_theme_constant_override(
+		"shadow_offset_y", cards_theme.get_constant("name_shadow_offset", "CardsUI")
+	)
 	detail_description_label.text = card.description
-	detail_art_panel.add_theme_stylebox_override("panel", _detail_panel_style(is_rare, is_insolite))
+	var detail_style_name := "detail_common"
+	if is_insolite:
+		detail_style_name = "detail_insolite"
+	elif is_rare:
+		detail_style_name = "detail_rare"
+	detail_art_panel.add_theme_stylebox_override(
+		"panel", cards_theme.get_stylebox(detail_style_name, "CardsUI")
+	)
 	shared_background.hide()
 	detail_background.show()
 	collection_page.hide()
@@ -316,34 +299,11 @@ func _start_detail_float() -> void:
 	).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 
 
-func _detail_panel_style(is_rare: bool, is_insolite: bool) -> StyleBoxFlat:
-	var style := StyleBoxFlat.new()
-	style.set_corner_radius_all(DETAIL_PANEL_CORNER_RADIUS)
-	style.content_margin_left = DETAIL_PANEL_MARGIN
-	style.content_margin_top = DETAIL_PANEL_MARGIN
-	style.content_margin_right = DETAIL_PANEL_MARGIN
-	style.content_margin_bottom = DETAIL_PANEL_MARGIN
-	style.bg_color = DETAIL_PANEL_BG_COLOR
-	style.shadow_color = DETAIL_PANEL_SHADOW_COLOR
-	style.shadow_size = DETAIL_PANEL_SHADOW_SIZE
-	style.shadow_offset = Vector2(0.0, DETAIL_PANEL_SHADOW_OFFSET_Y)
-	if is_insolite:
-		style.border_color = CardData.TILE_INSOLITE_BORDER_COLOR
-		style.set_border_width_all(DETAIL_PANEL_BORDER_WIDTH_INSOLITE)
-	elif is_rare:
-		style.border_color = CardData.TILE_RARE_BORDER_COLOR
-		style.set_border_width_all(DETAIL_PANEL_BORDER_WIDTH_RARE)
-	else:
-		style.border_color = DETAIL_PANEL_COMMON_BORDER_COLOR
-		style.set_border_width_all(DETAIL_PANEL_BORDER_WIDTH_COMMON)
-	return style
-
-
 func _on_buy_pressed() -> void:
 	var pool := _unowned_cards()
 	if pool.is_empty():
 		return
-	if not _game_state.try_spend_coins(GameState.CARD_COST):
+	if not _game_state.try_spend_coins(_game_data.card_cost):
 		coin_counter.shake()
 		return
 	var picked: CardData = pool[randi() % pool.size()]
@@ -404,11 +364,11 @@ func _refresh_buy_state() -> void:
 	coin_counter.set_coins(_game_state.gold_coins)
 	count_label.text = COUNT_FORMAT % [_game_state.owned_card_count(), _catalog.cards.size()]
 	var complete := _unowned_cards().is_empty()
-	buy_button.disabled = complete or not _game_state.has_coins(GameState.CARD_COST)
+	buy_button.disabled = complete or not _game_state.has_coins(_game_data.card_cost)
 	buy_button.text = (
-		BUY_BUTTON_COMPLETE_TEXT if complete else BUY_BUTTON_BUY_FORMAT % GameState.CARD_COST
+		BUY_BUTTON_COMPLETE_TEXT if complete else BUY_BUTTON_BUY_FORMAT % _game_data.card_cost
 	)
-	buy_button.icon = null if complete else COIN_TEXTURE
+	buy_button.icon = null if complete else cards_theme.get_icon("coin_token", "CardsUI")
 
 
 func _on_coins_changed() -> void:

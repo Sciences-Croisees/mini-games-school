@@ -1,13 +1,6 @@
 class_name CoinIcon
 extends Control
 
-const RIM_DARK := Color(0.85, 0.58, 0.05)
-const RIM_LIGHT := Color(1.0, 0.80, 0.20)
-const FACE_DARK := Color(0.10, 0.42, 0.85)
-const FACE_LIGHT := Color(0.25, 0.65, 1.0)
-const STAR_DARK := Color(0.85, 0.54, 0.05)
-const STAR_LIGHT := Color(1.0, 0.72, 0.16)
-const SHADOW_COLOR := Color(0.0, 0.0, 0.0, 0.20)
 const SHINE_INTERVAL := 3.0
 const SHINE_DURATION := 0.7
 
@@ -27,15 +20,22 @@ func _process(delta: float) -> void:
 func _draw() -> void:
 	var center := size / 2.0
 	var radius := minf(size.x, size.y) / 2.0 - 2.0
+	var rim_dark := get_theme_color("rim_dark", "CoinIcon")
+	var rim_light := get_theme_color("rim_light", "CoinIcon")
+	var face_dark := get_theme_color("face_dark", "CoinIcon")
+	var face_light := get_theme_color("face_light", "CoinIcon")
+	var star_dark := get_theme_color("star_dark", "CoinIcon")
+	var star_light := get_theme_color("star_light", "CoinIcon")
+	var shadow_color := get_theme_color("shadow", "CoinIcon")
 	draw_set_transform(center + Vector2(0.0, radius * 0.86), 0.0, Vector2(1.0, 0.30))
-	draw_circle(Vector2.ZERO, radius * 0.85, SHADOW_COLOR)
+	draw_circle(Vector2.ZERO, radius * 0.85, shadow_color)
 	draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
-	_draw_hexagon(center, radius, RIM_DARK)
-	_draw_hexagon(center + Vector2(0.0, -radius * 0.08), radius * 0.94, RIM_LIGHT)
-	_draw_hexagon(center, radius * 0.78, FACE_DARK)
-	_draw_hexagon(center + Vector2(0.0, -radius * 0.10), radius * 0.72, FACE_LIGHT)
-	_draw_star(center, radius * 0.42, STAR_DARK, Vector2(0.0, radius * 0.07))
-	_draw_star(center, radius * 0.42, STAR_LIGHT, Vector2.ZERO)
+	_draw_hexagon(center, radius, rim_dark)
+	_draw_hexagon(center + Vector2(0.0, -radius * 0.08), radius * 0.94, rim_light)
+	_draw_hexagon(center, radius * 0.78, face_dark)
+	_draw_hexagon(center + Vector2(0.0, -radius * 0.10), radius * 0.72, face_light)
+	_draw_star(center, radius * 0.42, star_dark, Vector2(0.0, radius * 0.07))
+	_draw_star(center, radius * 0.42, star_light, Vector2.ZERO)
 	_draw_shine(center, radius)
 	_draw_glint(center, radius)
 

@@ -1,0 +1,282 @@
+[gd_resource type="Theme" format=3]
+
+[ext_resource type="Texture2D" path="res://content/sprites/ui/coin_token.png" id="1_v4o7e"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pfeaa"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+bg_color = Color(0.14, 0.24, 0.44, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.48, 0.7, 0.96, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q2hh5"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+bg_color = Color(0.28, 0.15, 0.46, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.78, 0.52, 1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fo55g"]
+content_margin_left = 6.0
+content_margin_top = 6.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+bg_color = Color(0.3, 0.22, 0.07, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 0.78, 0.22, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0y7sf"]
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+bg_color = Color(0.04, 0.08, 0.2, 0.28)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.55, 0.82, 1, 0.95)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+shadow_color = Color(0, 0, 0, 0.45)
+shadow_size = 14
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1y5kv"]
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+bg_color = Color(0.04, 0.08, 0.2, 0.28)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.78, 0.52, 1, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+shadow_color = Color(0, 0, 0, 0.45)
+shadow_size = 14
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aowuj"]
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+bg_color = Color(0.04, 0.08, 0.2, 0.28)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 0.78, 0.22, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+shadow_color = Color(0, 0, 0, 0.45)
+shadow_size = 14
+shadow_offset = Vector2(0, 6)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qw25y"]
+bg_color = Color(0.14, 0.24, 0.44, 0.97)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.48, 0.7, 0.96, 0.95)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gghs1"]
+bg_color = Color(0.19, 0.31, 0.54, 0.97)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.48, 0.7, 0.96, 0.95)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0, 0, 0, 0.3)
+shadow_size = 8
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f78uh"]
+bg_color = Color(0.28, 0.15, 0.46, 0.97)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.78, 0.52, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xw87a"]
+bg_color = Color(0.36, 0.2, 0.58, 0.97)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.78, 0.52, 1, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0, 0, 0, 0.3)
+shadow_size = 8
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n6prs"]
+bg_color = Color(0.3, 0.22, 0.07, 0.97)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 0.78, 0.22, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2lbxn"]
+bg_color = Color(0.38, 0.28, 0.09, 0.97)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 0.78, 0.22, 1)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0, 0, 0, 0.3)
+shadow_size = 8
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mikwa"]
+bg_color = Color(0.24, 0.31, 0.48, 0.95)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.55, 0.66, 0.85, 0.9)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iegsm"]
+bg_color = Color(0.29, 0.37, 0.56, 0.95)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.55, 0.66, 0.85, 0.9)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0, 0, 0, 0.3)
+shadow_size = 8
+shadow_offset = Vector2(0, 3)
+
+[resource]
+CardPreview/colors/bg = Color(0.1, 0.2, 0.38, 1)
+CardPreview/colors/description = Color(0.92, 0.95, 1, 1)
+CardPreview/colors/preview_tile_common_bg = Color(0.14, 0.24, 0.44, 1)
+CardPreview/colors/preview_tile_common_border = Color(0.48, 0.7, 0.96, 1)
+CardPreview/colors/preview_tile_insolite_bg = Color(0.28, 0.15, 0.46, 1)
+CardPreview/colors/preview_tile_rare_bg = Color(0.3, 0.22, 0.07, 1)
+CardPreview/font_sizes/detail_description = 17
+CardPreview/font_sizes/detail_name = 26
+CardPreview/font_sizes/detail_rarity = 18
+CardPreview/font_sizes/label = 13
+CardPreview/styles/preview_tile_common = SubResource("StyleBoxFlat_pfeaa")
+CardPreview/styles/preview_tile_insolite = SubResource("StyleBoxFlat_q2hh5")
+CardPreview/styles/preview_tile_rare = SubResource("StyleBoxFlat_fo55g")
+CardsUI/colors/detail_panel_bg = Color(0.04, 0.08, 0.2, 0.28)
+CardsUI/colors/detail_panel_border_common = Color(0.55, 0.82, 1, 0.95)
+CardsUI/colors/detail_panel_shadow = Color(0, 0, 0, 0.45)
+CardsUI/colors/detail_shadow = Color(0, 0, 0, 0.5)
+CardsUI/colors/label_shadow = Color(0, 0, 0, 0.35)
+CardsUI/colors/name_owned = Color(1, 1, 1, 1)
+CardsUI/colors/name_unowned = Color(0.72, 0.8, 0.92, 1)
+CardsUI/colors/rarity_common = Color(0.62, 0.76, 0.92, 1)
+CardsUI/colors/rarity_insolite = Color(0.82, 0.62, 1, 1)
+CardsUI/colors/rarity_rare = Color(1, 0.78, 0.25, 1)
+CardsUI/colors/tile_common_bg = Color(0.14, 0.24, 0.44, 0.97)
+CardsUI/colors/tile_common_bg_hover = Color(0.19, 0.31, 0.54, 0.97)
+CardsUI/colors/tile_common_border = Color(0.48, 0.7, 0.96, 0.95)
+CardsUI/colors/tile_insolite_bg = Color(0.28, 0.15, 0.46, 0.97)
+CardsUI/colors/tile_insolite_bg_hover = Color(0.36, 0.2, 0.58, 0.97)
+CardsUI/colors/tile_insolite_border = Color(0.78, 0.52, 1, 1)
+CardsUI/colors/tile_rare_bg = Color(0.3, 0.22, 0.07, 0.97)
+CardsUI/colors/tile_rare_bg_hover = Color(0.38, 0.28, 0.09, 0.97)
+CardsUI/colors/tile_rare_border = Color(1, 0.78, 0.22, 1)
+CardsUI/colors/tile_shadow = Color(0, 0, 0, 0.3)
+CardsUI/colors/tile_unowned_bg = Color(0.24, 0.31, 0.48, 0.95)
+CardsUI/colors/tile_unowned_bg_hover = Color(0.29, 0.37, 0.56, 0.95)
+CardsUI/colors/tile_unowned_border = Color(0.55, 0.66, 0.85, 0.9)
+CardsUI/constants/name_shadow_offset = 2
+CardsUI/font_sizes/name_label = 16
+CardsUI/icons/coin_token = ExtResource("1_v4o7e")
+CardsUI/styles/detail_common = SubResource("StyleBoxFlat_0y7sf")
+CardsUI/styles/detail_insolite = SubResource("StyleBoxFlat_1y5kv")
+CardsUI/styles/detail_rare = SubResource("StyleBoxFlat_aowuj")
+CardsUI/styles/tile_common = SubResource("StyleBoxFlat_qw25y")
+CardsUI/styles/tile_common_hover = SubResource("StyleBoxFlat_gghs1")
+CardsUI/styles/tile_insolite = SubResource("StyleBoxFlat_f78uh")
+CardsUI/styles/tile_insolite_hover = SubResource("StyleBoxFlat_xw87a")
+CardsUI/styles/tile_rare = SubResource("StyleBoxFlat_n6prs")
+CardsUI/styles/tile_rare_hover = SubResource("StyleBoxFlat_2lbxn")
+CardsUI/styles/tile_unowned = SubResource("StyleBoxFlat_mikwa")
+CardsUI/styles/tile_unowned_hover = SubResource("StyleBoxFlat_iegsm")
+CoinCounter/colors/error_modulate = Color(1.6, 0.5, 0.5, 1)
+CoinCounter/colors/label_shadow = Color(0, 0, 0, 0.35)
+CoinCounter/colors/label_text = Color(1, 1, 1, 1)
+CoinCounter/constants/separation = 4
+CoinCounter/constants/shadow_offset = 2
+CoinIcon/colors/face_dark = Color(0.1, 0.42, 0.85, 1)
+CoinIcon/colors/face_light = Color(0.25, 0.65, 1, 1)
+CoinIcon/colors/rim_dark = Color(0.85, 0.58, 0.05, 1)
+CoinIcon/colors/rim_light = Color(1, 0.8, 0.2, 1)
+CoinIcon/colors/shadow = Color(0, 0, 0, 0.2)
+CoinIcon/colors/star_dark = Color(0.85, 0.54, 0.05, 1)
+CoinIcon/colors/star_light = Color(1, 0.72, 0.16, 1)
+Level/colors/indice_button_disabled = Color(0.55, 0.55, 0.55, 1)
+Level/colors/indice_button_enabled = Color(1.5, 1.25, 0.45, 1)

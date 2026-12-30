@@ -7,11 +7,7 @@
 [ext_resource type="Shader" uid="uid://bohtck3gprpqg" path="res://content/shaders/ui_play_button.gdshader" id="5_play_button_shader"]
 [ext_resource type="AudioStream" uid="uid://d1ui0l0byilnv" path="res://content/audios/sfx_background_music.mp3" id="6_05shb"]
 [ext_resource type="Script" path="res://scripts/ui/coin_counter.gd" id="coin_counter"]
-[ext_resource type="Texture2D" path="res://content/sprites/ui/button_green_normal.png" id="green_normal"]
-[ext_resource type="Texture2D" path="res://content/sprites/ui/button_green_hover.png" id="green_hover"]
-[ext_resource type="Texture2D" path="res://content/sprites/ui/button_green_pressed.png" id="green_pressed"]
-[ext_resource type="Texture2D" path="res://content/sprites/ui/button_green_focus.png" id="green_focus"]
-[ext_resource type="Texture2D" uid="uid://dc47hcvhhkufh" path="res://content/sprites/ui/ui_buttons.png" id="ui_buttons_tex"]
+[ext_resource type="Theme" path="res://content/theme/cards/theme_cards_ui.tres" id="theme_rewards"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_title"]
 shader = ExtResource("4_title_shader")
@@ -32,38 +28,6 @@ shader_parameter/shine_width = 0.1
 shader_parameter/shine_slope = 0.4
 shader_parameter/shine_interval = 3.0
 shader_parameter/shine_duration = 0.7
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_btn_normal"]
-texture = ExtResource("ui_buttons_tex")
-texture_margin_left = 16.0
-texture_margin_top = 28.0
-texture_margin_right = 16.0
-texture_margin_bottom = 30.0
-region_rect = Rect2(707, 365, 293, 296)
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_btn_hover"]
-texture = ExtResource("ui_buttons_tex")
-texture_margin_left = 16.0
-texture_margin_top = 28.0
-texture_margin_right = 16.0
-texture_margin_bottom = 30.0
-region_rect = Rect2(361, 704, 301, 300)
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_btn_pressed"]
-texture = ExtResource("ui_buttons_tex")
-texture_margin_left = 16.0
-texture_margin_top = 28.0
-texture_margin_right = 16.0
-texture_margin_bottom = 30.0
-region_rect = Rect2(24, 365, 293, 296)
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_btn_focus"]
-texture = ExtResource("ui_buttons_tex")
-texture_margin_left = 16.0
-texture_margin_top = 28.0
-texture_margin_right = 16.0
-texture_margin_bottom = 30.0
-region_rect = Rect2(19, 702, 304, 304)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_feedback"]
 content_margin_left = 14.0
@@ -96,31 +60,6 @@ content_margin_top = 5.0
 content_margin_right = 16.0
 content_margin_bottom = 5.0
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cards_normal"]
-texture = ExtResource("green_normal")
-texture_margin_left = 16.0
-texture_margin_top = 28.0
-texture_margin_right = 16.0
-texture_margin_bottom = 30.0
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cards_hover"]
-texture = ExtResource("green_hover")
-texture_margin_left = 16.0
-texture_margin_top = 28.0
-texture_margin_right = 16.0
-texture_margin_bottom = 30.0
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cards_pressed"]
-texture = ExtResource("green_pressed")
-texture_margin_left = 16.0
-texture_margin_top = 28.0
-texture_margin_right = 16.0
-texture_margin_bottom = 30.0
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cards_focus"]
-texture = ExtResource("green_focus")
-texture_margin_left = 16.0
-texture_margin_top = 28.0
-texture_margin_right = 16.0
-texture_margin_bottom = 30.0
 [node name="MenuStartUI" type="Control" unique_id=1192116906 node_paths=PackedStringArray("play_button", "coin_counter", "cards_button")]
 layout_mode = 3
 anchors_preset = 15
@@ -131,7 +70,7 @@ grow_vertical = 2
 script = ExtResource("3_menu_start")
 play_button = NodePath("VBoxContainer/PlayButton")
 coin_counter = NodePath("VBoxContainer/CoinCounter")
-cards_button = NodePath("VBoxContainer/CardsSlot/CardsButton")
+cards_button = NodePath("VBoxContainer/CardsButton")
 
 [node name="Background" type="TextureRect" parent="." unique_id=705124679]
 layout_mode = 1
@@ -150,8 +89,8 @@ anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -200.0
-offset_right = 200.0
+offset_left = -245.0
+offset_right = 245.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 24
@@ -185,6 +124,7 @@ horizontal_alignment = 1
 [node name="CoinCounter" type="HBoxContainer" parent="VBoxContainer"]
 layout_mode = 2
 script = ExtResource("coin_counter")
+rewards_theme = ExtResource("theme_rewards")
 icon_size = 38
 label_font_size = 32
 
@@ -194,41 +134,21 @@ layout_mode = 2
 
 [node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=1518565421]
 custom_minimum_size = Vector2(0, 112)
-theme_override_styles/normal = SubResource("StyleBoxTexture_btn_normal")
-theme_override_styles/hover = SubResource("StyleBoxTexture_btn_hover")
-theme_override_styles/pressed = SubResource("StyleBoxTexture_btn_pressed")
-theme_override_styles/focus = SubResource("StyleBoxTexture_btn_focus")
 material = SubResource("ShaderMaterial_play_button")
 layout_mode = 2
 theme_override_font_sizes/font_size = 28
 text = "PLAY"
 
-[node name="CardsSlot" type="Control" parent="VBoxContainer"]
+[node name="CardsButton" type="Button" parent="VBoxContainer" unique_id=1581750646]
 custom_minimum_size = Vector2(0, 112)
 layout_mode = 2
-
-[node name="CardsButton" type="Button" parent="VBoxContainer/CardsSlot"]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+size_flags_vertical = 4
 theme_override_font_sizes/font_size = 28
-theme_override_styles/normal = SubResource("StyleBoxTexture_cards_normal")
-theme_override_styles/hover = SubResource("StyleBoxTexture_cards_hover")
-theme_override_styles/pressed = SubResource("StyleBoxTexture_cards_pressed")
-theme_override_styles/focus = SubResource("StyleBoxTexture_cards_focus")
-text_overrun_behavior = 0
 text = "CARTES RÉCOMPENSES"
 
 
 [node name="CreditsButton" type="Button" parent="VBoxContainer" unique_id=1581750645]
 custom_minimum_size = Vector2(0, 112)
-theme_override_styles/normal = SubResource("StyleBoxTexture_btn_normal")
-theme_override_styles/hover = SubResource("StyleBoxTexture_btn_hover")
-theme_override_styles/pressed = SubResource("StyleBoxTexture_btn_pressed")
-theme_override_styles/focus = SubResource("StyleBoxTexture_btn_focus")
 layout_mode = 2
 size_flags_vertical = 4
 theme_override_font_sizes/font_size = 28
@@ -274,4 +194,4 @@ text = "TON AVIS"
 [connection signal="pressed" from="VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/CreditsButton" to="." method="_on_credits_button_pressed"]
 [connection signal="pressed" from="FeedbackButton" to="." method="_on_feedback_button_pressed"]
-[connection signal="pressed" from="VBoxContainer/CardsSlot/CardsButton" to="." method="_on_cards_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/CardsButton" to="." method="_on_cards_button_pressed"]

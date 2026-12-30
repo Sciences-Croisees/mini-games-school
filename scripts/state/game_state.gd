@@ -13,9 +13,6 @@ const SAVE_PARTIAL_KEY := "partial"
 const SAVE_KIND_KEY := "kind"
 const SAVE_STATE_KEY := "state"
 const HIGHER_PROGRESS_REVISION := "higher-order-v2"
-const REWARD_COINS_PER_MINI_GAME := 1
-const HINT_COST := 2
-const CARD_COST := 3
 const SAVE_COINS_AMOUNT_KEY := "amount"
 const SAVE_REWARDED_KEY := "rewarded"
 const SAVE_CARDS_KEY := "cards"
@@ -30,6 +27,7 @@ var _level_counts: Dictionary = {}
 var _subject_save_keys: Dictionary = {}
 var _partial_progress: Dictionary = {}
 var gold_coins: int = 0
+var _game_data: GameData
 var _rewarded_mini_games: Dictionary = {}
 var _owned_cards: Dictionary = {}
 
@@ -39,6 +37,7 @@ var current_level: int:
 
 
 func _init(game_data: GameData) -> void:
+	_game_data = game_data
 	current_study_level = 0
 	current_school_year = 0
 	current_subject = 0
@@ -177,7 +176,7 @@ func reward_mini_game_completed(level_index: int, mini_game_index: int) -> bool:
 	if _rewarded_mini_games.has(key):
 		return false
 	_rewarded_mini_games[key] = true
-	add_coins(REWARD_COINS_PER_MINI_GAME)
+	add_coins(_game_data.reward_coins_per_mini_game)
 	return true
 
 
