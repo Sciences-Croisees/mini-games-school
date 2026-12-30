@@ -154,3 +154,63 @@ func _restore_partial_progress() -> void:
 	var state: Variant = saved.get(GameState.SAVE_STATE_KEY, {})
 	if state is Dictionary:
 		_mini_game_ui.restore_partial_state(state)
+
+
+func _on_mini_game_progress_changed(completed_count: int, total_count: int) -> void:
+	progress_bar.max_value = total_count
+	create_tween().tween_property(progress_bar, "value", completed_count, PROGRESS_TWEEN_DURATION)
+	_save_partial_progress()
+
+
+func _on_mini_game_completed() -> void:
+	if _mini_game_index + 1 < level_data.mini_games.size():
+		validate_button.text = "Jeu suivant"
+	else:
+		validate_button.text = "Valider le niveau"
+	validate_button.show()
+
+
+func _on_validate_button_pressed() -> void:
+	if _mini_game_index + 1 < level_data.mini_games.size():
+		_mini_game_index += 1
+		_show_current_mini_game()
+		return
+	var game_state := _game_manager.game_state
+	var study_level_index := game_state.current_study_level
+	var school_year_index := game_state.current_school_year
+	var subject_index := game_state.current_subject
+	var was_year_complete := game_state.is_school_year_complete(
+		study_level_index,
+		school_year_index,
+	)
+	var was_subject_complete := game_state.is_subject_complete(
+		study_level_index,
+		school_year_index,
+		subject_index,
+	)
+	game_state.complete_level(level_index)
+	if not was_year_complete and game_state.is_school_year_complete(
+		study_level_index,
+		school_year_index,
+	):
+		_game_manager.game_ui_manager.show_menu_with_completion_popup(true)
+	elif not was_subject_complete and game_state.is_subject_complete(
+		study_level_index,
+		school_year_index,
+		subject_index,
+	):
+		_game_manager.game_ui_manager.show_menu_with_completion_popup(false)
+	else:
+		_game_manager.game_ui_manager.show_menu()
+	queue_free()
+
+
+func _on_back_button_pressed() -> void:
+	_save_partial_progress()
+	_game_manager.game_ui_manager.show_menu()
+	queue_free()
+
+
+func _on_subject_button_pressed() -> void:
+	_game_manager.game_ui_manager.show_subjects_menu()
+	queue_free()
