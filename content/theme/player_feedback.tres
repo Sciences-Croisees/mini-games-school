@@ -1,0 +1,35 @@
+[gd_resource type="Theme" format=3]
+
+[sub_resource type="StyleBoxFlat" id="completion_panel"]
+bg_color = Color(0.1, 0.14, 0.22, 0.95)
+border_color = Color(1, 1, 1, 0.6)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_left = 24
+corner_radius_bottom_right = 24
+content_margin_left = 36.0
+content_margin_right = 36.0
+content_margin_top = 24.0
+content_margin_bottom = 24.0
+
+[sub_resource type="StyleBoxFlat" id="progress_background"]
+bg_color = Color(0.08, 0.12, 0.22, 0.65)
+
+[sub_resource type="StyleBoxFlat" id="progress_fill"]
+bg_color = Color(0.35, 0.65, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="progress_complete"]
+bg_color = Color(0.3, 0.8, 0.4, 1)
+
+[resource]
+PlayerFeedback/styles/progress_background = SubResource("progress_background")
+PlayerFeedback/styles/progress_fill = SubResource("progress_fill")
+PlayerFeedback/styles/progress_complete = SubResource("progress_complete")
+PlayerFeedback/colors/completion_dim_color = Color(0, 0, 0, 0.45)
+PlayerFeedback/colors/title_pop_color = Color(1.5, 1.9, 1.5, 1)
+PlayerFeedback/colors/coming_soon_color = Color(1.0, 1.0, 1.0, 0.7)
+PlayerFeedback/styles/completion_panel = SubResource("completion_panel")
