@@ -1,5 +1,11 @@
 [gd_resource type="Resource" script_class="GameData" format=3 uid="uid://dcckexgblr3de"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/ui/ui_icon_subject_sciences.svg" id="subject_icon_sciences"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/ui_icon_subject_biology.svg" id="subject_icon_biology"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/ui_icon_subject_chemistry.svg" id="subject_icon_chemistry"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/ui_icon_subject_physics.svg" id="subject_icon_physics"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/ui_icon_subject_neurosciences.svg" id="subject_icon_neurosciences"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/ui_icon_subject_book.svg" id="subject_icon_book"]
 [ext_resource type="Script" uid="uid://cp2inhinnjjop" path="res://scripts/data/game_data.gd" id="1_urpql"]
 [ext_resource type="Script" uid="uid://5t2j51l6wd4l" path="res://scripts/mini_games/mini_game_data.gd" id="1_vllua"]
 [ext_resource type="Script" uid="uid://br5q0sg4b052d" path="res://scripts/data/level_data.gd" id="2_r34r7"]
@@ -626,97 +632,98 @@
 [ext_resource type="Resource" uid="uid://crwdagvgl0l7" path="res://data/secondaire/s6/crossword/physique/ondes_oscillations_s6_2_part3.tres" id="split_2_ondes_oscillations_s6_2"]
 [ext_resource type="Resource" uid="uid://5trvnsqc0avj" path="res://data/secondaire/s6/crossword/physique/ondes_oscillations_s6_3_part2.tres" id="split_1_ondes_oscillations_s6_3"]
 [ext_resource type="Resource" uid="uid://l4hn5y36pqrc" path="res://data/secondaire/s6/crossword/physique/ondes_oscillations_s6_3_part3.tres" id="split_2_ondes_oscillations_s6_3"]
-[ext_resource type="Resource" uid="higher_uid://dlex41utb7uyg" path="res://data/superieur/educ/crypto/neurosciences_crypto_01.tres" id="5_ukrhk"]
-[ext_resource type="Resource" uid="higher_uid://dr7wv5etav5ls" path="res://data/superieur/educ/crypto/neurosciences_crypto_02.tres" id="6_vu0p8"]
-[ext_resource type="Resource" uid="higher_uid://cyuaslvbunl68" path="res://data/superieur/educ/crypto/neurosciences_crypto_03.tres" id="7_rrkt8"]
-[ext_resource type="Resource" uid="higher_uid://c3o7obnhkgg2k" path="res://data/superieur/educ/crypto/neurosciences_crypto_04.tres" id="8_xdroy"]
-[ext_resource type="Resource" uid="higher_uid://c2ekpl80hdsm" path="res://data/superieur/educ/crypto/neurosciences_crypto_05.tres" id="9_fbtfa"]
-[ext_resource type="Resource" uid="higher_uid://df4u45y86eud8" path="res://data/superieur/educ/crypto/neurosciences_crypto_06.tres" id="10_u1u4d"]
-[ext_resource type="Resource" uid="higher_uid://cysevilmk4nxl" path="res://data/superieur/educ/crypto/neurosciences_crypto_07.tres" id="11_ud8f5"]
-[ext_resource type="Resource" uid="higher_uid://dol5nwi60vq4j" path="res://data/superieur/educ/crypto/neurosciences_crypto_08.tres" id="12_3e2vs"]
-[ext_resource type="Resource" uid="higher_uid://bxekvkm0i44bf" path="res://data/superieur/educ/crypto/neurosciences_crypto_09.tres" id="13_7yunk"]
-[ext_resource type="Resource" uid="higher_uid://dj0ggja43fc1i" path="res://data/superieur/educ/crypto/neurosciences_crypto_10.tres" id="14_x3snh"]
-[ext_resource type="Resource" uid="higher_uid://j7fsfkptrs1j" path="res://data/superieur/educ/quiz/neurosciences_quiz_01.tres" id="15_nkgf8"]
-[ext_resource type="Resource" uid="higher_uid://bpxxhr25flt8k" path="res://data/superieur/educ/quiz/neurosciences_quiz_02.tres" id="16_itucg"]
-[ext_resource type="Resource" uid="higher_uid://8kwx0wma6jes" path="res://data/superieur/educ/quiz/neurosciences_quiz_03.tres" id="17_ofgd5"]
-[ext_resource type="Resource" uid="higher_uid://c2mqjupbfb1fh" path="res://data/superieur/educ/quiz/neurosciences_quiz_04.tres" id="18_vse38"]
-[ext_resource type="Resource" uid="higher_uid://dnm4fo6l6106o" path="res://data/superieur/educ/crossword/neurosciences_cross_01.tres" id="19_g0q4i"]
-[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_01_part2.tres" id="split_1_neurosciences_cross_01"]
-[ext_resource type="Resource" uid="higher_uid://c2desrm5t4out" path="res://data/superieur/educ/crossword/neurosciences_cross_02.tres" id="20_w5ck8"]
-[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_02_part2.tres" id="split_1_neurosciences_cross_02"]
-[ext_resource type="Resource" uid="higher_uid://bullxbp51nhl1" path="res://data/superieur/educ/crossword/neurosciences_cross_03.tres" id="21_apyn4"]
-[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_03_part2.tres" id="split_1_neurosciences_cross_03"]
-[ext_resource type="Resource" uid="higher_uid://8uqhwe50dy58" path="res://data/superieur/educ/crossword/neurosciences_cross_04.tres" id="22_54b83"]
-[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_04_part2.tres" id="split_1_neurosciences_cross_04"]
-[ext_resource type="Resource" uid="higher_uid://cxicbuawu4wrx" path="res://data/superieur/educ/crossword/neurosciences_cross_05.tres" id="23_y5dia"]
-[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_05_part2.tres" id="split_1_neurosciences_cross_05"]
-[ext_resource type="Resource" uid="higher_uid://ci4fqa7gpj8og" path="res://data/superieur/educ/crossword/neurosciences_cross_06.tres" id="24_e5ff3"]
-[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_06_part2.tres" id="split_1_neurosciences_cross_06"]
-[ext_resource type="Resource" uid="higher_uid://dc5cmqtyg2655" path="res://data/superieur/educ/crossword/neurosciences_cross_07.tres" id="25_b42qh"]
-[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_07_part2.tres" id="split_1_neurosciences_cross_07"]
-[ext_resource type="Resource" uid="higher_uid://clrmsv3n2wtuq" path="res://data/superieur/educ/crossword/neurosciences_cross_08.tres" id="26_dh5jk"]
-[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_08_part2.tres" id="split_1_neurosciences_cross_08"]
-[ext_resource type="Resource" uid="higher_uid://bkarkfyrwcf82" path="res://data/superieur/educ/crossword/neurosciences_cross_09.tres" id="27_bwpvm"]
-[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_09_part2.tres" id="split_1_neurosciences_cross_09"]
-[ext_resource type="Resource" uid="higher_uid://ofy1nrmfrpin" path="res://data/superieur/educ/crossword/neurosciences_cross_10.tres" id="28_n4prm"]
-[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_10_part2.tres" id="split_1_neurosciences_cross_10"]
-[ext_resource type="Resource" uid="higher_uid://s3cm4ian7sbd" path="res://data/superieur/educ/crossword/neurosciences_cross_11.tres" id="29_ns8rx"]
-[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_11_part2.tres" id="split_1_neurosciences_cross_11"]
-[ext_resource type="Resource" uid="higher_uid://clr4wq6k0vipi" path="res://data/superieur/educ/crossword/neurosciences_cross_12.tres" id="30_7letx"]
-[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_12_part2.tres" id="split_1_neurosciences_cross_12"]
-[ext_resource type="Resource" uid="higher_uid://divstho13gttv" path="res://data/superieur/educ/crossword/neurosciences_cross_13.tres" id="31_u111m"]
-[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_13_part2.tres" id="split_1_neurosciences_cross_13"]
-[ext_resource type="Resource" uid="higher_uid://rumdebbk5r7f" path="res://data/superieur/educ/crossword/neurosciences_cross_14.tres" id="32_v7jsd"]
-[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_14_part2.tres" id="split_1_neurosciences_cross_14"]
-[ext_resource type="Resource" uid="higher_uid://d257y1g87nxdd" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_01.tres" id="33_8bsfs"]
-[ext_resource type="Resource" uid="higher_uid://dvuo288rpmyki" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_02.tres" id="34_7bsax"]
-[ext_resource type="Resource" uid="higher_uid://blm7oc3lspuir" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_03.tres" id="35_8std2"]
-[ext_resource type="Resource" uid="higher_uid://bb4vdnpt38nbh" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_04.tres" id="36_lkjjt"]
-[ext_resource type="Resource" uid="higher_uid://b27er5f6hspn" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_05.tres" id="37_cnuqy"]
-[ext_resource type="Resource" uid="higher_uid://cptg6vxom74b1" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_06.tres" id="38_gugdi"]
-[ext_resource type="Resource" uid="higher_uid://d11ullbxxa0mr" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_07.tres" id="39_koq4f"]
-[ext_resource type="Resource" uid="higher_uid://b50kuv2buwmd3" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_08.tres" id="40_m62vf"]
-[ext_resource type="Resource" uid="higher_uid://bi3wps6tc5mn" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_09.tres" id="41_5bwmo"]
-[ext_resource type="Resource" uid="higher_uid://les1rqsemkhs" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_10.tres" id="42_r2bbo"]
-[ext_resource type="Resource" uid="higher_uid://vn50upn10c3c" path="res://data/superieur/es2/quiz/didactique_des_sciences_quiz_01.tres" id="43_s7qnc"]
-[ext_resource type="Resource" uid="higher_uid://bp20wqoao8qda" path="res://data/superieur/es2/quiz/didactique_des_sciences_quiz_02.tres" id="44_8la22"]
-[ext_resource type="Resource" uid="higher_uid://ttr5g8eb0100" path="res://data/superieur/es2/quiz/didactique_des_sciences_quiz_03.tres" id="45_rsf2y"]
-[ext_resource type="Resource" uid="higher_uid://2sw5ob5jpjon" path="res://data/superieur/es2/quiz/didactique_des_sciences_quiz_04.tres" id="46_nn6vc"]
-[ext_resource type="Resource" uid="higher_uid://7i7jbseqgntq" path="res://data/superieur/es2/quiz/didactique_des_sciences_quiz_05.tres" id="47_0mo4o"]
-[ext_resource type="Resource" uid="higher_uid://c30o7hmbg4lg1" path="res://data/superieur/es2/quiz/didactique_des_sciences_quiz_06.tres" id="48_mg3s1"]
-[ext_resource type="Resource" uid="higher_uid://5o86s4u2r3vc" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_01.tres" id="49_ch4m4"]
+[ext_resource type="Resource" uid="uid://dlex41utb7uyg" path="res://data/superieur/educ/crypto/neurosciences_crypto_01.tres" id="5_ukrhk"]
+[ext_resource type="Resource" uid="uid://dr7wv5etav5ls" path="res://data/superieur/educ/crypto/neurosciences_crypto_02.tres" id="6_vu0p8"]
+[ext_resource type="Resource" uid="uid://cyuaslvbunl68" path="res://data/superieur/educ/crypto/neurosciences_crypto_03.tres" id="7_rrkt8"]
+[ext_resource type="Resource" uid="uid://c3o7obnhkgg2k" path="res://data/superieur/educ/crypto/neurosciences_crypto_04.tres" id="8_xdroy"]
+[ext_resource type="Resource" uid="uid://c2ekpl80hdsm" path="res://data/superieur/educ/crypto/neurosciences_crypto_05.tres" id="9_fbtfa"]
+[ext_resource type="Resource" uid="uid://df4u45y86eud8" path="res://data/superieur/educ/crypto/neurosciences_crypto_06.tres" id="10_u1u4d"]
+[ext_resource type="Resource" uid="uid://cysevilmk4nxl" path="res://data/superieur/educ/crypto/neurosciences_crypto_07.tres" id="11_ud8f5"]
+[ext_resource type="Resource" uid="uid://dol5nwi60vq4j" path="res://data/superieur/educ/crypto/neurosciences_crypto_08.tres" id="12_3e2vs"]
+[ext_resource type="Resource" uid="uid://bxekvkm0i44bf" path="res://data/superieur/educ/crypto/neurosciences_crypto_09.tres" id="13_7yunk"]
+[ext_resource type="Resource" uid="uid://dj0ggja43fc1i" path="res://data/superieur/educ/crypto/neurosciences_crypto_10.tres" id="14_x3snh"]
+[ext_resource type="Resource" uid="uid://j7fsfkptrs1j" path="res://data/superieur/educ/quiz/neurosciences_quiz_01.tres" id="15_nkgf8"]
+[ext_resource type="Resource" uid="uid://bpxxhr25flt8k" path="res://data/superieur/educ/quiz/neurosciences_quiz_02.tres" id="16_itucg"]
+[ext_resource type="Resource" uid="uid://8kwx0wma6jes" path="res://data/superieur/educ/quiz/neurosciences_quiz_03.tres" id="17_ofgd5"]
+[ext_resource type="Resource" uid="uid://c2mqjupbfb1fh" path="res://data/superieur/educ/quiz/neurosciences_quiz_04.tres" id="18_vse38"]
+[ext_resource type="Resource" uid="uid://dnm4fo6l6106o" path="res://data/superieur/educ/crossword/neurosciences_cross_01.tres" id="19_g0q4i"]
+[ext_resource type="Resource" uid="uid://c2desrm5t4out" path="res://data/superieur/educ/crossword/neurosciences_cross_02.tres" id="20_w5ck8"]
+[ext_resource type="Resource" uid="uid://bullxbp51nhl1" path="res://data/superieur/educ/crossword/neurosciences_cross_03.tres" id="21_apyn4"]
+[ext_resource type="Resource" uid="uid://8uqhwe50dy58" path="res://data/superieur/educ/crossword/neurosciences_cross_04.tres" id="22_54b83"]
+[ext_resource type="Resource" uid="uid://cxicbuawu4wrx" path="res://data/superieur/educ/crossword/neurosciences_cross_05.tres" id="23_y5dia"]
+[ext_resource type="Resource" uid="uid://ci4fqa7gpj8og" path="res://data/superieur/educ/crossword/neurosciences_cross_06.tres" id="24_e5ff3"]
+[ext_resource type="Resource" uid="uid://dc5cmqtyg2655" path="res://data/superieur/educ/crossword/neurosciences_cross_07.tres" id="25_b42qh"]
+[ext_resource type="Resource" uid="uid://clrmsv3n2wtuq" path="res://data/superieur/educ/crossword/neurosciences_cross_08.tres" id="26_dh5jk"]
+[ext_resource type="Resource" uid="uid://bkarkfyrwcf82" path="res://data/superieur/educ/crossword/neurosciences_cross_09.tres" id="27_bwpvm"]
+[ext_resource type="Resource" uid="uid://ofy1nrmfrpin" path="res://data/superieur/educ/crossword/neurosciences_cross_10.tres" id="28_n4prm"]
+[ext_resource type="Resource" uid="uid://s3cm4ian7sbd" path="res://data/superieur/educ/crossword/neurosciences_cross_11.tres" id="29_ns8rx"]
+[ext_resource type="Resource" uid="uid://clr4wq6k0vipi" path="res://data/superieur/educ/crossword/neurosciences_cross_12.tres" id="30_7letx"]
+[ext_resource type="Resource" uid="uid://divstho13gttv" path="res://data/superieur/educ/crossword/neurosciences_cross_13.tres" id="31_u111m"]
+[ext_resource type="Resource" uid="uid://rumdebbk5r7f" path="res://data/superieur/educ/crossword/neurosciences_cross_14.tres" id="32_v7jsd"]
+[ext_resource type="Resource" uid="uid://d257y1g87nxdd" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_01.tres" id="33_8bsfs"]
+[ext_resource type="Resource" uid="uid://dvuo288rpmyki" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_02.tres" id="34_7bsax"]
+[ext_resource type="Resource" uid="uid://blm7oc3lspuir" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_03.tres" id="35_8std2"]
+[ext_resource type="Resource" uid="uid://bb4vdnpt38nbh" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_04.tres" id="36_lkjjt"]
+[ext_resource type="Resource" uid="uid://b27er5f6hspn" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_05.tres" id="37_cnuqy"]
+[ext_resource type="Resource" uid="uid://cptg6vxom74b1" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_06.tres" id="38_gugdi"]
+[ext_resource type="Resource" uid="uid://d11ullbxxa0mr" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_07.tres" id="39_koq4f"]
+[ext_resource type="Resource" uid="uid://b50kuv2buwmd3" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_08.tres" id="40_m62vf"]
+[ext_resource type="Resource" uid="uid://bi3wps6tc5mn" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_09.tres" id="41_5bwmo"]
+[ext_resource type="Resource" uid="uid://les1rqsemkhs" path="res://data/superieur/es2/crypto/didactique_des_sciences_crypto_10.tres" id="42_r2bbo"]
+[ext_resource type="Resource" uid="uid://vn50upn10c3c" path="res://data/superieur/es2/quiz/didactique_des_sciences_quiz_01.tres" id="43_s7qnc"]
+[ext_resource type="Resource" uid="uid://bp20wqoao8qda" path="res://data/superieur/es2/quiz/didactique_des_sciences_quiz_02.tres" id="44_8la22"]
+[ext_resource type="Resource" uid="uid://ttr5g8eb0100" path="res://data/superieur/es2/quiz/didactique_des_sciences_quiz_03.tres" id="45_rsf2y"]
+[ext_resource type="Resource" uid="uid://2sw5ob5jpjon" path="res://data/superieur/es2/quiz/didactique_des_sciences_quiz_04.tres" id="46_nn6vc"]
+[ext_resource type="Resource" uid="uid://7i7jbseqgntq" path="res://data/superieur/es2/quiz/didactique_des_sciences_quiz_05.tres" id="47_0mo4o"]
+[ext_resource type="Resource" uid="uid://c30o7hmbg4lg1" path="res://data/superieur/es2/quiz/didactique_des_sciences_quiz_06.tres" id="48_mg3s1"]
+[ext_resource type="Resource" uid="uid://5o86s4u2r3vc" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_01.tres" id="49_ch4m4"]
+[ext_resource type="Resource" uid="uid://f75q4fih71ey" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_02.tres" id="50_qps86"]
+[ext_resource type="Resource" uid="uid://u0xoblaocr3e" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_03.tres" id="51_i2xq3"]
+[ext_resource type="Resource" uid="uid://bk0wp6lbnl34o" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_04.tres" id="52_8drfj"]
+[ext_resource type="Resource" uid="uid://dcp221j7hiv4t" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_05.tres" id="53_vd5qp"]
+[ext_resource type="Resource" uid="uid://ddr3vvddm0474" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_06.tres" id="54_ty53f"]
+[ext_resource type="Resource" uid="uid://c4s6hv0mkunfu" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_07.tres" id="55_45c54"]
+[ext_resource type="Resource" uid="uid://dxgntollm5mgk" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_08.tres" id="56_xns3r"]
+[ext_resource type="Resource" uid="uid://cvx51omadecju" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_09.tres" id="57_5273r"]
+[ext_resource type="Resource" uid="uid://dy4avsia1q3l3" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_10.tres" id="58_e0eky"]
+[ext_resource type="Resource" uid="uid://gcwnewt3ahn7" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_11.tres" id="59_7xn6m"]
+[ext_resource type="Resource" uid="uid://c74f8kqrqfr4p" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_12.tres" id="60_44kk8"]
+[ext_resource type="Resource" uid="uid://dutarnrax3lcm" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_13.tres" id="61_3cdbl"]
+[ext_resource type="Resource" uid="uid://q57jby74kshn" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_17.tres" id="62_65q1e"]
+[ext_resource type="Resource" uid="uid://bl8mm3jl3r6w3" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_18.tres" id="63_3smu0"]
+[ext_resource type="Script" uid="uid://br5q0sg4b052d" path="res://scripts/data/level_data.gd" id="level"]
+[ext_resource type="Script" uid="uid://5t2j51l6wd4l" path="res://scripts/mini_games/mini_game_data.gd" id="mini_game"]
+[ext_resource type="Script" uid="uid://mjs6wa16j8bi" path="res://scripts/data/subject_data.gd" id="subject"]
+[ext_resource type="Script" uid="uid://dvqf0ovwg1l73" path="res://scripts/data/school_year_data.gd" id="year"]
+
 [ext_resource type="Resource" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_01_part2.tres" id="split_1_didactique_des_sciences_cross_01"]
-[ext_resource type="Resource" uid="higher_uid://f75q4fih71ey" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_02.tres" id="50_qps86"]
 [ext_resource type="Resource" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_02_part2.tres" id="split_1_didactique_des_sciences_cross_02"]
-[ext_resource type="Resource" uid="higher_uid://u0xoblaocr3e" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_03.tres" id="51_i2xq3"]
 [ext_resource type="Resource" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_03_part2.tres" id="split_1_didactique_des_sciences_cross_03"]
-[ext_resource type="Resource" uid="higher_uid://bk0wp6lbnl34o" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_04.tres" id="52_8drfj"]
 [ext_resource type="Resource" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_04_part2.tres" id="split_1_didactique_des_sciences_cross_04"]
-[ext_resource type="Resource" uid="higher_uid://dcp221j7hiv4t" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_05.tres" id="53_vd5qp"]
 [ext_resource type="Resource" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_05_part2.tres" id="split_1_didactique_des_sciences_cross_05"]
-[ext_resource type="Resource" uid="higher_uid://ddr3vvddm0474" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_06.tres" id="54_ty53f"]
 [ext_resource type="Resource" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_06_part2.tres" id="split_1_didactique_des_sciences_cross_06"]
-[ext_resource type="Resource" uid="higher_uid://c4s6hv0mkunfu" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_07.tres" id="55_45c54"]
 [ext_resource type="Resource" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_07_part2.tres" id="split_1_didactique_des_sciences_cross_07"]
-[ext_resource type="Resource" uid="higher_uid://dxgntollm5mgk" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_08.tres" id="56_xns3r"]
 [ext_resource type="Resource" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_08_part2.tres" id="split_1_didactique_des_sciences_cross_08"]
-[ext_resource type="Resource" uid="higher_uid://cvx51omadecju" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_09.tres" id="57_5273r"]
 [ext_resource type="Resource" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_09_part2.tres" id="split_1_didactique_des_sciences_cross_09"]
-[ext_resource type="Resource" uid="higher_uid://dy4avsia1q3l3" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_10.tres" id="58_e0eky"]
 [ext_resource type="Resource" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_10_part2.tres" id="split_1_didactique_des_sciences_cross_10"]
-[ext_resource type="Resource" uid="higher_uid://gcwnewt3ahn7" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_11.tres" id="59_7xn6m"]
 [ext_resource type="Resource" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_11_part2.tres" id="split_1_didactique_des_sciences_cross_11"]
-[ext_resource type="Resource" uid="higher_uid://c74f8kqrqfr4p" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_12.tres" id="60_44kk8"]
-[ext_resource type="Resource" uid="higher_uid://dutarnrax3lcm" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_13.tres" id="61_3cdbl"]
 [ext_resource type="Resource" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_13_part2.tres" id="split_1_didactique_des_sciences_cross_13"]
-[ext_resource type="Resource" uid="higher_uid://q57jby74kshn" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_17.tres" id="62_65q1e"]
 [ext_resource type="Resource" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_17_part2.tres" id="split_1_didactique_des_sciences_cross_17"]
-[ext_resource type="Resource" uid="higher_uid://bl8mm3jl3r6w3" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_18.tres" id="63_3smu0"]
 [ext_resource type="Resource" path="res://data/superieur/es2/crossword/didactique_des_sciences_cross_18_part2.tres" id="split_1_didactique_des_sciences_cross_18"]
-[ext_resource type="Script" uid="higher_uid://br5q0sg4b052d" path="res://scripts/data/level_data.gd" id="level"]
-[ext_resource type="Script" uid="higher_uid://5t2j51l6wd4l" path="res://scripts/mini_games/mini_game_data.gd" id="mini_game"]
-[ext_resource type="Script" uid="higher_uid://mjs6wa16j8bi" path="res://scripts/data/subject_data.gd" id="subject"]
-[ext_resource type="Script" uid="higher_uid://dvqf0ovwg1l73" path="res://scripts/data/school_year_data.gd" id="year"]
+[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_01_part2.tres" id="split_1_neurosciences_cross_01"]
+[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_02_part2.tres" id="split_1_neurosciences_cross_02"]
+[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_03_part2.tres" id="split_1_neurosciences_cross_03"]
+[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_04_part2.tres" id="split_1_neurosciences_cross_04"]
+[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_05_part2.tres" id="split_1_neurosciences_cross_05"]
+[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_06_part2.tres" id="split_1_neurosciences_cross_06"]
+[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_07_part2.tres" id="split_1_neurosciences_cross_07"]
+[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_08_part2.tres" id="split_1_neurosciences_cross_08"]
+[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_09_part2.tres" id="split_1_neurosciences_cross_09"]
+[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_10_part2.tres" id="split_1_neurosciences_cross_10"]
+[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_11_part2.tres" id="split_1_neurosciences_cross_11"]
+[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_12_part2.tres" id="split_1_neurosciences_cross_12"]
+[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_13_part2.tres" id="split_1_neurosciences_cross_13"]
+[ext_resource type="Resource" path="res://data/superieur/educ/crossword/neurosciences_cross_14_part2.tres" id="split_1_neurosciences_cross_14"]
 
 [sub_resource type="Resource" id="Resource_0o1m1"]
 script = ExtResource("2_r34r7")
@@ -825,6 +832,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("18_pwhf1")])
 [sub_resource type="Resource" id="Resource_fp4py"]
 script = ExtResource("25_subject")
 name = "Sciences"
+icon = ExtResource("subject_icon_sciences")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_0o1m1"), SubResource("Resource_5e08x"), SubResource("Resource_kyrga"), SubResource("Resource_gnphd"), SubResource("Resource_qhv07"), SubResource("Resource_jdsna"), SubResource("Resource_8nsbw"), SubResource("Resource_2fbx6"), SubResource("Resource_h1yxs"), SubResource("Resource_ntu52"), SubResource("Resource_grwsx"), SubResource("Resource_lub8d"), SubResource("Resource_if7al"), SubResource("Resource_j5clp"), SubResource("quiz_level_1_s13uyv"), SubResource("Resource_fs2g1"), SubResource("Resource_1yoo5"), SubResource("Resource_igodk"), SubResource("Resource_e0twu"), SubResource("Resource_7vimj"), SubResource("Resource_mowov"), SubResource("quiz_level_1_04idlk"), SubResource("Resource_njwcl"), SubResource("Resource_60eae"), SubResource("Resource_ex564")])
 
 [sub_resource type="Resource" id="Resource_y6l6p"]
@@ -932,6 +940,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("30_or8mh")])
 [sub_resource type="Resource" id="Resource_pg876"]
 script = ExtResource("25_subject")
 name = "Sciences"
+icon = ExtResource("subject_icon_sciences")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_farl2"), SubResource("Resource_xrg6u"), SubResource("quiz_level_2_ywg58m"), SubResource("quiz_level_2_ced4za"), SubResource("Resource_jag6i"), SubResource("Resource_l4aom"), SubResource("Resource_68n3i"), SubResource("Resource_b3cn5"), SubResource("Resource_em4mm"), SubResource("quiz_level_2_2m1xnw"), SubResource("Resource_bhl8d"), SubResource("Resource_6d2hs"), SubResource("Resource_2jitu"), SubResource("Resource_hfv1r"), SubResource("Resource_ld287"), SubResource("quiz_level_2_cmt7b0"), SubResource("quiz_level_2_delq0t"), SubResource("Resource_hbg2o"), SubResource("Resource_l077q"), SubResource("Resource_1cmr4"), SubResource("Resource_1op2n"), SubResource("Resource_gmm2v"), SubResource("Resource_ib68h")])
 
 [sub_resource type="Resource" id="Resource_pud4c"]
@@ -1036,6 +1045,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("40_w47ng")])
 [sub_resource type="Resource" id="Resource_o4f4a"]
 script = ExtResource("25_subject")
 name = "Sciences"
+icon = ExtResource("subject_icon_sciences")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_eefwi"), SubResource("Resource_xrbs6"), SubResource("quiz_level_3_ublqjz"), SubResource("quiz_level_3_wqynz1"), SubResource("Resource_aun6q"), SubResource("Resource_h16iu"), SubResource("Resource_ey2y2"), SubResource("Resource_u4op5"), SubResource("Resource_qnno8"), SubResource("quiz_level_3_y5ahjn"), SubResource("quiz_level_3_xrpszr"), SubResource("Resource_rrriy"), SubResource("Resource_lfmni"), SubResource("Resource_u5jpe"), SubResource("Resource_yd5vc"), SubResource("quiz_level_3_6hh8g5"), SubResource("quiz_level_3_nze7al"), SubResource("Resource_agdbx"), SubResource("Resource_7tdx5"), SubResource("Resource_vmmxi"), SubResource("Resource_72oqw"), SubResource("Resource_x3jri")])
 
 [sub_resource type="Resource" id="Resource_cym5e"]
@@ -1186,6 +1196,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("58_kjwcs")])
 [sub_resource type="Resource" id="Resource_myu4n"]
 script = ExtResource("25_subject")
 name = "Sciences"
+icon = ExtResource("subject_icon_sciences")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_j7cto"), SubResource("Resource_y3482"), SubResource("quiz_level_4_b4w1s4"), SubResource("quiz_level_4_7fnexc"), SubResource("Resource_6t3tr"), SubResource("Resource_62533"), SubResource("Resource_lepov"), SubResource("Resource_g62ue"), SubResource("Resource_onhu4"), SubResource("Resource_h3sje"), SubResource("quiz_level_4_p759xa"), SubResource("quiz_level_4_13clnd"), SubResource("Resource_gswhu"), SubResource("Resource_cbv0f"), SubResource("Resource_obnld"), SubResource("Resource_qxec1"), SubResource("Resource_55eoa"), SubResource("Resource_fq3vi"), SubResource("quiz_level_4_sxq4z8"), SubResource("quiz_level_4_n5g3m6"), SubResource("Resource_r467e"), SubResource("Resource_ta4xw"), SubResource("Resource_ft1cj"), SubResource("Resource_wgm8c"), SubResource("Resource_3xfn2"), SubResource("Resource_yspyi"), SubResource("Resource_vaomd"), SubResource("Resource_jo8lg"), SubResource("quiz_level_4_xwv5ho"), SubResource("quiz_level_4_m8fq5m"), SubResource("Resource_gu16c"), SubResource("Resource_6bqj5"), SubResource("Resource_1al4c")])
 
 [sub_resource type="Resource" id="Resource_6vvp2"]
@@ -1354,6 +1365,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("75_vjurr")])
 [sub_resource type="Resource" id="Resource_3vm7u"]
 script = ExtResource("25_subject")
 name = "Sciences"
+icon = ExtResource("subject_icon_sciences")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_y7sei"), SubResource("Resource_xsbnh"), SubResource("quiz_level_5_z1q5si"), SubResource("quiz_level_5_4q58d7"), SubResource("Resource_uk1pa"), SubResource("Resource_8qe53"), SubResource("Resource_rat1a"), SubResource("Resource_qde88"), SubResource("Resource_1cb6u"), SubResource("quiz_level_5_mr7nkb"), SubResource("quiz_level_5_9vmb9b"), SubResource("Resource_3im1w"), SubResource("Resource_bvs1r"), SubResource("Resource_sgjgy"), SubResource("Resource_uwi7p"), SubResource("Resource_e1nk6"), SubResource("quiz_level_5_h52p15"), SubResource("quiz_level_5_uhfdo7"), SubResource("Resource_adujf"), SubResource("Resource_7tdgw"), SubResource("Resource_ognf3"), SubResource("Resource_4efta"), SubResource("Resource_euvvi"), SubResource("Resource_vw41b"), SubResource("quiz_level_5_xaudqp"), SubResource("quiz_level_5_7ozt37"), SubResource("Resource_rejrp"), SubResource("Resource_1xtmh"), SubResource("Resource_83nxc"), SubResource("Resource_bmtme"), SubResource("Resource_h6bv2"), SubResource("quiz_level_5_mbag95"), SubResource("quiz_level_5_try3y0"), SubResource("Resource_g8n24"), SubResource("Resource_ehjap"), SubResource("Resource_te0aj"), SubResource("Resource_08ynu")])
 
 [sub_resource type="Resource" id="Resource_jw6jj"]
@@ -1518,6 +1530,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("93_mq05i")])
 [sub_resource type="Resource" id="Resource_dj7hn"]
 script = ExtResource("25_subject")
 name = "Sciences"
+icon = ExtResource("subject_icon_sciences")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_snuwh"), SubResource("Resource_wxrm0"), SubResource("quiz_level_6_lkoj3l"), SubResource("quiz_level_6_wj7bem"), SubResource("quiz_level_6_g3c6kr"), SubResource("Resource_wca74"), SubResource("Resource_id03f"), SubResource("Resource_e40q8"), SubResource("Resource_67sk3"), SubResource("Resource_vje1o"), SubResource("Resource_q4fgx"), SubResource("Resource_ukgrh"), SubResource("Resource_4yetw"), SubResource("Resource_8yfya"), SubResource("quiz_level_6_qt86d5"), SubResource("quiz_level_6_ly0v10"), SubResource("quiz_level_6_45iiif"), SubResource("Resource_7tjij"), SubResource("Resource_t1wr6"), SubResource("Resource_amevp"), SubResource("Resource_xbco8"), SubResource("Resource_w3dnb"), SubResource("quiz_level_6_nqyatm"), SubResource("quiz_level_6_hh8kss"), SubResource("Resource_x11xv"), SubResource("Resource_out33"), SubResource("Resource_d2ey0"), SubResource("Resource_jf8v6"), SubResource("Resource_xg0kp"), SubResource("Resource_4wmgl"), SubResource("Resource_ai61u"), SubResource("Resource_t4bwh"), SubResource("quiz_level_6_gw9zmd"), SubResource("quiz_level_6_6uohsn"), SubResource("Resource_nhhiy"), SubResource("Resource_0aho7")])
 
 [sub_resource type="Resource" id="Resource_v6bkx"]
@@ -1608,6 +1621,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("114_u4op5")])
 [sub_resource type="Resource" id="Resource_1jq3u"]
 script = ExtResource("25_subject")
 name = "Biologie"
+icon = ExtResource("subject_icon_biology")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_n1i8i"), SubResource("Resource_cg5sd"), SubResource("Resource_bc1wr"), SubResource("Resource_u3j55"), SubResource("Resource_0j5ox"), SubResource("Resource_wndd6"), SubResource("Resource_rhc52"), SubResource("Resource_e7k6h"), SubResource("Resource_6s5mk"), SubResource("Resource_vdof8"), SubResource("Resource_i04if"), SubResource("Resource_psbmg"), SubResource("Resource_i1xdp"), SubResource("Resource_t7voq"), SubResource("Resource_cv05v"), SubResource("Resource_tf0bb"), SubResource("Resource_sbdgv"), SubResource("Resource_orwjd"), SubResource("Resource_wuvrp"), SubResource("Resource_33c2w")])
 
 [sub_resource type="Resource" id="Resource_5v5al"]
@@ -1677,6 +1691,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("130_uwi7p")])
 [sub_resource type="Resource" id="Resource_umjnk"]
 script = ExtResource("25_subject")
 name = "Chimie"
+icon = ExtResource("subject_icon_chemistry")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_5v5al"), SubResource("Resource_e6ek8"), SubResource("Resource_exq01"), SubResource("Resource_krqqm"), SubResource("Resource_picv8"), SubResource("Resource_iwwvn"), SubResource("Resource_m4ckj"), SubResource("Resource_54ngj"), SubResource("Resource_5xvaf"), SubResource("Resource_fx7nx"), SubResource("Resource_f1u4o"), SubResource("Resource_v0xxb"), SubResource("Resource_t88n3"), SubResource("Resource_je13c"), SubResource("Resource_u2hvc"), SubResource("Resource_qp6yq")])
 
 [sub_resource type="Resource" id="Resource_t25xf"]
@@ -1738,6 +1753,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("144_tdnn0")])
 [sub_resource type="Resource" id="Resource_vd4pv"]
 script = ExtResource("25_subject")
 name = "Physique"
+icon = ExtResource("subject_icon_physics")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_t25xf"), SubResource("Resource_pn22b"), SubResource("Resource_yrk2i"), SubResource("Resource_gt6qv"), SubResource("Resource_eh22t"), SubResource("Resource_h5ush"), SubResource("Resource_sfvb1"), SubResource("Resource_ovbrj"), SubResource("Resource_nowsy"), SubResource("Resource_kaov4"), SubResource("Resource_myktd"), SubResource("Resource_ismjx"), SubResource("Resource_f1h8q"), SubResource("Resource_oe11w")])
 
 [sub_resource type="Resource" id="Resource_pi6i0"]
@@ -1824,6 +1840,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("163_6nj5x")])
 [sub_resource type="Resource" id="Resource_mkruv"]
 script = ExtResource("25_subject")
 name = "Biologie"
+icon = ExtResource("subject_icon_biology")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_xb7ai"), SubResource("Resource_53p7a"), SubResource("Resource_s3kp5"), SubResource("Resource_1g1wk"), SubResource("Resource_l6qbq"), SubResource("Resource_iekrg"), SubResource("Resource_1jakj"), SubResource("Resource_hn1dq"), SubResource("Resource_o4xru"), SubResource("Resource_ho4gd"), SubResource("Resource_1g42p"), SubResource("Resource_3580d"), SubResource("Resource_pmm0d"), SubResource("Resource_cp3ht"), SubResource("Resource_e1b8b"), SubResource("Resource_1b48a"), SubResource("Resource_r4eb2"), SubResource("Resource_c5pvs"), SubResource("Resource_kab3f")])
 
 [sub_resource type="Resource" id="Resource_5xcg7"]
@@ -1897,6 +1914,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("181_1qy7u")])
 [sub_resource type="Resource" id="Resource_paigh"]
 script = ExtResource("25_subject")
 name = "Chimie"
+icon = ExtResource("subject_icon_chemistry")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_5xcg7"), SubResource("Resource_hxsx6"), SubResource("Resource_8uwvl"), SubResource("Resource_h8msd"), SubResource("Resource_jummt"), SubResource("Resource_xh24b"), SubResource("Resource_b46wn"), SubResource("Resource_hxiqe"), SubResource("Resource_2xoda"), SubResource("Resource_5elfj"), SubResource("Resource_jq3ib"), SubResource("Resource_724yw"), SubResource("Resource_wtby2"), SubResource("Resource_33ev7"), SubResource("Resource_gsus1"), SubResource("Resource_fk5b7"), SubResource("Resource_wxp65")])
 
 [sub_resource type="Resource" id="Resource_y5pf5"]
@@ -1962,6 +1980,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("197_ekdts")])
 [sub_resource type="Resource" id="Resource_2ynua"]
 script = ExtResource("25_subject")
 name = "Physique"
+icon = ExtResource("subject_icon_physics")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_y5pf5"), SubResource("Resource_6kvib"), SubResource("Resource_dh77w"), SubResource("Resource_pk7si"), SubResource("Resource_52vei"), SubResource("Resource_exey3"), SubResource("Resource_r51lo"), SubResource("Resource_q5e77"), SubResource("Resource_nnnjj"), SubResource("Resource_i2sxf"), SubResource("Resource_hikpv"), SubResource("Resource_aehbl"), SubResource("Resource_sa8t6"), SubResource("Resource_5jhyi"), SubResource("Resource_rxda3")])
 
 [sub_resource type="Resource" id="Resource_sis3n"]
@@ -2100,6 +2119,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("229_haigj")])
 [sub_resource type="Resource" id="Resource_frfyx"]
 script = ExtResource("25_subject")
 name = "Biologie"
+icon = ExtResource("subject_icon_biology")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_d8nbx"), SubResource("Resource_firr6"), SubResource("Resource_kg138"), SubResource("Resource_n86i1"), SubResource("Resource_p1phs"), SubResource("Resource_67et6"), SubResource("Resource_wvm5n"), SubResource("Resource_8iu5l"), SubResource("Resource_dlwyv"), SubResource("Resource_522bj"), SubResource("Resource_rh2eh"), SubResource("Resource_agu4a"), SubResource("Resource_ti470"), SubResource("Resource_dxvkd"), SubResource("Resource_j61gr"), SubResource("Resource_k1qcu"), SubResource("Resource_ol670"), SubResource("Resource_eok3r"), SubResource("Resource_48b41"), SubResource("Resource_ey8ux"), SubResource("Resource_x3muc"), SubResource("Resource_ckore"), SubResource("Resource_vdptb"), SubResource("Resource_w13g0"), SubResource("Resource_xkbri"), SubResource("Resource_03bvk"), SubResource("Resource_qyeit"), SubResource("Resource_gpnnr"), SubResource("Resource_1lx4k"), SubResource("Resource_xyvrs"), SubResource("Resource_1n10g"), SubResource("Resource_2mxdw")])
 
 [sub_resource type="Resource" id="Resource_isg6r"]
@@ -2181,6 +2201,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("248_akgn3")])
 [sub_resource type="Resource" id="Resource_o6wdy"]
 script = ExtResource("25_subject")
 name = "Chimie"
+icon = ExtResource("subject_icon_chemistry")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_isg6r"), SubResource("Resource_8g412"), SubResource("Resource_ywstf"), SubResource("Resource_yhtam"), SubResource("Resource_87otj"), SubResource("Resource_mcxqq"), SubResource("Resource_v24aw"), SubResource("Resource_rmh00"), SubResource("Resource_cf71x"), SubResource("Resource_wptfv"), SubResource("Resource_ep1x7"), SubResource("Resource_q2hrn"), SubResource("Resource_g0npt"), SubResource("Resource_d10oi"), SubResource("Resource_33550"), SubResource("Resource_j5g6n"), SubResource("Resource_lm0tn"), SubResource("Resource_guf1w"), SubResource("Resource_ollli")])
 
 [sub_resource type="Resource" id="Resource_coiqu"]
@@ -2258,6 +2279,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("266_u3geb")])
 [sub_resource type="Resource" id="Resource_7230c"]
 script = ExtResource("25_subject")
 name = "Physique"
+icon = ExtResource("subject_icon_physics")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_coiqu"), SubResource("Resource_5t1h0"), SubResource("Resource_o4jaa"), SubResource("Resource_a7kvu"), SubResource("Resource_io7cm"), SubResource("Resource_a3lr7"), SubResource("Resource_wfes3"), SubResource("Resource_5pmye"), SubResource("Resource_3m35m"), SubResource("Resource_fuash"), SubResource("Resource_mlktw"), SubResource("Resource_tqki0"), SubResource("Resource_pacpl"), SubResource("Resource_2cdqm"), SubResource("Resource_0m877"), SubResource("Resource_g2j3t"), SubResource("Resource_8saaa"), SubResource("Resource_bufvy")])
 
 [sub_resource type="Resource" id="Resource_k5spm"]
@@ -2448,6 +2470,7 @@ metadata/_custom_type_script = "uid://br5q0sg4b052d"
 [sub_resource type="Resource" id="Subject_biologie"]
 script = ExtResource("25_subject")
 name = "Biologie"
+icon = ExtResource("subject_icon_biology")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_w46bf"), SubResource("Resource_vjkum"), SubResource("Resource_snn74"), SubResource("Resource_2jjq6"), SubResource("Resource_rp2v0"), SubResource("Resource_b06qv"), SubResource("Resource_kplp0"), SubResource("Resource_0tubd"), SubResource("Resource_43ofh"), SubResource("Resource_562mk"), SubResource("Resource_8a55v"), SubResource("Resource_leu7v"), SubResource("Resource_h7085"), SubResource("Resource_frr8y"), SubResource("Resource_c8be8"), SubResource("Resource_uinbi"), SubResource("Resource_g2kih"), SubResource("Resource_hdf2c"), SubResource("Resource_c6xja"), SubResource("Resource_4nmmn"), SubResource("Resource_r3sss"), SubResource("Resource_ldiqn"), SubResource("Resource_qd7to"), SubResource("Resource_u3414"), SubResource("Resource_uoxst"), SubResource("Resource_q0bag"), SubResource("Resource_n2a7k"), SubResource("Resource_ltsaj"), SubResource("Resource_2bcoo"), SubResource("Resource_07n5x"), SubResource("Resource_rnyso"), SubResource("Resource_m0fc3"), SubResource("Resource_bolxj"), SubResource("Resource_xangp"), SubResource("Resource_a08uh"), SubResource("Resource_qtl8g")])
 
 [sub_resource type="Resource" id="Resource_ca4gj"]
@@ -2528,6 +2551,7 @@ metadata/_custom_type_script = "uid://br5q0sg4b052d"
 [sub_resource type="Resource" id="Subject_chimie"]
 script = ExtResource("25_subject")
 name = "Chimie"
+icon = ExtResource("subject_icon_chemistry")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_ca4gj"), SubResource("Resource_i0cih"), SubResource("Resource_estt7"), SubResource("Resource_df4pw"), SubResource("Resource_1vna2"), SubResource("Resource_05shb"), SubResource("Resource_juk46"), SubResource("Resource_uxelm"), SubResource("Resource_d1yj4"), SubResource("Resource_66vb4"), SubResource("Resource_ysa45"), SubResource("Resource_iul87"), SubResource("Resource_ij4dm"), SubResource("Resource_c1m8i"), SubResource("Resource_0rsvh")])
 
 [sub_resource type="Resource" id="Resource_joy1j"]
@@ -2598,6 +2622,7 @@ metadata/_custom_type_script = "uid://br5q0sg4b052d"
 [sub_resource type="Resource" id="Subject_physique"]
 script = ExtResource("25_subject")
 name = "Physique"
+icon = ExtResource("subject_icon_physics")
 levels = Array[ExtResource("2_r34r7")]([SubResource("Resource_joy1j"), SubResource("Resource_0bmhh"), SubResource("Resource_b1r1l"), SubResource("Resource_uplql"), SubResource("Resource_g1gha"), SubResource("Resource_40vv1"), SubResource("Resource_0ipwn"), SubResource("Resource_lggs4"), SubResource("Resource_os888"), SubResource("Resource_ty4fw"), SubResource("Resource_h2tmv"), SubResource("Resource_2bgpk"), SubResource("Resource_xx6mc")])
 
 [sub_resource type="Resource" id="SchoolYear_s4"]
@@ -2793,6 +2818,7 @@ metadata/_custom_type_script = "uid://br5q0sg4b052d"
 [sub_resource type="Resource" id="Subject_s5_biologie"]
 script = ExtResource("25_subject")
 name = "Biologie"
+icon = ExtResource("subject_icon_biology")
 levels = Array[ExtResource("2_r34r7")]([SubResource("s5_level_1"), SubResource("s5_level_2"), SubResource("s5_level_3"), SubResource("s5_level_9"), SubResource("s5_level_10"), SubResource("s5_level_19"), SubResource("s5_level_20"), SubResource("s5_level_21"), SubResource("s5_level_22"), SubResource("s5_level_23"), SubResource("s5_level_24"), SubResource("s5_level_25"), SubResource("s5_level_26"), SubResource("s5_level_4"), SubResource("s5_level_5"), SubResource("s5_level_6"), SubResource("s5_level_7"), SubResource("s5_level_8"), SubResource("s5_level_11"), SubResource("s5_level_12"), SubResource("s5_level_13"), SubResource("s5_level_14"), SubResource("s5_level_15"), SubResource("s5_level_16"), SubResource("s5_level_17"), SubResource("s5_level_18"), SubResource("s5_level_31"), SubResource("s5_level_32"), SubResource("s5_level_33"), SubResource("s5_level_34"), SubResource("s5_level_35"), SubResource("s5_level_36"), SubResource("s5_level_37"), SubResource("s5_level_27"), SubResource("s5_level_28"), SubResource("s5_level_29"), SubResource("s5_level_30")])
 metadata/_custom_type_script = "uid://mjs6wa16j8bi"
 
@@ -2884,6 +2910,7 @@ metadata/_custom_type_script = "uid://br5q0sg4b052d"
 [sub_resource type="Resource" id="Subject_s5_chimie"]
 script = ExtResource("25_subject")
 name = "Chimie"
+icon = ExtResource("subject_icon_chemistry")
 levels = Array[ExtResource("2_r34r7")]([SubResource("s5_level_38"), SubResource("s5_level_39"), SubResource("s5_level_40"), SubResource("s5_level_41"), SubResource("s5_level_44"), SubResource("s5_level_45"), SubResource("s5_level_42"), SubResource("s5_level_43"), SubResource("s5_level_50"), SubResource("s5_level_51"), SubResource("s5_level_46"), SubResource("s5_level_47"), SubResource("s5_level_48"), SubResource("s5_level_49"), SubResource("s5_level_52"), SubResource("s5_level_53"), SubResource("s5_level_54")])
 metadata/_custom_type_script = "uid://mjs6wa16j8bi"
 
@@ -2950,6 +2977,7 @@ metadata/_custom_type_script = "uid://br5q0sg4b052d"
 [sub_resource type="Resource" id="Subject_s5_physique"]
 script = ExtResource("25_subject")
 name = "Physique"
+icon = ExtResource("subject_icon_physics")
 levels = Array[ExtResource("2_r34r7")]([SubResource("s5_level_55"), SubResource("s5_level_56"), SubResource("s5_level_57"), SubResource("s5_level_58"), SubResource("s5_level_59"), SubResource("s5_level_60"), SubResource("s5_level_63"), SubResource("s5_level_64"), SubResource("s5_level_61"), SubResource("s5_level_62"), SubResource("s5_level_65"), SubResource("s5_level_66")])
 metadata/_custom_type_script = "uid://mjs6wa16j8bi"
 
@@ -3092,6 +3120,7 @@ metadata/_custom_type_script = "uid://br5q0sg4b052d"
 [sub_resource type="Resource" id="Subject_s6_biologie"]
 script = ExtResource("25_subject")
 name = "Biologie"
+icon = ExtResource("subject_icon_biology")
 levels = Array[ExtResource("2_r34r7")]([SubResource("s6_level_67"), SubResource("s6_level_68"), SubResource("s6_level_69"), SubResource("s6_level_70"), SubResource("s6_level_71"), SubResource("s6_level_76"), SubResource("s6_level_77"), SubResource("s6_level_78"), SubResource("s6_level_79"), SubResource("s6_level_83"), SubResource("s6_level_84"), SubResource("s6_level_85"), SubResource("s6_level_86"), SubResource("s6_level_87"), SubResource("s6_level_88"), SubResource("s6_level_89"), SubResource("s6_level_90"), SubResource("s6_level_91"), SubResource("s6_level_92"), SubResource("s6_level_72"), SubResource("s6_level_73"), SubResource("s6_level_74"), SubResource("s6_level_75"), SubResource("s6_level_80"), SubResource("s6_level_81"), SubResource("s6_level_82")])
 metadata/_custom_type_script = "uid://mjs6wa16j8bi"
 
@@ -3158,6 +3187,7 @@ metadata/_custom_type_script = "uid://br5q0sg4b052d"
 [sub_resource type="Resource" id="Subject_s6_chimie"]
 script = ExtResource("25_subject")
 name = "Chimie"
+icon = ExtResource("subject_icon_chemistry")
 levels = Array[ExtResource("2_r34r7")]([SubResource("s6_level_93"), SubResource("s6_level_94"), SubResource("s6_level_95"), SubResource("s6_level_96"), SubResource("s6_level_97"), SubResource("s6_level_100"), SubResource("s6_level_101"), SubResource("s6_level_98"), SubResource("s6_level_99"), SubResource("s6_level_102"), SubResource("s6_level_103"), SubResource("s6_level_104")])
 metadata/_custom_type_script = "uid://mjs6wa16j8bi"
 
@@ -3234,6 +3264,7 @@ metadata/_custom_type_script = "uid://br5q0sg4b052d"
 [sub_resource type="Resource" id="Subject_s6_physique"]
 script = ExtResource("25_subject")
 name = "Physique"
+icon = ExtResource("subject_icon_physics")
 levels = Array[ExtResource("2_r34r7")]([SubResource("s6_level_105"), SubResource("s6_level_106"), SubResource("s6_level_107"), SubResource("s6_level_108"), SubResource("s6_level_109"), SubResource("s6_level_110"), SubResource("s6_level_111"), SubResource("s6_level_114"), SubResource("s6_level_115"), SubResource("s6_level_112"), SubResource("s6_level_113"), SubResource("s6_level_116"), SubResource("s6_level_117"), SubResource("s6_level_118")])
 metadata/_custom_type_script = "uid://mjs6wa16j8bi"
 
@@ -3358,6 +3389,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("32_v7jsd"), ExtResource
 [sub_resource type="Resource" id="higher_subject_1"]
 script = ExtResource("25_subject")
 name = "Neurosciences"
+icon = ExtResource("subject_icon_neurosciences")
 category_name = "Educateur spécialisé"
 display_title = "Éducateur - Neurosciences"
 levels = Array[ExtResource("2_r34r7")]([SubResource("higher_subject_1_level_1"), SubResource("higher_subject_1_level_2"), SubResource("higher_subject_1_level_3"), SubResource("higher_subject_1_level_4"), SubResource("higher_subject_1_level_5"), SubResource("higher_subject_1_level_6"), SubResource("higher_subject_1_level_7"), SubResource("higher_subject_1_level_8"), SubResource("higher_subject_1_level_9"), SubResource("higher_subject_1_level_10"), SubResource("higher_subject_1_level_11"), SubResource("higher_subject_1_level_12"), SubResource("higher_subject_1_level_13"), SubResource("higher_subject_1_level_14"), SubResource("higher_subject_1_level_15"), SubResource("higher_subject_1_level_16"), SubResource("higher_subject_1_level_17"), SubResource("higher_subject_1_level_18"), SubResource("higher_subject_1_level_19"), SubResource("higher_subject_1_level_20"), SubResource("higher_subject_1_level_21"), SubResource("higher_subject_1_level_22"), SubResource("higher_subject_1_level_23"), SubResource("higher_subject_1_level_24"), SubResource("higher_subject_1_level_25"), SubResource("higher_subject_1_level_26"), SubResource("higher_subject_1_level_27"), SubResource("higher_subject_1_level_28")])
@@ -3489,6 +3521,7 @@ mini_games = Array[ExtResource("1_vllua")]([ExtResource("63_3smu0"), ExtResource
 [sub_resource type="Resource" id="higher_subject_2"]
 script = ExtResource("25_subject")
 name = "Didactique des sciences"
+icon = ExtResource("subject_icon_book")
 category_name = "Enseignement de section 2"
 display_title = "ES2 - Didactique des sciences"
 levels = Array[ExtResource("2_r34r7")]([SubResource("higher_subject_2_level_1"), SubResource("higher_subject_2_level_2"), SubResource("higher_subject_2_level_3"), SubResource("higher_subject_2_level_4"), SubResource("higher_subject_2_level_5"), SubResource("higher_subject_2_level_6"), SubResource("higher_subject_2_level_7"), SubResource("higher_subject_2_level_8"), SubResource("higher_subject_2_level_9"), SubResource("higher_subject_2_level_10"), SubResource("higher_subject_2_level_11"), SubResource("higher_subject_2_level_12"), SubResource("higher_subject_2_level_13"), SubResource("higher_subject_2_level_14"), SubResource("higher_subject_2_level_15"), SubResource("higher_subject_2_level_16"), SubResource("higher_subject_2_level_17"), SubResource("higher_subject_2_level_18"), SubResource("higher_subject_2_level_19"), SubResource("higher_subject_2_level_20"), SubResource("higher_subject_2_level_21"), SubResource("higher_subject_2_level_22"), SubResource("higher_subject_2_level_23"), SubResource("higher_subject_2_level_24"), SubResource("higher_subject_2_level_25"), SubResource("higher_subject_2_level_26"), SubResource("higher_subject_2_level_27"), SubResource("higher_subject_2_level_28"), SubResource("higher_subject_2_level_29"), SubResource("higher_subject_2_level_30"), SubResource("higher_subject_2_level_31")])

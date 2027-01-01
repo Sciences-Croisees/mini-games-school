@@ -1,7 +1,7 @@
 class_name Level
 extends Control
 
-const PROGRESS_TWEEN_DURATION := 0.3
+@export var progress_tween_duration := 0.3
 
 @export var mini_game_label: Label
 @export var mini_game_container: Control
@@ -13,10 +13,6 @@ const PROGRESS_TWEEN_DURATION := 0.3
 @export var back_button: Button
 @export var school_year_label: Label
 @export var subject_icon: TextureRect
-@export var subject_button: Button
-@export var chemistry_texture: Texture2D
-@export var physics_texture: Texture2D
-@export var biology_texture: Texture2D
 @export var generic_subject_texture: Texture2D
 
 var level_index: int
@@ -39,7 +35,6 @@ func _initialize_mini_game() -> void:
 	validate_button.hide()
 	validate_button.pressed.connect(_on_validate_button_pressed)
 	back_button.pressed.connect(_on_back_button_pressed)
-	subject_button.pressed.connect(_on_subject_button_pressed)
 	progress_bar.hide()
 	progress_bar.value = 0
 	if level_data.mini_games.is_empty():
@@ -54,19 +49,7 @@ func _update_context_pill() -> void:
 	var school_year := study_level.school_years[game_state.current_school_year]
 	var subject := school_year.subjects[game_state.current_subject]
 	school_year_label.text = school_year.name
-	subject_icon.texture = _subject_icon_for(subject)
-	subject_button.tooltip_text = subject.name
-
-
-func _subject_icon_for(subject: SubjectData) -> Texture2D:
-	var normalized_name := LetterNormalizer.base_text(subject.name).to_lower()
-	if normalized_name.contains("chim"):
-		return chemistry_texture
-	if normalized_name.contains("phys"):
-		return physics_texture
-	if normalized_name.contains("bio"):
-		return biology_texture
-	return generic_subject_texture
+	subject_icon.texture = subject.icon if subject.icon != null else generic_subject_texture
 
 
 func _show_current_mini_game() -> void:
@@ -138,10 +121,13 @@ func _kind_of(mini_game: MiniGameData) -> String:
 func _save_partial_progress() -> void:
 	if _mini_game_ui == null or not _mini_game_ui.has_method("get_partial_state"):
 		return
+	var state: Dictionary = _mini_game_ui.get_partial_state()
+	if state.is_empty():
+		return
 	_game_manager.game_state.save_partial_progress(
 		level_index,
 		_mini_game_kind,
-		_mini_game_ui.get_partial_state(),
+		state,
 	)
 
 
@@ -158,7 +144,7 @@ func _restore_partial_progress() -> void:
 
 func _on_mini_game_progress_changed(completed_count: int, total_count: int) -> void:
 	progress_bar.max_value = total_count
-	create_tween().tween_property(progress_bar, "value", completed_count, PROGRESS_TWEEN_DURATION)
+	create_tween().tween_property(progress_bar, "value", completed_count, progress_tween_duration)
 	_save_partial_progress()
 
 
@@ -208,9 +194,4 @@ func _on_validate_button_pressed() -> void:
 func _on_back_button_pressed() -> void:
 	_save_partial_progress()
 	_game_manager.game_ui_manager.show_menu()
-	queue_free()
-
-
-func _on_subject_button_pressed() -> void:
-	_game_manager.game_ui_manager.show_subjects_menu()
 	queue_free()
