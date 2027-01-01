@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://dgxh18nboxsck"]
 
+[ext_resource type="Resource" path="res://data/player_feedback_settings.tres" id="feedback_settings"]
+[ext_resource type="Theme" path="res://content/theme/player_feedback.tres" id="feedback_theme"]
 [ext_resource type="Script" uid="uid://chfxvwlqr0oqm" path="res://scripts/ui/game_ui.gd" id="1_7e7t2"]
 [ext_resource type="PackedScene" uid="uid://0gapd7wm8ydd" path="res://content/prefabs/ui/button_level_ui.tscn" id="2_npsjx"]
 [ext_resource type="PackedScene" uid="uid://dy4o76u7t5tkx" path="res://content/prefabs/ui/menu_select_levels_ui.tscn" id="3_hpqhx"]
@@ -17,6 +19,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_7e7t2")
+feedback = ExtResource("feedback_settings")
+feedback_theme = ExtResource("feedback_theme")
 menu_start = NodePath("MenuStartUI")
 menu_study_levels = NodePath("MenuStudyLevelsUI")
 menu_school_years = NodePath("MenuSchoolYearsUI")

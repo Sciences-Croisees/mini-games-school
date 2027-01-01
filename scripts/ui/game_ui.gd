@@ -1,50 +1,8 @@
 class_name GameUI
 extends Control
 
-const STUDY_LEVEL_BUTTON_MIN_SIZE := Vector2(360, 90)
-const STUDY_LEVEL_BUTTON_FONT_SIZE := 40
-const HIGHER_BUTTON_MIN_SIZE := Vector2(500, 120)
-const HIGHER_BUTTON_FONT_SIZE := 24
-const STUDY_LEVEL_PROGRESS_HEIGHT := 28
-const STUDY_LEVEL_ENTRY_SEPARATION := 8
-const SCHOOL_YEAR_BUTTON_MIN_SIZE := Vector2(200, 90)
-const SUBJECT_PROGRESS_HEIGHT := 22
-const PROGRESS_FILL_COLOR := Color(0.35, 0.65, 1.0)
-const PROGRESS_COMPLETE_COLOR := Color(0.3, 0.8, 0.4)
-const PROGRESS_BACKGROUND_COLOR := Color(0.08, 0.12, 0.22, 0.65)
-const BADGE_OFFSET_LEFT := -44.0
-const BADGE_OFFSET_TOP := 8.0
-const BADGE_OFFSET_RIGHT := -8.0
-const BADGE_OFFSET_BOTTOM := 44.0
-const COMPLETION_DIM_COLOR := Color(0, 0, 0, 0.45)
-const COMPLETION_PANEL_COLOR := Color(0.1, 0.14, 0.22, 0.95)
-const COMPLETION_PANEL_BORDER_COLOR := Color(1, 1, 1, 0.6)
-const COMPLETION_PANEL_BORDER_WIDTH := 2
-const COMPLETION_PANEL_CORNER_RADIUS := 24
-const COMPLETION_PANEL_MARGIN_X := 36.0
-const COMPLETION_PANEL_MARGIN_Y := 24.0
-const COMPLETION_PANEL_MIN_WIDTH := 430
-const COMPLETION_CONTENT_SEPARATION := 16
-const COMPLETION_TITLE_TEXT := "BRAVO !"
-const COMPLETION_TITLE_FONT_SIZE := 72
-const COMPLETION_MESSAGE_MIN_WIDTH := 380
-const COMPLETION_MESSAGE_FONT_SIZE := 30
-const COMPLETION_YEAR_MESSAGE := "Tu as terminé tous les niveaux de cette année !"
-const COMPLETION_SUBJECT_MESSAGE := (
-	"Tu as terminé tous les niveaux de cette matière " + "pour cette année !"
-)
-const COMPLETION_CONTINUE_TEXT := "Continuer"
-const COMPLETION_BUTTON_MIN_SIZE := Vector2(260, 64)
-const COMPLETION_BUTTON_FONT_SIZE := 32
-const TITLE_POP_SCALE := 1.25
-const TITLE_POP_COLOR := Color(1.5, 1.9, 1.5)
-const CONFETTI_FRACTIONS: Array[float] = [0.25, 0.5, 0.75]
-const CONFETTI_HEIGHT_FRACTION := 0.35
-const HIGHER_PROGRESS_VIEWPORT_MARGIN := 40.0
-const COMING_SOON_TEXT := "Bientôt disponible"
-const COMING_SOON_FONT_SIZE := 24
-const COMING_SOON_COLOR := Color(1.0, 1.0, 1.0, 0.7)
-
+@export var feedback: PlayerFeedbackSettings
+@export var feedback_theme: Theme
 @export var menu_start: MenuStartUI
 @export var menu_study_levels: MenuStudyLevelsUI
 @export var menu_school_years: MenuSchoolYearsUI
@@ -99,13 +57,13 @@ func _populate_study_levels() -> void:
 		var study_level := study_levels[study_level_index]
 		var entry := _create_choice_entry(
 			study_level.name,
-			STUDY_LEVEL_BUTTON_MIN_SIZE,
+			feedback.study_level_button_min_size,
 			study_level.has_levels(),
 			_on_study_level_selected.bind(study_level_index),
 		)
 		var progress_bar := _make_progress_bar(
-			STUDY_LEVEL_BUTTON_MIN_SIZE.x,
-			STUDY_LEVEL_PROGRESS_HEIGHT,
+			feedback.study_level_button_min_size.x,
+			feedback.study_level_progress_height,
 		)
 
 		entry.add_child(progress_bar)
@@ -140,7 +98,7 @@ func _populate_school_years(study_level_index: int) -> void:
 		var school_year := school_years[school_year_index]
 		var entry := _create_choice_entry(
 			school_year.name,
-			SCHOOL_YEAR_BUTTON_MIN_SIZE,
+			feedback.school_year_button_min_size,
 			school_year.has_levels(),
 			_on_school_year_selected.bind(school_year_index),
 		)
@@ -168,13 +126,13 @@ func _populate_subjects() -> void:
 		var subject := subjects[subject_index]
 		var entry := _create_choice_entry(
 			subject.name,
-			STUDY_LEVEL_BUTTON_MIN_SIZE,
+			feedback.study_level_button_min_size,
 			subject.has_levels(),
 			_on_subject_selected.bind(subject_index),
 		)
 		var progress_bar := _make_progress_bar(
-			STUDY_LEVEL_BUTTON_MIN_SIZE.x,
-			SUBJECT_PROGRESS_HEIGHT,
+			feedback.study_level_button_min_size.x,
+			feedback.subject_progress_height,
 		)
 		entry.add_child(progress_bar)
 		_subject_progress_bars[subject_index] = progress_bar
@@ -189,17 +147,21 @@ func _create_choice_entry(
 	minimum_size: Vector2,
 	is_available: bool,
 	on_pressed: Callable,
-	font_size: int = STUDY_LEVEL_BUTTON_FONT_SIZE,
+	font_size: int = -1,
 ) -> VBoxContainer:
 	var entry := VBoxContainer.new()
-	entry.add_theme_constant_override("separation", STUDY_LEVEL_ENTRY_SEPARATION)
+	entry.add_theme_constant_override("separation", feedback.study_level_entry_separation)
 	var button := Button.new()
 	button.text = button_text
 	var button_size := minimum_size
 	if _is_higher_navigation:
-		button_size.x = minf(button_size.x, get_viewport_rect().size.x - 40.0)
+		button_size.x = minf(
+			button_size.x, get_viewport_rect().size.x - feedback.button_viewport_margin
+		)
 	button.custom_minimum_size = button_size
-	button.add_theme_font_size_override("font_size", font_size)
+	button.add_theme_font_size_override(
+		"font_size", font_size if font_size >= 0 else feedback.study_level_button_font_size
+	)
 	button.disabled = not is_available
 	button.pressed.connect(on_pressed)
 	entry.add_child(button)
@@ -210,16 +172,19 @@ func _create_choice_entry(
 
 func _create_coming_soon_label() -> Label:
 	var label := Label.new()
-	label.text = COMING_SOON_TEXT
+	label.text = feedback.coming_soon_text
 	label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	label.add_theme_font_size_override("font_size", COMING_SOON_FONT_SIZE)
-	label.add_theme_color_override("font_color", COMING_SOON_COLOR)
+	label.add_theme_font_size_override("font_size", feedback.coming_soon_font_size)
+	label.add_theme_color_override(
+		"font_color", feedback_theme.get_color("coming_soon_color", "PlayerFeedback")
+	)
 	return label
 
 
-func _make_bar_style(color: Color, bar_height: float) -> StyleBoxFlat:
-	var style := StyleBoxFlat.new()
-	style.bg_color = color
+func _make_bar_style(style_name: String, bar_height: float) -> StyleBoxFlat:
+	var style := (
+		feedback_theme.get_stylebox(style_name, "PlayerFeedback").duplicate() as StyleBoxFlat
+	)
 	var radius := int(bar_height / 2.0)
 	style.corner_radius_top_left = radius
 	style.corner_radius_top_right = radius
@@ -237,24 +202,24 @@ func _make_progress_bar(bar_width: float, bar_height: float) -> ProgressBar:
 	bar.show_percentage = true
 	bar.add_theme_stylebox_override(
 		"background",
-		_make_bar_style(PROGRESS_BACKGROUND_COLOR, bar_height),
+		_make_bar_style("progress_background", bar_height),
 	)
-	bar.add_theme_stylebox_override("fill", _make_bar_style(PROGRESS_FILL_COLOR, bar_height))
+	bar.add_theme_stylebox_override("fill", _make_bar_style("progress_fill", bar_height))
 	return bar
 
 
 func _apply_progress_complete_style(bar: ProgressBar, is_complete: bool) -> void:
-	var fill_color := PROGRESS_COMPLETE_COLOR if is_complete else PROGRESS_FILL_COLOR
-	bar.add_theme_stylebox_override("fill", _make_bar_style(fill_color, bar.custom_minimum_size.y))
+	var style_name := "progress_complete" if is_complete else "progress_fill"
+	bar.add_theme_stylebox_override("fill", _make_bar_style(style_name, bar.custom_minimum_size.y))
 
 
 func _add_check_badge(button: Button) -> CheckBadge:
 	var badge := CheckBadge.new()
 	badge.set_anchors_preset(Control.PRESET_TOP_RIGHT)
-	badge.offset_left = BADGE_OFFSET_LEFT
-	badge.offset_top = BADGE_OFFSET_TOP
-	badge.offset_right = BADGE_OFFSET_RIGHT
-	badge.offset_bottom = BADGE_OFFSET_BOTTOM
+	badge.offset_left = feedback.badge_offset_left
+	badge.offset_top = feedback.badge_offset_top
+	badge.offset_right = feedback.badge_offset_right
+	badge.offset_bottom = feedback.badge_offset_bottom
 	badge.visible = false
 	button.add_child(badge)
 	return badge
@@ -314,47 +279,44 @@ func _ensure_completion_popup() -> void:
 		return
 	_completion_popup = ColorRect.new()
 	_completion_popup.set_anchors_preset(Control.PRESET_FULL_RECT)
-	_completion_popup.color = COMPLETION_DIM_COLOR
+	_completion_popup.color = feedback_theme.get_color("completion_dim_color", "PlayerFeedback")
 	_completion_popup.visible = false
 	var center := CenterContainer.new()
 	center.set_anchors_preset(Control.PRESET_FULL_RECT)
 	center.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_completion_popup.add_child(center)
 	_completion_panel = PanelContainer.new()
-	var panel_style := StyleBoxFlat.new()
-	panel_style.bg_color = COMPLETION_PANEL_COLOR
-	panel_style.border_color = COMPLETION_PANEL_BORDER_COLOR
-	panel_style.set_border_width_all(COMPLETION_PANEL_BORDER_WIDTH)
-	panel_style.set_corner_radius_all(COMPLETION_PANEL_CORNER_RADIUS)
-	panel_style.content_margin_left = COMPLETION_PANEL_MARGIN_X
-	panel_style.content_margin_right = COMPLETION_PANEL_MARGIN_X
-	panel_style.content_margin_top = COMPLETION_PANEL_MARGIN_Y
-	panel_style.content_margin_bottom = COMPLETION_PANEL_MARGIN_Y
-	_completion_panel.add_theme_stylebox_override("panel", panel_style)
-	_completion_panel.custom_minimum_size = Vector2(COMPLETION_PANEL_MIN_WIDTH, 0)
+	_completion_panel.add_theme_stylebox_override(
+		"panel", feedback_theme.get_stylebox("completion_panel", "PlayerFeedback")
+	)
+	_completion_panel.custom_minimum_size = Vector2(feedback.completion_panel_min_width, 0)
 	center.add_child(_completion_panel)
 	var vbox := VBoxContainer.new()
-	vbox.add_theme_constant_override("separation", COMPLETION_CONTENT_SEPARATION)
+	vbox.add_theme_constant_override("separation", feedback.completion_content_separation)
 	_completion_panel.add_child(vbox)
 	_completion_title_label = Label.new()
-	_completion_title_label.text = COMPLETION_TITLE_TEXT
+	_completion_title_label.text = feedback.completion_title_text
 	_completion_title_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_completion_title_label.add_theme_font_size_override("font_size", COMPLETION_TITLE_FONT_SIZE)
+	_completion_title_label.add_theme_font_size_override(
+		"font_size", feedback.completion_title_font_size
+	)
 	vbox.add_child(_completion_title_label)
 	_completion_message_label = Label.new()
 	_completion_message_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_completion_message_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	_completion_message_label.custom_minimum_size = Vector2(COMPLETION_MESSAGE_MIN_WIDTH, 0)
+	_completion_message_label.custom_minimum_size = Vector2(
+		feedback.completion_message_min_width, 0
+	)
 	_completion_message_label.add_theme_font_size_override(
 		"font_size",
-		COMPLETION_MESSAGE_FONT_SIZE,
+		feedback.completion_message_font_size,
 	)
 	vbox.add_child(_completion_message_label)
 	var continue_button := Button.new()
-	continue_button.text = COMPLETION_CONTINUE_TEXT
-	continue_button.custom_minimum_size = COMPLETION_BUTTON_MIN_SIZE
+	continue_button.text = feedback.completion_continue_text
+	continue_button.custom_minimum_size = feedback.completion_button_min_size
 	continue_button.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
-	continue_button.add_theme_font_size_override("font_size", COMPLETION_BUTTON_FONT_SIZE)
+	continue_button.add_theme_font_size_override("font_size", feedback.completion_button_font_size)
 	continue_button.pressed.connect(_on_completion_continue_pressed)
 	vbox.add_child(continue_button)
 	add_child(_completion_popup)
@@ -367,17 +329,23 @@ func _on_completion_continue_pressed() -> void:
 func show_subject_completion_popup(year_complete: bool) -> void:
 	_ensure_completion_popup()
 	if year_complete:
-		_completion_message_label.text = COMPLETION_YEAR_MESSAGE
+		_completion_message_label.text = feedback.completion_year_message
 	else:
-		_completion_message_label.text = COMPLETION_SUBJECT_MESSAGE
+		_completion_message_label.text = feedback.completion_subject_message
 	_completion_popup.visible = true
 	UIFeedback.appear(_completion_panel, 0.0)
-	UIFeedback.pop(_completion_title_label, 0.0, TITLE_POP_SCALE, TITLE_POP_COLOR, Color.WHITE)
+	UIFeedback.pop(
+		_completion_title_label,
+		0.0,
+		feedback.title_pop_scale,
+		feedback_theme.get_color("title_pop_color", "PlayerFeedback"),
+		Color.WHITE
+	)
 	UIFeedback.play_win(self)
-	for fraction in CONFETTI_FRACTIONS:
+	for fraction in feedback.confetti_fractions:
 		UIFeedback.spawn_confetti(
 			self,
-			Vector2(size.x * fraction, size.y * CONFETTI_HEIGHT_FRACTION),
+			Vector2(size.x * fraction, size.y * feedback.confetti_height_fraction),
 		)
 
 
@@ -423,10 +391,10 @@ func _populate_higher_categories() -> void:
 		var subject := higher_subjects[category_index]
 		var entry := _create_choice_entry(
 			subject.category_name,
-			HIGHER_BUTTON_MIN_SIZE,
+			feedback.higher_button_min_size,
 			subject.has_levels(),
 			_on_higher_category_selected.bind(category_index),
-			HIGHER_BUTTON_FONT_SIZE,
+			feedback.higher_button_font_size,
 		)
 		menu_school_years.buttons_container.add_child(entry)
 
@@ -448,10 +416,10 @@ func _populate_higher_subjects() -> void:
 		var subject := higher_subjects[subject_index]
 		var entry := _create_choice_entry(
 			subject.name,
-			HIGHER_BUTTON_MIN_SIZE,
+			feedback.higher_button_min_size,
 			subject.has_levels(),
 			_on_subject_selected.bind(subject_index),
-			HIGHER_BUTTON_FONT_SIZE,
+			feedback.higher_button_font_size,
 		)
 		menu_subjects.buttons_container.add_child(entry)
 
@@ -464,15 +432,16 @@ func _populate_higher_topic() -> void:
 	menu_subjects.title_label.text = subject.category_name
 	var entry := _create_choice_entry(
 		subject.name,
-		HIGHER_BUTTON_MIN_SIZE,
+		feedback.higher_button_min_size,
 		subject.has_levels(),
 		_on_subject_selected.bind(subject_index),
-		HIGHER_BUTTON_FONT_SIZE,
+		feedback.higher_button_font_size,
 	)
 	var bar_width := minf(
-		HIGHER_BUTTON_MIN_SIZE.x, get_viewport_rect().size.x - HIGHER_PROGRESS_VIEWPORT_MARGIN
+		feedback.higher_button_min_size.x,
+		get_viewport_rect().size.x - feedback.higher_progress_viewport_margin
 	)
-	_higher_topic_progress_bar = _make_progress_bar(bar_width, SUBJECT_PROGRESS_HEIGHT)
+	_higher_topic_progress_bar = _make_progress_bar(bar_width, feedback.subject_progress_height)
 	entry.add_child(_higher_topic_progress_bar)
 	_higher_topic_badge = _add_check_badge(entry.get_child(0) as Button)
 
