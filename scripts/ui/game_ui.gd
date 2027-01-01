@@ -155,7 +155,9 @@ func _create_choice_entry(
 	button.text = button_text
 	var button_size := minimum_size
 	if _is_higher_navigation:
-		button_size.x = minf(button_size.x, get_viewport_rect().size.x - feedback.button_viewport_margin)
+		button_size.x = minf(
+			button_size.x, get_viewport_rect().size.x - feedback.button_viewport_margin
+		)
 	button.custom_minimum_size = button_size
 	button.add_theme_font_size_override(
 		"font_size", font_size if font_size >= 0 else feedback.study_level_button_font_size
@@ -173,12 +175,16 @@ func _create_coming_soon_label() -> Label:
 	label.text = feedback.coming_soon_text
 	label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	label.add_theme_font_size_override("font_size", feedback.coming_soon_font_size)
-	label.add_theme_color_override("font_color", feedback_theme.get_color("coming_soon_color", "PlayerFeedback"))
+	label.add_theme_color_override(
+		"font_color", feedback_theme.get_color("coming_soon_color", "PlayerFeedback")
+	)
 	return label
 
 
 func _make_bar_style(style_name: String, bar_height: float) -> StyleBoxFlat:
-	var style := feedback_theme.get_stylebox(style_name, "PlayerFeedback").duplicate() as StyleBoxFlat
+	var style := (
+		feedback_theme.get_stylebox(style_name, "PlayerFeedback").duplicate() as StyleBoxFlat
+	)
 	var radius := int(bar_height / 2.0)
 	style.corner_radius_top_left = radius
 	style.corner_radius_top_right = radius
@@ -291,12 +297,16 @@ func _ensure_completion_popup() -> void:
 	_completion_title_label = Label.new()
 	_completion_title_label.text = feedback.completion_title_text
 	_completion_title_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	_completion_title_label.add_theme_font_size_override("font_size", feedback.completion_title_font_size)
+	_completion_title_label.add_theme_font_size_override(
+		"font_size", feedback.completion_title_font_size
+	)
 	vbox.add_child(_completion_title_label)
 	_completion_message_label = Label.new()
 	_completion_message_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_completion_message_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	_completion_message_label.custom_minimum_size = Vector2(feedback.completion_message_min_width, 0)
+	_completion_message_label.custom_minimum_size = Vector2(
+		feedback.completion_message_min_width, 0
+	)
 	_completion_message_label.add_theme_font_size_override(
 		"font_size",
 		feedback.completion_message_font_size,
@@ -324,7 +334,13 @@ func show_subject_completion_popup(year_complete: bool) -> void:
 		_completion_message_label.text = feedback.completion_subject_message
 	_completion_popup.visible = true
 	UIFeedback.appear(_completion_panel, 0.0)
-	UIFeedback.pop(_completion_title_label, 0.0, feedback.title_pop_scale, feedback_theme.get_color("title_pop_color", "PlayerFeedback"), Color.WHITE)
+	UIFeedback.pop(
+		_completion_title_label,
+		0.0,
+		feedback.title_pop_scale,
+		feedback_theme.get_color("title_pop_color", "PlayerFeedback"),
+		Color.WHITE
+	)
 	UIFeedback.play_win(self)
 	for fraction in feedback.confetti_fractions:
 		UIFeedback.spawn_confetti(
@@ -422,7 +438,8 @@ func _populate_higher_topic() -> void:
 		feedback.higher_button_font_size,
 	)
 	var bar_width := minf(
-		feedback.higher_button_min_size.x, get_viewport_rect().size.x - feedback.higher_progress_viewport_margin
+		feedback.higher_button_min_size.x,
+		get_viewport_rect().size.x - feedback.higher_progress_viewport_margin
 	)
 	_higher_topic_progress_bar = _make_progress_bar(bar_width, feedback.subject_progress_height)
 	entry.add_child(_higher_topic_progress_bar)
