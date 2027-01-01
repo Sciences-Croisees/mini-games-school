@@ -6,9 +6,6 @@ signal current_level_changed(level_index: int)
 signal all_levels_unlocked
 signal progress_changed
 
-const SAVE_COMPLETED_KEY := "completed"
-const SAVE_CURRENT_KEY := "current"
-const HIGHER_PROGRESS_REVISION := "higher-order-v2"
 
 var current_study_level: int
 var current_school_year: int
@@ -45,7 +42,7 @@ func _init(game_data: GameData) -> void:
 					subjects[subject_index].name,
 				]
 				if study_level_index == 2:
-					save_key += "/%s" % HIGHER_PROGRESS_REVISION
+					save_key += "/%s" % SaveFormat.HIGHER_PROGRESS_REVISION
 				_subject_save_keys[key] = save_key
 
 
@@ -56,8 +53,8 @@ func save_data() -> Dictionary:
 		if completed_levels.is_empty() and _current_levels[key] == 0:
 			continue
 		subjects[_subject_save_keys[key]] = {
-			SAVE_COMPLETED_KEY: completed_levels,
-			SAVE_CURRENT_KEY: _current_levels[key],
+			SaveFormat.SAVE_COMPLETED_KEY: completed_levels,
+			SaveFormat.SAVE_CURRENT_KEY: _current_levels[key],
 		}
 	return subjects
 
@@ -68,14 +65,14 @@ func load_save_data(subjects: Dictionary) -> void:
 		if not saved_subject is Dictionary:
 			continue
 		var level_count_of_subject: int = _level_counts[key]
-		var saved_completed: Variant = saved_subject.get(SAVE_COMPLETED_KEY, [])
+		var saved_completed: Variant = saved_subject.get(SaveFormat.SAVE_COMPLETED_KEY, [])
 		if saved_completed is Array:
 			for saved_level_index: Variant in saved_completed:
 				var level_index := int(saved_level_index)
 				if level_index >= 0 and level_index < level_count_of_subject:
 					_completed_levels[key][level_index] = true
 		_current_levels[key] = clampi(
-			int(saved_subject.get(SAVE_CURRENT_KEY, 0)), 0, maxi(0, level_count_of_subject - 1)
+			int(saved_subject.get(SaveFormat.SAVE_CURRENT_KEY, 0)), 0, maxi(0, level_count_of_subject - 1)
 		)
 
 

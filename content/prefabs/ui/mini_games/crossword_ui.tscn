@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bsw4556x5xgdg"]
 
+[ext_resource type="Resource" path="res://data/crossword_presentation.tres" id="presentation"]
 [ext_resource type="Script" uid="uid://caxlfire3r11w" path="res://scripts/ui/crossword_ui.gd" id="1_crossword"]
 [ext_resource type="Theme" uid="uid://bj5fo081gmi4i" path="res://content/theme/mini_games/crossword/theme_tile_letter.tres" id="2_tile_letter"]
 [ext_resource type="Theme" uid="uid://cpx7am23p62r1" path="res://content/theme/mini_games/crossword/theme_tile_letter_validated.tres" id="3_tile_letter_validated"]
@@ -33,6 +34,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_crossword")
+presentation = ExtResource("presentation")
 grid_area = NodePath("VBoxContainer/GridArea")
 grid_container = NodePath("VBoxContainer/GridArea/GridContainer")
 hint_frame = NodePath("VBoxContainer/BottomArea/HintFrame")

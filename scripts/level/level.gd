@@ -1,7 +1,7 @@
 class_name Level
 extends Control
 
-const PROGRESS_TWEEN_DURATION := 0.3
+@export var progress_tween_duration := 0.3
 
 @export var mini_game_label: Label
 @export var mini_game_container: Control
@@ -122,7 +122,7 @@ func _prefab_for(mini_game: MiniGameData) -> PackedScene:
 
 func _on_mini_game_progress_changed(completed_count: int, total_count: int) -> void:
 	progress_bar.max_value = total_count
-	create_tween().tween_property(progress_bar, "value", completed_count, PROGRESS_TWEEN_DURATION)
+	create_tween().tween_property(progress_bar, "value", completed_count, progress_tween_duration)
 
 
 func _on_mini_game_completed() -> void:

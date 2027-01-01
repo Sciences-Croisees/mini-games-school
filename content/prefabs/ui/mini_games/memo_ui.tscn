@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bmemouiscn012"]
 
+[ext_resource type="Resource" path="res://data/memo_presentation.tres" id="presentation"]
 [ext_resource type="Script" uid="uid://bmemouigd0012" path="res://scripts/ui/memo_ui.gd" id="1_memo"]
 [ext_resource type="Texture2D" uid="uid://hy07bcnj8qs7" path="res://content/sprites/icon_quizz.png" id="2_5d1n3"]
 [ext_resource type="StyleBox" path="res://content/theme/mini_games/memo/style_choice_button_orange.tres" id="2_style_orange"]
@@ -15,6 +16,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_memo")
+presentation = ExtResource("presentation")
 question_frame = NodePath("VBoxContainer/Button")
 question_label = NodePath("VBoxContainer/Button/QuestionLabel")
 image_rect = NodePath("VBoxContainer/ImageRect")
