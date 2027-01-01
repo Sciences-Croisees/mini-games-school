@@ -31,7 +31,6 @@ var _mini_game_kind: String
 var _current_mini_game_ui: Node
 var _buy_mode := false
 
-
 func initialize(_level_index: int, _level_data: LevelData, game_manager: GameManager) -> void:
 	level_index = _level_index
 	level_data = _level_data
@@ -195,8 +194,33 @@ func _on_validate_button_pressed() -> void:
 		_mini_game_index += 1
 		_show_current_mini_game()
 		return
-	_game_manager.game_state.complete_level(level_index)
-	_game_manager.game_ui_manager.show_menu()
+	var game_state := _game_manager.game_state
+	var study_level_index := game_state.current_study_level
+	var school_year_index := game_state.current_school_year
+	var subject_index := game_state.current_subject
+	var was_year_complete := game_state.is_school_year_complete(
+		study_level_index,
+		school_year_index,
+	)
+	var was_subject_complete := game_state.is_subject_complete(
+		study_level_index,
+		school_year_index,
+		subject_index,
+	)
+	game_state.complete_level(level_index)
+	if not was_year_complete and game_state.is_school_year_complete(
+		study_level_index,
+		school_year_index,
+	):
+		_game_manager.game_ui_manager.show_menu_with_completion_popup(true)
+	elif not was_subject_complete and game_state.is_subject_complete(
+		study_level_index,
+		school_year_index,
+		subject_index,
+	):
+		_game_manager.game_ui_manager.show_menu_with_completion_popup(false)
+	else:
+		_game_manager.game_ui_manager.show_menu()
 	queue_free()
 
 

@@ -3,67 +3,61 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_idpor"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_gnqd0"]
 
-[sub_resource type="Resource" id="Resource_xrhjh"]
-script = ExtResource("1_idpor")
-word = "FORCE"
-hint = "Produit mathématique de la masse et de l'accélération selon la seconde loi de Newton."
-grid_position = Vector2i(0, 9)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_aylgo"]
-script = ExtResource("1_idpor")
-word = "POUSSEE"
-hint = "Force verticale qui s'oppose au corps qui descend vers le fond, proposée par Archimède."
-grid_position = Vector2i(0, 1)
-
-[sub_resource type="Resource" id="Resource_ja2bv"]
-script = ExtResource("1_idpor")
-word = "MASSE"
-hint = "Quantité de matière d'une substance dont l'unité est le gramme."
-grid_position = Vector2i(4, 6)
-
-[sub_resource type="Resource" id="Resource_esjuf"]
+[sub_resource type="Resource" id="Resource_09mb2"]
 script = ExtResource("1_idpor")
 word = "FLOTTAISON"
 hint = "Action de rester en surface sur un liquide sans couler."
-grid_position = Vector2i(4, 4)
-
-[sub_resource type="Resource" id="Resource_r6id4"]
-script = ExtResource("1_idpor")
-word = "PRINCIPE"
-hint = "Loi physique apparente, qu'aucune expérience n'a invalidée jusqu'à ce jour."
-grid_position = Vector2i(13, 1)
+grid_position = Vector2i(8, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_poxrl"]
-script = ExtResource("1_idpor")
-word = "FLUIDE"
-hint = "Substance déformable lorsqu'elle est soumise à une force, capable de prendre la forme du contenant dans lequel elle se trouve."
-grid_position = Vector2i(0, 9)
-
-[sub_resource type="Resource" id="Resource_yymtf"]
+[sub_resource type="Resource" id="Resource_2powu"]
 script = ExtResource("1_idpor")
 word = "RESULTANTE"
 hint = "Ensemble des forces appliquées sur l'objet."
-grid_position = Vector2i(5, 0)
-is_horizontal = false
+grid_position = Vector2i(2, 7)
 
-[sub_resource type="Resource" id="Resource_m7wmn"]
+[sub_resource type="Resource" id="Resource_omzxv"]
 script = ExtResource("1_idpor")
-word = "VOLUME"
-hint = "Espace occupé par un objet, dont l'unité est le mètre cube."
-grid_position = Vector2i(1, 0)
+word = "POUSSEE"
+hint = "Force verticale qui s'oppose au corps qui descend vers le fond, proposée par Archimède."
+grid_position = Vector2i(11, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_0ip0j"]
+[sub_resource type="Resource" id="Resource_rueit"]
+script = ExtResource("1_idpor")
+word = "FLUIDE"
+hint = "Substance déformable lorsqu'elle est soumise à une force, capable de prendre la forme du contenant dans lequel elle se trouve."
+grid_position = Vector2i(0, 2)
+
+[sub_resource type="Resource" id="Resource_kentu"]
 script = ExtResource("1_idpor")
 word = "EQUILIBRE"
 hint = "Situation où les forces agissant sur un objet se compensent parfaitement, résultant en une absence de mouvement."
-grid_position = Vector2i(10, 1)
+grid_position = Vector2i(2, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_amg2o"]
+script = ExtResource("1_idpor")
+word = "VOLUME"
+hint = "Espace occupé par un objet, dont l'unité est le mètre cube."
+grid_position = Vector2i(6, 5)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_1oc2k"]
+script = ExtResource("1_idpor")
+word = "FORCE"
+hint = "Produit mathématique de la masse et de l'accélération selon la seconde loi de Newton."
+grid_position = Vector2i(2, 10)
+
+[sub_resource type="Resource" id="Resource_tbmcl"]
+script = ExtResource("1_idpor")
+word = "MASSE"
+hint = "Quantité de matière d'une substance dont l'unité est le gramme."
+grid_position = Vector2i(4, 4)
 is_horizontal = false
 
 [resource]
 script = ExtResource("2_gnqd0")
-clues = Array[ExtResource("1_idpor")]([SubResource("Resource_xrhjh"), SubResource("Resource_aylgo"), SubResource("Resource_ja2bv"), SubResource("Resource_esjuf"), SubResource("Resource_r6id4"), SubResource("Resource_poxrl"), SubResource("Resource_yymtf"), SubResource("Resource_m7wmn"), SubResource("Resource_0ip0j")])
+clues = Array[ExtResource("1_idpor")]([SubResource("Resource_09mb2"), SubResource("Resource_2powu"), SubResource("Resource_omzxv"), SubResource("Resource_rueit"), SubResource("Resource_kentu"), SubResource("Resource_amg2o"), SubResource("Resource_1oc2k"), SubResource("Resource_tbmcl")])
 school_year = "S3"
 title = "La poussée d'Archimède"

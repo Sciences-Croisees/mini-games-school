@@ -7,7 +7,6 @@
 script = ExtResource("1_elj53")
 question = "Qu'est-ce qu'un dioptre ?"
 choices = Array[String](["Une surface séparant deux milieux transparents.", "La surface d'un lac.", "Une unité de mesure de la vergence des lentilles.", "Toutes ces réponses."])
-correct_choice_index = 0
 
 [sub_resource type="Resource" id="Resource_lxeax"]
 script = ExtResource("1_elj53")
@@ -45,7 +44,7 @@ choices = Array[String](["Le point de départ des rayons.", "Le point d'arrivée
 [sub_resource type="Resource" id="Resource_met7s"]
 script = ExtResource("1_elj53")
 question = "Qu'est-ce que le foyer image ?"
-choices = Array[String](["Le point de départ des rayons.", "Le point d'arrivée des rayons.", "La distance qui sépare le centre de la lentille du foyer image.", "La distance qui sépare les deux foyers."])
+choices = Array[String](["Le point de départ des rayons.", "Le point où les rayons convergent après la lentille.", "La distance qui sépare le centre de la lentille du foyer image.", "La distance qui sépare les deux foyers."])
 correct_choice_index = 1
 
 [sub_resource type="Resource" id="Resource_6cv0g"]

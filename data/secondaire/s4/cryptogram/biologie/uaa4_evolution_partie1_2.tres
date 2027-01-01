@@ -21,7 +21,7 @@ text = "Un ancêtre commun hypothétique possède des caractères partagés."
 
 [resource]
 script = ExtResource("2_mswon")
-hidden_letter_ratio = 0.05
+hidden_letter_ratio = 0.2
 phrases = Array[ExtResource("1_3e60f")]([SubResource("Resource_r1e1s"), SubResource("Resource_p7ec8"), SubResource("Resource_82wjv"), SubResource("Resource_qx1ep")])
 school_year = "S4"
 title = "L'évolution"

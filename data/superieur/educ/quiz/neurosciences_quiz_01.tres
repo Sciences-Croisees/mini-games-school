@@ -23,7 +23,7 @@ correct_choice_index = 2
 [sub_resource type="Resource" id="question_4"]
 script = ExtResource("1_yriem")
 question = "Quel lobe cérébral est principalement impliqué dans la vision ?"
-choices = Array[String](["Le lobe frontal est le principal responsable.", "Le lobe pariétal gère cette fonction.", "Le lobe temporal traite ces informations.", "Le lobe occipital est uniquement impliqué dans la vision."])
+choices = Array[String](["Le lobe frontal est le principal responsable.", "Le lobe pariétal gère cette fonction.", "Le lobe temporal traite ces informations.", "Le lobe occipital est principalement impliqué dans la vision."])
 correct_choice_index = 3
 
 [sub_resource type="Resource" id="question_5"]
@@ -47,7 +47,7 @@ correct_choice_index = 1
 [sub_resource type="Resource" id="question_8"]
 script = ExtResource("1_yriem")
 question = "En quoi consiste la technique d'optogénétique ?"
-choices = Array[String](["À créer un champ magnétique à l'aide d'une bobine au-dessus du crâne.", "À utiliser la lumière pour déclencher des séquences génétiques et activer des neurones.", "À implanter chirurgicalement des électrodes profondes.", "À mesurer le mouvement des molécules d'eau par diffusion."])
+choices = Array[String](["À créer un champ magnétique à l'aide d'une bobine au-dessus du crâne.", "À utiliser la lumière pour activer des neurones génétiquement modifiés.", "À implanter chirurgicalement des électrodes profondes.", "À mesurer le mouvement des molécules d'eau par diffusion."])
 correct_choice_index = 1
 
 [sub_resource type="Resource" id="question_9"]

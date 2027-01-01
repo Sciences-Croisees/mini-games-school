@@ -3,73 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_8xoe4"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_ptxd6"]
 
-[sub_resource type="Resource" id="Resource_evnl5"]
-script = ExtResource("1_8xoe4")
-word = "PLUIE"
-hint = "Petites gouttes d'eau qui tombent du ciel depuis les nuages."
-grid_position = Vector2i(13, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_0iqu1"]
-script = ExtResource("1_8xoe4")
-word = "SAISON"
-hint = "Période de temps divisée en 4 parties : été, hiver, automne et printemps."
-grid_position = Vector2i(8, 11)
-
-[sub_resource type="Resource" id="Resource_v2pol"]
-script = ExtResource("1_8xoe4")
-word = "NEIGE"
-hint = "Petit flocon qui tombe en hiver lorsqu'il fait froid."
-grid_position = Vector2i(9, 9)
-
-[sub_resource type="Resource" id="Resource_ltkq2"]
-script = ExtResource("1_8xoe4")
-word = "GEL"
-hint = "Froid intense."
-grid_position = Vector2i(4, 10)
-
-[sub_resource type="Resource" id="Resource_rqkva"]
-script = ExtResource("1_8xoe4")
-word = "CYCLONE"
-hint = "Tempête violente caractérisée par des vents tourbillonnants, équivalent de l'ouragan."
-grid_position = Vector2i(8, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_foy5q"]
+[sub_resource type="Resource" id="Resource_ybdqc"]
 script = ExtResource("1_8xoe4")
 word = "THERMOMETRE"
 hint = "Instrument de mesure de la température."
-grid_position = Vector2i(3, 6)
+grid_position = Vector2i(10, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_wqw4d"]
+[sub_resource type="Resource" id="Resource_oc9ny"]
 script = ExtResource("1_8xoe4")
-word = "FUSION"
-hint = "Changement d'état de la matière lorsqu'on chauffe de la glace."
-grid_position = Vector2i(0, 1)
+word = "EXPERIENCE"
+hint = "Epreuve, test pour démontrer ou étudier quelque chose."
+grid_position = Vector2i(4, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_5oj81"]
+[sub_resource type="Resource" id="Resource_jhmdt"]
+script = ExtResource("1_8xoe4")
+word = "BROUILLARD"
+hint = "Phénomène naturel produit par de fines gouttelettes d'eau en suspension dans l'air qui limitent la visibilité."
+grid_position = Vector2i(1, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_etyqm"]
 script = ExtResource("1_8xoe4")
 word = "GIROUETTE"
 hint = "Instrument de mesure de direction du vent."
 grid_position = Vector2i(3, 0)
+
+[sub_resource type="Resource" id="Resource_2efty"]
+script = ExtResource("1_8xoe4")
+word = "CYCLONE"
+hint = "Tempête violente caractérisée par des vents tourbillonnants, équivalent de l'ouragan."
+grid_position = Vector2i(4, 10)
+
+[sub_resource type="Resource" id="Resource_ovqg1"]
+script = ExtResource("1_8xoe4")
+word = "FUSION"
+hint = "Changement d'état de la matière lorsqu'on chauffe de la glace."
+grid_position = Vector2i(8, 6)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_jv8k3"]
+[sub_resource type="Resource" id="Resource_7r6vw"]
 script = ExtResource("1_8xoe4")
-word = "BROUILLARD"
-hint = "Phénomène naturel produit par de fines gouttelettes d'eau en suspension dans l'air qui limitent la visibilité."
-grid_position = Vector2i(6, 5)
-is_horizontal = false
+word = "PLUIE"
+hint = "Petites gouttes d'eau qui tombent du ciel depuis les nuages."
+grid_position = Vector2i(0, 8)
 
-[sub_resource type="Resource" id="Resource_50sxh"]
+[sub_resource type="Resource" id="Resource_k9t9m"]
 script = ExtResource("1_8xoe4")
-word = "EXPERIENCE"
-hint = "Epreuve, test pour démontrer ou étudier quelque chose."
-grid_position = Vector2i(10, 6)
-is_horizontal = false
+word = "NEIGE"
+hint = "Petit flocon qui tombe en hiver lorsqu'il fait froid."
+grid_position = Vector2i(3, 2)
 
 [resource]
 script = ExtResource("2_ptxd6")
-clues = Array[ExtResource("1_8xoe4")]([SubResource("Resource_evnl5"), SubResource("Resource_0iqu1"), SubResource("Resource_v2pol"), SubResource("Resource_ltkq2"), SubResource("Resource_rqkva"), SubResource("Resource_foy5q"), SubResource("Resource_wqw4d"), SubResource("Resource_5oj81"), SubResource("Resource_jv8k3"), SubResource("Resource_50sxh")])
+clues = Array[ExtResource("1_8xoe4")]([SubResource("Resource_ybdqc"), SubResource("Resource_oc9ny"), SubResource("Resource_jhmdt"), SubResource("Resource_etyqm"), SubResource("Resource_2efty"), SubResource("Resource_ovqg1"), SubResource("Resource_7r6vw"), SubResource("Resource_k9t9m")])
 school_year = "P2"
 title = "La météo"

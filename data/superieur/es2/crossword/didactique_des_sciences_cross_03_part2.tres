@@ -1,0 +1,50 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_6o1xv"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_k5fjv"]
+
+[sub_resource type="Resource" id="Resource_n9s2d"]
+script = ExtResource("1_6o1xv")
+word = "MESOZOIQUE"
+hint = "Ère secondaire, connue comme l'ère des dinosaures."
+grid_position = Vector2i(0, 4)
+
+[sub_resource type="Resource" id="Resource_m16dz"]
+script = ExtResource("1_6o1xv")
+word = "METEORITE"
+hint = "Corps céleste responsable de l'extinction des dinosaures il y a 65 millions d'années."
+grid_position = Vector2i(3, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_aatus"]
+script = ExtResource("1_6o1xv")
+word = "GENETIQUE"
+hint = "Science étudiant l'hérédité et les gènes."
+grid_position = Vector2i(1, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_0lmai"]
+script = ExtResource("1_6o1xv")
+word = "YUCATAN"
+hint = "Lieu géographique de l'impact de la météorite ayant causé l'extinction massive."
+grid_position = Vector2i(8, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_54mxi"]
+script = ExtResource("1_6o1xv")
+word = "BIPEDE"
+hint = "Animal se déplaçant sur ses deux membres postérieurs."
+grid_position = Vector2i(6, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_4hsn1"]
+script = ExtResource("1_6o1xv")
+word = "ADN"
+hint = "Molécule support de l'information génétique."
+grid_position = Vector2i(8, 8)
+
+[resource]
+script = ExtResource("2_k5fjv")
+clues = Array[ExtResource("1_6o1xv")]([SubResource("Resource_n9s2d"), SubResource("Resource_m16dz"), SubResource("Resource_aatus"), SubResource("Resource_0lmai"), SubResource("Resource_54mxi"), SubResource("Resource_4hsn1")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 3"

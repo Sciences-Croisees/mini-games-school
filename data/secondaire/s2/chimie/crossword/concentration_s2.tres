@@ -3,98 +3,59 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_20rl8"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_bye8s"]
 
-[sub_resource type="Resource" id="Resource_i3j4i"]
-script = ExtResource("1_20rl8")
-word = "SOLUTION"
-hint = "Résultat obtenu lorsqu'un solvant décompose un soluté."
-grid_position = Vector2i(0, 5)
-
-[sub_resource type="Resource" id="Resource_v8oit"]
-script = ExtResource("1_20rl8")
-word = "REACTION"
-hint = "Transformation de la matière au cours de laquelle les espèces chimiques sont modifiées."
-grid_position = Vector2i(6, 10)
-
-[sub_resource type="Resource" id="Resource_y86f0"]
-script = ExtResource("1_20rl8")
-word = "XE"
-hint = "Symbole chimique du xénon."
-grid_position = Vector2i(8, 15)
-
-[sub_resource type="Resource" id="Resource_6mylj"]
+[sub_resource type="Resource" id="Resource_rvu4t"]
 script = ExtResource("1_20rl8")
 word = "DISSOLUTION"
 hint = "Processus par lequel un soluté se disperse dans un solvant, formant ainsi une solution homogène."
-grid_position = Vector2i(12, 4)
+grid_position = Vector2i(6, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_u7hr6"]
+[sub_resource type="Resource" id="Resource_a6ka9"]
 script = ExtResource("1_20rl8")
 word = "DILUTION"
 hint = "Procédé utilisé pour diminuer la concentration d'une solution en y ajoutant du solvant, sans changer la quantité de soluté."
-grid_position = Vector2i(12, 4)
-is_horizontal = false
+grid_position = Vector2i(3, 6)
 
-[sub_resource type="Resource" id="Resource_5pdrc"]
+[sub_resource type="Resource" id="Resource_d61hz"]
+script = ExtResource("1_20rl8")
+word = "REACTION"
+hint = "Transformation de la matière au cours de laquelle les espèces chimiques sont modifiées."
+grid_position = Vector2i(0, 9)
+
+[sub_resource type="Resource" id="Resource_o363b"]
 script = ExtResource("1_20rl8")
 word = "PHOSPHORE"
 hint = "Elément chimique dont la symbole est P."
-grid_position = Vector2i(6, 3)
+grid_position = Vector2i(0, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_3cqdy"]
-script = ExtResource("1_20rl8")
-word = "SOLUTE"
-hint = "Se dit de la substance qui est dissoute par un solvant."
-grid_position = Vector2i(1, 11)
-
-[sub_resource type="Resource" id="Resource_oxhjo"]
-script = ExtResource("1_20rl8")
-word = "CALCIUM"
-hint = "Elément chimique dont la symbole est Ca."
-grid_position = Vector2i(10, 6)
-
-[sub_resource type="Resource" id="Resource_0kab3"]
-script = ExtResource("1_20rl8")
-word = "HYDROGENE"
-hint = "Elément chimique dont la symbole est H."
-grid_position = Vector2i(5, 13)
-
-[sub_resource type="Resource" id="Resource_p716r"]
+[sub_resource type="Resource" id="Resource_hdfop"]
 script = ExtResource("1_20rl8")
 word = "CHLORE"
 hint = "Elément chimique dont la symbole est Cl."
-grid_position = Vector2i(9, 10)
-is_horizontal = false
+grid_position = Vector2i(3, 4)
 
-[sub_resource type="Resource" id="Resource_am56v"]
+[sub_resource type="Resource" id="Resource_oz5gq"]
 script = ExtResource("1_20rl8")
-word = "ARGENT"
-hint = "Elément chimique dont la symbole est Ag."
+word = "HYDROGENE"
+hint = "Elément chimique dont la symbole est H."
 grid_position = Vector2i(4, 0)
-is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_bjf1k"]
+[sub_resource type="Resource" id="Resource_wq6o3"]
 script = ExtResource("1_20rl8")
-word = "HG"
-hint = "Symbole chimique du mercure."
-grid_position = Vector2i(5, 13)
-is_horizontal = false
+word = "SOLUTION"
+hint = "Résultat obtenu lorsqu'un solvant décompose un soluté."
+grid_position = Vector2i(6, 2)
 
-[sub_resource type="Resource" id="Resource_3mrfg"]
+[sub_resource type="Resource" id="Resource_sq1xk"]
 script = ExtResource("1_20rl8")
-word = "CO"
-hint = "Symbole chimique du cobalt."
-grid_position = Vector2i(5, 9)
-
-[sub_resource type="Resource" id="Resource_6wyw2"]
-script = ExtResource("1_20rl8")
-word = "BA"
-hint = "Symbole chimique du baryum."
-grid_position = Vector2i(8, 9)
+word = "SOLUTE"
+hint = "Se dit de la substance qui est dissoute par un solvant."
+grid_position = Vector2i(9, 5)
 is_horizontal = false
 
 [resource]
 script = ExtResource("2_bye8s")
-clues = Array[ExtResource("1_20rl8")]([SubResource("Resource_i3j4i"), SubResource("Resource_v8oit"), SubResource("Resource_y86f0"), SubResource("Resource_6mylj"), SubResource("Resource_u7hr6"), SubResource("Resource_5pdrc"), SubResource("Resource_3cqdy"), SubResource("Resource_oxhjo"), SubResource("Resource_0kab3"), SubResource("Resource_p716r"), SubResource("Resource_am56v"), SubResource("Resource_bjf1k"), SubResource("Resource_3mrfg"), SubResource("Resource_6wyw2")])
+clues = Array[ExtResource("1_20rl8")]([SubResource("Resource_rvu4t"), SubResource("Resource_a6ka9"), SubResource("Resource_d61hz"), SubResource("Resource_o363b"), SubResource("Resource_hdfop"), SubResource("Resource_oz5gq"), SubResource("Resource_wq6o3"), SubResource("Resource_sq1xk")])
 school_year = "S2"
 title = "La concentration massique"

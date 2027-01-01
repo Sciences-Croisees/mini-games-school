@@ -3,42 +3,39 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_kv7gf"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_7hf60"]
 
-[sub_resource type="Resource" id="Resource_p1j1s"]
+[sub_resource type="Resource" id="Resource_fm63d"]
 script = ExtResource("1_kv7gf")
 word = "DEFORESTATION"
 hint = "Action de détruire une forêt, d'enlever les arbres pour se chauffer."
-grid_position = Vector2i(7, 3)
-is_horizontal = false
+grid_position = Vector2i(0, 5)
 
-[sub_resource type="Resource" id="Resource_d381c"]
+[sub_resource type="Resource" id="Resource_qhp5h"]
 script = ExtResource("1_kv7gf")
 word = "SUREXPLOITATION"
 hint = "Action d'épuiser les ressources avant qu'elles ne puissent se renouveler."
-grid_position = Vector2i(5, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 3)
 
-[sub_resource type="Resource" id="Resource_e832q"]
+[sub_resource type="Resource" id="Resource_joe3j"]
 script = ExtResource("1_kv7gf")
 word = "POLLUTION"
 hint = "Action de contaminer l'air, l'eau ou la terre."
-grid_position = Vector2i(0, 2)
-is_horizontal = false
+grid_position = Vector2i(4, 0)
 
-[sub_resource type="Resource" id="Resource_ubh3s"]
+[sub_resource type="Resource" id="Resource_8z10d"]
 script = ExtResource("1_kv7gf")
 word = "BRACONNAGE"
 hint = "Pratique illégale de la chasse ou de la pêche."
-grid_position = Vector2i(3, 1)
-is_horizontal = false
+grid_position = Vector2i(1, 7)
 
-[sub_resource type="Resource" id="Resource_s1j3x"]
+[sub_resource type="Resource" id="Resource_d96z0"]
 script = ExtResource("1_kv7gf")
 word = "INVASIVE"
 hint = "Terme utilisé pour informer d'une espèce qui est étrangère et pose problème dans l'environnement."
-grid_position = Vector2i(0, 8)
+grid_position = Vector2i(10, 0)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_7hf60")
-clues = Array[ExtResource("1_kv7gf")]([SubResource("Resource_p1j1s"), SubResource("Resource_d381c"), SubResource("Resource_e832q"), SubResource("Resource_ubh3s"), SubResource("Resource_s1j3x")])
+clues = Array[ExtResource("1_kv7gf")]([SubResource("Resource_fm63d"), SubResource("Resource_qhp5h"), SubResource("Resource_joe3j"), SubResource("Resource_8z10d"), SubResource("Resource_d96z0")])
 school_year = "S2"
 title = "L'humain et l'environnement"

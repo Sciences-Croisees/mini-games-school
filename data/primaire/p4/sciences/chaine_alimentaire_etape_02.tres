@@ -3,40 +3,42 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_b00hx"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_a03bx"]
 
-[sub_resource type="Resource" id="Resource_bkae7"]
+[sub_resource type="Resource" id="Resource_grgnl"]
 script = ExtResource("1_b00hx")
 word = "CONSOMMATEUR"
 hint = "Organisme qui se nourrit des producteurs."
-grid_position = Vector2i(2, 3)
-is_horizontal = false
+grid_position = Vector2i(0, 3)
 
-[sub_resource type="Resource" id="Resource_7qi6n"]
+[sub_resource type="Resource" id="Resource_ugdzh"]
 script = ExtResource("1_b00hx")
 word = "MIMETISME"
 hint = "Capacité d'un être vivant à imiter un autre vivant pour survivre."
-grid_position = Vector2i(5, 6)
+grid_position = Vector2i(9, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_vir2i"]
+[sub_resource type="Resource" id="Resource_lp2z6"]
 script = ExtResource("1_b00hx")
 word = "MIGRATION"
 hint = "Déplacement d'animaux d'un environnement vers un autre pour diverses raisons, comme le climat."
+grid_position = Vector2i(5, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_pi1qb"]
+[sub_resource type="Resource" id="Resource_ja4cn"]
 script = ExtResource("1_b00hx")
 word = "PROIE"
 hint = "Animal qui est traqué par le prédateur."
-grid_position = Vector2i(1, 14)
+grid_position = Vector2i(11, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_0rp3f"]
+[sub_resource type="Resource" id="Resource_8kb6p"]
 script = ExtResource("1_b00hx")
 word = "RACE"
 hint = "Population animale résultant, par sélection, de la subdivision d'une même espèce."
-grid_position = Vector2i(0, 3)
+grid_position = Vector2i(7, 2)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_a03bx")
-clues = Array[ExtResource("1_b00hx")]([SubResource("Resource_bkae7"), SubResource("Resource_7qi6n"), SubResource("Resource_vir2i"), SubResource("Resource_pi1qb"), SubResource("Resource_0rp3f")])
+clues = Array[ExtResource("1_b00hx")]([SubResource("Resource_grgnl"), SubResource("Resource_ugdzh"), SubResource("Resource_lp2z6"), SubResource("Resource_ja4cn"), SubResource("Resource_8kb6p")])
 school_year = "P4"
 title = "La chaîne alimentaire"

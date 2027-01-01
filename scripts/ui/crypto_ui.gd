@@ -282,7 +282,7 @@ func get_partial_state() -> Dictionary:
 			typed.append([character_index, slot.text])
 	return {
 		"puzzle_index": _puzzle_index,
-		"hidden_indices": _puzzle.hidden_indices.duplicate(),
+		"hidden_indices": _puzzle.hidden_indices.duplicate() if _puzzle != null else [],
 		"typed": typed,
 	}
 

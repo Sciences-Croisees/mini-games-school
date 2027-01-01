@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_x15g1"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_bs4xv"]
+
+[sub_resource type="Resource" id="Resource_y2x19"]
+script = ExtResource("1_x15g1")
+word = "MANTEAU"
+hint = "Couche intermédiaire entre le noyau terrestre et la croûte terrestre, l'écorce."
+grid_position = Vector2i(5, 5)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_xbniw"]
+script = ExtResource("1_x15g1")
+word = "ECORCE"
+hint = "Surface dure constituant la couche externe de la terre."
+grid_position = Vector2i(0, 3)
+
+[sub_resource type="Resource" id="Resource_rfpea"]
+script = ExtResource("1_x15g1")
+word = "DARWIN"
+hint = "Chercheur naturaliste à l'origine de la théorie sur la sélection naturelle."
+grid_position = Vector2i(3, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_hu1g5"]
+script = ExtResource("1_x15g1")
+word = "SEISME"
+hint = "Secousse du sol, tremblement de terre."
+grid_position = Vector2i(1, 5)
+
+[sub_resource type="Resource" id="Resource_vm7gt"]
+script = ExtResource("1_x15g1")
+word = "VOLCAN"
+hint = "Montagne formée de roches magmatiques dans laquelle se trouve la lave."
+grid_position = Vector2i(1, 10)
+
+[sub_resource type="Resource" id="Resource_4knm6"]
+script = ExtResource("1_x15g1")
+word = "DATE"
+hint = "Terme permettant de situer une espèce en étudiant la radioactivité du carbone."
+grid_position = Vector2i(5, 0)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_bs4xv")
+clues = Array[ExtResource("1_x15g1")]([SubResource("Resource_y2x19"), SubResource("Resource_xbniw"), SubResource("Resource_rfpea"), SubResource("Resource_hu1g5"), SubResource("Resource_vm7gt"), SubResource("Resource_4knm6")])
+school_year = "S2"
+title = "L'évolution du vivant"

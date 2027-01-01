@@ -6,7 +6,7 @@
 [sub_resource type="Resource" id="question_1"]
 script = ExtResource("1_5nie5")
 question = "Quelle hormone surrénalienne libère du sucre en cas de stress ?"
-choices = Array[String](["L'insuline.", "Le cortisol.", "La mélatonine.", "L'adrénaline."])
+choices = Array[String](["L'insuline.", "Le cortisol.", "La mélatonine.", "La prolactine."])
 correct_choice_index = 1
 
 [sub_resource type="Resource" id="question_2"]

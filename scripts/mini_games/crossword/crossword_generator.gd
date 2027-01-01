@@ -4,7 +4,11 @@ extends RefCounted
 
 const MAX_ATTEMPTS := 100
 const MAX_GRID_COLUMNS := 12
+const MAX_GRID_ROWS := 12
 const COLUMN_OVERFLOW_PENALTY := 1000
+const ROW_OVERFLOW_PENALTY := 1000
+const LONGEST_DIMENSION_WEIGHT := 100
+
 
 static func regenerate(crossword_data: CrosswordData) -> void:
 	var placements := generate(crossword_data.clues)
@@ -17,13 +21,16 @@ static func regenerate(crossword_data: CrosswordData) -> void:
 		placement.word_data.grid_position = placement.start - origin
 		placement.word_data.is_horizontal = placement.is_horizontal
 
+
 static func generate(clues: Array[WordData]) -> Array[CrosswordWordPlacement]:
 	var best_placements: Array[CrosswordWordPlacement] = []
 	var best_unplaced: Array[WordData] = []
 	if clues.is_empty():
 		return best_placements
 	var ordered_clues: Array[WordData] = clues.duplicate()
-	ordered_clues.sort_custom(func(a: WordData, b: WordData) -> bool: return a.word.length() > b.word.length())
+	ordered_clues.sort_custom(
+		func(a: WordData, b: WordData) -> bool: return a.word.length() > b.word.length()
+	)
 	var best_score := 0
 	for attempt in MAX_ATTEMPTS:
 		var unplaced: Array[WordData] = []
@@ -41,8 +48,15 @@ static func generate(clues: Array[WordData]) -> Array[CrosswordWordPlacement]:
 		best_placements.append(_find_fallback_placement(word_data, best_placements))
 	return best_placements
 
-static func _place_connected_words(ordered_clues: Array[WordData], unplaced: Array[WordData], is_first_word_horizontal: bool) -> Array[CrosswordWordPlacement]:
-	var placements: Array[CrosswordWordPlacement] = [CrosswordWordPlacement.new(ordered_clues[0], Vector2i.ZERO, is_first_word_horizontal)]
+
+static func _place_connected_words(
+	ordered_clues: Array[WordData],
+	unplaced: Array[WordData],
+	is_first_word_horizontal: bool,
+) -> Array[CrosswordWordPlacement]:
+	var placements: Array[CrosswordWordPlacement] = [
+		CrosswordWordPlacement.new(ordered_clues[0], Vector2i.ZERO, is_first_word_horizontal),
+	]
 	unplaced.append_array(ordered_clues.slice(1))
 	var has_progress := true
 	while has_progress and not unplaced.is_empty():
@@ -56,7 +70,11 @@ static func _place_connected_words(ordered_clues: Array[WordData], unplaced: Arr
 			has_progress = true
 	return placements
 
-static func _find_crossing_placement(word_data: WordData, placements: Array[CrosswordWordPlacement]) -> CrosswordWordPlacement:
+
+static func _find_crossing_placement(
+	word_data: WordData,
+	placements: Array[CrosswordWordPlacement],
+) -> CrosswordWordPlacement:
 	var letters := _build_letter_grid(placements)
 	var horizontal_cells := _build_direction_cells(placements, true)
 	var vertical_cells := _build_direction_cells(placements, false)
@@ -86,10 +104,12 @@ static func _find_crossing_placement(word_data: WordData, placements: Array[Cros
 					best_score = score
 	return best_candidate
 
+
 static func _placement_rect(placement: CrosswordWordPlacement) -> Rect2i:
 	var length := placement.word_data.word.length()
 	var rect_size := Vector2i(length, 1) if placement.is_horizontal else Vector2i(1, length)
 	return Rect2i(placement.start, rect_size)
+
 
 static func _placements_bounds(placements: Array[CrosswordWordPlacement]) -> Rect2i:
 	var bounds := _placement_rect(placements[0])
@@ -97,13 +117,24 @@ static func _placements_bounds(placements: Array[CrosswordWordPlacement]) -> Rec
 		bounds = bounds.merge(_placement_rect(placement))
 	return bounds
 
+
 static func _layout_score(bounds: Rect2i) -> int:
 	var column_overflow := maxi(0, bounds.size.x - MAX_GRID_COLUMNS)
-	return column_overflow * COLUMN_OVERFLOW_PENALTY + bounds.get_area()
+	var row_overflow := maxi(0, bounds.size.y - MAX_GRID_ROWS)
+	var longest_dimension := maxi(bounds.size.x, bounds.size.y)
+	var overflow_score := column_overflow * COLUMN_OVERFLOW_PENALTY
+	overflow_score += row_overflow * ROW_OVERFLOW_PENALTY
+	return overflow_score + longest_dimension * LONGEST_DIMENSION_WEIGHT + bounds.get_area()
 
-static func _is_valid_placement(candidate: CrosswordWordPlacement, letters: Dictionary, same_direction_cells: Dictionary) -> bool:
+
+static func _is_valid_placement(
+	candidate: CrosswordWordPlacement,
+	letters: Dictionary,
+	same_direction_cells: Dictionary,
+) -> bool:
 	var word := candidate.word_data.word
-	if letters.has(candidate.cell_position(-1)) or letters.has(candidate.cell_position(word.length())):
+	if (letters.has(candidate.cell_position(-1))
+			or letters.has(candidate.cell_position(word.length()))):
 		return false
 	var side_offset := Vector2i(0, 1) if candidate.is_horizontal else Vector2i(1, 0)
 	for letter_index in word.length():
@@ -115,6 +146,7 @@ static func _is_valid_placement(candidate: CrosswordWordPlacement, letters: Dict
 			return false
 	return true
 
+
 static func _build_letter_grid(placements: Array[CrosswordWordPlacement]) -> Dictionary:
 	var letters := {}
 	for placement in placements:
@@ -122,7 +154,11 @@ static func _build_letter_grid(placements: Array[CrosswordWordPlacement]) -> Dic
 			letters[placement.cell_position(letter_index)] = placement.word_data.word[letter_index]
 	return letters
 
-static func _build_direction_cells(placements: Array[CrosswordWordPlacement], is_horizontal: bool) -> Dictionary:
+
+static func _build_direction_cells(
+	placements: Array[CrosswordWordPlacement],
+	is_horizontal: bool,
+) -> Dictionary:
 	var cells := {}
 	for placement in placements:
 		if placement.is_horizontal != is_horizontal:
@@ -131,7 +167,11 @@ static func _build_direction_cells(placements: Array[CrosswordWordPlacement], is
 			cells[placement.cell_position(letter_index)] = true
 	return cells
 
-static func _find_fallback_placement(word_data: WordData, placements: Array[CrosswordWordPlacement]) -> CrosswordWordPlacement:
+
+static func _find_fallback_placement(
+	word_data: WordData,
+	placements: Array[CrosswordWordPlacement],
+) -> CrosswordWordPlacement:
 	var max_row := 0
 	for existing in placements:
 		for existing_index in existing.word_data.word.length():

@@ -3,73 +3,58 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_m7ioo"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_m2wyk"]
 
-[sub_resource type="Resource" id="Resource_c4wbk"]
-script = ExtResource("1_m7ioo")
-word = "VESSIE"
-hint = "Organe creux dans lequel s'accumule l'urine."
-grid_position = Vector2i(12, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_5y3p3"]
-script = ExtResource("1_m7ioo")
-word = "OVAIRE"
-hint = "Lieu de production des ovocytes."
-grid_position = Vector2i(1, 1)
-
-[sub_resource type="Resource" id="Resource_0ykp7"]
-script = ExtResource("1_m7ioo")
-word = "VULVE"
-hint = "Ensemble des organes génitaux externes de la femme, comme le vagin."
-grid_position = Vector2i(3, 10)
-
-[sub_resource type="Resource" id="Resource_vpohg"]
-script = ExtResource("1_m7ioo")
-word = "PENIS"
-hint = "Organe musculaire qui libère le sperme."
-grid_position = Vector2i(0, 4)
-
-[sub_resource type="Resource" id="Resource_ora5h"]
-script = ExtResource("1_m7ioo")
-word = "PUBERTE"
-hint = "Moment de bouleversements physiologiques et psychologiques chez l'adolescent."
-grid_position = Vector2i(9, 6)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_81tdq"]
+[sub_resource type="Resource" id="Resource_movto"]
 script = ExtResource("1_m7ioo")
 word = "MENSTRUATIONS"
 hint = "Pertes de sang régulières chez la femme permettant d'évacuer l'utérus."
-grid_position = Vector2i(3, 7)
+grid_position = Vector2i(0, 8)
 
-[sub_resource type="Resource" id="Resource_vfpud"]
+[sub_resource type="Resource" id="Resource_mt7zc"]
 script = ExtResource("1_m7ioo")
 word = "PILOSITE"
 hint = "Ensemble des poils couvrant le corps."
-grid_position = Vector2i(4, 0)
-is_horizontal = false
+grid_position = Vector2i(2, 2)
 
-[sub_resource type="Resource" id="Resource_cyrgh"]
-script = ExtResource("1_m7ioo")
-word = "ASEXUEE"
-hint = "Mode de reproduction qui n'implique pas les sexes."
-grid_position = Vector2i(15, 6)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ojdxf"]
+[sub_resource type="Resource" id="Resource_mhjdf"]
 script = ExtResource("1_m7ioo")
 word = "PROTEGER"
 hint = "Terme à l'infinitif qui signifie que l'on se met en sécurité lors d'un rapport sexuel."
-grid_position = Vector2i(7, 4)
+grid_position = Vector2i(1, 4)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_yteng"]
+[sub_resource type="Resource" id="Resource_slt4w"]
 script = ExtResource("1_m7ioo")
-word = "VAGIN"
-hint = "Organe tubulaire qui sépare l'utérus de la vulve."
-grid_position = Vector2i(12, 3)
+word = "VESSIE"
+hint = "Organe creux dans lequel s'accumule l'urine."
+grid_position = Vector2i(4, 0)
+
+[sub_resource type="Resource" id="Resource_6jown"]
+script = ExtResource("1_m7ioo")
+word = "PUBERTE"
+hint = "Moment de bouleversements physiologiques et psychologiques chez l'adolescent."
+grid_position = Vector2i(1, 4)
+
+[sub_resource type="Resource" id="Resource_jz7e8"]
+script = ExtResource("1_m7ioo")
+word = "OVAIRE"
+hint = "Lieu de production des ovocytes."
+grid_position = Vector2i(1, 6)
+
+[sub_resource type="Resource" id="Resource_j8s09"]
+script = ExtResource("1_m7ioo")
+word = "VULVE"
+hint = "Ensemble des organes génitaux externes de la femme, comme le vagin."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_g11n9"]
+script = ExtResource("1_m7ioo")
+word = "PENIS"
+hint = "Organe musculaire qui libère le sperme."
+grid_position = Vector2i(0, 10)
 
 [resource]
 script = ExtResource("2_m2wyk")
-clues = Array[ExtResource("1_m7ioo")]([SubResource("Resource_c4wbk"), SubResource("Resource_5y3p3"), SubResource("Resource_0ykp7"), SubResource("Resource_vpohg"), SubResource("Resource_ora5h"), SubResource("Resource_81tdq"), SubResource("Resource_vfpud"), SubResource("Resource_cyrgh"), SubResource("Resource_ojdxf"), SubResource("Resource_yteng")])
+clues = Array[ExtResource("1_m7ioo")]([SubResource("Resource_movto"), SubResource("Resource_mt7zc"), SubResource("Resource_mhjdf"), SubResource("Resource_slt4w"), SubResource("Resource_6jown"), SubResource("Resource_jz7e8"), SubResource("Resource_j8s09"), SubResource("Resource_g11n9")])
 school_year = "P5"
 title = "La reproduction humaine"

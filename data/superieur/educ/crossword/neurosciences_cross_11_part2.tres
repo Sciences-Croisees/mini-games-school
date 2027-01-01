@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_h6lcq"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_l0ktx"]
+
+[sub_resource type="Resource" id="Resource_0cvzh"]
+script = ExtResource("1_h6lcq")
+word = "IMAGINATION"
+hint = "Forme d'apprentissage permettant d'améliorer ses mouvements lorsqu'ils sont automatisés."
+grid_position = Vector2i(7, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_0wta5"]
+script = ExtResource("1_h6lcq")
+word = "HYPERMNESIE"
+hint = "Trouble où le patient mémorise l'ensemble des moments de sa vie."
+grid_position = Vector2i(11, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_8u5e9"]
+script = ExtResource("1_h6lcq")
+word = "PARADOXALE"
+hint = "Forme d'illusion en 2D, mais qui n'existe qu'en 3D."
+grid_position = Vector2i(2, 10)
+
+[sub_resource type="Resource" id="Resource_wahkl"]
+script = ExtResource("1_h6lcq")
+word = "CONSCIENCE"
+hint = "Concept à la fois biologique et philosophique très difficile à définir."
+grid_position = Vector2i(0, 6)
+
+[sub_resource type="Resource" id="Resource_yv3wb"]
+script = ExtResource("1_h6lcq")
+word = "MEMOIRE"
+hint = "Fonction qui permet de conserver et rappeler une information."
+grid_position = Vector2i(5, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_hj45a"]
+script = ExtResource("1_h6lcq")
+word = "SIESTE"
+hint = "Courte période de sommeil permettant d'améliorer ses aptitudes."
+grid_position = Vector2i(3, 8)
+
+[sub_resource type="Resource" id="Resource_5a2ae"]
+script = ExtResource("1_h6lcq")
+word = "LIEU"
+hint = "Méthode de mémorisation associant un élément à retenir avec un endroit."
+grid_position = Vector2i(9, 4)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_l0ktx")
+clues = Array[ExtResource("1_h6lcq")]([SubResource("Resource_0cvzh"), SubResource("Resource_0wta5"), SubResource("Resource_8u5e9"), SubResource("Resource_wahkl"), SubResource("Resource_yv3wb"), SubResource("Resource_hj45a"), SubResource("Resource_5a2ae")])
+school_year = "Q1"
+title = "Neurosciences - Mots croisés 11"

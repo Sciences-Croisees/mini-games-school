@@ -3,67 +3,61 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_efd6t"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_swvrk"]
 
-[sub_resource type="Resource" id="Resource_4nle3"]
-script = ExtResource("1_efd6t")
-word = "BORNE"
-hint = "Correspond à l'extrémité positive ou négative d'un générateur, d'une pile."
-grid_position = Vector2i(14, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_wmrk3"]
-script = ExtResource("1_efd6t")
-word = "FERME"
-hint = "Circuit dont le courant passe et le récepteur (lampe) fonctionne (s'allume)."
-grid_position = Vector2i(2, 14)
-
-[sub_resource type="Resource" id="Resource_6eovu"]
-script = ExtResource("1_efd6t")
-word = "PARALLELE"
-hint = "Circuit dont le courant emprunte plusieurs chemins."
-grid_position = Vector2i(8, 5)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_khgav"]
-script = ExtResource("1_efd6t")
-word = "CABLES"
-hint = "Fils électriques qui permettent à l'électricité de circuler."
-grid_position = Vector2i(0, 12)
-
-[sub_resource type="Resource" id="Resource_vm077"]
+[sub_resource type="Resource" id="Resource_7nmzo"]
 script = ExtResource("1_efd6t")
 word = "INTERRUPTEUR"
 hint = "Dispositif permettant d'interrompre ou de permettre le passage d'un flux électrique."
-grid_position = Vector2i(3, 7)
+grid_position = Vector2i(11, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_uinpb"]
-script = ExtResource("1_efd6t")
-word = "LED"
-hint = "Composant électronique et optique qui représente une diode électroluminescente."
-grid_position = Vector2i(4, 3)
-
-[sub_resource type="Resource" id="Resource_xuufv"]
+[sub_resource type="Resource" id="Resource_yruwq"]
 script = ExtResource("1_efd6t")
 word = "GENERATEUR"
 hint = "Dispositif permettant d'obtenir de l'électricité."
-grid_position = Vector2i(4, 5)
+grid_position = Vector2i(5, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_5a3bp"]
+[sub_resource type="Resource" id="Resource_jk7db"]
 script = ExtResource("1_efd6t")
 word = "CONDUCTEUR"
 hint = "Caractérise un matériau qui conduit le courant électrique, comme le métal."
-grid_position = Vector2i(6, 0)
+grid_position = Vector2i(9, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_q04e4"]
+[sub_resource type="Resource" id="Resource_38e33"]
+script = ExtResource("1_efd6t")
+word = "PARALLELE"
+hint = "Circuit dont le courant emprunte plusieurs chemins."
+grid_position = Vector2i(3, 9)
+
+[sub_resource type="Resource" id="Resource_lnyvb"]
 script = ExtResource("1_efd6t")
 word = "SYMBOLE"
 hint = "Représentation conventionnelle utilisée pour simplifier l'écriture."
-grid_position = Vector2i(12, 1)
+grid_position = Vector2i(1, 0)
 is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_1i7kj"]
+script = ExtResource("1_efd6t")
+word = "BORNE"
+hint = "Correspond à l'extrémité positive ou négative d'un générateur, d'une pile."
+grid_position = Vector2i(1, 3)
+
+[sub_resource type="Resource" id="Resource_hf6qm"]
+script = ExtResource("1_efd6t")
+word = "FERME"
+hint = "Circuit dont le courant passe et le récepteur (lampe) fonctionne (s'allume)."
+grid_position = Vector2i(3, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_rq8j2"]
+script = ExtResource("1_efd6t")
+word = "LED"
+hint = "Composant électronique et optique qui représente une diode électroluminescente."
+grid_position = Vector2i(0, 6)
 
 [resource]
 script = ExtResource("2_swvrk")
-clues = Array[ExtResource("1_efd6t")]([SubResource("Resource_4nle3"), SubResource("Resource_wmrk3"), SubResource("Resource_6eovu"), SubResource("Resource_khgav"), SubResource("Resource_vm077"), SubResource("Resource_uinpb"), SubResource("Resource_xuufv"), SubResource("Resource_5a3bp"), SubResource("Resource_q04e4")])
+clues = Array[ExtResource("1_efd6t")]([SubResource("Resource_7nmzo"), SubResource("Resource_yruwq"), SubResource("Resource_jk7db"), SubResource("Resource_38e33"), SubResource("Resource_lnyvb"), SubResource("Resource_1i7kj"), SubResource("Resource_hf6qm"), SubResource("Resource_rq8j2")])
 school_year = "P5"
 title = "Les circuits électriques"

@@ -25,19 +25,19 @@ text = "Les premiers vertébrés aquatiques sont apparus il y a quatre cent ving
 
 [sub_resource type="Resource" id="phrase_6"]
 script = ExtResource("1_ixxup")
-text = "Le dinosaure a prospéré durant l'ère secondaire ou Mésozoïque."
+text = "Les dinosaures ont prospéré durant l'ère secondaire, le Mésozoïque."
 
 [sub_resource type="Resource" id="phrase_7"]
 script = ExtResource("1_ixxup")
-text = "La Pangée était le supercontinent durant l'époque des dinosaures."
+text = "La Pangée était un supercontinent à l'époque des dinosaures."
 
 [sub_resource type="Resource" id="phrase_8"]
 script = ExtResource("1_ixxup")
-text = "Les mammifères se sont développés il y a soixante millions d'années."
+text = "Les mammifères sont apparus il y a environ deux cents millions d'années."
 
 [sub_resource type="Resource" id="phrase_9"]
 script = ExtResource("1_ixxup")
-text = "Homo sapiens est apparu il y a environ deux cent mille ans."
+text = "Homo sapiens est apparu il y a environ trois cent mille ans."
 
 [sub_resource type="Resource" id="phrase_10"]
 script = ExtResource("1_ixxup")

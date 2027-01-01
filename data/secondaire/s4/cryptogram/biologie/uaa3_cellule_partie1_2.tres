@@ -21,7 +21,7 @@ text = "Les acides aminés constituent les protéines."
 
 [resource]
 script = ExtResource("2_s84rw")
-hidden_letter_ratio = 0.05
+hidden_letter_ratio = 0.17
 phrases = Array[ExtResource("1_68oii")]([SubResource("Resource_gyacf"), SubResource("Resource_q71qp"), SubResource("Resource_ycm8t"), SubResource("Resource_wgepc")])
 school_year = "S4"
 title = "La cellule"

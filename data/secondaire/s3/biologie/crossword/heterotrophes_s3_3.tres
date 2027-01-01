@@ -3,74 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_wfnf7"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_rko0w"]
 
-[sub_resource type="Resource" id="Resource_wwaj4"]
-script = ExtResource("1_wfnf7")
-word = "PROTEASE"
-hint = "Enzyme qui décompose les protéines en acides aminés."
-grid_position = Vector2i(15, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_46v48"]
-script = ExtResource("1_wfnf7")
-word = "GRELE"
-hint = "Lieu de l'intestin où se déroule le mécanisme d'absorption."
-grid_position = Vector2i(1, 17)
-
-[sub_resource type="Resource" id="Resource_fc2rq"]
+[sub_resource type="Resource" id="Resource_i2i9z"]
 script = ExtResource("1_wfnf7")
 word = "MACROMOLECULE"
 hint = "Grande molécule qui possède une masse moléculaire élevée."
-grid_position = Vector2i(3, 8)
+grid_position = Vector2i(0, 5)
 
-[sub_resource type="Resource" id="Resource_udb16"]
+[sub_resource type="Resource" id="Resource_s0k8k"]
+script = ExtResource("1_wfnf7")
+word = "HETEROTROPHE"
+hint = "Organisme incapable de fabriquer seul leur matière organique."
+grid_position = Vector2i(1, 0)
+
+[sub_resource type="Resource" id="Resource_jdw4s"]
+script = ExtResource("1_wfnf7")
+word = "MICROSCOPE"
+hint = "Outil permettant d'agrandir l'image d'un objet."
+grid_position = Vector2i(9, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_fqtcf"]
 script = ExtResource("1_wfnf7")
 word = "HYDROLYSE"
 hint = "Processus chimique qui consiste à casser une molécule en utilisant de l'eau."
 grid_position = Vector2i(11, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_l6ah2"]
-script = ExtResource("1_wfnf7")
-word = "SUBSTRAT"
-hint = "Molécule transformée au cours d'une catalyse enzymatique."
-grid_position = Vector2i(13, 7)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ovfbh"]
-script = ExtResource("1_wfnf7")
-word = "AMYLASE"
-hint = "Enzyme qui accélère le début de la digestion de l'amidon."
-grid_position = Vector2i(0, 5)
-
-[sub_resource type="Resource" id="Resource_7cgpo"]
-script = ExtResource("1_wfnf7")
-word = "RATE"
-hint = "Organe qui joue un rôle dans l'immunité des cellules sanguines."
-grid_position = Vector2i(11, 3)
-
-[sub_resource type="Resource" id="Resource_vk43r"]
-script = ExtResource("1_wfnf7")
-word = "MICROSCOPE"
-hint = "Outil permettant d'agrandir l'image d'un objet."
-grid_position = Vector2i(3, 8)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_t88jt"]
+[sub_resource type="Resource" id="Resource_gqujo"]
 script = ExtResource("1_wfnf7")
 word = "AUTOTROPHE"
 hint = "Organisme capable de fabriquer seul leur matière organique."
-grid_position = Vector2i(9, 5)
+grid_position = Vector2i(2, 11)
+
+[sub_resource type="Resource" id="Resource_621iy"]
+script = ExtResource("1_wfnf7")
+word = "SUBSTRAT"
+hint = "Molécule transformée au cours d'une catalyse enzymatique."
+grid_position = Vector2i(1, 2)
+
+[sub_resource type="Resource" id="Resource_n36m1"]
+script = ExtResource("1_wfnf7")
+word = "AMYLASE"
+hint = "Enzyme qui accélère le début de la digestion de l'amidon."
+grid_position = Vector2i(7, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_l8khg"]
+[sub_resource type="Resource" id="Resource_isxmy"]
 script = ExtResource("1_wfnf7")
-word = "HETEROTROPHE"
-hint = "Organisme incapable de fabriquer seul leur matière organique."
-grid_position = Vector2i(6, 4)
+word = "GRELE"
+hint = "Lieu de l'intestin où se déroule le mécanisme d'absorption."
+grid_position = Vector2i(3, 4)
 is_horizontal = false
 
 [resource]
 script = ExtResource("2_rko0w")
-clues = Array[ExtResource("1_wfnf7")]([SubResource("Resource_wwaj4"), SubResource("Resource_46v48"), SubResource("Resource_fc2rq"), SubResource("Resource_udb16"), SubResource("Resource_l6ah2"), SubResource("Resource_ovfbh"), SubResource("Resource_7cgpo"), SubResource("Resource_vk43r"), SubResource("Resource_t88jt"), SubResource("Resource_l8khg")])
+clues = Array[ExtResource("1_wfnf7")]([SubResource("Resource_i2i9z"), SubResource("Resource_s0k8k"), SubResource("Resource_jdw4s"), SubResource("Resource_fqtcf"), SubResource("Resource_gqujo"), SubResource("Resource_621iy"), SubResource("Resource_n36m1"), SubResource("Resource_isxmy")])
 school_year = "S3"
 title = "La nutrition humaine"

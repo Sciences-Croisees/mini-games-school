@@ -3,41 +3,46 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_fcwlw"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_557ed"]
 
-[sub_resource type="Resource" id="Resource_h6w8s"]
+[sub_resource type="Resource" id="Resource_ajgpk"]
 script = ExtResource("1_fcwlw")
 word = "POLYCHROMATIQUE"
 hint = "Se dit d'une lumière composée de radiations de différentes longueurs d'onde."
-grid_position = Vector2i(4, 0)
-is_horizontal = false
+grid_position = Vector2i(0, 7)
 
-[sub_resource type="Resource" id="Resource_hbk22"]
+[sub_resource type="Resource" id="Resource_b8932"]
 script = ExtResource("1_fcwlw")
 word = "SNELL"
 hint = "Loi permettant de calculer les angles incidents et réfractés."
-grid_position = Vector2i(0, 2)
+grid_position = Vector2i(5, 4)
 
-[sub_resource type="Resource" id="Resource_2r5du"]
+[sub_resource type="Resource" id="Resource_0l2jd"]
 script = ExtResource("1_fcwlw")
 word = "ISOTROPIE"
 hint = "Caractérise l'invariance des propriétés physiques d'un milieu en fonction de la direction."
-grid_position = Vector2i(0, 1)
-is_horizontal = false
+grid_position = Vector2i(5, 9)
 
-[sub_resource type="Resource" id="Resource_0gu3q"]
+[sub_resource type="Resource" id="Resource_1mvqa"]
 script = ExtResource("1_fcwlw")
 word = "REFLEXION"
 hint = "Changement de direction de la lumière à l'interface de deux milieux qui la fait revenir vers son milieu d'origine."
-grid_position = Vector2i(2, 1)
-is_horizontal = false
+grid_position = Vector2i(4, 11)
 
-[sub_resource type="Resource" id="Resource_6cdk4"]
+[sub_resource type="Resource" id="Resource_73ksr"]
 script = ExtResource("1_fcwlw")
 word = "LUXMETRE"
 hint = "Unité de mesure de l’éclairement d’une source lumineuse."
-grid_position = Vector2i(0, 14)
+grid_position = Vector2i(8, 4)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_n13ca"]
+script = ExtResource("1_fcwlw")
+word = "VERGENCE"
+hint = "Capacité d’une lentille à faire dévier les rayons lumineux."
+grid_position = Vector2i(14, 0)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_557ed")
-clues = Array[ExtResource("1_fcwlw")]([SubResource("Resource_h6w8s"), SubResource("Resource_hbk22"), SubResource("Resource_2r5du"), SubResource("Resource_0gu3q"), SubResource("Resource_6cdk4")])
+clues = Array[ExtResource("1_fcwlw")]([SubResource("Resource_ajgpk"), SubResource("Resource_b8932"), SubResource("Resource_0l2jd"), SubResource("Resource_1mvqa"), SubResource("Resource_73ksr"), SubResource("Resource_n13ca")])
 school_year = "S4"
 title = "La magie de l'image"

@@ -3,33 +3,39 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_dm66u"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_uvy0m"]
 
-[sub_resource type="Resource" id="Resource_r57tr"]
+[sub_resource type="Resource" id="Resource_fef69"]
 script = ExtResource("1_dm66u")
 word = "SATURNE"
 hint = "Planète gazeuse composée d'un anneau visible au télescope."
-grid_position = Vector2i(0, 2)
+grid_position = Vector2i(3, 2)
 
-[sub_resource type="Resource" id="Resource_cok1u"]
+[sub_resource type="Resource" id="Resource_hhrk9"]
 script = ExtResource("1_dm66u")
 word = "ROCHE"
 hint = "Elément physique qui caractérise une planète tellurique."
-grid_position = Vector2i(2, 0)
+grid_position = Vector2i(5, 0)
 
-[sub_resource type="Resource" id="Resource_vrv7h"]
+[sub_resource type="Resource" id="Resource_y4i60"]
 script = ExtResource("1_dm66u")
 word = "ROTATION"
 hint = "Mouvement d'un corps autour d'un point ou d'un axe."
-grid_position = Vector2i(2, 0)
+grid_position = Vector2i(5, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_eadcb"]
+[sub_resource type="Resource" id="Resource_ycg3q"]
 script = ExtResource("1_dm66u")
 word = "SOLEIL"
 hint = "Etoile jaune de taille moyenne au centre de notre système."
-grid_position = Vector2i(1, 6)
+grid_position = Vector2i(4, 6)
+
+[sub_resource type="Resource" id="Resource_zzcde"]
+script = ExtResource("1_dm66u")
+word = "PLANETE"
+hint = "Astre qui tourne autour d'une étoile, comme Jupiter."
+grid_position = Vector2i(0, 4)
 
 [resource]
 script = ExtResource("2_uvy0m")
-clues = Array[ExtResource("1_dm66u")]([SubResource("Resource_r57tr"), SubResource("Resource_cok1u"), SubResource("Resource_vrv7h"), SubResource("Resource_eadcb")])
+clues = Array[ExtResource("1_dm66u")]([SubResource("Resource_fef69"), SubResource("Resource_hhrk9"), SubResource("Resource_y4i60"), SubResource("Resource_ycg3q"), SubResource("Resource_zzcde")])
 school_year = "P5"
 title = "Le système solaire"

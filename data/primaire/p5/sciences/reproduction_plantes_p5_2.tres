@@ -3,61 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_erd14"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_3o0ea"]
 
-[sub_resource type="Resource" id="Resource_k2ltu"]
+[sub_resource type="Resource" id="Resource_1mypb"]
 script = ExtResource("1_erd14")
 word = "FRUCTIFICATION"
 hint = "Phénomène de transformation par fécondation des fleurs en fruits."
-grid_position = Vector2i(0, 9)
+grid_position = Vector2i(1, 9)
 
-[sub_resource type="Resource" id="Resource_bdqan"]
+[sub_resource type="Resource" id="Resource_tmiti"]
 script = ExtResource("1_erd14")
 word = "DISSEMINATION"
 hint = "Action de répandre, d'étaler des graines de plantes dans un champ."
-grid_position = Vector2i(4, 0)
+grid_position = Vector2i(14, 2)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_b52cg"]
+[sub_resource type="Resource" id="Resource_ua2dp"]
 script = ExtResource("1_erd14")
 word = "TIGE"
 hint = "Partie allongée des plantes qui porte les feuilles."
-grid_position = Vector2i(1, 4)
+grid_position = Vector2i(5, 9)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_nmjt7"]
+[sub_resource type="Resource" id="Resource_68lz7"]
 script = ExtResource("1_erd14")
 word = "ABEILLE"
 hint = "Insecte pollinisateur qui permet d'obtenir du miel."
-grid_position = Vector2i(1, 1)
+grid_position = Vector2i(12, 0)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_dnvi1"]
+[sub_resource type="Resource" id="Resource_apxno"]
 script = ExtResource("1_erd14")
 word = "HYDROGAMIE"
 hint = "Transport des grains de pollen par l'eau."
-grid_position = Vector2i(9, 3)
-is_horizontal = false
+grid_position = Vector2i(3, 6)
 
-[sub_resource type="Resource" id="Resource_fide3"]
+[sub_resource type="Resource" id="Resource_ksz6d"]
 script = ExtResource("1_erd14")
 word = "ANEMOGAMIE"
 hint = "Transport des grains de pollen par le vent, l'air."
-grid_position = Vector2i(11, 1)
+grid_position = Vector2i(10, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_xxrm6"]
+[sub_resource type="Resource" id="Resource_4j2jc"]
 script = ExtResource("1_erd14")
 word = "GROSEILLIER"
 hint = "Arbuste cultivé pour ses fruits, les groseilles."
-grid_position = Vector2i(1, 8)
-is_horizontal = false
+grid_position = Vector2i(1, 12)
 
-[sub_resource type="Resource" id="Resource_gmrei"]
+[sub_resource type="Resource" id="Resource_9n7nf"]
 script = ExtResource("1_erd14")
 word = "GERMINATION"
 hint = "Etapes par lesquelles une graine se développe et devient une plante."
-grid_position = Vector2i(7, 5)
-is_horizontal = false
+grid_position = Vector2i(0, 4)
 
 [resource]
 script = ExtResource("2_3o0ea")
-clues = Array[ExtResource("1_erd14")]([SubResource("Resource_k2ltu"), SubResource("Resource_bdqan"), SubResource("Resource_b52cg"), SubResource("Resource_nmjt7"), SubResource("Resource_dnvi1"), SubResource("Resource_fide3"), SubResource("Resource_xxrm6"), SubResource("Resource_gmrei")])
+clues = Array[ExtResource("1_erd14")]([SubResource("Resource_1mypb"), SubResource("Resource_tmiti"), SubResource("Resource_ua2dp"), SubResource("Resource_68lz7"), SubResource("Resource_apxno"), SubResource("Resource_ksz6d"), SubResource("Resource_4j2jc"), SubResource("Resource_9n7nf")])
 school_year = "P5"
 title = "La reproduction des plantes"

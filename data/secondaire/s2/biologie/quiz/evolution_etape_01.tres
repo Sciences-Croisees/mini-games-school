@@ -17,9 +17,8 @@ correct_choice_index = 2
 
 [sub_resource type="Resource" id="Resource_8xaqc"]
 script = ExtResource("1_6duyh")
-question = "Qui est le descendant du Megalodon ?"
-choices = Array[String](["L'ensemble des poissons.", "Le grand requin blanc.", "Le guppy.", "Le poisson clown."])
-correct_choice_index = 1
+question = "Qu'est-il arrivé au mégalodon ?"
+choices = Array[String](["Il s'est éteint il y a environ 3,6 millions d'années.", "Il a donné naissance au grand requin blanc.", "Il vit encore dans les océans profonds.", "Il est devenu le requin-baleine."])
 
 [sub_resource type="Resource" id="Resource_i1g0m"]
 script = ExtResource("1_6duyh")

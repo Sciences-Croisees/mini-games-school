@@ -3,81 +3,59 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_xogj3"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_uc2lo"]
 
-[sub_resource type="Resource" id="Resource_rlnhp"]
-script = ExtResource("1_xogj3")
-word = "VENN"
-hint = "Diagramme permettant de représenter des ensembles d'objets qui ont des caractéristiques communes."
-grid_position = Vector2i(3, 18)
-
-[sub_resource type="Resource" id="Resource_7g1l0"]
-script = ExtResource("1_xogj3")
-word = "PERIODE"
-hint = "Groupe d'éléments de la ligne horizontale du tableau périodique, ils ont le même nombre de couches électroniques."
-grid_position = Vector2i(12, 6)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_f7ew3"]
-script = ExtResource("1_xogj3")
-word = "NUCLEIDES"
-hint = "Classes d'atomes dont le noyau possède le même nombre de protons, le même nombre de neutrons et le même état énergétique."
-grid_position = Vector2i(6, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_1527x"]
+[sub_resource type="Resource" id="Resource_p4yym"]
 script = ExtResource("1_xogj3")
 word = "DESINTEGRATION"
 hint = "Transformation spontanée d'un noyau atomique par perte de masse."
-grid_position = Vector2i(4, 8)
-
-[sub_resource type="Resource" id="Resource_4oobr"]
-script = ExtResource("1_xogj3")
-word = "FISSION"
-hint = "Réaction de désintégration d’un noyau lourd en plusieurs noyaux plus légers avec libération d’énergie."
-grid_position = Vector2i(16, 3)
+grid_position = Vector2i(10, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_1d7uu"]
-script = ExtResource("1_xogj3")
-word = "NUCLEONS"
-hint = "Constituants du noyau (protons et neutrons)."
-grid_position = Vector2i(8, 8)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ktjho"]
-script = ExtResource("1_xogj3")
-word = "CARNOT"
-hint = "Théorème basé sur les principes du transfert de chaleur, de l'élasticité et des processus non réversibles."
-grid_position = Vector2i(9, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_s05op"]
+[sub_resource type="Resource" id="Resource_hwo57"]
 script = ExtResource("1_xogj3")
 word = "RADIOACTIVITE"
 hint = "Phénomène physique par lequel des noyaux d’atomes instables se transforment spontanément en d'autres atomes."
-grid_position = Vector2i(4, 6)
-is_horizontal = false
+grid_position = Vector2i(0, 3)
 
-[sub_resource type="Resource" id="Resource_u6ytf"]
+[sub_resource type="Resource" id="Resource_wh1da"]
+script = ExtResource("1_xogj3")
+word = "NUCLEIDES"
+hint = "Classes d'atomes dont le noyau possède le même nombre de protons, le même nombre de neutrons et le même état énergétique."
+grid_position = Vector2i(4, 0)
+
+[sub_resource type="Resource" id="Resource_li0nr"]
+script = ExtResource("1_xogj3")
+word = "NUCLEONS"
+hint = "Constituants du noyau (protons et neutrons)."
+grid_position = Vector2i(4, 13)
+
+[sub_resource type="Resource" id="Resource_z8mng"]
 script = ExtResource("1_xogj3")
 word = "EINSTEIN"
 hint = "Relation entre la masse d'une particule et la vitesse de la lumière dans le vide."
-grid_position = Vector2i(10, 8)
+grid_position = Vector2i(12, 3)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_1eqsx"]
+[sub_resource type="Resource" id="Resource_tv5li"]
 script = ExtResource("1_xogj3")
 word = "ISOTOPES"
 hint = "Eléments chimiques qui possèdent le même nombre de protons (et d'électrons), mais qui diffèrent par le nombre de neutrons."
-grid_position = Vector2i(14, 5)
+grid_position = Vector2i(1, 6)
+
+[sub_resource type="Resource" id="Resource_x37un"]
+script = ExtResource("1_xogj3")
+word = "FISSION"
+hint = "Réaction de désintégration d’un noyau lourd en plusieurs noyaux plus légers avec libération d’énergie."
+grid_position = Vector2i(1, 5)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_m1wvh"]
+[sub_resource type="Resource" id="Resource_euqnh"]
 script = ExtResource("1_xogj3")
-word = "FUSION"
-hint = "Réaction nucléaire au cours de laquelle deux noyaux légers fusionnent en un noyau plus lourd avec libération d’énergie."
-grid_position = Vector2i(0, 10)
+word = "CARNOT"
+hint = "Théorème basé sur les principes du transfert de chaleur, de l'élasticité et des processus non réversibles."
+grid_position = Vector2i(5, 2)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_uc2lo")
+clues = Array[ExtResource("1_xogj3")]([SubResource("Resource_p4yym"), SubResource("Resource_hwo57"), SubResource("Resource_wh1da"), SubResource("Resource_li0nr"), SubResource("Resource_z8mng"), SubResource("Resource_tv5li"), SubResource("Resource_x37un"), SubResource("Resource_euqnh")])
 title = "La matière et l'énergie"
-clues = Array[ExtResource("1_xogj3")]([SubResource("Resource_rlnhp"), SubResource("Resource_7g1l0"), SubResource("Resource_f7ew3"), SubResource("Resource_1527x"), SubResource("Resource_4oobr"), SubResource("Resource_1d7uu"), SubResource("Resource_ktjho"), SubResource("Resource_s05op"), SubResource("Resource_u6ytf"), SubResource("Resource_1eqsx"), SubResource("Resource_m1wvh")])

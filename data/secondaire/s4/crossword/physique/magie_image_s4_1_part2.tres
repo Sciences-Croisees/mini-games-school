@@ -3,35 +3,34 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_vla4r"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_l45l8"]
 
-[sub_resource type="Resource" id="Resource_pmj25"]
+[sub_resource type="Resource" id="Resource_gii36"]
 script = ExtResource("1_vla4r")
 word = "LENTILLES"
 hint = "Objets transparents faits de verre ou de plastique dont au moins une des faces est courbe et qui ont la propriété de réfracter la lumière."
 grid_position = Vector2i(0, 2)
-is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_eg6ud"]
+[sub_resource type="Resource" id="Resource_8hu5d"]
 script = ExtResource("1_vla4r")
 word = "LUMIERE"
 hint = "Onde polychromatique qui transporte de l'énergie sous forme de photons."
-grid_position = Vector2i(0, 8)
+grid_position = Vector2i(0, 2)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_052hj"]
+[sub_resource type="Resource" id="Resource_q4h93"]
 script = ExtResource("1_vla4r")
 word = "REFRACTION"
 hint = "Phénomène lumineux au cours duquel la lumière dévie de sa trajectoire lorsqu'elle passe d’un milieu transparent à un autre."
-grid_position = Vector2i(3, 1)
-is_horizontal = false
+grid_position = Vector2i(0, 7)
 
-[sub_resource type="Resource" id="Resource_wojlx"]
+[sub_resource type="Resource" id="Resource_0wp8r"]
 script = ExtResource("1_vla4r")
 word = "PRESBYTIE"
 hint = "Perte progressive liée à l'âge de la capacité de l'œil à voir nettement les objets proches, autre que la cataracte."
-grid_position = Vector2i(6, 0)
+grid_position = Vector2i(7, 0)
 is_horizontal = false
 
 [resource]
 script = ExtResource("2_l45l8")
-clues = Array[ExtResource("1_vla4r")]([SubResource("Resource_pmj25"), SubResource("Resource_eg6ud"), SubResource("Resource_052hj"), SubResource("Resource_wojlx")])
+clues = Array[ExtResource("1_vla4r")]([SubResource("Resource_gii36"), SubResource("Resource_8hu5d"), SubResource("Resource_q4h93"), SubResource("Resource_0wp8r")])
 school_year = "S4"
 title = "La magie de l'image"

@@ -114,6 +114,58 @@ func completed_level_count(study_level_index: int) -> int:
 	return total
 
 
+func completed_level_count_for(
+	study_level_index: int,
+	school_year_index: int,
+	subject_index: int,
+) -> int:
+	return _completed_levels[Vector3i(study_level_index, school_year_index, subject_index)].size()
+
+
+func subject_level_count(study_level_index: int, school_year_index: int, subject_index: int) -> int:
+	return _level_counts[Vector3i(study_level_index, school_year_index, subject_index)]
+
+
+func is_level_completed(level_index: int) -> bool:
+	return _completed_levels[_progress_key()].has(level_index)
+
+
+func is_subject_complete(
+	study_level_index: int,
+	school_year_index: int,
+	subject_index: int,
+) -> bool:
+	var key := Vector3i(study_level_index, school_year_index, subject_index)
+	var total: int = _level_counts[key]
+	return total > 0 and _completed_levels[key].size() >= total
+
+
+func is_school_year_complete(study_level_index: int, school_year_index: int) -> bool:
+	var found := false
+	for key: Vector3i in _level_counts:
+		if key.x != study_level_index or key.y != school_year_index:
+			continue
+		if _level_counts[key] <= 0:
+			continue
+		found = true
+		if _completed_levels[key].size() < _level_counts[key]:
+			return false
+	return found
+
+
+func is_study_level_complete(study_level_index: int) -> bool:
+	var found := false
+	for key: Vector3i in _level_counts:
+		if key.x != study_level_index:
+			continue
+		if _level_counts[key] <= 0:
+			continue
+		found = true
+		if _completed_levels[key].size() < _level_counts[key]:
+			return false
+	return found
+
+
 func level_count(study_level_index: int) -> int:
 	var total := 0
 	for key: Vector3i in _level_counts:

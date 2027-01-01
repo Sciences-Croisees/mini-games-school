@@ -3,72 +3,62 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_t828y"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_ebfoh"]
 
-[sub_resource type="Resource" id="Resource_g8k0o"]
-script = ExtResource("1_t828y")
-word = "DAUPHIN"
-hint = "Mammifère aquatique qui vit en groupe et vient parfois en aide aux personnes."
-grid_position = Vector2i(8, 13)
-
-[sub_resource type="Resource" id="Resource_enq78"]
-script = ExtResource("1_t828y")
-word = "MORUE"
-hint = "Gros poisson des mers froides, consommé frais sous le nom de cabillaud."
-grid_position = Vector2i(11, 7)
-
-[sub_resource type="Resource" id="Resource_5jpyk"]
-script = ExtResource("1_t828y")
-word = "CEPHALOPODE"
-hint = "Groupe d'animaux qui se caractérisent par des tentacules au niveau de la bouche."
-grid_position = Vector2i(8, 4)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_k8dyx"]
-script = ExtResource("1_t828y")
-word = "PHYLOGENIE"
-hint = "Science qui étudie les relations de parenté génétique entre les espèces (taxons)."
-grid_position = Vector2i(5, 3)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_p8ju5"]
-script = ExtResource("1_t828y")
-word = "CLASSER"
-hint = "Organiser les espèces sur base des attributs en commun et de leur histoire évolutive."
-grid_position = Vector2i(0, 9)
-
-[sub_resource type="Resource" id="Resource_b57jx"]
-script = ExtResource("1_t828y")
-word = "CLASSEMENT"
-hint = "Manière d'organiser les êtres vivants sur base de leurs attributs."
-grid_position = Vector2i(15, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_ix3ai"]
-script = ExtResource("1_t828y")
-word = "TAXONOMIE"
-hint = "Science qui étudie la classification des êtres vivants dans différentes catégories."
-grid_position = Vector2i(0, 14)
-
-[sub_resource type="Resource" id="Resource_4jsya"]
+[sub_resource type="Resource" id="Resource_zn5le"]
 script = ExtResource("1_t828y")
 word = "SYSTEMATIQUE"
 hint = "Science de l'inventaire et de l'organisation de la diversité des êtres vivants."
-grid_position = Vector2i(4, 5)
+grid_position = Vector2i(2, 4)
 
-[sub_resource type="Resource" id="Resource_bp7sn"]
+[sub_resource type="Resource" id="Resource_zmywb"]
+script = ExtResource("1_t828y")
+word = "CEPHALOPODE"
+hint = "Groupe d'animaux qui se caractérisent par des tentacules au niveau de la bouche."
+grid_position = Vector2i(6, 3)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_1e9r6"]
 script = ExtResource("1_t828y")
 word = "EMBOITEMENT"
 hint = "Stratégie de regroupement d'espèces sur base des points communs pour classer."
-grid_position = Vector2i(11, 0)
+grid_position = Vector2i(10, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_d0hir"]
+[sub_resource type="Resource" id="Resource_uno6z"]
+script = ExtResource("1_t828y")
+word = "PHYLOGENIE"
+hint = "Science qui étudie les relations de parenté génétique entre les espèces (taxons)."
+grid_position = Vector2i(0, 13)
+
+[sub_resource type="Resource" id="Resource_kzf2p"]
+script = ExtResource("1_t828y")
+word = "CLASSEMENT"
+hint = "Manière d'organiser les êtres vivants sur base de leurs attributs."
+grid_position = Vector2i(4, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_qdqxr"]
 script = ExtResource("1_t828y")
 word = "CRUSTACE"
 hint = "Taxon comprenant un céphalothorax et dans lequel on y retrouve les crabes."
-grid_position = Vector2i(4, 0)
+grid_position = Vector2i(2, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_a6428"]
+script = ExtResource("1_t828y")
+word = "DAUPHIN"
+hint = "Mammifère aquatique qui vit en groupe et vient parfois en aide aux personnes."
+grid_position = Vector2i(12, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_4v2z9"]
+script = ExtResource("1_t828y")
+word = "CLASSER"
+hint = "Organiser les espèces sur base des attributs en commun et de leur histoire évolutive."
+grid_position = Vector2i(8, 2)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_ebfoh")
-clues = Array[ExtResource("1_t828y")]([SubResource("Resource_g8k0o"), SubResource("Resource_enq78"), SubResource("Resource_5jpyk"), SubResource("Resource_k8dyx"), SubResource("Resource_p8ju5"), SubResource("Resource_b57jx"), SubResource("Resource_ix3ai"), SubResource("Resource_4jsya"), SubResource("Resource_bp7sn"), SubResource("Resource_d0hir")])
+clues = Array[ExtResource("1_t828y")]([SubResource("Resource_zn5le"), SubResource("Resource_zmywb"), SubResource("Resource_1e9r6"), SubResource("Resource_uno6z"), SubResource("Resource_kzf2p"), SubResource("Resource_qdqxr"), SubResource("Resource_a6428"), SubResource("Resource_4v2z9")])
 school_year = "P6"
 title = "Le classement des animaux"

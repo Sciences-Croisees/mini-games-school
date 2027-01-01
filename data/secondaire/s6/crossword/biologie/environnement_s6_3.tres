@@ -3,77 +3,60 @@
 [ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_jhhsr"]
 [ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_fph54"]
 
-[sub_resource type="Resource" id="Resource_jdnir"]
-script = ExtResource("1_jhhsr")
-word = "BIOME"
-hint = "Vaste unité écologique sur la Terre, grand ensemble d'écosystèmes."
-grid_position = Vector2i(11, 0)
-
-[sub_resource type="Resource" id="Resource_l2ulb"]
-script = ExtResource("1_jhhsr")
-word = "THERAPIE"
-hint = "Traitement curatif qui vise à aider le patient au quotidien."
-grid_position = Vector2i(11, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_txior"]
-script = ExtResource("1_jhhsr")
-word = "EXTINCTION"
-hint = "Disparition majeure d'espèces dans un écosystème."
-grid_position = Vector2i(5, 2)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_1ri25"]
-script = ExtResource("1_jhhsr")
-word = "CLE"
-hint = "Se dit d'une espèce nécessaire au bon fonctionnement de l'écosystème."
-grid_position = Vector2i(5, 7)
-
-[sub_resource type="Resource" id="Resource_t6ke5"]
-script = ExtResource("1_jhhsr")
-word = "ECOSYSTEME"
-hint = "Milieu dans lequel on y retrouve le biotope et la biocénose."
-grid_position = Vector2i(7, 0)
-is_horizontal = false
-
-[sub_resource type="Resource" id="Resource_tu4hf"]
+[sub_resource type="Resource" id="Resource_qipsq"]
 script = ExtResource("1_jhhsr")
 word = "DEFORESTATION"
 hint = "Acte de détruire une forêt, d'enlever les arbres pour diverses finalités."
-grid_position = Vector2i(4, 2)
+grid_position = Vector2i(0, 11)
 
-[sub_resource type="Resource" id="Resource_weeq0"]
+[sub_resource type="Resource" id="Resource_tz9i9"]
+script = ExtResource("1_jhhsr")
+word = "EXTINCTION"
+hint = "Disparition majeure d'espèces dans un écosystème."
+grid_position = Vector2i(12, 2)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_lunln"]
+script = ExtResource("1_jhhsr")
+word = "ECOSYSTEME"
+hint = "Milieu dans lequel on y retrouve le biotope et la biocénose."
+grid_position = Vector2i(1, 0)
+
+[sub_resource type="Resource" id="Resource_c2e7v"]
 script = ExtResource("1_jhhsr")
 word = "MAILLAGE"
 hint = "Terme utilisé pour parler de l'ensemble des éléments naturels qui créent un réseau nécessaire au vivant."
-grid_position = Vector2i(14, 0)
+grid_position = Vector2i(3, 8)
+
+[sub_resource type="Resource" id="Resource_8qbxn"]
+script = ExtResource("1_jhhsr")
+word = "CLE"
+hint = "Se dit d'une espèce nécessaire au bon fonctionnement de l'écosystème."
+grid_position = Vector2i(7, 7)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_4nd1q"]
-script = ExtResource("1_jhhsr")
-word = "PATURAGE"
-hint = "Terrain couvert d'herbes, réservé à l'alimentation du bétail."
-
-[sub_resource type="Resource" id="Resource_dl0fg"]
+[sub_resource type="Resource" id="Resource_ecilb"]
 script = ExtResource("1_jhhsr")
 word = "ENDEMIQUE"
 hint = "Se dit d'une espèce qui vit dans une aire géographique bien délimitée."
-grid_position = Vector2i(9, 2)
+grid_position = Vector2i(10, 0)
 is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_jbh0j"]
+[sub_resource type="Resource" id="Resource_kgbg9"]
 script = ExtResource("1_jhhsr")
-word = "DATE"
-hint = "Terme utilisé pour déterminer une période de temps où vivait une espèce."
-grid_position = Vector2i(13, 5)
+word = "PATURAGE"
+hint = "Terrain couvert d'herbes, réservé à l'alimentation du bétail."
+grid_position = Vector2i(1, 4)
+is_horizontal = false
 
-[sub_resource type="Resource" id="Resource_p47qv"]
+[sub_resource type="Resource" id="Resource_e2hi2"]
 script = ExtResource("1_jhhsr")
-word = "BIO"
-hint = "Label utilisé pour définir une alimentation saine."
-grid_position = Vector2i(3, 10)
+word = "BIOME"
+hint = "Vaste unité écologique sur la Terre, grand ensemble d'écosystèmes."
+grid_position = Vector2i(5, 7)
+is_horizontal = false
 
 [resource]
 script = ExtResource("2_fph54")
+clues = Array[ExtResource("1_jhhsr")]([SubResource("Resource_qipsq"), SubResource("Resource_tz9i9"), SubResource("Resource_lunln"), SubResource("Resource_c2e7v"), SubResource("Resource_8qbxn"), SubResource("Resource_ecilb"), SubResource("Resource_kgbg9"), SubResource("Resource_e2hi2")])
 title = "L'humain et l'environnement"
-clues = Array[ExtResource("1_jhhsr")]([SubResource("Resource_jdnir"), SubResource("Resource_l2ulb"), SubResource("Resource_txior"), SubResource("Resource_1ri25"), SubResource("Resource_t6ke5"), SubResource("Resource_tu4hf"), SubResource("Resource_weeq0"), SubResource("Resource_4nd1q"), SubResource("Resource_dl0fg"), SubResource("Resource_jbh0j"), SubResource("Resource_p47qv")])

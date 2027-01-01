@@ -1,0 +1,50 @@
+[gd_resource type="Resource" script_class="CrosswordData" format=3]
+
+[ext_resource type="Script" uid="uid://cygosmrxwmpq0" path="res://scripts/mini_games/crossword/word_data.gd" id="1_qolbs"]
+[ext_resource type="Script" uid="uid://cvhcj85uqr48d" path="res://scripts/mini_games/crossword/cross_word_data.gd" id="2_ib265"]
+
+[sub_resource type="Resource" id="Resource_2vgkj"]
+script = ExtResource("1_qolbs")
+word = "POLLINISATION"
+hint = "Transport du pollen des organes mâles vers les organes femelles des fleurs."
+grid_position = Vector2i(0, 5)
+
+[sub_resource type="Resource" id="Resource_zbhjj"]
+script = ExtResource("1_qolbs")
+word = "INSTINCT"
+hint = "Comportement inné, non appris."
+grid_position = Vector2i(12, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_kf4e1"]
+script = ExtResource("1_qolbs")
+word = "SEQUOIA"
+hint = "Végétal massif et géant pouvant atteindre 111 mètres de haut."
+grid_position = Vector2i(4, 0)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_5u3xx"]
+script = ExtResource("1_qolbs")
+word = "FEUILLE"
+hint = "Organe des plantes assurant principalement la photosynthèse."
+grid_position = Vector2i(2, 1)
+is_horizontal = false
+
+[sub_resource type="Resource" id="Resource_8ovtc"]
+script = ExtResource("1_qolbs")
+word = "SEXUEE"
+hint = "Reproduction impliquant deux parents et une recombinaison génétique."
+grid_position = Vector2i(5, 7)
+
+[sub_resource type="Resource" id="Resource_ds7n6"]
+script = ExtResource("1_qolbs")
+word = "TIGE"
+hint = "Organe de la plante assurant sa structure et le support aérien."
+grid_position = Vector2i(6, 4)
+is_horizontal = false
+
+[resource]
+script = ExtResource("2_ib265")
+clues = Array[ExtResource("1_qolbs")]([SubResource("Resource_2vgkj"), SubResource("Resource_zbhjj"), SubResource("Resource_kf4e1"), SubResource("Resource_5u3xx"), SubResource("Resource_8ovtc"), SubResource("Resource_ds7n6")])
+school_year = "Q1"
+title = "Didactique des sciences - Mots croisés 7"
