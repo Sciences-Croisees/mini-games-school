@@ -2,9 +2,11 @@
 
 [ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/cards/cellule.png" id="artwork"]
+
 [resource]
 script = ExtResource("1_41a2x")
 card_id = "cellule"
 display_name = "La cellule"
 description = "La cellule est la plus petite unité du vivant. Une membrane la sépare de l'extérieur, le noyau contient l'information génétique et les organites, comme les mitochondries, assurent son fonctionnement."
-art_texture_path = "res://content/sprites/cards/cellule.png"
+artwork = ExtResource("artwork")

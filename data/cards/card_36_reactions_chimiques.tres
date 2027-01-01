@@ -2,10 +2,12 @@
 
 [ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/cards/reactions_chimiques.png" id="artwork"]
+
 [resource]
 script = ExtResource("1_41a2x")
 card_id = "reactions_chimiques"
 display_name = "Les réactions chimiques"
 description = "Lors d'une réaction chimique, des substances disparaissent et de nouvelles se forment : les atomes se réarrangent. Il y a souvent des signes visibles, comme des bulles, un changement de couleur ou un dégagement de chaleur."
-rarity = "rare"
-art_texture_path = "res://content/sprites/cards/reactions_chimiques.png"
+rarity = 1
+artwork = ExtResource("artwork")

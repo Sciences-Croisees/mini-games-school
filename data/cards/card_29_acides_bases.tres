@@ -2,9 +2,11 @@
 
 [ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/cards/acides_bases.png" id="artwork"]
+
 [resource]
 script = ExtResource("1_41a2x")
 card_id = "acides_bases"
 display_name = "Acides et bases"
 description = "Les acides ont un pH inférieur à 7 et les bases un pH supérieur à 7 ; à pH 7, la solution est neutre. Le papier de tournesol permet de les distinguer : il rougit dans un acide et bleuit dans une base."
-art_texture_path = "res://content/sprites/cards/acides_bases.png"
+artwork = ExtResource("artwork")

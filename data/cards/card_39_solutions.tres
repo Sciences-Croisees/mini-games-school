@@ -2,9 +2,11 @@
 
 [ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/cards/solutions.png" id="artwork"]
+
 [resource]
 script = ExtResource("1_41a2x")
 card_id = "solutions"
 display_name = "Les solutions"
 description = "Une solution est un mélange homogène, comme du sel dissous dans l'eau. Diluer une solution, c'est ajouter du solvant : elle devient moins concentrée, comme le montrent ces béchers de plus en plus clairs."
-art_texture_path = "res://content/sprites/cards/solutions.png"
+artwork = ExtResource("artwork")

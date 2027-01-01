@@ -2,9 +2,11 @@
 
 [ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/cards/etats_matiere.png" id="artwork"]
+
 [resource]
 script = ExtResource("1_41a2x")
 card_id = "etats_matiere"
 display_name = "Solide, liquide, gaz"
 description = "L'eau peut être solide comme la glace, liquide comme dans ton verre, ou gazeuse comme la vapeur. C'est la même eau qui change de forme en chauffant ou en refroidissant."
-art_texture_path = "res://content/sprites/cards/etats_matiere.png"
+artwork = ExtResource("artwork")

@@ -1,7 +1,7 @@
 class_name Level
 extends Control
 
-const PROGRESS_TWEEN_DURATION := 0.3
+@export var progress_tween_duration := 0.3
 
 @export var mini_game_label: Label
 @export var mini_game_container: Control
@@ -170,14 +170,14 @@ func _restore_partial_progress() -> void:
 	var saved: Dictionary = _game_manager.game_state.partial_progress(level_index)
 	if saved.is_empty():
 		return
-	var state: Variant = saved.get(GameState.SAVE_STATE_KEY, {})
+	var state: Variant = saved.get(SaveFormat.SAVE_STATE_KEY, {})
 	if state is Dictionary:
 		_mini_game_ui.restore_partial_state(state)
 
 
 func _on_mini_game_progress_changed(completed_count: int, total_count: int) -> void:
 	progress_bar.max_value = total_count
-	create_tween().tween_property(progress_bar, "value", completed_count, PROGRESS_TWEEN_DURATION)
+	create_tween().tween_property(progress_bar, "value", completed_count, progress_tween_duration)
 	_save_partial_progress()
 
 

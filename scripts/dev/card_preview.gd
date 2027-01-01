@@ -1,15 +1,16 @@
 @tool
 extends Control
 
-const PREVIEW_COLUMNS := 4
-const PREVIEW_GRID_SEPARATION := 10
-const PREVIEW_TILE_MIN_SIZE := Vector2(128, 164)
-const PREVIEW_TILE_SEPARATION := 4
-const PREVIEW_THUMB_MIN_SIZE := Vector2(116, 104)
-const PREVIEW_DETAIL_OFFSET := 24.0
-const PREVIEW_DETAIL_SEPARATION := 8
-const PREVIEW_DETAIL_THUMB_HEIGHT := 300
-const CLOSE_TEXT := "Fermer"
+
+@export var preview_columns := 4
+@export var preview_grid_separation := 10
+@export var preview_tile_min_size := Vector2(128, 164)
+@export var preview_tile_separation := 4
+@export var preview_thumb_min_size := Vector2(116, 104)
+@export var preview_detail_offset := 24.0
+@export var preview_detail_separation := 8
+@export var preview_detail_thumb_height := 300
+@export var close_text := "Fermer"
 
 @export var preview_theme: Theme
 @export var catalog: CardCollectionData
@@ -34,9 +35,9 @@ func _build() -> void:
 	scroll.set_anchors_preset(Control.PRESET_FULL_RECT)
 	add_child(scroll)
 	var grid := GridContainer.new()
-	grid.columns = PREVIEW_COLUMNS
-	grid.add_theme_constant_override("h_separation", PREVIEW_GRID_SEPARATION)
-	grid.add_theme_constant_override("v_separation", PREVIEW_GRID_SEPARATION)
+	grid.columns = preview_columns
+	grid.add_theme_constant_override("h_separation", preview_grid_separation)
+	grid.add_theme_constant_override("v_separation", preview_grid_separation)
 	grid.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	scroll.add_child(grid)
 	for card in catalog.cards:
@@ -45,19 +46,18 @@ func _build() -> void:
 
 func _make_tile(card: CardData) -> PanelContainer:
 	var panel := PanelContainer.new()
-	panel.custom_minimum_size = PREVIEW_TILE_MIN_SIZE
+	panel.custom_minimum_size = preview_tile_min_size
 	panel.add_theme_stylebox_override(
 		"panel", preview_theme.get_stylebox(_tile_style_name(card.rarity), "CardPreview")
 	)
 	var vbox := VBoxContainer.new()
-	vbox.add_theme_constant_override("separation", PREVIEW_TILE_SEPARATION)
+	vbox.add_theme_constant_override("separation", preview_tile_separation)
 	panel.add_child(vbox)
 	var thumb := TextureRect.new()
-	thumb.custom_minimum_size = PREVIEW_THUMB_MIN_SIZE
+	thumb.custom_minimum_size = preview_thumb_min_size
 	thumb.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	thumb.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-	if card.art_texture_path != "" and ResourceLoader.exists(card.art_texture_path):
-		thumb.texture = load(card.art_texture_path) as Texture2D
+	thumb.texture = card.artwork
 	thumb.gui_input.connect(_on_thumb_input.bind(card))
 	vbox.add_child(thumb)
 	var name_label := Label.new()
@@ -71,24 +71,26 @@ func _make_tile(card: CardData) -> PanelContainer:
 	name_label.add_theme_color_override("font_color", Color.WHITE)
 	vbox.add_child(name_label)
 	var rarity_label := Label.new()
-	rarity_label.text = "rare" if card.rarity == CardData.RARITY_RARE else "commune"
+	rarity_label.text = card.rarity_label()
 	rarity_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	rarity_label.add_theme_font_size_override(
 		"font_size", preview_theme.get_font_size("label", "CardPreview")
 	)
 	rarity_label.add_theme_constant_override("outline_size", 0)
 	var rarity_color := preview_theme.get_color("rarity_common", "CardsUI")
-	if card.rarity == CardData.RARITY_RARE:
+	if card.rarity == CardData.Rarity.RARE:
 		rarity_color = preview_theme.get_color("rarity_rare", "CardsUI")
+	elif card.rarity == CardData.Rarity.INSOLITE:
+		rarity_color = preview_theme.get_color("rarity_insolite", "CardsUI")
 	rarity_label.add_theme_color_override("font_color", rarity_color)
 	vbox.add_child(rarity_label)
 	return panel
 
 
-func _tile_style_name(rarity: String) -> String:
-	if rarity == CardData.RARITY_RARE:
+func _tile_style_name(rarity: CardData.Rarity) -> String:
+	if rarity == CardData.Rarity.RARE:
 		return "preview_tile_rare"
-	if rarity == CardData.RARITY_INSOLITE:
+	if rarity == CardData.Rarity.INSOLITE:
 		return "preview_tile_insolite"
 	return "preview_tile_common"
 
@@ -105,23 +107,22 @@ func _show_detail(card: CardData) -> void:
 		_detail.queue_free()
 	_detail = PanelContainer.new()
 	_detail.set_anchors_preset(Control.PRESET_FULL_RECT)
-	_detail.offset_left = PREVIEW_DETAIL_OFFSET
-	_detail.offset_top = PREVIEW_DETAIL_OFFSET
-	_detail.offset_right = -PREVIEW_DETAIL_OFFSET
-	_detail.offset_bottom = -PREVIEW_DETAIL_OFFSET
+	_detail.offset_left = preview_detail_offset
+	_detail.offset_top = preview_detail_offset
+	_detail.offset_right = -preview_detail_offset
+	_detail.offset_bottom = -preview_detail_offset
 	_detail.add_theme_stylebox_override(
 		"panel", preview_theme.get_stylebox(_tile_style_name(card.rarity), "CardPreview")
 	)
 	add_child(_detail)
 	var vbox := VBoxContainer.new()
-	vbox.add_theme_constant_override("separation", PREVIEW_DETAIL_SEPARATION)
+	vbox.add_theme_constant_override("separation", preview_detail_separation)
 	_detail.add_child(vbox)
 	var thumb := TextureRect.new()
-	thumb.custom_minimum_size = Vector2(0, PREVIEW_DETAIL_THUMB_HEIGHT)
+	thumb.custom_minimum_size = Vector2(0, preview_detail_thumb_height)
 	thumb.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	thumb.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-	if card.art_texture_path != "" and ResourceLoader.exists(card.art_texture_path):
-		thumb.texture = load(card.art_texture_path) as Texture2D
+	thumb.texture = card.artwork
 	vbox.add_child(thumb)
 	var name_label := _make_label(
 		card.display_name,
@@ -130,11 +131,13 @@ func _show_detail(card: CardData) -> void:
 	)
 	vbox.add_child(name_label)
 	var rarity_color := preview_theme.get_color("rarity_common", "CardsUI")
-	if card.rarity == CardData.RARITY_RARE:
+	if card.rarity == CardData.Rarity.RARE:
 		rarity_color = preview_theme.get_color("rarity_rare", "CardsUI")
+	elif card.rarity == CardData.Rarity.INSOLITE:
+		rarity_color = preview_theme.get_color("rarity_insolite", "CardsUI")
 	vbox.add_child(
 		_make_label(
-			card.rarity,
+			card.rarity_label(),
 			preview_theme.get_font_size("detail_rarity", "CardPreview"),
 			rarity_color,
 		)
@@ -147,7 +150,7 @@ func _show_detail(card: CardData) -> void:
 	desc.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	vbox.add_child(desc)
 	var close_button := Button.new()
-	close_button.text = CLOSE_TEXT
+	close_button.text = close_text
 	close_button.pressed.connect(_close_detail)
 	vbox.add_child(close_button)
 

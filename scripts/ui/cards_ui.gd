@@ -3,36 +3,8 @@ extends Control
 
 signal back_pressed
 
-const TILE_MIN_SIZE := Vector2(120, 154)
-const ART_SIZE := Vector2(98, 82)
-const TILE_FLIP_STAGGER := 0.05
-const TILE_FLIP_DURATION := 0.34
-const SHINE_OFFSET_STEP := 0.47
-const ART_OFFSET_TOP := 6.0
-const NAME_LABEL_OFFSET_X := 6.0
-const NAME_LABEL_BOTTOM_OFFSET := -60.0
-const UNKNOWN_CARD_TEXT := "???"
-const RARITY_COMMON_TEXT := "Carte commune"
-const RARITY_RARE_TEXT := "Carte rare"
-const RARITY_INSOLITE_TEXT := "Carte insolite"
-const DETAIL_ART_START_SCALE := 0.88
-const DETAIL_ART_TILT := -0.045
-const DETAIL_ART_POP_SCALE := 1.03
-const DETAIL_ART_POP_DURATION := 0.20
-const DETAIL_ART_SETTLE_DURATION := 0.14
-const DETAIL_FLOAT_SCALE := 1.025
-const DETAIL_FLOAT_DURATION := 1.5
-const REVEAL_SHRINK_DURATION := 0.16
-const REVEAL_GROW_DURATION := 0.34
-const REVEAL_STRETCH_SCALE := 1.09
-const REVEAL_STRETCH_DURATION := 0.17
-const REVEAL_SETTLE_DURATION := 0.20
-const CONFETTI_OFFSET_LEFT := Vector2(-80.0, 0.0)
-const CONFETTI_OFFSET_RIGHT := Vector2(80.0, 0.0)
-const COUNT_FORMAT := "%d / %d cartes"
-const BUY_BUTTON_COMPLETE_TEXT := "Collection complète !"
-const BUY_BUTTON_BUY_FORMAT := "Acheter une carte · %d"
 
+@export var presentation: CardsPresentation
 @export var cards_theme: Theme
 @export var catalog: CardCollectionData
 @export var collection_page: Control
@@ -59,6 +31,7 @@ var _tiles: Dictionary = {}
 func initialize(game_manager: GameManager) -> void:
 	_game_state = game_manager.game_state
 	_game_data = game_manager.game_data
+	detail_art.presentation = presentation
 	_catalog = catalog
 	_cards_by_id.clear()
 	for card in _catalog.cards:
@@ -75,11 +48,6 @@ func refresh() -> void:
 	_refresh_buy_state()
 	_show_collection_page()
 
-
-func _card_texture(card: CardData) -> Texture2D:
-	if card.art_texture_path == "" or not ResourceLoader.exists(card.art_texture_path):
-		return null
-	return load(card.art_texture_path) as Texture2D
 
 
 func _kill_detail_tween() -> void:
@@ -118,95 +86,20 @@ func _begin_tile_flip(tile: Button, index: int) -> void:
 	tile.pivot_offset = tile.size / 2.0
 	tile.scale = Vector2(0.0, 1.0)
 	var tween := tile.create_tween()
-	tween.tween_interval(float(index) * TILE_FLIP_STAGGER)
+	tween.tween_interval(float(index) * presentation.tile_flip_stagger)
 	tween.tween_property(
 		tile,
 		"scale:x",
 		1.0,
-		TILE_FLIP_DURATION,
+		presentation.tile_flip_duration,
 	).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 
 
 func _make_tile(card: CardData, index: int) -> Button:
-	var owned := _game_state.has_card(card.card_id)
-	var is_rare := card.rarity == CardData.RARITY_RARE
-	var is_insolite := card.rarity == CardData.RARITY_INSOLITE
-	var tile := Button.new()
-	tile.custom_minimum_size = TILE_MIN_SIZE
-	tile.focus_mode = Control.FOCUS_NONE
-	var style_name := _tile_style_name(owned, is_rare, is_insolite, false)
-	var hover_style_name := _tile_style_name(owned, is_rare, is_insolite, true)
-	tile.add_theme_stylebox_override("normal", cards_theme.get_stylebox(style_name, "CardsUI"))
-	tile.add_theme_stylebox_override(
-		"hover", cards_theme.get_stylebox(hover_style_name, "CardsUI")
-	)
-	tile.add_theme_stylebox_override("pressed", cards_theme.get_stylebox(style_name, "CardsUI"))
-	tile.add_theme_stylebox_override("focus", cards_theme.get_stylebox(style_name, "CardsUI"))
-	var art := CardArt.new()
-	art.art_kind = card.art_kind
-	art.texture = _card_texture(card)
-	art.shine_offset = float(index) * SHINE_OFFSET_STEP
-	art.owned = owned
-	art.rare = is_rare
-	art.anchor_left = 0.5
-	art.anchor_right = 0.5
-	art.offset_left = -ART_SIZE.x / 2.0
-	art.offset_right = ART_SIZE.x / 2.0
-	art.offset_top = ART_OFFSET_TOP
-	art.offset_bottom = ART_OFFSET_TOP + ART_SIZE.y
-	art.grow_horizontal = Control.GROW_DIRECTION_BOTH
-	tile.add_child(art)
-	var name_label := Label.new()
-	name_label.anchor_right = 1.0
-	name_label.anchor_top = 1.0
-	name_label.anchor_bottom = 1.0
-	name_label.offset_left = NAME_LABEL_OFFSET_X
-	name_label.offset_right = -NAME_LABEL_OFFSET_X
-	name_label.offset_top = NAME_LABEL_BOTTOM_OFFSET
-	name_label.offset_bottom = -NAME_LABEL_OFFSET_X
-	name_label.grow_vertical = Control.GROW_DIRECTION_BEGIN
-	name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	name_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	name_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	name_label.add_theme_font_size_override(
-		"font_size", cards_theme.get_font_size("name_label", "CardsUI")
-	)
-	name_label.add_theme_constant_override("outline_size", 0)
-	name_label.add_theme_color_override(
-		"font_shadow_color", cards_theme.get_color("label_shadow", "CardsUI")
-	)
-	name_label.add_theme_constant_override(
-		"shadow_offset_x", cards_theme.get_constant("name_shadow_offset", "CardsUI")
-	)
-	name_label.add_theme_constant_override(
-		"shadow_offset_y", cards_theme.get_constant("name_shadow_offset", "CardsUI")
-	)
-	name_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	if owned:
-		name_label.text = card.display_name
-		name_label.add_theme_color_override(
-			"font_color", cards_theme.get_color("name_owned", "CardsUI")
-		)
-	else:
-		name_label.text = UNKNOWN_CARD_TEXT
-		name_label.add_theme_color_override(
-			"font_color", cards_theme.get_color("name_unowned", "CardsUI")
-		)
-	tile.add_child(name_label)
+	var tile := CardTile.new()
+	tile.initialize(card, _game_state.has_card(card.card_id), index, presentation, cards_theme)
 	tile.pressed.connect(_on_tile_pressed.bind(card.card_id))
 	return tile
-
-
-func _tile_style_name(owned: bool, is_rare: bool, is_insolite: bool, hovered: bool) -> String:
-	var suffix := "_hover" if hovered else ""
-	if not owned:
-		return "tile_unowned" + suffix
-	if is_insolite:
-		return "tile_insolite" + suffix
-	if is_rare:
-		return "tile_rare" + suffix
-	return "tile_common" + suffix
-
 
 func _on_tile_pressed(card_id: String) -> void:
 	if not _game_state.has_card(card_id):
@@ -217,21 +110,20 @@ func _on_tile_pressed(card_id: String) -> void:
 
 
 func _show_detail(card: CardData) -> void:
-	var is_rare := card.rarity == CardData.RARITY_RARE
-	var is_insolite := card.rarity == CardData.RARITY_INSOLITE
-	detail_art.art_kind = card.art_kind
-	detail_art.texture = _card_texture(card)
+	var is_rare := card.rarity == CardData.Rarity.RARE
+	var is_insolite := card.rarity == CardData.Rarity.INSOLITE
+	detail_art.texture = card.artwork
 	detail_art.shine_offset = 0.0
 	detail_art.owned = true
 	detail_art.rare = is_rare
 	detail_name_label.text = card.display_name
-	var rarity_text := RARITY_COMMON_TEXT
+	var rarity_text := presentation.rarity_common_text
 	var rarity_color := cards_theme.get_color("rarity_common", "CardsUI")
 	if is_insolite:
-		rarity_text = RARITY_INSOLITE_TEXT
+		rarity_text = presentation.rarity_insolite_text
 		rarity_color = cards_theme.get_color("rarity_insolite", "CardsUI")
 	elif is_rare:
-		rarity_text = RARITY_RARE_TEXT
+		rarity_text = presentation.rarity_rare_text
 		rarity_color = cards_theme.get_color("rarity_rare", "CardsUI")
 	detail_rarity_label.text = rarity_text
 	detail_rarity_label.add_theme_color_override("font_color", rarity_color)
@@ -266,18 +158,18 @@ func _animate_detail_art() -> void:
 	if art_size == Vector2.ZERO:
 		art_size = detail_art.get_combined_minimum_size()
 	detail_art.pivot_offset = art_size / 2.0
-	detail_art.scale = Vector2(DETAIL_ART_START_SCALE, DETAIL_ART_START_SCALE)
-	detail_art.rotation = DETAIL_ART_TILT
+	detail_art.scale = Vector2(presentation.detail_art_start_scale, presentation.detail_art_start_scale)
+	detail_art.rotation = presentation.detail_art_tilt
 	var tween := detail_art.create_tween()
 	detail_art.set_meta(&"float_tween", tween)
 	tween.tween_property(
 		detail_art,
 		"scale",
-		Vector2(DETAIL_ART_POP_SCALE, DETAIL_ART_POP_SCALE),
-		DETAIL_ART_POP_DURATION,
+		Vector2(presentation.detail_art_pop_scale, presentation.detail_art_pop_scale),
+		presentation.detail_art_pop_duration,
 	).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
-	tween.parallel().tween_property(detail_art, "rotation", 0.0, DETAIL_ART_POP_DURATION)
-	tween.tween_property(detail_art, "scale", Vector2.ONE, DETAIL_ART_SETTLE_DURATION)
+	tween.parallel().tween_property(detail_art, "rotation", 0.0, presentation.detail_art_pop_duration)
+	tween.tween_property(detail_art, "scale", Vector2.ONE, presentation.detail_art_settle_duration)
 	tween.tween_callback(_start_detail_float)
 
 
@@ -288,14 +180,14 @@ func _start_detail_float() -> void:
 	tween.tween_property(
 		detail_art,
 		"scale",
-		Vector2(DETAIL_FLOAT_SCALE, DETAIL_FLOAT_SCALE),
-		DETAIL_FLOAT_DURATION,
+		Vector2(presentation.detail_float_scale, presentation.detail_float_scale),
+		presentation.detail_float_duration,
 	).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 	tween.tween_property(
 		detail_art,
 		"scale",
 		Vector2.ONE,
-		DETAIL_FLOAT_DURATION,
+		presentation.detail_float_duration,
 	).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 
 
@@ -327,28 +219,28 @@ func _animate_picked_reveal(picked: CardData) -> void:
 		tile,
 		"scale:x",
 		0.0,
-		REVEAL_SHRINK_DURATION,
+		presentation.reveal_shrink_duration,
 	).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN)
 	tween.tween_callback(func() -> void: UIFeedback.spawn_confetti(self, center))
 	tween.tween_property(
 		tile,
 		"scale:x",
 		1.0,
-		REVEAL_GROW_DURATION,
+		presentation.reveal_grow_duration,
 	).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 	tween.parallel().tween_property(
 		tile,
 		"scale:y",
-		REVEAL_STRETCH_SCALE,
-		REVEAL_STRETCH_DURATION,
+		presentation.reveal_stretch_scale,
+		presentation.reveal_stretch_duration,
 	).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_OUT)
-	tween.parallel().tween_property(tile, "scale:y", 1.0, REVEAL_SETTLE_DURATION)
-	if picked.rarity == CardData.RARITY_RARE:
+	tween.parallel().tween_property(tile, "scale:y", 1.0, presentation.reveal_settle_duration)
+	if picked.rarity == CardData.Rarity.RARE:
 		tween.tween_callback(
-			func() -> void: UIFeedback.spawn_confetti(self, center + CONFETTI_OFFSET_LEFT)
+			func() -> void: UIFeedback.spawn_confetti(self, center + presentation.confetti_offset_left)
 		)
 		tween.tween_callback(
-			func() -> void: UIFeedback.spawn_confetti(self, center + CONFETTI_OFFSET_RIGHT)
+			func() -> void: UIFeedback.spawn_confetti(self, center + presentation.confetti_offset_right)
 		)
 
 
@@ -362,11 +254,11 @@ func _unowned_cards() -> Array[CardData]:
 
 func _refresh_buy_state() -> void:
 	coin_counter.set_coins(_game_state.gold_coins)
-	count_label.text = COUNT_FORMAT % [_game_state.owned_card_count(), _catalog.cards.size()]
+	count_label.text = presentation.count_format % [_game_state.owned_card_count(), _catalog.cards.size()]
 	var complete := _unowned_cards().is_empty()
 	buy_button.disabled = complete or not _game_state.has_coins(_game_data.card_cost)
 	buy_button.text = (
-		BUY_BUTTON_COMPLETE_TEXT if complete else BUY_BUTTON_BUY_FORMAT % _game_data.card_cost
+		presentation.buy_button_complete_text if complete else presentation.buy_button_buy_format % _game_data.card_cost
 	)
 	buy_button.icon = null if complete else cards_theme.get_icon("coin_token", "CardsUI")
 

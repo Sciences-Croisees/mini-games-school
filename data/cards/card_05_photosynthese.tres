@@ -2,10 +2,12 @@
 
 [ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_21wfw"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/cards/photosynthese.png" id="artwork"]
+
 [resource]
 script = ExtResource("1_21wfw")
 card_id = "photosynthese"
-art_texture_path = "res://content/sprites/cards/photosynthese.png"
+artwork = ExtResource("artwork")
 display_name = "La photosynthèse"
 description = "Grâce à la chlorophylle de leurs feuilles, les plantes captent la lumière du Soleil. Elles transforment le dioxyde de carbone et l'eau en sucres, en libérant de l'oxygène."
 art_kind = 4

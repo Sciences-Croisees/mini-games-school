@@ -1,426 +1,65 @@
 [gd_resource type="Resource" script_class="CardCollectionData" format=3 uid="uid://5xrd04qevdr7b"]
 
-[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_tsn8o"]
-[ext_resource type="Script" path="res://scripts/cards/card_collection_data.gd" id="2_j48ip"]
-
-[sub_resource type="Resource" id="Resource_8ovce"]
-script = ExtResource("1_tsn8o")
-card_id = "tableau_periodique"
-art_texture_path = "res://content/sprites/cards/tableau_periodique.png"
-display_name = "Le tableau périodique"
-description = "Le tableau périodique classe les 118 éléments chimiques en lignes et en colonnes. Les lignes sont les périodes : les éléments d'une même ligne ont le même nombre de couches électroniques. Les colonnes sont les familles : les éléments d'une même colonne partagent des propriétés voisines et réagissent de la même façon."
-rarity = "rare"
-
-[sub_resource type="Resource" id="Resource_jmh7d"]
-script = ExtResource("1_tsn8o")
-card_id = "adn"
-art_texture_path = "res://content/sprites/cards/adn.png"
-display_name = "La double hélice de l'ADN"
-description = "L'ADN est formé de deux brins enroulés l'un autour de l'autre, reliés par des paires de bases : A avec T, C avec G. C'est ce code à quatre lettres qui transmet l'information génétique."
-art_kind = 1
-
-[sub_resource type="Resource" id="Resource_yduhu"]
-script = ExtResource("1_tsn8o")
-card_id = "atome"
-art_texture_path = "res://content/sprites/cards/atome.png"
-display_name = "L'atome"
-description = "Un atome est constitué d'un noyau (protons et neutrons) autour duquel gravitent des électrons. Le nombre de protons définit l'élément chimique ; les électrons externes déterminent ses réactions."
-art_kind = 2
-
-[sub_resource type="Resource" id="Resource_gh3q1"]
-script = ExtResource("1_tsn8o")
-card_id = "eau"
-art_texture_path = "res://content/sprites/cards/eau.png"
-display_name = "La molécule d'eau"
-description = "Une molécule d'eau réunit deux atomes d'hydrogène et un atome d'oxygène (H₂O). C'est le solvant dans lequel se déroule la quasi-totalité des réactions de la vie sur Terre."
-art_kind = 3
-
-[sub_resource type="Resource" id="Resource_jyvos"]
-script = ExtResource("1_tsn8o")
-card_id = "photosynthese"
-art_texture_path = "res://content/sprites/cards/photosynthese.png"
-display_name = "La photosynthèse"
-description = "Grâce à la chlorophylle de leurs feuilles, les plantes captent la lumière du Soleil. Elles transforment le dioxyde de carbone et l'eau en sucres, en libérant de l'oxygène."
-art_kind = 4
-
-[sub_resource type="Resource" id="Resource_qefhn"]
-script = ExtResource("1_tsn8o")
-card_id = "systeme_solaire"
-art_texture_path = "res://content/sprites/cards/systeme_solaire.png"
-display_name = "Le système solaire"
-description = "Huit planètes gravitent autour du Soleil, retenues par sa gravité, de Mercure à Neptune. Notre Terre est la troisième en partant du Soleil."
-art_kind = 5
-
-[sub_resource type="Resource" id="Resource_wy503"]
-script = ExtResource("1_tsn8o")
-card_id = "aimant"
-art_texture_path = "res://content/sprites/cards/aimant.png"
-display_name = "L'aimant"
-description = "Un aimant attire les métaux comme le fer et possède deux pôles, nord et sud, qui s'attirent ou se repoussent. Le champ magnétique terrestre protège aussi notre planète des particules solaires."
-art_kind = 6
-
-[sub_resource type="Resource" id="Resource_0s3cj"]
-script = ExtResource("1_tsn8o")
-card_id = "coeur"
-art_texture_path = "res://content/sprites/cards/coeur.png"
-display_name = "Le cœur humain"
-description = "Le cœur est un muscle creux aux quatre cavités : deux oreillettes qui reçoivent le sang et deux ventricules qui le pompent. Le côté droit envoie le sang pauvre en oxygène vers les poumons, le côté gauche renvoie le sang riche en oxygène vers tout le corps. Il bat environ 100 000 fois par jour."
-art_kind = 7
-
-[sub_resource type="Resource" id="Resource_0ryuo"]
-script = ExtResource("1_tsn8o")
-card_id = "forces"
-art_texture_path = "res://content/sprites/cards/forces.png"
-display_name = "Les forces"
-description = "Une force est une action qui peut mettre un objet en mouvement, le déformer ou modifier sa trajectoire. On la représente par un vecteur qui indique sa direction, son sens et son intensité."
-art_kind = 8
-
-[sub_resource type="Resource" id="Resource_yth7t"]
-script = ExtResource("1_tsn8o")
-card_id = "einstein"
-art_texture_path = "res://content/sprites/cards/einstein.png"
-display_name = "E₀ = mc²"
-description = "En 1905, Albert Einstein établit l'équivalence entre masse et énergie : E₀ = mc², où « c » désigne la célérité de la lumière. L'énergie au repos E₀ d'une petite masse peut ainsi se transformer en une énorme quantité d'énergie."
-art_kind = 9
-
-[sub_resource type="Resource" id="Resource_mn8JDT"]
-script = ExtResource("1_tsn8o")
-card_id = "cinq_sens"
-display_name = "Les cinq sens"
-description = "Avec tes cinq sens, tu découvres le monde : tes yeux voient les couleurs, tes oreilles entendent les sons, ton nez sent les odeurs, ta langue goûte les saveurs et ta peau touche les matières."
-art_texture_path = "res://content/sprites/cards/cinq_sens.png"
-
-[sub_resource type="Resource" id="Resource_w0xgsn"]
-script = ExtResource("1_tsn8o")
-card_id = "saisons"
-display_name = "Les saisons"
-description = "En Belgique, l'année compte quatre saisons. Au printemps, il fait doux et les fleurs éclosent. En été, il fait chaud et les arbres sont tout verts. En automne, il fait plus frais et les feuilles deviennent orange avant de tomber. En hiver, il fait froid et la neige recouvre parfois tout."
-art_texture_path = "res://content/sprites/cards/saisons.png"
-
-[sub_resource type="Resource" id="Resource_vizrXi"]
-script = ExtResource("1_tsn8o")
-card_id = "animaux_jardin"
-display_name = "Les animaux du jardin"
-description = "Dans le jardin, vivent plein de petites bêtes : la coccinelle, l'abeille, le papillon et l'escargot. Chacune a son rôle à jouer, comme les abeilles qui pollinisent les fleurs."
-art_texture_path = "res://content/sprites/cards/animaux_jardin.png"
-
-[sub_resource type="Resource" id="Resource_XGUODy"]
-script = ExtResource("1_tsn8o")
-card_id = "jour_nuit"
-display_name = "Le jour et la nuit"
-description = "La Terre tourne sur elle-même : quand ton côté est face au Soleil, c'est le jour. Quand il est de l'autre côté, c'est la nuit, la Lune et les étoiles brillent."
-art_texture_path = "res://content/sprites/cards/jour_nuit.png"
-
-[sub_resource type="Resource" id="Resource_KGjOuM"]
-script = ExtResource("1_tsn8o")
-card_id = "etats_matiere"
-display_name = "Solide, liquide, gaz"
-description = "L'eau peut être solide comme la glace, liquide comme dans ton verre, ou gazeuse comme la vapeur. C'est la même eau qui change de forme en chauffant ou en refroidissant."
-art_texture_path = "res://content/sprites/cards/etats_matiere.png"
-
-[sub_resource type="Resource" id="Resource_KjClwP"]
-script = ExtResource("1_tsn8o")
-card_id = "plantes_poussent"
-display_name = "Les plantes poussent"
-description = "Une graine plantée dans la terre, arrosée et éclairée, pousse et devient une plante. D'abord une petite pousse, puis de grandes feuilles et enfin une belle fleur."
-art_texture_path = "res://content/sprites/cards/plantes_poussent.png"
-
-[sub_resource type="Resource" id="Resource_7MWqLf"]
-script = ExtResource("1_tsn8o")
-card_id = "squelette"
-display_name = "Le squelette"
-description = "Ton squelette est fait de plus de 200 os ! Il soutient ton corps, protège tes organes comme le cerveau, et bouge grâce à tes muscles et tes articulations."
-art_texture_path = "res://content/sprites/cards/squelette.png"
-
-[sub_resource type="Resource" id="Resource_WyZNh0"]
-script = ExtResource("1_tsn8o")
-card_id = "air_vent"
-display_name = "L'air et le vent"
-description = "L'air est invisible, mais on le sent quand il bouge : c'est le vent ! Le vent fait tourner les moulins à vent et emporte les bulles de savon."
-art_texture_path = "res://content/sprites/cards/air_vent.png"
-
-[sub_resource type="Resource" id="Resource_U89eqO"]
-script = ExtResource("1_tsn8o")
-card_id = "phases_lune"
-display_name = "Les phases de la Lune"
-description = "La Lune change de forme dans le ciel : croissant, demi-lune, pleine lune... Ce n'est pas la Lune qui change, c'est la partie éclairée par le Soleil que l'on voit."
-art_texture_path = "res://content/sprites/cards/phases_lune.png"
-
-[sub_resource type="Resource" id="Resource_r5j5kf"]
-script = ExtResource("1_tsn8o")
-card_id = "volcans"
-display_name = "Les volcans"
-description = "Un volcan est une montagne qui peut entrer en éruption : la roche fondue, la lave, jaillit du cratère. La lave refroidie devient de la nouvelle roche."
-rarity = "rare"
-art_texture_path = "res://content/sprites/cards/volcans.png"
-
-[sub_resource type="Resource" id="Resource_vPOXSk"]
-script = ExtResource("1_tsn8o")
-card_id = "classer_vivants"
-display_name = "Classer les êtres vivants"
-description = "Pour s'y retrouver, les scientifiques classent les êtres vivants en groupes : les mammifères allaitent leurs bébés, les oiseaux ont des plumes, les poissons vivent dans l'eau, et ainsi de suite..."
-art_texture_path = "res://content/sprites/cards/classer_vivants.png"
-
-[sub_resource type="Resource" id="Resource_ywuSPW"]
-script = ExtResource("1_tsn8o")
-card_id = "energies_vertes"
-display_name = "Les énergies renouvelables"
-description = "Le Soleil et le vent donnent une énergie propre et renouvelable : les panneaux solaires et les éoliennes transforment leur force en électricité, sans polluer."
-art_texture_path = "res://content/sprites/cards/energies_vertes.png"
-
-[sub_resource type="Resource" id="Resource_5bRgjY"]
-script = ExtResource("1_tsn8o")
-card_id = "bebes_animaux"
-display_name = "Les bébés animaux"
-description = "Les bébés de la ferme ont un nom chacun : le poussin sort de l'œuf, le porcelet naît dans la portée, l'agneau suit sa maman la brebis et le veau, celui de la vache, fait ses premiers pas."
-art_texture_path = "res://content/sprites/cards/bebes_animaux.png"
-
-[sub_resource type="Resource" id="Resource_zG0Mdl"]
-script = ExtResource("1_tsn8o")
-card_id = "cycle_eau"
-display_name = "Le cycle de l'eau"
-description = "L'eau voyage en boucle : le Soleil chauffe les mers et les lacs, l'eau s'évapore et forme les nuages. Elle retombe en pluie sur les montagnes et les plaines, puis rejoint les rivières et la mer... et le voyage recommence."
-art_texture_path = "res://content/sprites/cards/cycle_eau.png"
-
-[sub_resource type="Resource" id="Resource_n0Fy2E"]
-script = ExtResource("1_tsn8o")
-card_id = "cellule"
-display_name = "La cellule"
-description = "La cellule est la plus petite unité du vivant. Une membrane la sépare de l'extérieur, le noyau contient l'information génétique et les organites, comme les mitochondries, assurent son fonctionnement."
-art_texture_path = "res://content/sprites/cards/cellule.png"
-
-[sub_resource type="Resource" id="Resource_qCA2H3"]
-script = ExtResource("1_tsn8o")
-card_id = "melanges"
-display_name = "Filtrer les mélanges"
-description = "Un mélange réunit plusieurs substances sans les transformer. On peut le séparer par filtration, par évaporation ou par décantation, selon la taille et la nature de ses constituants."
-art_texture_path = "res://content/sprites/cards/melanges.png"
-
-[sub_resource type="Resource" id="Resource_dbsoxL"]
-script = ExtResource("1_tsn8o")
-card_id = "vitesse"
-display_name = "La vitesse"
-description = "La vitesse mesure la distance parcourue en un temps donné. Elle se calcule en divisant la distance par la durée : v = d/t. Plus la durée est courte pour une même distance, plus la vitesse est grande."
-art_texture_path = "res://content/sprites/cards/vitesse.png"
-
-[sub_resource type="Resource" id="Resource_I45kW4"]
-script = ExtResource("1_tsn8o")
-card_id = "ecosysteme_mare"
-display_name = "L'écosystème d'une mare"
-description = "Une mare est un écosystème : les êtres vivants (grenouille, libellule, poisson) interagissent entre eux et avec leur milieu (l'eau, la lumière, les plantes) et échangent matière et énergie."
-art_texture_path = "res://content/sprites/cards/ecosysteme_mare.png"
-
-[sub_resource type="Resource" id="Resource_BCm3B0"]
-script = ExtResource("1_tsn8o")
-card_id = "acides_bases"
-display_name = "Acides et bases"
-description = "Les acides ont un pH inférieur à 7 et les bases un pH supérieur à 7 ; à pH 7, la solution est neutre. Le papier de tournesol permet de les distinguer : il rougit dans un acide et bleuit dans une base."
-art_texture_path = "res://content/sprites/cards/acides_bases.png"
-
-[sub_resource type="Resource" id="Resource_wach0r"]
-script = ExtResource("1_tsn8o")
-card_id = "lumiere_prisme"
-display_name = "La lumière et l'arc-en-ciel"
-description = "La lumière blanche du Soleil est composée de plusieurs couleurs. Grâce au prisme de Newton, on peut les séparer et voir le spectre de la lumière blanche. D'ailleurs, l'arc-en-ciel se forme quand le Soleil brille pendant qu'il pleut : les gouttes de pluie décomposent alors la lumière comme de minuscules prismes."
-art_texture_path = "res://content/sprites/cards/lumiere_prisme.png"
-
-[sub_resource type="Resource" id="Resource_vGkWf1"]
-script = ExtResource("1_tsn8o")
-card_id = "evolution"
-display_name = "De la mare à la terre"
-description = "L'évolution n'avance pas en ligne droite : comme sur un arbre phylogénétique, les espèces se diversifient en plusieurs branches. Les amphibiens et les poissons actuels descendent d'ancêtres communs lointains, puis chaque branche a suivi son propre chemin au fil des générations."
-art_texture_path = "res://content/sprites/cards/evolution.png"
-
-[sub_resource type="Resource" id="Resource_HhLkEV"]
-script = ExtResource("1_tsn8o")
-card_id = "metaux"
-display_name = "Les métaux"
-description = "Les métaux conduisent l'électricité et la chaleur, ils sont malléables et brillants. Certains, comme le fer, peuvent rouiller au contact de l'eau et de l'air ; l'or et le cuivre résistent mieux à la corrosion."
-art_texture_path = "res://content/sprites/cards/metaux.png"
-
-[sub_resource type="Resource" id="Resource_Y1JPy7"]
-script = ExtResource("1_tsn8o")
-card_id = "son"
-display_name = "Le son"
-description = "Un son naît de la vibration d'un objet : la corde de la guitare ou la peau du tambour vibrent et mettent l'air en mouvement. Ces vibrations voyagent jusqu'à nos oreilles, où elles sont perçues comme des sons."
-art_texture_path = "res://content/sprites/cards/son.png"
-
-[sub_resource type="Resource" id="Resource_e6PEzz"]
-script = ExtResource("1_tsn8o")
-card_id = "respiration"
-display_name = "La respiration"
-description = "La respiration fait entrer du dioxygène dans les poumons et en rejette du dioxyde de carbone. Le diaphragme, muscle sous les poumons, se contracte et se relâche pour faire entrer et sortir l'air."
-art_texture_path = "res://content/sprites/cards/respiration.png"
-
-[sub_resource type="Resource" id="Resource_VDZViU"]
-script = ExtResource("1_tsn8o")
-card_id = "digestion"
-display_name = "La digestion"
-description = "La digestion transforme les aliments en nutriments utilisables par le corps. Après la bouche et l'estomac, les intestins absorbent ces nutriments et les envoient dans le sang."
-art_texture_path = "res://content/sprites/cards/digestion.png"
-
-[sub_resource type="Resource" id="Resource_Irj1a2"]
-script = ExtResource("1_tsn8o")
-card_id = "reactions_chimiques"
-display_name = "Les réactions chimiques"
-description = "Lors d'une réaction chimique, des substances disparaissent et de nouvelles se forment : les atomes se réarrangent. Il y a souvent des signes visibles, comme des bulles, un changement de couleur ou un dégagement de chaleur."
-rarity = "rare"
-art_texture_path = "res://content/sprites/cards/reactions_chimiques.png"
-
-[sub_resource type="Resource" id="Resource_kXvUMU"]
-script = ExtResource("1_tsn8o")
-card_id = "circuits"
-display_name = "Les circuits électriques"
-description = "Un circuit électrique fermé permet au courant de circuler de la pile vers l'ampoule. Si on ouvre l'interrupteur, le circuit est coupé et l'ampoule s'éteint : le courant ne peut plus passer."
-art_texture_path = "res://content/sprites/cards/circuits.png"
-
-[sub_resource type="Resource" id="Resource_JUryqZ"]
-script = ExtResource("1_tsn8o")
-card_id = "microbes"
-display_name = "Les microbes"
-description = "Les microbes regroupent bactéries, virus et champignons microscopiques, invisibles à l'œil nu. La plupart sont inoffensifs, mais certains peuvent provoquer des maladies : c'est pourquoi on se lave les mains."
-art_texture_path = "res://content/sprites/cards/microbes.png"
-
-[sub_resource type="Resource" id="Resource_zXHjwF"]
-script = ExtResource("1_tsn8o")
-card_id = "solutions"
-display_name = "Les solutions"
-description = "Une solution est un mélange homogène, comme du sel dissous dans l'eau. Diluer une solution, c'est ajouter du solvant : elle devient moins concentrée, comme le montrent ces béchers de plus en plus clairs."
-art_texture_path = "res://content/sprites/cards/solutions.png"
-
-[sub_resource type="Resource" id="Resource_V9njTI"]
-script = ExtResource("1_tsn8o")
-card_id = "lentilles"
-display_name = "Les lentilles"
-description = "Une lentille convergente, comme une loupe, fait converger les rayons lumineux et grossit les objets. Nos yeux fonctionnent aussi avec une lentille naturelle : le cristallin."
-art_texture_path = "res://content/sprites/cards/lentilles.png"
-
-[sub_resource type="Resource" id="Resource_HNN0wu"]
-script = ExtResource("1_tsn8o")
-card_id = "miroirs"
-display_name = "Les miroirs"
-description = "Un miroir renvoie la lumière qu'il reçoit : les rayons lumineux rebondissent dessus et reviennent vers nos yeux, ce qui nous permet de voir notre reflet, image symétrique de nous-mêmes."
-art_texture_path = "res://content/sprites/cards/miroirs.png"
-
-[sub_resource type="Resource" id="Resource_iGd24P"]
-script = ExtResource("1_tsn8o")
-card_id = "mitochondrie"
-display_name = "La mitochondrie"
-description = "La mitochondrie est la centrale énergétique de la cellule. Grâce à la respiration cellulaire, elle transforme les nutriments et le dioxygène en énergie utilisable par la cellule, sous forme d'ATP."
-rarity = "rare"
-art_texture_path = "res://content/sprites/cards/mitochondrie.png"
-
-[sub_resource type="Resource" id="Resource_oTvOd7"]
-script = ExtResource("1_tsn8o")
-card_id = "chimie_carbone"
-display_name = "La chimie du carbone"
-description = "La chimie du carbone étudie les composés formés par des chaînes d'atomes de carbone, comme les sucres ou les plastiques. Le carbone peut s'associer à l'hydrogène, à l'oxygène et à d'autres éléments pour construire des molécules très variées."
-art_texture_path = "res://content/sprites/cards/chimie_carbone.png"
-
-[sub_resource type="Resource" id="Resource_5snqOm"]
-script = ExtResource("1_tsn8o")
-card_id = "spectre"
-display_name = "Le spectre électromagnétique"
-description = "La lumière visible n'est qu'une petite partie du spectre électromagnétique, qui va des ondes radio aux rayons ultraviolets. Chaque longueur d'onde correspond à une couleur ou à un type de rayonnement différent."
-art_texture_path = "res://content/sprites/cards/spectre.png"
-
-[sub_resource type="Resource" id="Resource_mTRbu0"]
-script = ExtResource("1_tsn8o")
-card_id = "carotte_parlante"
-display_name = "La carotte qui parle"
-description = "La carotte qui parle raconte des salades... et elle a raison : croquante et pleine de vitamines, elle est la star du potager !"
-rarity = "insolite"
-art_texture_path = "res://content/sprites/cards/carotte_parlante.png"
-
-[sub_resource type="Resource" id="Resource_0oq7Yw"]
-script = ExtResource("1_tsn8o")
-card_id = "chat_astronaute"
-display_name = "Le chat astronaute"
-description = "Un chat en combinaison spatiale : il flotte en apesanteur, la tête dans les étoiles... et une boîte de thon en orbite, au cas où."
-rarity = "insolite"
-art_texture_path = "res://content/sprites/cards/chat_astronaute.png"
-
-[sub_resource type="Resource" id="Resource_9BerJw"]
-script = ExtResource("1_tsn8o")
-card_id = "monstre_savant"
-display_name = "Le petit monstre savant"
-description = "Trois yeux, un sarrau de laboratoire et une potion qui bulle : le petit monstre savant mélange, observe et découvre, sans jamais faire exploser le labo. Enfin, presque jamais."
-rarity = "insolite"
-art_texture_path = "res://content/sprites/cards/monstre_savant.png"
-
-[sub_resource type="Resource" id="Resource_9Oipi6"]
-script = ExtResource("1_tsn8o")
-card_id = "savant_fou"
-display_name = "Le savant fou"
-description = "Cheveux électriques, yeux écarquillés et potion pétillante : le savant fou teste des idées farfelues... et parfois, de vraies découvertes naissent de ses expériences délirantes."
-rarity = "insolite"
-art_texture_path = "res://content/sprites/cards/savant_fou.png"
-
-[sub_resource type="Resource" id="Resource_iws3mf"]
-script = ExtResource("1_tsn8o")
-card_id = "neurone"
-display_name = "Le neurone"
-description = "Le neurone est la cellule spécialisée du système nerveux. Ses dendrites reçoivent des messages des autres neurones, et son axone, long prolongement, les transmet plus loin, sous forme de signaux électriques."
-rarity = "rare"
-art_texture_path = "res://content/sprites/cards/neurone.png"
-
-[sub_resource type="Resource" id="Resource_fVUUcz"]
-script = ExtResource("1_tsn8o")
-card_id = "synapse"
-display_name = "La synapse"
-description = "La synapse est la jonction entre deux neurones. Quand le signal arrive au bout de l'axone, des messagers chimiques appelés neurotransmetteurs traversent la petite fente synaptique et excitent le neurone suivant."
-art_texture_path = "res://content/sprites/cards/synapse.png"
-
-[sub_resource type="Resource" id="Resource_x3RVCa"]
-script = ExtResource("1_tsn8o")
-card_id = "cerveau_memoire"
-display_name = "Le cerveau et la mémoire"
-description = "Le cerveau est le centre de commande du système nerveux. La mémoire se construit quand les connexions entre neurones se renforcent : plus un souvenir est revu ou utilisé, plus la connexion devient durable."
-art_texture_path = "res://content/sprites/cards/cerveau_memoire.png"
-
-[sub_resource type="Resource" id="Resource_I9z3ai"]
-script = ExtResource("1_tsn8o")
-card_id = "sommeil_reves"
-display_name = "Le sommeil et les rêves"
-description = "Pendant le sommeil, le cerveau se repose mais reste actif : il trie les souvenirs de la journée et rêve. Dormir suffisamment aide à apprendre et à rester en bonne santé."
-art_texture_path = "res://content/sprites/cards/sommeil_reves.png"
-
-[sub_resource type="Resource" id="Resource_pnHfSW"]
-script = ExtResource("1_tsn8o")
-card_id = "demarche_scientifique"
-display_name = "La démarche scientifique"
-description = "La démarche scientifique suit des étapes : observer, se poser une question, imaginer une hypothèse, expérimenter pour la tester, puis observer les résultats et conclure."
-art_texture_path = "res://content/sprites/cards/demarche_scientifique.png"
-
-[sub_resource type="Resource" id="Resource_04h8MI"]
-script = ExtResource("1_tsn8o")
-card_id = "securite_lab"
-display_name = "Expérimenter en sécurité"
-description = "Avant toute expérience, on prépare son matériel, on porte des lunettes de protection si besoin et on connaît les règles de sécurité. Expérimenter, c'est découvrir... en se protégeant."
-art_texture_path = "res://content/sprites/cards/securite_lab.png"
-
-[sub_resource type="Resource" id="Resource_ZF1X6C"]
-script = ExtResource("1_tsn8o")
-card_id = "classe_experiences"
-display_name = "La classe expérimente"
-description = "En classe, une expérience se partage : on explique ce qu'on a fait, on montre les résultats et on écoute les idées des autres. Discuter et comparer, c'est aussi faire de la science."
-art_texture_path = "res://content/sprites/cards/classe_experiences.png"
-
-[sub_resource type="Resource" id="Resource_45o97U"]
-script = ExtResource("1_tsn8o")
-card_id = "poser_questions"
-display_name = "Poser des questions"
-description = "Se poser des questions est le point de départ de toute découverte. Observer un être vivant ou un phénomène et se demander « pourquoi ? », c'est commencer à faire de la science."
-art_texture_path = "res://content/sprites/cards/poser_questions.png"
-
-[sub_resource type="Resource" id="Resource_MuEruY"]
-script = ExtResource("1_tsn8o")
-card_id = "licorne_costaude"
-display_name = "La licorne costaude"
-description = "Mi-cheval, mi-magicienne, la licorne costaude soulève des haltères avec sa corne sans jamais se piquer. La force, c'est aussi une question d'équilibre... et de corne bien musclée !"
-rarity = "insolite"
-art_texture_path = "res://content/sprites/cards/licorne_costaude.png"
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="card_type"]
+[ext_resource type="Script" path="res://scripts/cards/card_collection_data.gd" id="collection_type"]
+[ext_resource type="Resource" path="res://data/cards/card_01_tableau_periodique.tres" id="card_0"]
+[ext_resource type="Resource" path="res://data/cards/card_02_adn.tres" id="card_1"]
+[ext_resource type="Resource" path="res://data/cards/card_03_atome.tres" id="card_2"]
+[ext_resource type="Resource" path="res://data/cards/card_04_eau.tres" id="card_3"]
+[ext_resource type="Resource" path="res://data/cards/card_05_photosynthese.tres" id="card_4"]
+[ext_resource type="Resource" path="res://data/cards/card_06_systeme_solaire.tres" id="card_5"]
+[ext_resource type="Resource" path="res://data/cards/card_07_aimant.tres" id="card_6"]
+[ext_resource type="Resource" path="res://data/cards/card_08_coeur.tres" id="card_7"]
+[ext_resource type="Resource" path="res://data/cards/card_09_forces.tres" id="card_8"]
+[ext_resource type="Resource" path="res://data/cards/card_10_einstein.tres" id="card_9"]
+[ext_resource type="Resource" path="res://data/cards/card_11_cinq_sens.tres" id="card_10"]
+[ext_resource type="Resource" path="res://data/cards/card_12_saisons.tres" id="card_11"]
+[ext_resource type="Resource" path="res://data/cards/card_13_animaux_jardin.tres" id="card_12"]
+[ext_resource type="Resource" path="res://data/cards/card_14_bebes_animaux.tres" id="card_13"]
+[ext_resource type="Resource" path="res://data/cards/card_15_jour_nuit.tres" id="card_14"]
+[ext_resource type="Resource" path="res://data/cards/card_16_etats_matiere.tres" id="card_15"]
+[ext_resource type="Resource" path="res://data/cards/card_17_plantes_poussent.tres" id="card_16"]
+[ext_resource type="Resource" path="res://data/cards/card_18_squelette.tres" id="card_17"]
+[ext_resource type="Resource" path="res://data/cards/card_19_air_vent.tres" id="card_18"]
+[ext_resource type="Resource" path="res://data/cards/card_20_cycle_eau.tres" id="card_19"]
+[ext_resource type="Resource" path="res://data/cards/card_21_phases_lune.tres" id="card_20"]
+[ext_resource type="Resource" path="res://data/cards/card_22_volcans.tres" id="card_21"]
+[ext_resource type="Resource" path="res://data/cards/card_23_classer_vivants.tres" id="card_22"]
+[ext_resource type="Resource" path="res://data/cards/card_24_energies_vertes.tres" id="card_23"]
+[ext_resource type="Resource" path="res://data/cards/card_25_cellule.tres" id="card_24"]
+[ext_resource type="Resource" path="res://data/cards/card_26_melanges.tres" id="card_25"]
+[ext_resource type="Resource" path="res://data/cards/card_27_vitesse.tres" id="card_26"]
+[ext_resource type="Resource" path="res://data/cards/card_28_ecosysteme_mare.tres" id="card_27"]
+[ext_resource type="Resource" path="res://data/cards/card_29_acides_bases.tres" id="card_28"]
+[ext_resource type="Resource" path="res://data/cards/card_30_lumiere_prisme.tres" id="card_29"]
+[ext_resource type="Resource" path="res://data/cards/card_31_evolution.tres" id="card_30"]
+[ext_resource type="Resource" path="res://data/cards/card_32_metaux.tres" id="card_31"]
+[ext_resource type="Resource" path="res://data/cards/card_33_son.tres" id="card_32"]
+[ext_resource type="Resource" path="res://data/cards/card_34_respiration.tres" id="card_33"]
+[ext_resource type="Resource" path="res://data/cards/card_35_digestion.tres" id="card_34"]
+[ext_resource type="Resource" path="res://data/cards/card_36_reactions_chimiques.tres" id="card_35"]
+[ext_resource type="Resource" path="res://data/cards/card_37_circuits.tres" id="card_36"]
+[ext_resource type="Resource" path="res://data/cards/card_38_microbes.tres" id="card_37"]
+[ext_resource type="Resource" path="res://data/cards/card_39_solutions.tres" id="card_38"]
+[ext_resource type="Resource" path="res://data/cards/card_40_lentilles.tres" id="card_39"]
+[ext_resource type="Resource" path="res://data/cards/card_41_miroirs.tres" id="card_40"]
+[ext_resource type="Resource" path="res://data/cards/card_42_mitochondrie.tres" id="card_41"]
+[ext_resource type="Resource" path="res://data/cards/card_43_chimie_carbone.tres" id="card_42"]
+[ext_resource type="Resource" path="res://data/cards/card_44_spectre.tres" id="card_43"]
+[ext_resource type="Resource" path="res://data/cards/card_45_neurone.tres" id="card_44"]
+[ext_resource type="Resource" path="res://data/cards/card_46_synapse.tres" id="card_45"]
+[ext_resource type="Resource" path="res://data/cards/card_47_cerveau_memoire.tres" id="card_46"]
+[ext_resource type="Resource" path="res://data/cards/card_48_sommeil_reves.tres" id="card_47"]
+[ext_resource type="Resource" path="res://data/cards/card_49_demarche_scientifique.tres" id="card_48"]
+[ext_resource type="Resource" path="res://data/cards/card_50_securite_lab.tres" id="card_49"]
+[ext_resource type="Resource" path="res://data/cards/card_51_classe_experiences.tres" id="card_50"]
+[ext_resource type="Resource" path="res://data/cards/card_52_poser_questions.tres" id="card_51"]
+[ext_resource type="Resource" path="res://data/cards/card_53_carotte_parlante.tres" id="card_52"]
+[ext_resource type="Resource" path="res://data/cards/card_54_chat_astronaute.tres" id="card_53"]
+[ext_resource type="Resource" path="res://data/cards/card_55_monstre_savant.tres" id="card_54"]
+[ext_resource type="Resource" path="res://data/cards/card_56_savant_fou.tres" id="card_55"]
+[ext_resource type="Resource" path="res://data/cards/card_57_licorne_costaude.tres" id="card_56"]
 
 [resource]
-script = ExtResource("2_j48ip")
-cards = Array[ExtResource("1_tsn8o")]([SubResource("Resource_8ovce"), SubResource("Resource_jmh7d"), SubResource("Resource_yduhu"), SubResource("Resource_gh3q1"), SubResource("Resource_jyvos"), SubResource("Resource_qefhn"), SubResource("Resource_wy503"), SubResource("Resource_0s3cj"), SubResource("Resource_0ryuo"), SubResource("Resource_yth7t"), SubResource("Resource_mn8JDT"), SubResource("Resource_w0xgsn"), SubResource("Resource_vizrXi"), SubResource("Resource_XGUODy"), SubResource("Resource_KGjOuM"), SubResource("Resource_KjClwP"), SubResource("Resource_7MWqLf"), SubResource("Resource_WyZNh0"), SubResource("Resource_U89eqO"), SubResource("Resource_r5j5kf"), SubResource("Resource_vPOXSk"), SubResource("Resource_ywuSPW"), SubResource("Resource_5bRgjY"), SubResource("Resource_zG0Mdl"), SubResource("Resource_n0Fy2E"), SubResource("Resource_qCA2H3"), SubResource("Resource_dbsoxL"), SubResource("Resource_I45kW4"), SubResource("Resource_BCm3B0"), SubResource("Resource_wach0r"), SubResource("Resource_vGkWf1"), SubResource("Resource_HhLkEV"), SubResource("Resource_Y1JPy7"), SubResource("Resource_e6PEzz"), SubResource("Resource_VDZViU"), SubResource("Resource_Irj1a2"), SubResource("Resource_kXvUMU"), SubResource("Resource_JUryqZ"), SubResource("Resource_zXHjwF"), SubResource("Resource_V9njTI"), SubResource("Resource_HNN0wu"), SubResource("Resource_iGd24P"), SubResource("Resource_oTvOd7"), SubResource("Resource_5snqOm"), SubResource("Resource_iws3mf"), SubResource("Resource_fVUUcz"), SubResource("Resource_x3RVCa"), SubResource("Resource_I9z3ai"), SubResource("Resource_pnHfSW"), SubResource("Resource_04h8MI"), SubResource("Resource_ZF1X6C"), SubResource("Resource_45o97U"), SubResource("Resource_mTRbu0"), SubResource("Resource_0oq7Yw"), SubResource("Resource_9BerJw"), SubResource("Resource_9Oipi6"), SubResource("Resource_MuEruY")])
+script = ExtResource("collection_type")
+cards = Array[ExtResource("card_type")]([ExtResource("card_0"), ExtResource("card_1"), ExtResource("card_2"), ExtResource("card_3"), ExtResource("card_4"), ExtResource("card_5"), ExtResource("card_6"), ExtResource("card_7"), ExtResource("card_8"), ExtResource("card_9"), ExtResource("card_10"), ExtResource("card_11"), ExtResource("card_12"), ExtResource("card_13"), ExtResource("card_14"), ExtResource("card_15"), ExtResource("card_16"), ExtResource("card_17"), ExtResource("card_18"), ExtResource("card_19"), ExtResource("card_20"), ExtResource("card_21"), ExtResource("card_22"), ExtResource("card_23"), ExtResource("card_24"), ExtResource("card_25"), ExtResource("card_26"), ExtResource("card_27"), ExtResource("card_28"), ExtResource("card_29"), ExtResource("card_30"), ExtResource("card_31"), ExtResource("card_32"), ExtResource("card_33"), ExtResource("card_34"), ExtResource("card_35"), ExtResource("card_36"), ExtResource("card_37"), ExtResource("card_38"), ExtResource("card_39"), ExtResource("card_40"), ExtResource("card_41"), ExtResource("card_42"), ExtResource("card_43"), ExtResource("card_44"), ExtResource("card_45"), ExtResource("card_46"), ExtResource("card_47"), ExtResource("card_48"), ExtResource("card_49"), ExtResource("card_50"), ExtResource("card_51"), ExtResource("card_52"), ExtResource("card_53"), ExtResource("card_54"), ExtResource("card_55"), ExtResource("card_56")])

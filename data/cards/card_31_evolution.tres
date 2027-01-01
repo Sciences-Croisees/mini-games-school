@@ -2,9 +2,11 @@
 
 [ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/cards/evolution.png" id="artwork"]
+
 [resource]
 script = ExtResource("1_41a2x")
 card_id = "evolution"
 display_name = "De la mare à la terre"
 description = "L'évolution n'avance pas en ligne droite : comme sur un arbre phylogénétique, les espèces se diversifient en plusieurs branches. Les amphibiens et les poissons actuels descendent d'ancêtres communs lointains, puis chaque branche a suivi son propre chemin au fil des générations."
-art_texture_path = "res://content/sprites/cards/evolution.png"
+artwork = ExtResource("artwork")

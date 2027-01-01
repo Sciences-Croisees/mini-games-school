@@ -2,10 +2,12 @@
 
 [ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/cards/tableau_periodique.png" id="artwork"]
+
 [resource]
 script = ExtResource("1_41a2x")
 card_id = "tableau_periodique"
-art_texture_path = "res://content/sprites/cards/tableau_periodique.png"
+artwork = ExtResource("artwork")
 display_name = "Le tableau périodique"
 description = "Le tableau périodique classe les 118 éléments chimiques en lignes et en colonnes. Les lignes sont les périodes : les éléments d'une même ligne ont le même nombre de couches électroniques. Les colonnes sont les familles : les éléments d'une même colonne partagent des propriétés voisines et réagissent de la même façon."
-rarity = "rare"
+rarity = 1

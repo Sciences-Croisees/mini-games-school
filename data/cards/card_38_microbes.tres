@@ -2,9 +2,11 @@
 
 [ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/cards/microbes.png" id="artwork"]
+
 [resource]
 script = ExtResource("1_41a2x")
 card_id = "microbes"
 display_name = "Les microbes"
 description = "Les microbes regroupent bactéries, virus et champignons microscopiques, invisibles à l'œil nu. La plupart sont inoffensifs, mais certains peuvent provoquer des maladies : c'est pourquoi on se lave les mains."
-art_texture_path = "res://content/sprites/cards/microbes.png"
+artwork = ExtResource("artwork")

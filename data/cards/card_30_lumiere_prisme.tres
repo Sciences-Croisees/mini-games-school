@@ -2,9 +2,11 @@
 
 [ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/cards/lumiere_prisme.png" id="artwork"]
+
 [resource]
 script = ExtResource("1_41a2x")
 card_id = "lumiere_prisme"
 display_name = "La lumière et l'arc-en-ciel"
 description = "La lumière blanche du Soleil est composée de plusieurs couleurs. Grâce au prisme de Newton, on peut les séparer et voir le spectre de la lumière blanche. D'ailleurs, l'arc-en-ciel se forme quand le Soleil brille pendant qu'il pleut : les gouttes de pluie décomposent alors la lumière comme de minuscules prismes."
-art_texture_path = "res://content/sprites/cards/lumiere_prisme.png"
+artwork = ExtResource("artwork")

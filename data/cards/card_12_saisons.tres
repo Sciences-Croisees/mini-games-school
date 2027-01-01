@@ -2,9 +2,11 @@
 
 [ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/cards/saisons.png" id="artwork"]
+
 [resource]
 script = ExtResource("1_41a2x")
 card_id = "saisons"
 display_name = "Les saisons"
 description = "En Belgique, l'année compte quatre saisons. Au printemps, il fait doux et les fleurs éclosent. En été, il fait chaud et les arbres sont tout verts. En automne, il fait plus frais et les feuilles deviennent orange avant de tomber. En hiver, il fait froid et la neige recouvre parfois tout."
-art_texture_path = "res://content/sprites/cards/saisons.png"
+artwork = ExtResource("artwork")

@@ -2,9 +2,11 @@
 
 [ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/cards/jour_nuit.png" id="artwork"]
+
 [resource]
 script = ExtResource("1_41a2x")
 card_id = "jour_nuit"
 display_name = "Le jour et la nuit"
 description = "La Terre tourne sur elle-même : quand ton côté est face au Soleil, c'est le jour. Quand il est de l'autre côté, c'est la nuit, la Lune et les étoiles brillent."
-art_texture_path = "res://content/sprites/cards/jour_nuit.png"
+artwork = ExtResource("artwork")

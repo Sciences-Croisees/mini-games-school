@@ -2,10 +2,12 @@
 
 [ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_y4ic3"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/cards/einstein.png" id="artwork"]
+
 [resource]
 script = ExtResource("1_y4ic3")
 card_id = "einstein"
-art_texture_path = "res://content/sprites/cards/einstein.png"
+artwork = ExtResource("artwork")
 display_name = "E₀ = mc²"
 description = "En 1905, Albert Einstein établit l'équivalence entre masse et énergie : E₀ = mc², où « c » désigne la célérité de la lumière. L'énergie au repos E₀ d'une petite masse peut ainsi se transformer en une énorme quantité d'énergie."
 art_kind = 9

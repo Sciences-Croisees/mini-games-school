@@ -2,9 +2,11 @@
 
 [ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/cards/animaux_jardin.png" id="artwork"]
+
 [resource]
 script = ExtResource("1_41a2x")
 card_id = "animaux_jardin"
 display_name = "Les animaux du jardin"
 description = "Dans le jardin, vivent plein de petites bêtes : la coccinelle, l'abeille, le papillon et l'escargot. Chacune a son rôle à jouer, comme les abeilles qui pollinisent les fleurs."
-art_texture_path = "res://content/sprites/cards/animaux_jardin.png"
+artwork = ExtResource("artwork")

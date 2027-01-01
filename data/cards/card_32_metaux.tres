@@ -2,9 +2,11 @@
 
 [ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/cards/metaux.png" id="artwork"]
+
 [resource]
 script = ExtResource("1_41a2x")
 card_id = "metaux"
 display_name = "Les métaux"
 description = "Les métaux conduisent l'électricité et la chaleur, ils sont malléables et brillants. Certains, comme le fer, peuvent rouiller au contact de l'eau et de l'air ; l'or et le cuivre résistent mieux à la corrosion."
-art_texture_path = "res://content/sprites/cards/metaux.png"
+artwork = ExtResource("artwork")

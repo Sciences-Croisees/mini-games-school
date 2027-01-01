@@ -2,10 +2,12 @@
 
 [ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_1866u"]
 
+[ext_resource type="Texture2D" path="res://content/sprites/cards/adn.png" id="artwork"]
+
 [resource]
 script = ExtResource("1_1866u")
 card_id = "adn"
-art_texture_path = "res://content/sprites/cards/adn.png"
+artwork = ExtResource("artwork")
 display_name = "La double hélice de l'ADN"
 description = "L'ADN est formé de deux brins enroulés l'un autour de l'autre, reliés par des paires de bases : A avec T, C avec G. C'est ce code à quatre lettres qui transmet l'information génétique."
 art_kind = 1
