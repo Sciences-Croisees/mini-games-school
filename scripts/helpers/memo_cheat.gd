@@ -16,4 +16,4 @@ func autofill() -> void:
 		if ui._question_index != current_index:
 			continue
 		ui._on_choice_pressed(ui._questions[current_index].correct_choice_index)
-		await _wait(MemoUI.NEXT_DELAY + STEP_INTERVAL)
+		await _wait(ui.presentation.next_delay + STEP_INTERVAL)

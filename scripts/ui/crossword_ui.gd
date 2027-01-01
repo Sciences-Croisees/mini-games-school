@@ -4,20 +4,8 @@ extends Control
 signal completed
 signal progress_changed(completed_count: int, total_count: int)
 
-const CELL_SIZE := Vector2(40, 40)
-const NORMAL_COLOR := Color.WHITE
-const SELECTED_COLOR := Color(0.7, 0.85, 1.0)
-const CURRENT_COLOR := Color(1.0, 0.8, 0.3)
-const HOVER_COLOR := Color(0.88, 0.94, 1.0)
-const INCORRECT_COLOR := Color(1.0, 0.5, 0.5)
-const SUCCESS_POP_SCALE := 1.35
-const SUCCESS_FLASH_COLOR := Color(1.6, 1.6, 1.6)
-const SUCCESS_LETTER_STAGGER := 0.05
-const VICTORY_POP_SCALE := 1.25
-const VICTORY_FLASH_COLOR := Color(1.5, 1.3, 0.6)
-const VICTORY_WAVE_STAGGER := 0.04
-const VICTORY_END_DELAY := 0.6
 
+@export var presentation: CrosswordPresentation
 @export var grid_area: Control
 @export var grid_container: GridContainer
 @export var hint_frame: Control
@@ -211,14 +199,14 @@ func _render_grid(placements: Array[CrosswordWordPlacement]) -> void:
 				grid_container.add_child(_create_cell(pos))
 			else:
 				var spacer := Control.new()
-				spacer.custom_minimum_size = CELL_SIZE
+				spacer.custom_minimum_size = presentation.cell_size
 				spacer.mouse_filter = Control.MOUSE_FILTER_IGNORE
 				grid_container.add_child(spacer)
 
 
 func _create_cell(pos: Vector2i) -> Button:
 	var cell := Button.new()
-	cell.custom_minimum_size = CELL_SIZE
+	cell.custom_minimum_size = presentation.cell_size
 	cell.focus_mode = Control.FOCUS_NONE
 	cell.theme = tile_letter_theme
 	_apply_letter_color(cell)
@@ -327,14 +315,14 @@ func _on_cell_mouse_exited(_pos: Vector2i) -> void:
 
 func _refresh_colors() -> void:
 	for pos in _cells:
-		_cells[pos].modulate = NORMAL_COLOR
+		_cells[pos].modulate = presentation.normal_color
 	if _hovered_placement != null and _hovered_placement != _selected_placement:
-		_set_word_color(_hovered_placement, HOVER_COLOR)
+		_set_word_color(_hovered_placement, presentation.hover_color)
 	if _selected_placement == null:
 		return
 	for letter_index in _selected_placement.word_data.word.length():
 		var pos := _selected_placement.cell_position(letter_index)
-		_cells[pos].modulate = CURRENT_COLOR if letter_index == _cursor_index else SELECTED_COLOR
+		_cells[pos].modulate = presentation.current_color if letter_index == _cursor_index else presentation.selected_color
 
 
 func _set_word_color(placement: CrosswordWordPlacement, color: Color) -> void:
@@ -377,10 +365,10 @@ func _play_success_feedback(placement: CrosswordWordPlacement) -> void:
 		var cell: Control = _cells[placement.cell_position(letter_index)]
 		UIFeedback.pop(
 			cell,
-			letter_index * SUCCESS_LETTER_STAGGER,
-			SUCCESS_POP_SCALE,
-			SUCCESS_FLASH_COLOR,
-			NORMAL_COLOR,
+			letter_index * presentation.success_letter_stagger,
+			presentation.success_pop_scale,
+			presentation.success_flash_color,
+			presentation.normal_color,
 		)
 
 
@@ -394,16 +382,16 @@ func _play_victory_feedback() -> float:
 	for pos in positions:
 		UIFeedback.pop(
 			_cells[pos],
-			(pos.x + pos.y - min_diagonal) * VICTORY_WAVE_STAGGER,
-			VICTORY_POP_SCALE,
-			VICTORY_FLASH_COLOR,
-			NORMAL_COLOR,
+			(pos.x + pos.y - min_diagonal) * presentation.victory_wave_stagger,
+			presentation.victory_pop_scale,
+			presentation.victory_flash_color,
+			presentation.normal_color,
 		)
 	UIFeedback.spawn_confetti(self, UIFeedback.center_in(self, grid_area))
 	return (
-		(max_diagonal - min_diagonal) * VICTORY_WAVE_STAGGER
+		(max_diagonal - min_diagonal) * presentation.victory_wave_stagger
 		+ UIFeedback.POP_DURATION
-		+ VICTORY_END_DELAY
+		+ presentation.victory_end_delay
 	)
 
 
@@ -452,7 +440,7 @@ func _check_placement(placement: CrosswordWordPlacement) -> void:
 		return
 	if not LetterNormalizer.matches(typed, placement.word_data.word):
 		UIFeedback.play_lose(self)
-		_set_word_color(placement, INCORRECT_COLOR)
+		_set_word_color(placement, presentation.incorrect_color)
 		_play_incorrect_feedback(placement)
 		return
 	UIFeedback.play_win(self)
@@ -496,52 +484,3 @@ func _finish_if_completed() -> void:
 	var victory_duration := _play_victory_feedback()
 	await get_tree().create_timer(victory_duration).timeout
 	completed.emit()
-
-
-func _placement_id(placement: CrosswordWordPlacement) -> Dictionary:
-	return {
-		"word": placement.word_data.word,
-		"x": placement.start.x,
-		"y": placement.start.y,
-		"horizontal": placement.is_horizontal,
-	}
-
-
-func get_partial_state() -> Dictionary:
-	var letters := []
-	for pos in _letters:
-		letters.append([pos.x, pos.y, _letters[pos]])
-	var solved := []
-	for placement in _solved_placements:
-		solved.append(_placement_id(placement))
-	return { "letters": letters, "solved": solved, "cursor_index": _cursor_index }
-
-
-func restore_partial_state(state: Dictionary) -> void:
-	for pos in _letters.keys():
-		_set_letter(pos, "", false)
-	for pos in _locked_cells.keys():
-		if _cells.has(pos):
-			_cells[pos].theme = tile_letter_theme
-	_letters.clear()
-	_locked_cells.clear()
-	_solved_placements.clear()
-	for cell in _cells.values():
-		cell.text = ""
-		cell.theme = tile_letter_theme
-	for entry in state.get("letters", []):
-		var pos := Vector2i(entry[0], entry[1])
-		if _cells.has(pos):
-			_set_letter(pos, entry[2], false)
-	_cursor_index = state.get("cursor_index", 0)
-	for pid in state.get("solved", []):
-		for placement in _ordered_placements:
-			if _solved_placements.has(placement):
-				continue
-			if (placement.word_data.word == pid.get("word")
-					and placement.start == Vector2i(pid.get("x", 0), pid.get("y", 0))
-					and placement.is_horizontal == pid.get("horizontal", true)):
-				_solve_placement(placement)
-				break
-	_refresh_colors()
-	_finish_if_completed()
