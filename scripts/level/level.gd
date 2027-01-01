@@ -1,7 +1,7 @@
 class_name Level
 extends Control
 
-const PROGRESS_TWEEN_DURATION := 0.3
+@export var progress_tween_duration := 0.3
 
 @export var mini_game_label: Label
 @export var mini_game_container: Control
@@ -13,12 +13,7 @@ const PROGRESS_TWEEN_DURATION := 0.3
 @export var back_button: Button
 @export var school_year_label: Label
 @export var subject_icon: TextureRect
-@export var chemistry_texture: Texture2D
-@export var physics_texture: Texture2D
-@export var biology_texture: Texture2D
 @export var generic_subject_texture: Texture2D
-@export var sciences_texture: Texture2D
-@export var neurosciences_texture: Texture2D
 
 var level_index: int
 var level_data: LevelData
@@ -54,24 +49,7 @@ func _update_context_pill() -> void:
 	var school_year := study_level.school_years[game_state.current_school_year]
 	var subject := school_year.subjects[game_state.current_subject]
 	school_year_label.text = school_year.name
-	subject_icon.texture = _subject_icon_for(subject)
-
-
-func _subject_icon_for(subject: SubjectData) -> Texture2D:
-	var normalized_name := LetterNormalizer.base_text(subject.name).to_lower()
-	if normalized_name.contains("neuro"):
-		return neurosciences_texture
-	if normalized_name.contains("didact"):
-		return generic_subject_texture
-	if normalized_name.contains("chim"):
-		return chemistry_texture
-	if normalized_name.contains("phys"):
-		return physics_texture
-	if normalized_name.contains("bio"):
-		return biology_texture
-	if normalized_name.contains("sciences"):
-		return sciences_texture
-	return generic_subject_texture
+	subject_icon.texture = subject.icon if subject.icon != null else generic_subject_texture
 
 
 func _show_current_mini_game() -> void:
@@ -166,7 +144,7 @@ func _restore_partial_progress() -> void:
 
 func _on_mini_game_progress_changed(completed_count: int, total_count: int) -> void:
 	progress_bar.max_value = total_count
-	create_tween().tween_property(progress_bar, "value", completed_count, PROGRESS_TWEEN_DURATION)
+	create_tween().tween_property(progress_bar, "value", completed_count, progress_tween_duration)
 	_save_partial_progress()
 
 

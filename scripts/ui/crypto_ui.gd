@@ -4,20 +4,10 @@ extends Control
 signal completed
 signal progress_changed(completed_count: int, total_count: int)
 
-const NORMAL_COLOR := Color.WHITE
-const TYPED_BOUNCE_SCALE := 1.3
-const CORRECT_FLASH_COLOR := Color(1.5, 1.9, 1.5)
-const CORRECT_POP_SCALE := 1.3
-const SUCCESS_LETTER_STAGGER := 0.04
-const COMPLETED_DELAY := 0.8
-const CORRECT_COLOR := Color(0.5, 1.0, 0.5)
-const INCORRECT_COLOR := Color(1.0, 0.5, 0.5)
-const LETTER_SIZE := Vector2(0, 44)
-const SPACE_SIZE := Vector2(16, 44)
-const WORD_LETTER_SEPARATION := 4
 const NO_SELECTION := -1
-const THEME_SLOT: Theme = preload("res://content/theme/mini_games/crypto/theme_crypto.tres")
 
+@export var presentation: CryptoPresentation
+@export var slot_theme: Theme
 @export var flow_container: FlowContainer
 @export var fix_errors_button: Button
 @export var validate_button: Button
@@ -103,7 +93,7 @@ func _on_letter_pressed(letter: String) -> void:
 	var slot: CryptoSlot = _slots[character_index]
 	slot.set_letter(_displayed_letter(letter, character_index))
 	_mark_slot_edited(character_index)
-	UIFeedback.bounce(slot, TYPED_BOUNCE_SCALE)
+	UIFeedback.bounce(slot, presentation.typed_bounce_scale)
 	_select_next_empty_slot(character_index)
 	if _is_complete():
 		_validate()
@@ -151,7 +141,7 @@ func _correct_errors() -> void:
 	incorrect_indices.sort()
 	for character_index in incorrect_indices:
 		_slots[character_index].set_letter("")
-		_slots[character_index].modulate = NORMAL_COLOR
+		_slots[character_index].modulate = Color.WHITE
 	_incorrect_indices.clear()
 	_update_fix_errors_button()
 	if not incorrect_indices.is_empty():
@@ -159,7 +149,7 @@ func _correct_errors() -> void:
 
 
 func _mark_slot_edited(character_index: int) -> void:
-	_slots[character_index].modulate = NORMAL_COLOR
+	_slots[character_index].modulate = Color.WHITE
 	_incorrect_indices.erase(character_index)
 	_update_fix_errors_button()
 
@@ -170,20 +160,20 @@ func _update_fix_errors_button() -> void:
 
 func _create_space() -> Control:
 	var spacer := Control.new()
-	spacer.custom_minimum_size = SPACE_SIZE
+	spacer.custom_minimum_size = presentation.space_size
 	return spacer
 
 
 func _create_word_box() -> HBoxContainer:
 	var box := HBoxContainer.new()
-	box.add_theme_constant_override("separation", WORD_LETTER_SEPARATION)
+	box.add_theme_constant_override("separation", presentation.word_letter_separation)
 	return box
 
 
 func _create_letter(letter: String) -> Label:
 	var label := Label.new()
 	label.text = letter
-	label.custom_minimum_size = LETTER_SIZE
+	label.custom_minimum_size = presentation.letter_size
 	label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	return label
@@ -191,7 +181,7 @@ func _create_letter(letter: String) -> Label:
 
 func _create_slot(character_index: int) -> CryptoSlot:
 	var slot := CryptoSlot.new()
-	slot.theme = THEME_SLOT
+	slot.theme = slot_theme
 	slot.pressed.connect(_select_slot.bind(character_index))
 	_slots[character_index] = slot
 	return slot
@@ -215,13 +205,13 @@ func _validate() -> void:
 			slot.set_letter(solution[character_index])
 			UIFeedback.pop(
 				slot,
-				slot_order * SUCCESS_LETTER_STAGGER,
-				CORRECT_POP_SCALE,
-				CORRECT_FLASH_COLOR,
-				CORRECT_COLOR,
+				slot_order * presentation.success_letter_stagger,
+				presentation.correct_pop_scale,
+				presentation.correct_flash_color,
+				presentation.correct_color,
 			)
 		else:
-			slot.modulate = INCORRECT_COLOR
+			slot.modulate = presentation.incorrect_color
 			UIFeedback.shake(slot)
 			_incorrect_indices[character_index] = true
 	_update_fix_errors_button()
@@ -233,10 +223,10 @@ func _validate() -> void:
 	_clear_selection()
 	_locked = true
 	keyboard.set_enabled(false)
-	var success_duration := sorted_indices.size() * SUCCESS_LETTER_STAGGER + UIFeedback.POP_DURATION
+	var success_duration := sorted_indices.size() * presentation.success_letter_stagger + UIFeedback.POP_DURATION
 	if _puzzle_index == _crypto_data.phrases.size() - 1:
 		UIFeedback.spawn_confetti(self, size / 2.0)
-		await get_tree().create_timer(success_duration + COMPLETED_DELAY).timeout
+		await get_tree().create_timer(success_duration + presentation.completed_delay).timeout
 		_advance()
 		return
 	validate_button.show()

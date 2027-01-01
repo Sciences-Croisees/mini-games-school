@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://ccryptuiscn12"]
 
+[ext_resource type="Resource" path="res://data/crypto_presentation.tres" id="crypto_presentation"]
+[ext_resource type="Theme" path="res://content/theme/mini_games/crypto/theme_crypto.tres" id="slot_theme"]
 [ext_resource type="Script" uid="uid://ccryptouigd12" path="res://scripts/ui/crypto_ui.gd" id="1_crypto"]
 [ext_resource type="PackedScene" uid="uid://dyyetxjnkus7c" path="res://content/prefabs/ui/mini_games/placeholders/crypto_placeholder_phrase.tscn" id="2_placeholder_phrase"]
 [ext_resource type="PackedScene" path="res://content/prefabs/ui/virtual_keyboard.tscn" id="3_keyboard"]
@@ -12,6 +14,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_crypto")
+presentation = ExtResource("crypto_presentation")
+slot_theme = ExtResource("slot_theme")
 flow_container = NodePath("VBoxContainer/PhraseArea/FlowContainer")
 fix_errors_button = NodePath("VBoxContainer/PhraseArea/FixErrorsButton")
 validate_button = NodePath("VBoxContainer/PhraseArea/ValidateButton")

@@ -7,12 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://ccryptuiscn12" path="res://content/prefabs/ui/mini_games/crypto_ui.tscn" id="5_crypto"]
 [ext_resource type="Texture2D" uid="uid://bssxvehr8hskc" path="res://content/sprites/ui/ui_icon_return.png" id="6_back"]
 [ext_resource type="Texture2D" uid="uid://s7iyxng6qtx2" path="res://content/sprites/ui/ui_icon_graduation_cap.svg" id="7_grad"]
-[ext_resource type="Texture2D" uid="uid://b1bs2p3rhr0jp" path="res://content/sprites/ui/ui_icon_subject_chemistry.svg" id="8_chem"]
-[ext_resource type="Texture2D" uid="uid://daht2jt280c0r" path="res://content/sprites/ui/ui_icon_subject_physics.svg" id="9_phys"]
-[ext_resource type="Texture2D" uid="uid://ddorefbf8udb3" path="res://content/sprites/ui/ui_icon_subject_biology.svg" id="10_bio"]
 [ext_resource type="Texture2D" uid="uid://ca8qfsb1dawov" path="res://content/sprites/ui/ui_icon_subject_generic.svg" id="11_gen"]
-[ext_resource type="Texture2D" uid="uid://att48yqub40up" path="res://content/sprites/ui/ui_icon_subject_sciences.svg" id="13_sci"]
-[ext_resource type="Texture2D" uid="uid://jhjsx4iixjnmd" path="res://content/sprites/ui/ui_icon_subject_neurosciences.svg" id="14_neuro"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_context_pill"]
 content_margin_left = 16.0
@@ -48,12 +43,7 @@ validate_button = NodePath("ValidateButton")
 back_button = NodePath("Layout/TopBar/BackButtonSlot/BackButton")
 school_year_label = NodePath("Layout/TopBar/ContextPillSlot/ContextPill/PillRow/SchoolYearLabel")
 subject_icon = NodePath("Layout/TopBar/ContextPillSlot/ContextPill/PillRow/SubjectPill/SubjectRow/SubjectIcon")
-chemistry_texture = ExtResource("8_chem")
-physics_texture = ExtResource("9_phys")
-biology_texture = ExtResource("10_bio")
 generic_subject_texture = ExtResource("11_gen")
-sciences_texture = ExtResource("13_sci")
-neurosciences_texture = ExtResource("14_neuro")
 
 [node name="Background" type="TextureRect" parent="." unique_id=2094036631]
 layout_mode = 1
@@ -156,7 +146,7 @@ custom_minimum_size = Vector2(34, 34)
 layout_mode = 2
 mouse_filter = 2
 size_flags_vertical = 4
-texture = ExtResource("8_chem")
+texture = ExtResource("11_gen")
 expand_mode = 1
 stretch_mode = 5
 
