@@ -3,6 +3,7 @@ extends Control
 
 signal completed
 signal progress_changed(completed_count: int, total_count: int)
+signal buy_letter_requested(character_index: int)
 
 const NORMAL_COLOR := Color.WHITE
 const TYPED_BOUNCE_SCALE := 1.3
@@ -30,6 +31,8 @@ var _slots: Dictionary = {}
 var _incorrect_indices: Dictionary = {}
 var _selected_index: int = NO_SELECTION
 var _locked := false
+var _buy_mode_enabled := false
+var _locked_slots: Dictionary = {}
 
 
 func initialize(crypto_data: CryptoData) -> void:
@@ -47,6 +50,7 @@ func _load_puzzle(restored_hidden_indices: Array = []) -> void:
 		child.queue_free()
 	_slots.clear()
 	_incorrect_indices.clear()
+	_locked_slots.clear()
 	_selected_index = NO_SELECTION
 	_locked = false
 	keyboard.set_enabled(true)
@@ -99,6 +103,8 @@ func _clear_selection() -> void:
 func _on_letter_pressed(letter: String) -> void:
 	if _locked or not _slots.has(_selected_index):
 		return
+	if _locked_slots.has(_selected_index):
+		return
 	var character_index := _selected_index
 	var slot: CryptoSlot = _slots[character_index]
 	slot.set_letter(_displayed_letter(letter, character_index))
@@ -111,6 +117,8 @@ func _on_letter_pressed(letter: String) -> void:
 
 func _on_erase_pressed() -> void:
 	if _locked or not _slots.has(_selected_index):
+		return
+	if _locked_slots.has(_selected_index):
 		return
 	var slot: CryptoSlot = _slots[_selected_index]
 	if slot.text != "":
@@ -192,7 +200,7 @@ func _create_letter(letter: String) -> Label:
 func _create_slot(character_index: int) -> CryptoSlot:
 	var slot := CryptoSlot.new()
 	slot.theme = THEME_SLOT
-	slot.pressed.connect(_select_slot.bind(character_index))
+	slot.pressed.connect(_on_slot_clicked.bind(character_index))
 	_slots[character_index] = slot
 	return slot
 
@@ -265,6 +273,8 @@ func _sorted_slot_indices() -> Array:
 
 
 func get_partial_state() -> Dictionary:
+	if _puzzle == null:
+		return {}
 	var typed := []
 	for character_index in _slots:
 		var slot: CryptoSlot = _slots[character_index]
@@ -292,3 +302,36 @@ func restore_partial_state(state: Dictionary) -> void:
 	progress_changed.emit(_puzzle_index, _crypto_data.phrases.size())
 	if not _slots.is_empty():
 		_select_slot(_sorted_slot_indices()[0])
+
+
+func _on_slot_clicked(character_index: int) -> void:
+	if _buy_mode_enabled and not _locked and not _locked_slots.has(character_index):
+		buy_letter_requested.emit(character_index)
+		return
+	_select_slot(character_index)
+
+
+func set_buy_mode_enabled(enabled: bool) -> void:
+	_buy_mode_enabled = enabled
+
+
+func is_slot_correctly_filled(character_index: int) -> bool:
+	if not _slots.has(character_index):
+		return false
+	var slot: CryptoSlot = _slots[character_index]
+	return slot.text != "" and LetterNormalizer.matches(
+		slot.text,
+		_puzzle.solution()[character_index],
+	)
+
+
+func reveal_slot(character_index: int) -> void:
+	if _locked or _locked_slots.has(character_index) or not _slots.has(character_index):
+		return
+	var slot: CryptoSlot = _slots[character_index]
+	slot.set_letter(_puzzle.solution()[character_index])
+	_locked_slots[character_index] = true
+	_mark_slot_edited(character_index)
+	UIFeedback.pop(slot, 0.0, CORRECT_POP_SCALE, CORRECT_FLASH_COLOR, CORRECT_COLOR)
+	if _is_complete():
+		_validate()

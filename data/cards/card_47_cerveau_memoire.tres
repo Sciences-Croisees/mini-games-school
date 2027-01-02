@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://cc27iijx6ubfc"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[ext_resource type="Texture2D" path="res://content/sprites/cards/cerveau_memoire.png" id="artwork"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "cerveau_memoire"
+display_name = "Le cerveau et la mémoire"
+description = "Le cerveau est le centre de commande du système nerveux. La mémoire se construit quand les connexions entre neurones se renforcent : plus un souvenir est revu ou utilisé, plus la connexion devient durable."
+artwork = ExtResource("artwork")

@@ -1,7 +1,7 @@
 class_name Level
 extends Control
 
-const PROGRESS_TWEEN_DURATION := 0.3
+@export var progress_tween_duration := 0.3
 
 @export var mini_game_label: Label
 @export var mini_game_container: Control
@@ -18,6 +18,9 @@ const PROGRESS_TWEEN_DURATION := 0.3
 @export var physics_texture: Texture2D
 @export var biology_texture: Texture2D
 @export var generic_subject_texture: Texture2D
+@export var coin_counter: CoinCounter
+@export var indice_button: Button
+@export var rewards_theme: Theme
 
 var level_index: int
 var level_data: LevelData
@@ -25,12 +28,16 @@ var _game_manager: GameManager
 var _mini_game_index := 0
 var _mini_game_ui: Control
 var _mini_game_kind: String
-
+var _current_mini_game_ui: Node
+var _buy_mode := false
 
 func initialize(_level_index: int, _level_data: LevelData, game_manager: GameManager) -> void:
 	level_index = _level_index
 	level_data = _level_data
 	_game_manager = game_manager
+	coin_counter.set_coins(_game_manager.game_state.gold_coins)
+	_game_manager.game_state.coins_changed.connect(_on_coins_changed)
+	indice_button.toggled.connect(_on_indice_toggled)
 	_update_context_pill()
 	_initialize_mini_game()
 
@@ -89,6 +96,17 @@ func _show_current_mini_game() -> void:
 	mini_game_container.add_child(mini_game_ui)
 	mini_game_ui.completed.connect(_on_mini_game_completed)
 	mini_game_ui.progress_changed.connect(_on_mini_game_progress_changed)
+	_current_mini_game_ui = mini_game_ui
+	indice_button.visible = mini_game is CrosswordData or mini_game is CryptoData
+	_buy_mode = false
+	indice_button.set_pressed_no_signal(false)
+	if mini_game_ui.has_method("set_buy_mode_enabled"):
+		mini_game_ui.call("set_buy_mode_enabled", false)
+	if mini_game is CryptoData and mini_game_ui.has_signal("buy_letter_requested"):
+		mini_game_ui.connect("buy_letter_requested", _on_buy_letter_requested_crypto)
+	elif mini_game is CrosswordData and mini_game_ui.has_signal("buy_letter_requested"):
+		mini_game_ui.connect("buy_letter_requested", _on_buy_letter_requested_crossword)
+	_refresh_indice_button()
 	progress_bar.show()
 	_mini_game_ui = mini_game_ui
 	_mini_game_kind = _kind_of(mini_game)
@@ -151,18 +169,19 @@ func _restore_partial_progress() -> void:
 	var saved: Dictionary = _game_manager.game_state.partial_progress(level_index)
 	if saved.is_empty():
 		return
-	var state: Variant = saved.get(GameState.SAVE_STATE_KEY, {})
+	var state: Variant = saved.get(SaveFormat.SAVE_STATE_KEY, {})
 	if state is Dictionary:
 		_mini_game_ui.restore_partial_state(state)
 
 
 func _on_mini_game_progress_changed(completed_count: int, total_count: int) -> void:
 	progress_bar.max_value = total_count
-	create_tween().tween_property(progress_bar, "value", completed_count, PROGRESS_TWEEN_DURATION)
+	create_tween().tween_property(progress_bar, "value", completed_count, progress_tween_duration)
 	_save_partial_progress()
 
 
 func _on_mini_game_completed() -> void:
+	_game_manager.game_state.reward_mini_game_completed(level_index, _mini_game_index)
 	if _mini_game_index + 1 < level_data.mini_games.size():
 		validate_button.text = "Jeu suivant"
 	else:
@@ -214,3 +233,57 @@ func _on_back_button_pressed() -> void:
 func _on_subject_button_pressed() -> void:
 	_game_manager.game_ui_manager.show_subjects_menu()
 	queue_free()
+
+
+func _on_coins_changed() -> void:
+	coin_counter.set_coins(_game_manager.game_state.gold_coins)
+	_refresh_indice_button()
+
+
+func _refresh_indice_button() -> void:
+	indice_button.disabled = (
+		not _buy_mode and not _game_manager.game_state.has_coins(_game_manager.game_data.hint_cost)
+	)
+	if _buy_mode:
+		indice_button.modulate = rewards_theme.get_color("indice_button_enabled", "Level")
+	elif _game_manager.game_state.has_coins(_game_manager.game_data.hint_cost):
+		indice_button.modulate = Color.WHITE
+	else:
+		indice_button.modulate = rewards_theme.get_color("indice_button_disabled", "Level")
+
+
+func _on_indice_toggled(pressed: bool) -> void:
+	if pressed and not _game_manager.game_state.has_coins(_game_manager.game_data.hint_cost):
+		indice_button.set_pressed_no_signal(false)
+		coin_counter.shake()
+		return
+	_buy_mode = pressed
+	if _current_mini_game_ui != null and _current_mini_game_ui.has_method("set_buy_mode_enabled"):
+		_current_mini_game_ui.call("set_buy_mode_enabled", pressed)
+	_refresh_indice_button()
+
+
+func _on_buy_letter_requested_crypto(character_index: int) -> void:
+	if _current_mini_game_ui == null:
+		return
+	if bool(_current_mini_game_ui.call("is_slot_correctly_filled", character_index)):
+		coin_counter.shake()
+		return
+	if not _game_manager.game_state.try_spend_coins(_game_manager.game_data.hint_cost):
+		coin_counter.shake()
+		return
+	_current_mini_game_ui.call("reveal_slot", character_index)
+	_refresh_indice_button()
+
+
+func _on_buy_letter_requested_crossword(pos: Vector2i) -> void:
+	if _current_mini_game_ui == null:
+		return
+	if bool(_current_mini_game_ui.call("is_cell_correctly_filled", pos)):
+		coin_counter.shake()
+		return
+	if not _game_manager.game_state.try_spend_coins(_game_manager.game_data.hint_cost):
+		coin_counter.shake()
+		return
+	_current_mini_game_ui.call("reveal_letter", pos)
+	_refresh_indice_button()

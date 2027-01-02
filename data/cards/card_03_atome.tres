@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://0cwj7e88r5g92"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_rlv6d"]
+
+[ext_resource type="Texture2D" path="res://content/sprites/cards/atome.png" id="artwork"]
+
+[resource]
+script = ExtResource("1_rlv6d")
+card_id = "atome"
+artwork = ExtResource("artwork")
+display_name = "L'atome"
+description = "Un atome est constitué d'un noyau (protons et neutrons) autour duquel gravitent des électrons. Le nombre de protons définit l'élément chimique ; les électrons externes déterminent ses réactions."
+art_kind = 2

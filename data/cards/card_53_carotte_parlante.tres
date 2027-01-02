@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://t875oc8hj1bcc"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[ext_resource type="Texture2D" path="res://content/sprites/cards/carotte_parlante.png" id="artwork"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "carotte_parlante"
+display_name = "La carotte qui parle"
+description = "La carotte qui parle raconte des salades... et elle a raison : croquante et pleine de vitamines, elle est la star du potager !"
+rarity = 2
+artwork = ExtResource("artwork")

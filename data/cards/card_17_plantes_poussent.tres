@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://5vuqruibs7e8x"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[ext_resource type="Texture2D" path="res://content/sprites/cards/plantes_poussent.png" id="artwork"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "plantes_poussent"
+display_name = "Les plantes poussent"
+description = "Une graine plantée dans la terre, arrosée et éclairée, pousse et devient une plante. D'abord une petite pousse, puis de grandes feuilles et enfin une belle fleur."
+artwork = ExtResource("artwork")

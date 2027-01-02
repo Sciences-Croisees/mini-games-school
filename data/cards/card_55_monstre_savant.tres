@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://g90ype3zaajwa"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[ext_resource type="Texture2D" path="res://content/sprites/cards/monstre_savant.png" id="artwork"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "monstre_savant"
+display_name = "Le petit monstre savant"
+description = "Trois yeux, un sarrau de laboratoire et une potion qui bulle : le petit monstre savant mélange, observe et découvre, sans jamais faire exploser le labo. Enfin, presque jamais."
+rarity = 2
+artwork = ExtResource("artwork")

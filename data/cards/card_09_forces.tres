@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://1k92kf3evgymi"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_ktpyq"]
+
+[ext_resource type="Texture2D" path="res://content/sprites/cards/forces.png" id="artwork"]
+
+[resource]
+script = ExtResource("1_ktpyq")
+card_id = "forces"
+artwork = ExtResource("artwork")
+display_name = "Les forces"
+description = "Une force est une action qui peut mettre un objet en mouvement, le déformer ou modifier sa trajectoire. On la représente par un vecteur qui indique sa direction, son sens et son intensité."
+art_kind = 8

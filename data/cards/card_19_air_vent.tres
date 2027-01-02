@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://4qeziwcq4w718"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[ext_resource type="Texture2D" path="res://content/sprites/cards/air_vent.png" id="artwork"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "air_vent"
+display_name = "L'air et le vent"
+description = "L'air est invisible, mais on le sent quand il bouge : c'est le vent ! Le vent fait tourner les moulins à vent et emporte les bulles de savon."
+artwork = ExtResource("artwork")

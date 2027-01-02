@@ -1,0 +1,339 @@
+[gd_scene format=3 uid="uid://6ou7rcvmi9ywz"]
+
+[ext_resource type="Resource" path="res://data/cards_presentation.tres" id="presentation"]
+[ext_resource type="Script" uid="uid://xll0mpusex8q" path="res://scripts/ui/cards_ui.gd" id="1_cards"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/card_collection_bg.png" id="2_bg"]
+[ext_resource type="Texture2D" uid="uid://bssxvehr8hskc" path="res://content/sprites/ui/ui_icon_return.png" id="3_back"]
+[ext_resource type="Script" path="res://scripts/ui/drag_scroll_container.gd" id="drag_scroll"]
+[ext_resource type="Script" uid="uid://cxaishhrjtil4" path="res://scripts/ui/coin_counter.gd" id="coin_counter"]
+[ext_resource type="Script" uid="uid://buwbu7wneu8tm" path="res://scripts/ui/card_art.gd" id="card_art"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/card_detail_bg.png" id="detail_bg"]
+[ext_resource type="Texture2D" path="res://content/sprites/ui/coin_token.png" id="coin_tex"]
+[ext_resource type="Theme" path="res://content/theme/cards/theme_cards_ui.tres" id="theme_cards"]
+[ext_resource type="Resource" uid="uid://5xrd04qevdr7b" path="res://data/cards_collection.tres" id="catalog_cards"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_buy_normal"]
+bg_color = Color(0.184, 0.475, 0.824, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.65, 0.75, 1, 0.9)
+corner_radius_top_left = 34
+corner_radius_top_right = 34
+corner_radius_bottom_right = 34
+corner_radius_bottom_left = 34
+content_margin_left = 24.0
+content_margin_top = 10.0
+content_margin_right = 24.0
+content_margin_bottom = 10.0
+shadow_color = Color(0, 0, 0, 0.3)
+shadow_size = 5
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_buy_hover"]
+bg_color = Color(0.412, 0.678, 0.918, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.75, 0.85, 1, 0.95)
+corner_radius_top_left = 34
+corner_radius_top_right = 34
+corner_radius_bottom_right = 34
+corner_radius_bottom_left = 34
+content_margin_left = 24.0
+content_margin_top = 10.0
+content_margin_right = 24.0
+content_margin_bottom = 10.0
+shadow_color = Color(0, 0, 0, 0.3)
+shadow_size = 5
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_buy_pressed"]
+bg_color = Color(0.145, 0.243, 0.467, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.45, 0.55, 0.85, 0.9)
+corner_radius_top_left = 34
+corner_radius_top_right = 34
+corner_radius_bottom_right = 34
+corner_radius_bottom_left = 34
+content_margin_left = 24.0
+content_margin_top = 10.0
+content_margin_right = 24.0
+content_margin_bottom = 10.0
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_buy_disabled"]
+bg_color = Color(0.32, 0.4, 0.52, 0.9)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.45, 0.52, 0.66, 0.9)
+corner_radius_top_left = 34
+corner_radius_top_right = 34
+corner_radius_bottom_right = 34
+corner_radius_bottom_left = 34
+content_margin_left = 24.0
+content_margin_top = 10.0
+content_margin_right = 24.0
+content_margin_bottom = 10.0
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_buy_focus"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 1, 1, 0.85)
+corner_radius_top_left = 34
+corner_radius_top_right = 34
+corner_radius_bottom_right = 34
+corner_radius_bottom_left = 34
+content_margin_left = 24.0
+content_margin_top = 10.0
+content_margin_right = 24.0
+content_margin_bottom = 10.0
+shadow_size = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_desc_panel"]
+bg_color = Color(0.09, 0.18, 0.36, 0.94)
+content_margin_left = 18.0
+content_margin_top = 14.0
+content_margin_right = 18.0
+content_margin_bottom = 14.0
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.45, 0.70, 0.95, 0.85)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[node name="CardsUI" type="Control" node_paths=PackedStringArray("collection_page", "detail_page", "grid_container", "count_label", "buy_button", "coin_counter", "detail_art_panel", "detail_art", "detail_name_label", "detail_rarity_label", "detail_description_label", "shared_background", "detail_background")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cards")
+presentation = ExtResource("presentation")
+cards_theme = ExtResource("theme_cards")
+catalog = ExtResource("catalog_cards")
+collection_page = NodePath("CollectionPage")
+detail_page = NodePath("DetailPage")
+grid_container = NodePath("CollectionPage/Layout/ScrollContainer/CenterContainer/GridContainer")
+count_label = NodePath("CollectionPage/Layout/CountLabel")
+buy_button = NodePath("CollectionPage/Layout/BuyButton")
+coin_counter = NodePath("CollectionPage/Layout/CoinRow/CoinCounter")
+detail_art_panel = NodePath("DetailPage/Layout/ArtPanel")
+detail_art = NodePath("DetailPage/Layout/ArtPanel/DetailArt")
+detail_name_label = NodePath("DetailPage/Layout/NameLabel")
+detail_rarity_label = NodePath("DetailPage/Layout/RarityLabel")
+detail_description_label = NodePath("DetailPage/Layout/DescPanel/DescriptionLabel")
+shared_background = NodePath("Background")
+detail_background = NodePath("DetailPage/DetailBackground")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="CollectionPage" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Layout" type="VBoxContainer" parent="CollectionPage"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 14
+
+[node name="TopBar" type="Control" parent="CollectionPage/Layout"]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="CollectionPage/Layout/TopBar"]
+layout_mode = 0
+offset_right = 214.0
+offset_bottom = 194.0
+scale = Vector2(0.525, 0.525)
+theme_override_font_sizes/font_size = 39
+icon = ExtResource("3_back")
+icon_alignment = 1
+
+[node name="TitleLabel" type="Label" parent="CollectionPage/Layout"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.55)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+text = "Collection de cartes"
+horizontal_alignment = 1
+
+[node name="CoinRow" type="HBoxContainer" parent="CollectionPage/Layout"]
+layout_mode = 2
+alignment = 1
+
+[node name="CoinCounter" type="HBoxContainer" parent="CollectionPage/Layout/CoinRow"]
+layout_mode = 2
+script = ExtResource("coin_counter")
+rewards_theme = ExtResource("theme_cards")
+icon_size = 38
+label_font_size = 32
+
+[node name="CountLabel" type="Label" parent="CollectionPage/Layout"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.55)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 26
+text = "0 / 10 cartes"
+horizontal_alignment = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CollectionPage/Layout"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+script = ExtResource("drag_scroll")
+
+[node name="CenterContainer" type="CenterContainer" parent="CollectionPage/Layout/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="GridContainer" type="GridContainer" parent="CollectionPage/Layout/ScrollContainer/CenterContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 14
+theme_override_constants/v_separation = 14
+columns = 4
+alignment = 1
+
+[node name="BuyButton" type="Button" parent="CollectionPage/Layout"]
+custom_minimum_size = Vector2(400, 68)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 0.92)
+theme_override_constants/icon_max_width = 36
+theme_override_font_sizes/font_size = 24
+icon = ExtResource("coin_tex")
+icon_alignment = 2
+expand_icon = true
+theme_override_styles/normal = SubResource("StyleBoxFlat_buy_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_buy_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_buy_pressed")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_buy_disabled")
+theme_override_styles/focus = SubResource("StyleBoxFlat_buy_focus")
+text = "Acheter une carte · 3"
+
+[node name="BottomSpacer" type="Control" parent="CollectionPage/Layout"]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+
+[node name="DetailPage" type="Control" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DetailBackground" type="TextureRect" parent="DetailPage"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("detail_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Layout" type="VBoxContainer" parent="DetailPage"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 14
+
+[node name="TopBar" type="Control" parent="DetailPage/Layout"]
+custom_minimum_size = Vector2(0, 140)
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="DetailPage/Layout/TopBar"]
+layout_mode = 0
+offset_right = 214.0
+offset_bottom = 194.0
+scale = Vector2(0.525, 0.525)
+theme_override_font_sizes/font_size = 39
+icon = ExtResource("3_back")
+icon_alignment = 1
+
+[node name="ArtPanel" type="PanelContainer" parent="DetailPage/Layout"]
+custom_minimum_size = Vector2(492, 372)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_desc_panel")
+
+[node name="DetailArt" type="Control" parent="DetailPage/Layout/ArtPanel"]
+custom_minimum_size = Vector2(466, 346)
+layout_mode = 2
+script = ExtResource("card_art")
+
+[node name="NameLabel" type="Label" parent="DetailPage/Layout"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.55)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 40
+text = "Nom de la carte"
+horizontal_alignment = 1
+
+[node name="RarityLabel" type="Label" parent="DetailPage/Layout"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Carte commune"
+horizontal_alignment = 1
+
+[node name="DescPanel" type="PanelContainer" parent="DetailPage/Layout"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_desc_panel")
+
+[node name="DescriptionLabel" type="Label" parent="DetailPage/Layout/DescPanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Description de la carte."
+autowrap_mode = 3
+
+[connection signal="pressed" from="CollectionPage/Layout/TopBar/BackButton" to="." method="_on_collection_back_pressed"]
+[connection signal="pressed" from="DetailPage/Layout/TopBar/BackButton" to="." method="_on_detail_back_pressed"]

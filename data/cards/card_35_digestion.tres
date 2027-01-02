@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://o9hdvz1ggimgx"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[ext_resource type="Texture2D" path="res://content/sprites/cards/digestion.png" id="artwork"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "digestion"
+display_name = "La digestion"
+description = "La digestion transforme les aliments en nutriments utilisables par le corps. Après la bouche et l'estomac, les intestins absorbent ces nutriments et les envoient dans le sang."
+artwork = ExtResource("artwork")

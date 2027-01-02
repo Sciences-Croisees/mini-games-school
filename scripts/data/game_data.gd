@@ -25,6 +25,11 @@ class_name GameData
 @export var quadrimester_5: SchoolYearData
 @export var quadrimester_6: SchoolYearData
 
+@export_category("Rewards")
+@export var reward_coins_per_mini_game: int = 1
+@export var hint_cost: int = 2
+@export var card_cost: int = 3
+
 var _study_levels: Array[StudyLevelData] = []
 
 var study_levels: Array[StudyLevelData]:

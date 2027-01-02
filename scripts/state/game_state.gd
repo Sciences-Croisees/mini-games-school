@@ -1,17 +1,12 @@
 class_name GameState
-extends Object
+extends RefCounted
 
 signal level_unlocked(level_index: int)
 signal current_level_changed(level_index: int)
 signal all_levels_unlocked
 signal progress_changed
+signal coins_changed
 
-const SAVE_COMPLETED_KEY := "completed"
-const SAVE_CURRENT_KEY := "current"
-const SAVE_PARTIAL_KEY := "partial"
-const SAVE_KIND_KEY := "kind"
-const SAVE_STATE_KEY := "state"
-const HIGHER_PROGRESS_REVISION := "higher-order-v2"
 
 var current_study_level: int
 var current_school_year: int
@@ -22,6 +17,10 @@ var _completed_levels: Dictionary = {}
 var _level_counts: Dictionary = {}
 var _subject_save_keys: Dictionary = {}
 var _partial_progress: Dictionary = {}
+var gold_coins: int = 0
+var _game_data: GameData
+var _rewarded_mini_games: Dictionary = {}
+var _owned_cards: Dictionary = {}
 
 var current_level: int:
 	get:
@@ -29,6 +28,7 @@ var current_level: int:
 
 
 func _init(game_data: GameData) -> void:
+	_game_data = game_data
 	current_study_level = 0
 	current_school_year = 0
 	current_subject = 0
@@ -49,7 +49,7 @@ func _init(game_data: GameData) -> void:
 					subjects[subject_index].name,
 				]
 				if study_level_index == 2:
-					save_key += "/%s" % HIGHER_PROGRESS_REVISION
+					save_key += "/%s" % SaveFormat.HIGHER_PROGRESS_REVISION
 				_subject_save_keys[key] = save_key
 
 
@@ -60,9 +60,8 @@ func save_data() -> Dictionary:
 		if completed_levels.is_empty() and _current_levels[key] == 0:
 			continue
 		subjects[_subject_save_keys[key]] = {
-			SAVE_COMPLETED_KEY: completed_levels,
-			SAVE_CURRENT_KEY: _current_levels[key],
-
+			SaveFormat.SAVE_COMPLETED_KEY: completed_levels,
+			SaveFormat.SAVE_CURRENT_KEY: _current_levels[key],
 		}
 	return subjects
 
@@ -73,14 +72,14 @@ func load_save_data(subjects: Dictionary) -> void:
 		if not saved_subject is Dictionary:
 			continue
 		var level_count_of_subject: int = _level_counts[key]
-		var saved_completed: Variant = saved_subject.get(SAVE_COMPLETED_KEY, [])
+		var saved_completed: Variant = saved_subject.get(SaveFormat.SAVE_COMPLETED_KEY, [])
 		if saved_completed is Array:
 			for saved_level_index: Variant in saved_completed:
 				var level_index := int(saved_level_index)
 				if level_index >= 0 and level_index < level_count_of_subject:
 					_completed_levels[key][level_index] = true
 		_current_levels[key] = clampi(
-			int(saved_subject.get(SAVE_CURRENT_KEY, 0)), 0, maxi(0, level_count_of_subject - 1)
+			int(saved_subject.get(SaveFormat.SAVE_CURRENT_KEY, 0)), 0, maxi(0, level_count_of_subject - 1)
 		)
 
 
@@ -196,6 +195,74 @@ func complete_level(level_index: int) -> void:
 	select_level(next_level_index)
 
 
+func has_coins(amount: int) -> bool:
+	return gold_coins >= amount
+
+
+func add_coins(amount: int) -> void:
+	gold_coins += amount
+	coins_changed.emit()
+	progress_changed.emit()
+
+
+func try_spend_coins(amount: int) -> bool:
+	if not has_coins(amount):
+		return false
+	gold_coins -= amount
+	coins_changed.emit()
+	progress_changed.emit()
+	return true
+
+
+func reward_mini_game_completed(level_index: int, mini_game_index: int) -> bool:
+	var key := _reward_key(level_index, mini_game_index)
+	if _rewarded_mini_games.has(key):
+		return false
+	_rewarded_mini_games[key] = true
+	add_coins(_game_data.reward_coins_per_mini_game)
+	return true
+
+
+func save_coins_data() -> Dictionary:
+	return {
+		SaveFormat.SAVE_COINS_AMOUNT_KEY: gold_coins,
+		SaveFormat.SAVE_REWARDED_KEY: _rewarded_mini_games.keys(),
+		SaveFormat.SAVE_CARDS_KEY: _owned_cards.keys(),
+	}
+
+
+func load_coins_data(data: Variant) -> void:
+	if not data is Dictionary:
+		return
+	gold_coins = maxi(0, int(data.get(SaveFormat.SAVE_COINS_AMOUNT_KEY, 0)))
+	for key in data.get(SaveFormat.SAVE_REWARDED_KEY, []):
+		_rewarded_mini_games[str(key)] = true
+	for card_id in data.get(SaveFormat.SAVE_CARDS_KEY, []):
+		_owned_cards[str(card_id)] = true
+	coins_changed.emit()
+
+
+func has_card(card_id: String) -> bool:
+	return _owned_cards.has(card_id)
+
+
+func owned_card_count() -> int:
+	return _owned_cards.size()
+
+
+func grant_card(card_id: String) -> bool:
+	if _owned_cards.has(card_id):
+		return false
+	_owned_cards[card_id] = true
+	progress_changed.emit()
+	return true
+
+
+func _reward_key(level_index: int, mini_game_index: int) -> String:
+	var key := _progress_key()
+	return "%d/%d/%d/%d/%d" % [key.x, key.y, key.z, level_index, mini_game_index]
+
+
 func _progress_key() -> Vector3i:
 	return Vector3i(current_study_level, current_school_year, current_subject)
 
@@ -206,7 +273,7 @@ func _partial_key(level_index: int) -> String:
 
 
 func save_partial_progress(level_index: int, kind: String, state: Dictionary) -> void:
-	_partial_progress[_partial_key(level_index)] = { SAVE_KIND_KEY: kind, SAVE_STATE_KEY: state }
+	_partial_progress[_partial_key(level_index)] = { SaveFormat.SAVE_KIND_KEY: kind, SaveFormat.SAVE_STATE_KEY: state }
 	progress_changed.emit()
 
 

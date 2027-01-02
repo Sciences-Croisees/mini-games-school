@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://7lb1qhk7ytt5g"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[ext_resource type="Texture2D" path="res://content/sprites/cards/ecosysteme_mare.png" id="artwork"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "ecosysteme_mare"
+display_name = "L'écosystème d'une mare"
+description = "Une mare est un écosystème : les êtres vivants (grenouille, libellule, poisson) interagissent entre eux et avec leur milieu (l'eau, la lumière, les plantes) et échangent matière et énergie."
+artwork = ExtResource("artwork")

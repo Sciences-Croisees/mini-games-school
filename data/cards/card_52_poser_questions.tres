@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://cdnuy3v22dnv0"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[ext_resource type="Texture2D" path="res://content/sprites/cards/poser_questions.png" id="artwork"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "poser_questions"
+display_name = "Poser des questions"
+description = "Se poser des questions est le point de départ de toute découverte. Observer un être vivant ou un phénomène et se demander « pourquoi ? », c'est commencer à faire de la science."
+artwork = ExtResource("artwork")

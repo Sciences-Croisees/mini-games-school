@@ -3513,4 +3513,7 @@ secondary_4 = SubResource("SchoolYear_s4")
 secondary_5 = SubResource("SchoolYear_s5")
 secondary_6 = SubResource("SchoolYear_s6")
 quadrimester_1 = SubResource("higher_year")
+reward_coins_per_mini_game = 1
+hint_cost = 2
+card_cost = 3
 metadata/_custom_type_script = "uid://cp2inhinnjjop"

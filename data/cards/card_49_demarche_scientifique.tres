@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://b7d04lbkeko2l"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[ext_resource type="Texture2D" path="res://content/sprites/cards/demarche_scientifique.png" id="artwork"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "demarche_scientifique"
+display_name = "La démarche scientifique"
+description = "La démarche scientifique suit des étapes : observer, se poser une question, imaginer une hypothèse, expérimenter pour la tester, puis observer les résultats et conclure."
+artwork = ExtResource("artwork")

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/dev/card_preview.gd" id="1_dev"]
+[ext_resource type="Theme" path="res://content/theme/cards/theme_cards_ui.tres" id="theme_cards"]
+[ext_resource type="Resource" uid="uid://5xrd04qevdr7b" path="res://data/cards_collection.tres" id="catalog_cards"]
+
+[node name="CardPreviewDev" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_dev")
+preview_theme = ExtResource("theme_cards")
+catalog = ExtResource("catalog_cards")

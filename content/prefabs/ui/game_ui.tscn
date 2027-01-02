@@ -8,8 +8,9 @@
 [ext_resource type="PackedScene" path="res://content/prefabs/ui/menu_school_years_ui.tscn" id="8_school_years"]
 [ext_resource type="PackedScene" uid="uid://cmenustudyscn" path="res://content/prefabs/ui/menu_study_levels_ui.tscn" id="5_stdylvl"]
 [ext_resource type="PackedScene" uid="uid://movkvjm3labp" path="res://content/prefabs/ui/menu_credits_ui.tscn" id="6_credits"]
+[ext_resource type="PackedScene" uid="uid://6ou7rcvmi9ywz" path="res://content/prefabs/ui/cards_menu_ui.tscn" id="9_cards"]
 
-[node name="GameUi" type="Control" unique_id=137618360 node_paths=PackedStringArray("menu_start", "menu_study_levels", "menu_school_years", "menu_subjects", "menu_levels", "menu_credits")]
+[node name="GameUi" type="Control" unique_id=137618360 node_paths=PackedStringArray("menu_start", "menu_study_levels", "menu_school_years", "menu_subjects", "menu_levels", "menu_credits", "cards_menu")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -23,6 +24,7 @@ menu_school_years = NodePath("MenuSchoolYearsUI")
 menu_subjects = NodePath("MenuSubjectsUI")
 menu_levels = NodePath("MenuLevelsUI")
 menu_credits = NodePath("MenuCreditsUI")
+cards_menu = NodePath("CardsMenuUI")
 button_level_prefab = ExtResource("2_npsjx")
 
 [node name="MenuStartUI" parent="." unique_id=1191208820 instance=ExtResource("4_mpxm1")]
@@ -45,5 +47,8 @@ visible = false
 layout_mode = 1
 
 [node name="MenuCreditsUI" parent="." unique_id=1292304948 instance=ExtResource("6_credits")]
+
+[node name="CardsMenuUI" parent="." instance=ExtResource("9_cards")]
+visible = false
 visible = false
 layout_mode = 1

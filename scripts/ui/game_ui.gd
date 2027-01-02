@@ -51,6 +51,7 @@ const COMING_SOON_COLOR := Color(1.0, 1.0, 1.0, 0.7)
 @export var menu_subjects: MenuSubjectsUI
 @export var menu_levels: MenuLevelsUI
 @export var menu_credits: MenuCreditsUI
+@export var cards_menu: CardsUI
 @export var button_level_prefab: PackedScene
 
 var _game_manager: GameManager
@@ -77,7 +78,11 @@ func initialize(game_manager: GameManager) -> void:
 	menu_subjects.hide()
 	menu_levels.hide()
 	menu_credits.hide()
+	cards_menu.hide()
 	menu_start.play_pressed.connect(_on_play_button_pressed)
+	menu_start.cards_pressed.connect(_on_cards_pressed)
+	cards_menu.back_pressed.connect(_on_cards_back_pressed)
+	cards_menu.initialize(_game_manager)
 	menu_start.credits_pressed.connect(_on_credits_button_pressed)
 	menu_study_levels.back_pressed.connect(_on_menu_study_levels_back)
 	menu_school_years.back_pressed.connect(_on_menu_school_years_back)
@@ -89,8 +94,14 @@ func initialize(game_manager: GameManager) -> void:
 	)
 	_game_manager.game_state.current_level_changed.connect(_on_current_level_changed)
 	_game_manager.game_state.all_levels_unlocked.connect(_on_all_levels_unlocked)
+	_game_manager.game_state.coins_changed.connect(_on_coins_changed)
+	menu_start.set_coins(_game_manager.game_state.gold_coins)
 	_game_manager.game_state.progress_changed.connect(_refresh_level_completion_feedback)
 	_populate_study_levels()
+
+
+func _on_coins_changed() -> void:
+	menu_start.set_coins(_game_manager.game_state.gold_coins)
 
 
 func _populate_study_levels() -> void:
@@ -534,12 +545,34 @@ func _on_subject_selected(subject_index: int) -> void:
 	menu_levels.show()
 
 
+func _on_cards_pressed() -> void:
+	show_cards_menu()
+
+
+func _on_cards_back_pressed() -> void:
+	cards_menu.hide()
+	menu_start.show()
+
+
+func show_cards_menu() -> void:
+	menu_start.hide()
+	menu_study_levels.hide()
+	menu_school_years.hide()
+	menu_subjects.hide()
+	menu_levels.hide()
+	menu_credits.hide()
+	cards_menu.refresh()
+	cards_menu.show()
+	show()
+
+
 func show_subjects_menu() -> void:
 	menu_start.hide()
 	menu_study_levels.hide()
 	menu_school_years.hide()
 	menu_levels.hide()
 	menu_credits.hide()
+	cards_menu.hide()
 	_refresh_subject_progress()
 	menu_subjects.show()
 	show()

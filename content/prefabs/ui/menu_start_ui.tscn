@@ -1,11 +1,14 @@
 [gd_scene format=3 uid="uid://d0h5gr0h7xhcu"]
 
+[ext_resource type="Resource" path="res://data/card_pulse_settings.tres" id="pulse"]
 [ext_resource type="Texture2D" uid="uid://c3upgh7dpfrhf" path="res://content/sprites/ui/ui_background.png" id="1_u3nx5"]
 [ext_resource type="Texture2D" uid="uid://j3v1fa5iutic" path="res://content/sprites/ui/ui_titre.png" id="3_8hs10"]
 [ext_resource type="Script" uid="uid://bwqhljjwny4ys" path="res://scripts/ui/menu_start_ui.gd" id="3_menu_start"]
 [ext_resource type="Shader" uid="uid://bsitsh62plr28" path="res://content/shaders/ui_title.gdshader" id="4_title_shader"]
 [ext_resource type="Shader" uid="uid://bohtck3gprpqg" path="res://content/shaders/ui_play_button.gdshader" id="5_play_button_shader"]
 [ext_resource type="AudioStream" uid="uid://d1ui0l0byilnv" path="res://content/audios/sfx_background_music.mp3" id="6_05shb"]
+[ext_resource type="Script" path="res://scripts/ui/coin_counter.gd" id="coin_counter"]
+[ext_resource type="Theme" path="res://content/theme/cards/theme_cards_ui.tres" id="theme_rewards"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_title"]
 shader = ExtResource("4_title_shader")
@@ -58,7 +61,7 @@ content_margin_top = 5.0
 content_margin_right = 16.0
 content_margin_bottom = 5.0
 
-[node name="MenuStartUI" type="Control" unique_id=1192116906 node_paths=PackedStringArray("play_button")]
+[node name="MenuStartUI" type="Control" unique_id=1192116906 node_paths=PackedStringArray("play_button", "coin_counter", "cards_button")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -66,7 +69,10 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("3_menu_start")
+pulse_settings = ExtResource("pulse")
 play_button = NodePath("VBoxContainer/PlayButton")
+coin_counter = NodePath("VBoxContainer/CoinCounter")
+cards_button = NodePath("VBoxContainer/CardsButton")
 
 [node name="Background" type="TextureRect" parent="." unique_id=705124679]
 layout_mode = 1
@@ -85,11 +91,11 @@ anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -210.5
-offset_right = 210.5
+offset_left = -245.0
+offset_right = 245.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/separation = 90
+theme_override_constants/separation = 24
 alignment = 1
 
 [node name="TitleGroup" type="VBoxContainer" parent="VBoxContainer"]
@@ -117,16 +123,37 @@ theme_override_font_sizes/font_size = 19
 text = "Mots croisés • Quiz • Cryptogrammes"
 horizontal_alignment = 1
 
+[node name="CoinCounter" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+script = ExtResource("coin_counter")
+rewards_theme = ExtResource("theme_rewards")
+icon_size = 38
+label_font_size = 32
+
+[node name="MenuSpacer" type="Control" parent="VBoxContainer"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+
 [node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=1518565421]
+custom_minimum_size = Vector2(0, 112)
 material = SubResource("ShaderMaterial_play_button")
 layout_mode = 2
-theme_override_font_sizes/font_size = 50
+theme_override_font_sizes/font_size = 28
 text = "PLAY"
 
-[node name="CreditsButton" type="Button" parent="VBoxContainer" unique_id=1581750645]
+[node name="CardsButton" type="Button" parent="VBoxContainer" unique_id=1581750646]
+custom_minimum_size = Vector2(0, 112)
 layout_mode = 2
 size_flags_vertical = 4
-theme_override_font_sizes/font_size = 50
+theme_override_font_sizes/font_size = 28
+text = "CARTES RÉCOMPENSES"
+
+
+[node name="CreditsButton" type="Button" parent="VBoxContainer" unique_id=1581750645]
+custom_minimum_size = Vector2(0, 112)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_font_sizes/font_size = 28
 text = "CREDITS"
 
 [node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=1748454735]
@@ -169,3 +196,4 @@ text = "TON AVIS"
 [connection signal="pressed" from="VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/CreditsButton" to="." method="_on_credits_button_pressed"]
 [connection signal="pressed" from="FeedbackButton" to="." method="_on_feedback_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/CardsButton" to="." method="_on_cards_button_pressed"]

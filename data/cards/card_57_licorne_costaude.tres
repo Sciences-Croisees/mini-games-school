@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://h0x4msembf4j"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_41a2x"]
+
+[ext_resource type="Texture2D" path="res://content/sprites/cards/licorne_costaude.png" id="artwork"]
+
+[resource]
+script = ExtResource("1_41a2x")
+card_id = "licorne_costaude"
+display_name = "La licorne costaude"
+description = "Mi-cheval, mi-magicienne, la licorne costaude soulève des haltères avec sa corne sans jamais se piquer. La force, c'est aussi une question d'équilibre... et de corne bien musclée !"
+rarity = 2
+artwork = ExtResource("artwork")

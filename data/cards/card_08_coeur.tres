@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://ar5w74kiufsrt"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_8qgvt"]
+
+[ext_resource type="Texture2D" path="res://content/sprites/cards/coeur.png" id="artwork"]
+
+[resource]
+script = ExtResource("1_8qgvt")
+card_id = "coeur"
+artwork = ExtResource("artwork")
+display_name = "Le cœur humain"
+description = "Le cœur est un muscle creux aux quatre cavités : deux oreillettes qui reçoivent le sang et deux ventricules qui le pompent. Le côté droit envoie le sang pauvre en oxygène vers les poumons, le côté gauche renvoie le sang riche en oxygène vers tout le corps. Il bat environ 100 000 fois par jour."
+art_kind = 7

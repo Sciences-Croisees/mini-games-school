@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://akh5yh5z1z2v9"]
+
+[ext_resource type="Script" path="res://scripts/cards/card_data.gd" id="1_hncm2"]
+
+[ext_resource type="Texture2D" path="res://content/sprites/cards/systeme_solaire.png" id="artwork"]
+
+[resource]
+script = ExtResource("1_hncm2")
+card_id = "systeme_solaire"
+artwork = ExtResource("artwork")
+display_name = "Le système solaire"
+description = "Huit planètes gravitent autour du Soleil, retenues par sa gravité, de Mercure à Neptune. Notre Terre est la troisième en partant du Soleil."
+art_kind = 5
